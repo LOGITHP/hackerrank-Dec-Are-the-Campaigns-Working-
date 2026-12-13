@@ -103,6 +103,27 @@ DEFAULT_MODEL_PRICING: dict[str, ModelPricing] = {
         input_per_1m_usd=Decimal("0.10"),
         output_per_1m_usd=Decimal("0.10"),
     ),
+    # Reference tier estimates for multi-model benchmarking
+    "thinkingmachines/inkling-2-mini": ModelPricing(
+        input_per_1m_usd=Decimal("0.05"),
+        output_per_1m_usd=Decimal("0.20"),
+    ),
+    "thinkingmachines/inkling-2-small": ModelPricing(
+        input_per_1m_usd=Decimal("0.08"),
+        output_per_1m_usd=Decimal("0.30"),
+    ),
+    "minimaxai/minimax-m3.1-flash": ModelPricing(
+        input_per_1m_usd=Decimal("0.10"),
+        output_per_1m_usd=Decimal("0.40"),
+    ),
+    "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": ModelPricing(
+        input_per_1m_usd=Decimal("0.15"),
+        output_per_1m_usd=Decimal("0.60"),
+    ),
+    "nvidia/nemotron-3-ultra-550b-a55b": ModelPricing(
+        input_per_1m_usd=Decimal("1.20"),
+        output_per_1m_usd=Decimal("4.80"),
+    ),
 }
 
 DEFAULT_FALLBACK_PRICING = ModelPricing(
@@ -124,6 +145,8 @@ class ModelUsageStats(BaseModel):
     error_types: dict[str, int] = Field(default_factory=dict)
     prompt_tokens: int = 0
     completion_tokens: int = 0
+    cached_input_tokens: int = 0
+    reasoning_tokens: int = 0
     total_tokens: int = 0
     total_latency_ms: float = 0.0
     avg_latency_ms: float = 0.0
@@ -152,6 +175,8 @@ class UsageSummary(BaseModel):
     total_validation_errors: int = 0
     total_prompt_tokens: int = 0
     total_completion_tokens: int = 0
+    total_cached_input_tokens: int = 0
+    total_reasoning_tokens: int = 0
     total_tokens: int = 0
     total_latency_ms: float = 0.0
     avg_latency_ms: float = 0.0
@@ -194,6 +219,8 @@ class _MutableModelBucket:
         self.error_types: dict[str, int] = {}
         self.prompt_tokens = 0
         self.completion_tokens = 0
+        self.cached_input_tokens = 0
+        self.reasoning_tokens = 0
         self.total_latency_ms = 0.0
         self.estimated_cost_usd = Decimal("0.000000")
         self.pricing = pricing
@@ -272,6 +299,8 @@ class TokenUsageLedger:
         model: str,
         prompt_tokens: int = 0,
         completion_tokens: int = 0,
+        cached_input_tokens: int = 0,
+        reasoning_tokens: int = 0,
         latency_ms: float = 0.0,
         request_id: str | None = None,
         retries: int = 0,
@@ -280,6 +309,8 @@ class TokenUsageLedger:
         """Record a completed LLM/API call and return its estimated USD cost."""
         in_tok = max(0, int(prompt_tokens))
         out_tok = max(0, int(completion_tokens))
+        cached_tok = max(0, int(cached_input_tokens))
+        reason_tok = max(0, int(reasoning_tokens))
         retry_count = max(0, int(retries))
         elapsed_ms = max(0.0, float(latency_ms))
 
@@ -295,6 +326,8 @@ class TokenUsageLedger:
             bucket.retries += retry_count
             bucket.prompt_tokens += in_tok
             bucket.completion_tokens += out_tok
+            bucket.cached_input_tokens += cached_tok
+            bucket.reasoning_tokens += reason_tok
             bucket.total_latency_ms += elapsed_ms
             bucket.estimated_cost_usd = (bucket.estimated_cost_usd + call_cost).quantize(
                 _COST_QUANT, rounding=ROUND_HALF_UP
@@ -371,6 +404,8 @@ class TokenUsageLedger:
                     bucket.error_types[err_name] = bucket.error_types.get(err_name, 0) + err_cnt
                 bucket.prompt_tokens += stats.prompt_tokens
                 bucket.completion_tokens += stats.completion_tokens
+                bucket.cached_input_tokens += stats.cached_input_tokens
+                bucket.reasoning_tokens += stats.reasoning_tokens
                 bucket.total_latency_ms += stats.total_latency_ms
                 bucket.estimated_cost_usd = (
                     bucket.estimated_cost_usd + stats.estimated_cost_usd
@@ -395,6 +430,8 @@ class TokenUsageLedger:
             total_validation_errors = 0
             total_prompt = 0
             total_completion = 0
+            total_cached_input = 0
+            total_reasoning = 0
             total_latency = 0.0
             total_cost = Decimal("0.000000")
 
@@ -412,6 +449,8 @@ class TokenUsageLedger:
                     error_types=dict(bucket.error_types),
                     prompt_tokens=bucket.prompt_tokens,
                     completion_tokens=bucket.completion_tokens,
+                    cached_input_tokens=bucket.cached_input_tokens,
+                    reasoning_tokens=bucket.reasoning_tokens,
                     total_tokens=tot_tok,
                     total_latency_ms=round(bucket.total_latency_ms, 3),
                     avg_latency_ms=round(avg_lat, 3),
@@ -429,6 +468,8 @@ class TokenUsageLedger:
                 total_validation_errors += stats.validation_errors
                 total_prompt += stats.prompt_tokens
                 total_completion += stats.completion_tokens
+                total_cached_input += stats.cached_input_tokens
+                total_reasoning += stats.reasoning_tokens
                 total_latency += bucket.total_latency_ms
                 total_cost = (total_cost + stats.estimated_cost_usd).quantize(
                     _COST_QUANT, rounding=ROUND_HALF_UP
@@ -472,6 +513,8 @@ class TokenUsageLedger:
                 total_validation_errors=total_validation_errors,
                 total_prompt_tokens=total_prompt,
                 total_completion_tokens=total_completion,
+                total_cached_input_tokens=total_cached_input,
+                total_reasoning_tokens=total_reasoning,
                 total_tokens=total_tokens,
                 total_latency_ms=round(total_latency, 3),
                 avg_latency_ms=avg_latency_ms,
@@ -514,6 +557,8 @@ class LLMResponse(BaseModel):
     provider_model: str | None = None
     prompt_tokens: int = 0
     completion_tokens: int = 0
+    cached_input_tokens: int = 0
+    reasoning_tokens: int = 0
     total_tokens: int = 0
     estimated_cost_usd: Decimal = Decimal("0.000000")
     finish_reason: str | None = None
@@ -794,6 +839,20 @@ def _safe_int(value: Any, default: int = 0) -> int:
     if isinstance(value, int) and not isinstance(value, bool):
         return value
     return default
+
+
+def _extract_usage_detail_int(usage: Any, parent_key: str, child_key: str) -> int:
+    if usage is None:
+        return 0
+    details = (
+        usage.get(parent_key)
+        if isinstance(usage, Mapping)
+        else getattr(usage, parent_key, None)
+    )
+    if details is None:
+        return 0
+    raw = details.get(child_key) if isinstance(details, Mapping) else getattr(details, child_key, None)
+    return max(0, _safe_int(raw, 0))
 
 
 def _extract_content_text(message: Any) -> str:
@@ -1265,10 +1324,18 @@ class NVIDIANIMClient:
         raw_id = _safe_str(getattr(raw_resp, "id", None)) or None
 
         usage = getattr(raw_resp, "usage", None)
-        prompt_tokens = _safe_int(getattr(usage, "prompt_tokens", None), 0)
-        completion_tokens = _safe_int(getattr(usage, "completion_tokens", None), 0)
+        prompt_tokens = _safe_int(
+            usage.get("prompt_tokens") if isinstance(usage, Mapping) else getattr(usage, "prompt_tokens", None),
+            0,
+        )
+        completion_tokens = _safe_int(
+            usage.get("completion_tokens") if isinstance(usage, Mapping) else getattr(usage, "completion_tokens", None),
+            0,
+        )
+        cached_input_tokens = _extract_usage_detail_int(usage, "prompt_tokens_details", "cached_tokens")
+        reasoning_tokens = _extract_usage_detail_int(usage, "completion_tokens_details", "reasoning_tokens")
         total_tokens = _safe_int(
-            getattr(usage, "total_tokens", None),
+            usage.get("total_tokens") if isinstance(usage, Mapping) else getattr(usage, "total_tokens", None),
             prompt_tokens + completion_tokens,
         )
 
@@ -1276,6 +1343,8 @@ class NVIDIANIMClient:
             model=canonical_model,
             prompt_tokens=prompt_tokens,
             completion_tokens=completion_tokens,
+            cached_input_tokens=cached_input_tokens,
+            reasoning_tokens=reasoning_tokens,
             latency_ms=elapsed_ms,
             request_id=request_id,
             retries=retry_counter["count"],
@@ -1288,6 +1357,8 @@ class NVIDIANIMClient:
             provider_model=raw_model or None,
             prompt_tokens=prompt_tokens,
             completion_tokens=completion_tokens,
+            cached_input_tokens=cached_input_tokens,
+            reasoning_tokens=reasoning_tokens,
             total_tokens=total_tokens,
             estimated_cost_usd=cost_usd,
             finish_reason=finish_reason,
@@ -1314,6 +1385,8 @@ class NVIDIANIMClient:
         current = initial_response
         total_prompt = initial_response.prompt_tokens
         total_completion = initial_response.completion_tokens
+        total_cached = initial_response.cached_input_tokens
+        total_reasoning = initial_response.reasoning_tokens
         total_tok = initial_response.total_tokens
         total_cost = initial_response.estimated_cost_usd
         total_latency = initial_response.latency_ms
@@ -1339,6 +1412,8 @@ class NVIDIANIMClient:
                     provider_model=current.provider_model,
                     prompt_tokens=total_prompt,
                     completion_tokens=total_completion,
+                    cached_input_tokens=total_cached,
+                    reasoning_tokens=total_reasoning,
                     total_tokens=total_tok,
                     estimated_cost_usd=total_cost,
                     finish_reason=current.finish_reason,
@@ -1388,6 +1463,8 @@ class NVIDIANIMClient:
                 )
                 total_prompt += current.prompt_tokens
                 total_completion += current.completion_tokens
+                total_cached += current.cached_input_tokens
+                total_reasoning += current.reasoning_tokens
                 total_tok += current.total_tokens
                 total_cost = (total_cost + current.estimated_cost_usd).quantize(
                     _COST_QUANT, rounding=ROUND_HALF_UP

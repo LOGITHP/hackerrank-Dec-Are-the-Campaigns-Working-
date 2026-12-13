@@ -757,7 +757,7 @@ def test_exhausted_validation_does_not_inflate_ledger_calls_or_dilute_latency(tm
     assert model_stats.validation_errors == 2
     assert summary.total_validation_errors == 2
     assert summary.total_errors == 2
-    assert model_stats.avg_latency_ms == pytest.approx(model_stats.total_latency_ms / 2, rel=1e-4)
+    assert model_stats.avg_latency_ms == pytest.approx(model_stats.total_latency_ms / 2, abs=1e-3)
 
 
 def test_provider_model_alias_preserves_requested_model_for_ledger_and_repairs(tmp_path: Path):

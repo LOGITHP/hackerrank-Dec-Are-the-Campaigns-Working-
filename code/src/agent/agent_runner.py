@@ -40,6 +40,8 @@ def _result_from_final_state(final_state: dict[str, Any]) -> CaseRunResult:
         if isinstance(decision, dict)
         else "0"
     )
+    token_usage = dict(final_state.get("token_usage", {}))
+    dur_ms = float(final_state.get("execution_duration_ms", 0.0))
 
     return CaseRunResult(
         case_id=str(final_state.get("case_id", "")),
@@ -58,12 +60,19 @@ def _result_from_final_state(final_state: dict[str, Any]) -> CaseRunResult:
         skipped_states=list(final_state.get("skipped_states", [])),
         retry_count=int(final_state.get("retry_count", 0)),
         tool_iteration_count=int(final_state.get("tool_iteration_count", 0)),
-        token_usage=dict(final_state.get("token_usage", {})),
-        duration_ms=float(final_state.get("execution_duration_ms", 0.0)),
+        tool_calls_count=len(final_state.get("tool_calls", [])),
+        llm_calls_count=int(final_state.get("llm_calls_count", token_usage.get("total_calls", 0))),
+        token_usage=token_usage,
+        reasoning_tokens=int(final_state.get("reasoning_tokens", token_usage.get("total_reasoning_tokens", 0))),
+        cached_input_tokens=int(final_state.get("cached_input_tokens", token_usage.get("total_cached_input_tokens", 0))),
+        duration_ms=dur_ms,
+        execution_duration_ms=dur_ms,
         dataset_version=str(final_state.get("dataset_version", "unknown")),
         model_used=str(final_state.get("model_used", "")),
+        prompt_version=str(final_state.get("prompt_version", "default")),
         clarification_reason=final_state.get("clarification_reason"),
         failure_reason=final_state.get("failure_reason"),
+        failure_category=final_state.get("failure_category"),
     )
 
 
@@ -75,7 +84,9 @@ def run_case(
     registry: ToolRegistry | None = None,
     llm_client: Any | None = None,
     settings: Settings | None = None,
-    mode: Literal["llm", "deterministic"] = "llm",
+    mode: Literal["llm", "llm_reasoning_only", "deterministic"] = "llm",
+    model: str | None = None,
+    prompt_version: str = "default",
     force_sync: bool = False,
     max_retries: int = 3,
     max_tool_iterations: int | None = None,
@@ -84,6 +95,8 @@ def run_case(
 ) -> CaseRunResult:
     """Execute the 26-state orchestrator for one case_id and return CaseRunResult."""
     cfg = settings or resolve_settings(dataset_dir=dataset_dir, cache_dir=cache_dir)
+    if model and model.strip():
+        cfg = cfg.model_copy(update={"nvidia_main_model": model.strip()})
     effective_max_iters = (
         max_tool_iterations
         if max_tool_iterations is not None
@@ -94,6 +107,8 @@ def run_case(
         llm_client=llm_client,
         settings=cfg,
         mode=mode,
+        model=cfg.nvidia_main_model,
+        prompt_version=prompt_version,
         traces_dir=traces_dir,
     )
     initial_state = create_initial_state(
@@ -101,6 +116,7 @@ def run_case(
         dataset_dir=str(cfg.dataset_dir),
         cache_dir=str(cfg.cache_dir),
         mode=mode,
+        prompt_version=prompt_version,
         force_sync=force_sync,
         max_retries=max_retries,
         max_tool_iterations=effective_max_iters,
@@ -121,7 +137,9 @@ def run_batch(
     registry: ToolRegistry | None = None,
     llm_client: Any | None = None,
     settings: Settings | None = None,
-    mode: Literal["llm", "deterministic"] = "llm",
+    mode: Literal["llm", "llm_reasoning_only", "deterministic"] = "llm",
+    model: str | None = None,
+    prompt_version: str = "default",
     force_sync: bool = False,
     max_retries: int = 3,
     max_tool_iterations: int | None = None,
@@ -131,6 +149,8 @@ def run_batch(
     """Run the orchestrator across a dataset split or explicit case_ids and write output.csv."""
     t0 = time.perf_counter()
     cfg = settings or resolve_settings(dataset_dir=dataset_dir, cache_dir=cache_dir)
+    if model and model.strip():
+        cfg = cfg.model_copy(update={"nvidia_main_model": model.strip()})
     out_csv = Path(output_path) if output_path is not None else cfg.output_csv_path
 
     sync_report = sync_data_foundation_tool.invoke(
@@ -156,7 +176,7 @@ def run_batch(
         target_ids = target_ids[:limit]
 
     effective_client = llm_client
-    if effective_client is None and mode == "llm" and cfg.nvidia_api_key.strip():
+    if effective_client is None and mode in ("llm", "llm_reasoning_only") and cfg.nvidia_api_key.strip():
         effective_client = NVIDIANIMClient(settings=cfg, ledger=TokenUsageLedger())
 
     compiled_graph = build_full_agent_graph(
@@ -164,6 +184,8 @@ def run_batch(
         llm_client=effective_client,
         settings=cfg,
         mode=mode,
+        model=cfg.nvidia_main_model,
+        prompt_version=prompt_version,
         traces_dir=traces_dir,
     )
 
@@ -182,6 +204,8 @@ def run_batch(
             llm_client=effective_client,
             settings=cfg,
             mode=mode,
+            model=cfg.nvidia_main_model,
+            prompt_version=prompt_version,
             force_sync=False,
             max_retries=max_retries,
             max_tool_iterations=max_tool_iterations,
@@ -196,18 +220,22 @@ def run_batch(
         else:
             failed_cases += 1
 
-        if res.csv_row is not None:
+        if res.csv_row is not None and res.status != "FAILED":
             csv_rows.append(res.csv_row)
 
-    if csv_rows:
-        write_output_csv(csv_rows, out_csv)
+    # Always write output.csv (even if empty -> header only) so stale files never remain.
+    write_output_csv(csv_rows, out_csv)
 
     ledger = getattr(effective_client, "ledger", None)
-    if ledger is not None and hasattr(ledger, "get_summary"):
+    if ledger is not None and hasattr(ledger, "get_summary") and mode != "deterministic":
         usage_summary = ledger.get_summary(request_count=len(target_ids)).model_dump(mode="json")
     else:
         usage_summary = {
             "total_calls": 0,
+            "total_prompt_tokens": 0,
+            "total_completion_tokens": 0,
+            "total_cached_input_tokens": 0,
+            "total_reasoning_tokens": 0,
             "total_tokens": 0,
             "total_estimated_cost_usd": "0.000000",
             "request_count": len(target_ids),
@@ -223,6 +251,9 @@ def run_batch(
     duration_ms = round((time.perf_counter() - t0) * 1000.0, 3)
     return {
         "dataset_split": dataset_split,
+        "mode": mode,
+        "model_used": cfg.nvidia_main_model,
+        "prompt_version": prompt_version,
         "total_cases": len(target_ids),
         "completed_cases": completed_cases,
         "clarification_cases": clarification_cases,

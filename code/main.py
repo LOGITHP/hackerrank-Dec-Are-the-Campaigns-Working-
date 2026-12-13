@@ -23,18 +23,27 @@ from src.tools.tool_registry import resolve_settings  # noqa: E402
 
 def _run_evaluation_hook(output_csv: Path, *, dataset_dir: Path, cache_dir: Path) -> dict[str, Any]:
     """Invoke evaluation.main when populated (Task 8), else run built-in schema/gate verification."""
+    eval_note: str | None = None
     try:
         eval_mod = importlib.import_module("evaluation.main")
         for fn_name in ("run_evaluation", "evaluate", "main"):
             fn = getattr(eval_mod, fn_name, None)
             if callable(fn):
                 res = fn()
-                return {"evaluator": f"evaluation.main.{fn_name}", "result": res}
-    except Exception as exc:  # pragma: no cover - defensive fallback
-        return {"evaluator": "fallback", "import_note": str(exc)}
+                return {"evaluator": f"evaluation.main.{fn_name}", "result": res, "valid": True}
+    except Exception as exc:
+        eval_note = str(exc)
 
     if not output_csv.is_file():
-        return {"evaluator": "builtin", "output_csv": str(output_csv), "exists": False, "valid": False}
+        out: dict[str, Any] = {
+            "evaluator": "builtin",
+            "output_csv": str(output_csv),
+            "exists": False,
+            "valid": False,
+        }
+        if eval_note:
+            out["evaluation_main_note"] = eval_note
+        return out
 
     reg = get_default_registry()
     with output_csv.open("r", encoding="utf-8", newline="") as fh:
@@ -42,11 +51,14 @@ def _run_evaluation_hook(output_csv: Path, *, dataset_dir: Path, cache_dir: Path
 
     schema_failures: list[dict[str, Any]] = []
     for row in rows:
-        out = reg.invoke("validate_output_schema", {"row": row, "dataset_dir": str(dataset_dir), "cache_dir": str(cache_dir)})
-        if not out.get("valid"):
-            schema_failures.append({"case_id": row.get("case_id"), "errors": out.get("errors", [])})
+        res_out = reg.invoke(
+            "validate_output_schema",
+            {"row": row, "dataset_dir": str(dataset_dir), "cache_dir": str(cache_dir)},
+        )
+        if not res_out.get("valid"):
+            schema_failures.append({"case_id": row.get("case_id"), "errors": res_out.get("errors", [])})
 
-    return {
+    result: dict[str, Any] = {
         "evaluator": "builtin",
         "output_csv": str(output_csv),
         "rows_checked": len(rows),
@@ -54,6 +66,9 @@ def _run_evaluation_hook(output_csv: Path, *, dataset_dir: Path, cache_dir: Path
         "valid": len(schema_failures) == 0,
         "failure_details": schema_failures[:10],
     }
+    if eval_note:
+        result["evaluation_main_note"] = eval_note
+    return result
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -107,9 +122,27 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument(
         "--mode",
         type=str,
-        choices=["llm", "deterministic"],
+        choices=["llm", "llm_reasoning_only", "deterministic"],
         default="llm",
-        help="Execution mode: 'llm' (NVIDIA NIM + OR-Tools) or 'deterministic' (OR-Tools only).",
+        help="Execution mode: 'llm', 'llm_reasoning_only', or 'deterministic'.",
+    )
+    parser.add_argument(
+        "--model",
+        type=str,
+        default=None,
+        help="Override NVIDIA NIM main model ID (e.g. 'nvidia/nemotron-3.5-lightning-30b-a3b').",
+    )
+    parser.add_argument(
+        "--prompt-version",
+        type=str,
+        default="default",
+        help="Prompt variant ('default', 'v1', 'v2', 'v3', 'v4').",
+    )
+    parser.add_argument(
+        "--max-tool-iterations",
+        type=int,
+        default=None,
+        help="Override LANGGRAPH_MAX_TOOL_ITERATIONS bound for the tool-calling loop.",
     )
     parser.add_argument(
         "--limit",
@@ -127,6 +160,7 @@ def main(argv: list[str] | None = None) -> int:
     cfg = resolve_settings()
     sync_report = sync_data_foundation_tool.invoke({"force_rebuild": args.force_sync})
     output_summary: dict[str, Any] = {"startup_sync": sync_report}
+    exit_code = 0
 
     if args.case_id:
         if args.evidence_only:
@@ -138,9 +172,18 @@ def main(argv: list[str] | None = None) -> int:
             dataset_dir=cfg.dataset_dir,
             cache_dir=cfg.cache_dir,
             mode=args.mode,
+            model=args.model,
+            prompt_version=args.prompt_version,
+            max_tool_iterations=args.max_tool_iterations,
             force_sync=False,
         )
-        print(json.dumps({"startup_sync": sync_report, "case_result": res.model_dump(mode="json")}, indent=2, default=str))
+        print(
+            json.dumps(
+                {"startup_sync": sync_report, "case_result": res.model_dump(mode="json")},
+                indent=2,
+                default=str,
+            )
+        )
         return 0 if res.status != "FAILED" else 1
 
     if args.verify_all:
@@ -163,20 +206,27 @@ def main(argv: list[str] | None = None) -> int:
             cache_dir=cfg.cache_dir,
             output_path=out_path,
             mode=args.mode,
+            model=args.model,
+            prompt_version=args.prompt_version,
+            max_tool_iterations=args.max_tool_iterations,
             force_sync=False,
             limit=args.limit,
         )
-        # Keep CLI stdout concise by summarizing per-case results count
         compact_batch = {k: v for k, v in batch_summary.items() if k != "results"}
         output_summary["batch_run"] = compact_batch
+        if batch_summary.get("failed_cases", 0) > 0:
+            exit_code = 1
 
     if args.evaluate:
-        output_summary["evaluation"] = _run_evaluation_hook(
+        eval_res = _run_evaluation_hook(
             out_path, dataset_dir=cfg.dataset_dir, cache_dir=cfg.cache_dir
         )
+        output_summary["evaluation"] = eval_res
+        if eval_res.get("valid") is False:
+            exit_code = 1
 
     print(json.dumps(output_summary, indent=2, default=str))
-    return 0
+    return exit_code
 
 
 if __name__ == "__main__":

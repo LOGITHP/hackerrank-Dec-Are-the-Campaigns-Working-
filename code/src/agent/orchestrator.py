@@ -4,13 +4,14 @@ from __future__ import annotations
 
 import hashlib
 import json
+import threading
 import time
 from decimal import Decimal
 from pathlib import Path
 from typing import Any, Literal
 
 from langgraph.graph import END, START, StateGraph
-from pydantic import BaseModel, ConfigDict, Field
+from pydantic import BaseModel, ConfigDict, Field, ValidationError
 
 from data_foundation.evidence_builder import build_case_evidence_package_direct
 from data_foundation.models import CaseEvidencePackage
@@ -19,15 +20,19 @@ from src.agent.execution_state import (
     ExecutionPhase,
     OrchestratorState,
     mark_phase_completed,
-    record_skipped_phase,
 )
 from src.agent.trace_manager import TraceManager
 from src.analytics import PerformanceSummary, analyze_ad_and_scope_performance
-from src.config import Settings, load_prompt
-from src.data.canonical_models import Allocation, Decision
+from src.config import Settings, load_prompt_variant
+from src.data.canonical_models import Allocation, Decision, EvidenceRecord
 from src.decision.output_formatter import format_challenge_row
 from src.decision.validator import extract_forbidden_temporal_source_ids
-from src.llm.llm_client import NVIDIANIMClient, extract_json_from_text
+from src.llm.llm_client import (
+    LLMClientError,
+    NVIDIANIMClient,
+    StructuredOutputError,
+    extract_json_from_text,
+)
 from src.media import analyze_image_creative, analyze_video_creative
 from src.tools import ToolRegistry, get_default_registry
 from src.tools.tool_registry import resolve_settings
@@ -68,12 +73,19 @@ class CaseRunResult(BaseModel):
     skipped_states: list[dict[str, Any]] = Field(default_factory=list)
     retry_count: int = 0
     tool_iteration_count: int = 0
+    tool_calls_count: int = 0
+    llm_calls_count: int = 0
     token_usage: dict[str, Any] = Field(default_factory=dict)
+    reasoning_tokens: int = 0
+    cached_input_tokens: int = 0
     duration_ms: float = 0.0
+    execution_duration_ms: float = 0.0
     dataset_version: str = "unknown"
     model_used: str = ""
+    prompt_version: str = "default"
     clarification_reason: str | None = None
     failure_reason: str | None = None
+    failure_category: str | None = None
 
 
 def _load_package_for_case(
@@ -110,11 +122,26 @@ def _snapshot_token_usage(llm_client: Any) -> dict[str, Any]:
             "failed_calls": 0,
             "total_prompt_tokens": 0,
             "total_completion_tokens": 0,
+            "total_cached_input_tokens": 0,
+            "total_reasoning_tokens": 0,
             "total_tokens": 0,
             "total_estimated_cost_usd": "0.000000",
         }
     summary = ledger.get_summary()
     return summary.model_dump(mode="json")
+
+
+def _token_metrics_patch(llm_client: Any, state: OrchestratorState) -> dict[str, Any]:
+    """Return updated token_usage, llm_calls_count, reasoning_tokens, cached_input_tokens."""
+    if llm_client is None or getattr(llm_client, "ledger", None) is None:
+        return {}
+    snap = _snapshot_token_usage(llm_client)
+    return {
+        "token_usage": snap,
+        "llm_calls_count": int(snap.get("total_calls", 0)),
+        "reasoning_tokens": int(snap.get("total_reasoning_tokens", 0)),
+        "cached_input_tokens": int(snap.get("total_cached_input_tokens", 0)),
+    }
 
 
 def _invoke_tool(
@@ -255,6 +282,28 @@ def _build_llm_strategy_context(
     }
 
 
+def _parse_tool_call_args(raw_args: Any) -> dict[str, Any]:
+    """Safely parse dict or JSON-string tool call arguments into a dictionary."""
+    if isinstance(raw_args, dict):
+        return dict(raw_args)
+    if isinstance(raw_args, str):
+        cleaned = raw_args.strip()
+        if not cleaned:
+            return {}
+        try:
+            loaded = json.loads(cleaned)
+            if isinstance(loaded, dict):
+                return loaded
+        except json.JSONDecodeError:
+            try:
+                extracted = extract_json_from_text(cleaned)
+                if isinstance(extracted, dict):
+                    return extracted
+            except Exception:
+                return {}
+    return {}
+
+
 def _run_llm_strategy_loop(
     *,
     llm_client: Any,
@@ -262,12 +311,17 @@ def _run_llm_strategy_loop(
     pkg: CaseEvidencePackage,
     performance: PerformanceSummary,
     state: OrchestratorState,
+    cfg: Settings,
     tool_calls_acc: list[dict[str, Any]],
     refs_acc: list[str],
 ) -> tuple[dict[str, Any], int]:
-    """Run bounded Nemotron 3.5 Lightning tool-calling loop for evidence synthesis."""
-    system_prompt = load_prompt("system_prompt")
+    """Run bounded LLM synthesis (tool-calling loop or single-call reasoning-only mode)."""
+    prompt_ver = str(state.get("prompt_version") or "default")
+    system_prompt = load_prompt_variant(prompt_ver, settings=cfg)
     context = _build_llm_strategy_context(pkg, performance, state)
+    target_model = str(state.get("model_used") or cfg.nvidia_main_model)
+    effective_mode = str(state.get("mode") or "llm")
+
     schema_instruction = (
         "Synthesize the verified evidence and return ONLY valid JSON with keys: "
         '{"rationale": string (concise single-line explanation citing verified evidence, no chain-of-thought), '
@@ -285,19 +339,38 @@ def _run_llm_strategy_loop(
         },
     ]
 
+    if effective_mode == "llm_reasoning_only":
+        resp = llm_client.chat_complete(
+            messages,
+            model=target_model,
+            expect_json=True,
+            request_id=pkg.case_id,
+        )
+        parsed_strategy: dict[str, Any] = {}
+        if isinstance(getattr(resp, "parsed_json", None), dict):
+            parsed_strategy = dict(resp.parsed_json)
+        elif getattr(resp, "content", ""):
+            extracted = extract_json_from_text(resp.content)
+            if isinstance(extracted, dict):
+                parsed_strategy = extracted
+        # In reasoning-only mode, allocations remain strictly deterministic via OR-Tools
+        parsed_strategy["use_proposed_allocations"] = False
+        return sanitize_payload(parsed_strategy), 0
+
     lc_tools = [
         registry.get(name).as_langchain_tool()
         for name in _LLM_INTERPRETATION_TOOL_NAMES
         if registry.has(name)
     ]
-    max_iters = max(1, int(state.get("max_tool_iterations", 12)))
+    max_iters = max(1, int(state.get("max_tool_iterations", cfg.langgraph_max_tool_iterations)))
     iterations = 0
-    parsed_strategy: dict[str, Any] = {}
+    parsed_strategy = {}
 
     while iterations < max_iters:
         resp = llm_client.chat_with_tools(
             messages,
             lc_tools,
+            model=target_model,
             request_id=pkg.case_id,
         )
         tool_calls = list(getattr(resp, "tool_calls", None) or [])
@@ -313,7 +386,7 @@ def _run_llm_strategy_loop(
             if tc_args is None and isinstance(tc, dict):
                 tc_args = tc.get("arguments", tc.get("args", {}))
             tc_id = getattr(tc, "id", None) or (tc.get("id") if isinstance(tc, dict) else f"call_{iterations}")
-            args_dict = dict(tc_args) if isinstance(tc_args, dict) else {}
+            args_dict = _parse_tool_call_args(tc_args)
             if "case_id" not in args_dict:
                 args_dict["case_id"] = pkg.case_id
 
@@ -355,6 +428,7 @@ def _run_llm_strategy_loop(
                     "content": "Tool iteration budget reached. Return the final JSON synthesis now without calling any tools.",
                 },
             ],
+            model=target_model,
             expect_json=True,
             request_id=pkg.case_id,
         )
@@ -387,12 +461,44 @@ def _build_decision_dict(
     spent = sum((a.allocation_usd for a in allocs), Decimal("0"))
     unalloc = max(Decimal("0"), pkg.request.budget_usd - spent)
     forbidden_ids = extract_forbidden_temporal_source_ids(pkg)
+    effective_perf = (
+        analyze_ad_and_scope_performance(pkg, planned_rollout_spend_usd=spent)
+        if spent > Decimal("0") and performance.financial_evaluation.planned_rollout_spend_usd != spent
+        else performance
+    )
 
     mgr = EvidenceManager(case_id=pkg.case_id)
-    decision_metrics = mgr.build_decision_metrics(pkg, performance)
+    # Wire creative_analysis and video_segment EvidenceRecords into EvidenceManager
+    extra_records: list[EvidenceRecord] = []
+    for raw_rec in creative_evidence.get("evidence_records", []):
+        if isinstance(raw_rec, dict):
+            try:
+                extra_records.append(EvidenceRecord.model_validate(raw_rec))
+            except ValidationError:
+                continue
+    for d in pkg.deliveries:
+        for seg in d.video_segments:
+            if seg.segment_report_id in forbidden_ids:
+                continue
+            extra_records.append(
+                EvidenceRecord(
+                    source_id=seg.segment_report_id,
+                    record_type="video_segment",
+                    detail=(
+                        f"Video segment {seg.timestamp_label} ({d.delivery_id}): "
+                        f"retention={seg.retention_pct}%, cta_clicks={seg.cta_clicks}."
+                    ),
+                    reported_on=seg.reported_on,
+                    as_of_valid=True,
+                    included=True,
+                )
+            )
+    mgr.add_evidence_records(extra_records, forbidden_ids=forbidden_ids)
+
+    decision_metrics = mgr.build_decision_metrics(pkg, effective_perf)
     comparisons = mgr.build_comparisons(
         pkg,
-        performance,
+        effective_perf,
         llm_comparisons=strategy.get("comparisons"),
         forbidden_ids=forbidden_ids,
     )
@@ -432,27 +538,77 @@ def build_full_agent_graph(
     registry: ToolRegistry | None = None,
     llm_client: Any | None = None,
     settings: Settings | None = None,
-    mode: Literal["llm", "deterministic"] = "llm",
+    mode: Literal["llm", "llm_reasoning_only", "deterministic"] = "llm",
+    model: str | None = None,
+    prompt_version: str = "default",
     traces_dir: Path | None = None,
 ):
     """Build and compile the 26-state LangGraph StateGraph orchestrator."""
     reg = registry or get_default_registry()
     base_cfg = settings or resolve_settings()
+    if model and model.strip():
+        base_cfg = base_cfg.model_copy(update={"nvidia_main_model": model.strip()})
+    if traces_dir is not None:
+        base_cfg = base_cfg.model_copy(update={"traces_dir": Path(traces_dir)})
 
-    def _effective_cfg(state: OrchestratorState) -> Settings:
-        return resolve_settings(
-            dataset_dir=state.get("dataset_dir"),
-            cache_dir=state.get("cache_dir"),
+    client_lock = threading.Lock()
+    run_clients: dict[tuple[str, float], NVIDIANIMClient] = {}
+
+    def _run_key(state: OrchestratorState) -> tuple[str, float]:
+        return (
+            str(state.get("case_id") or ""),
+            float(state.get("started_at_monotonic") or 0.0),
         )
 
-    def _get_llm(cfg: Settings) -> Any | None:
-        if llm_client is not None:
-            return llm_client
-        effective_mode = mode
+    def _effective_cfg(state: OrchestratorState) -> Settings:
+        updates: dict[str, Any] = {}
+        raw_ds = state.get("dataset_dir")
+        if raw_ds and str(raw_ds).strip():
+            ds = Path(str(raw_ds)).resolve()
+            if ds != base_cfg.dataset_dir:
+                updates.update(
+                    {
+                        "dataset_dir": ds,
+                        "media_dir": ds / "media",
+                        "briefs_dir": ds / "campaign_briefs",
+                    }
+                )
+        raw_cd = state.get("cache_dir")
+        if raw_cd and str(raw_cd).strip():
+            cd = Path(str(raw_cd)).resolve()
+            if cd != base_cfg.cache_dir:
+                updates.update(
+                    {
+                        "cache_dir": cd,
+                        "normalized_db_path": cd / "normalized.sqlite",
+                        "manifest_path": cd / "manifest.json",
+                        "audit_log_path": cd / "audit_log.jsonl",
+                        "creative_cache_dir": cd / "creative_cache",
+                        "traces_dir": Path(traces_dir) if traces_dir is not None else (cd / "traces"),
+                    }
+                )
+        raw_model = state.get("model_used")
+        if raw_model and str(raw_model).strip() and str(raw_model).strip() != base_cfg.nvidia_main_model:
+            updates["nvidia_main_model"] = str(raw_model).strip()
+        raw_iters = state.get("max_tool_iterations")
+        if raw_iters is not None:
+            updates["langgraph_max_tool_iterations"] = int(raw_iters)
+        return base_cfg.model_copy(update=updates) if updates else base_cfg
+
+    def _get_llm(cfg: Settings, state: OrchestratorState) -> Any | None:
+        effective_mode = str(state.get("mode") or mode)
         if effective_mode == "deterministic":
             return None
+        if llm_client is not None:
+            return llm_client
         if cfg.nvidia_api_key.strip():
-            return NVIDIANIMClient(settings=cfg)
+            key = _run_key(state)
+            with client_lock:
+                cached = run_clients.get(key)
+                if cached is None:
+                    cached = NVIDIANIMClient(settings=cfg)
+                    run_clients[key] = cached
+                return cached
         return None
 
     def _load_pkg_and_perf(state: OrchestratorState) -> tuple[CaseEvidencePackage, PerformanceSummary]:
@@ -488,7 +644,8 @@ def build_full_agent_graph(
                 "evidence_references": refs,
                 "sync_report": sync_out,
                 "dataset_version": dataset_ver,
-                "model_used": cfg.nvidia_main_model,
+                "model_used": str(state.get("model_used") or cfg.nvidia_main_model),
+                "prompt_version": str(state.get("prompt_version") or prompt_version),
             },
         )
 
@@ -515,6 +672,7 @@ def build_full_agent_graph(
                     "tool_calls": tool_calls,
                     "evidence_references": refs,
                     "failure_reason": "; ".join(str(e) for e in errs),
+                    "failure_category": "request_validation_error",
                     "validation_failures": list(state.get("validation_failures", [])) + [str(e) for e in errs],
                 },
             )
@@ -762,24 +920,36 @@ def build_full_agent_graph(
         settlement = _invoke_tool(reg, state, "evaluate_test_settlement_rules", {"case_id": cid}, tool_calls_acc=tool_calls, refs_acc=refs)
 
         if not tests:
-            pending, skipped = record_skipped_phase(
-                state,
-                ExecutionPhase.AB_TEST_ANALYSIS,
-                "No completed A/B comparisons available by as_of",
+            pending = [p for p in state.get("pending_states", []) if p != ExecutionPhase.AB_TEST_ANALYSIS]
+            skipped = list(state.get("skipped_states", []))
+            reason = "No completed A/B comparisons available by as_of"
+            skipped.append({"state": ExecutionPhase.AB_TEST_ANALYSIS.value, "reason": reason})
+            transitions = list(state.get("state_transitions", []))
+            prev_state = state.get("current_state")
+            started = state.get("started_at_monotonic") or time.perf_counter()
+            elapsed_ms = round((time.perf_counter() - started) * 1000.0, 3)
+            transitions.append(
+                {
+                    "from_state": prev_state.value if isinstance(prev_state, ExecutionPhase) else str(prev_state),
+                    "to_state": ExecutionPhase.AB_TEST_ANALYSIS.value,
+                    "elapsed_ms": elapsed_ms,
+                    "summary": f"Skipped AB_TEST_ANALYSIS: {reason}",
+                }
             )
-            return mark_phase_completed(
-                state,
-                ExecutionPhase.AB_TEST_ANALYSIS,
-                summary="Skipped A/B statistical comparison (none available by as_of); evaluated test slots",
-                extra_updates={
-                    "tool_calls": tool_calls,
-                    "evidence_references": refs,
-                    "has_ab_tests": False,
-                    "skipped_states": skipped,
-                    "pending_states": pending,
-                    "ab_test_data": {"ab_tests": [], "settlement": settlement},
-                },
-            )
+            summaries = list(state.get("decision_summaries", []))
+            summaries.append("Skipped A/B statistical comparison (none available by as_of); evaluated test slots")
+            return {
+                "current_state": ExecutionPhase.AB_TEST_ANALYSIS,
+                "pending_states": pending,
+                "skipped_states": skipped,
+                "state_transitions": transitions,
+                "decision_summaries": summaries,
+                "execution_duration_ms": elapsed_ms,
+                "tool_calls": tool_calls,
+                "evidence_references": refs,
+                "has_ab_tests": False,
+                "ab_test_data": {"ab_tests": [], "settlement": settlement},
+            }
 
         _invoke_tool(reg, state, "resolve_ab_test_arms", {"case_id": cid}, tool_calls_acc=tool_calls, refs_acc=refs)
         rand = _invoke_tool(reg, state, "validate_randomization", {"case_id": cid}, tool_calls_acc=tool_calls, refs_acc=refs)
@@ -878,7 +1048,7 @@ def build_full_agent_graph(
     # --- Node 14: IMAGE_ANALYSIS (conditional) ---
     def node_image_analysis(state: OrchestratorState) -> dict[str, Any]:
         cfg = _effective_cfg(state)
-        client = _get_llm(cfg)
+        client = _get_llm(cfg, state)
         tool_calls = list(state.get("tool_calls", []))
         refs = list(state.get("evidence_references", []))
         images = list(state.get("media_discovery", {}).get("active_images", []))
@@ -887,6 +1057,7 @@ def build_full_agent_graph(
         pkg, _ = _load_pkg_and_perf(state)
         campaign_ctx = {"case_id": pkg.case_id, "objective": pkg.request.objective, "question": pkg.request.raw_question}
 
+        run_vl = client is not None and str(state.get("mode") or mode) == "llm"
         for img in images[:8]:
             path = img.get("norm_path") or img.get("raw_path")
             ad_id = img.get("ad_id") or ""
@@ -899,7 +1070,7 @@ def build_full_agent_graph(
                 refs_acc=refs,
                 summary=f"Inspect image metadata for {ad_id}",
             )
-            if client is not None:
+            if run_vl:
                 t0 = time.perf_counter()
                 try:
                     out = analyze_image_creative(
@@ -943,7 +1114,7 @@ def build_full_agent_graph(
                 "tool_calls": tool_calls,
                 "evidence_references": refs,
                 "image_analyses": analyses,
-                "token_usage": _snapshot_token_usage(client) if client is not None else state.get("token_usage", {}),
+                **_token_metrics_patch(client, state),
             },
         )
 
@@ -953,7 +1124,7 @@ def build_full_agent_graph(
     # --- Node 15: VIDEO_ANALYSIS (conditional) ---
     def node_video_analysis(state: OrchestratorState) -> dict[str, Any]:
         cfg = _effective_cfg(state)
-        client = _get_llm(cfg)
+        client = _get_llm(cfg, state)
         tool_calls = list(state.get("tool_calls", []))
         refs = list(state.get("evidence_references", []))
         videos = list(state.get("media_discovery", {}).get("active_videos", []))
@@ -971,6 +1142,7 @@ def build_full_agent_graph(
         pkg, _ = _load_pkg_and_perf(state)
         campaign_ctx = {"case_id": pkg.case_id, "objective": pkg.request.objective, "question": pkg.request.raw_question}
 
+        run_vl = client is not None and str(state.get("mode") or mode) == "llm"
         for vid in videos[:4]:
             path = vid.get("norm_path") or vid.get("raw_path")
             ad_id = vid.get("ad_id") or ""
@@ -983,7 +1155,7 @@ def build_full_agent_graph(
                 refs_acc=refs,
                 summary=f"Inspect video metadata for {ad_id}",
             )
-            if client is not None:
+            if run_vl:
                 t0 = time.perf_counter()
                 try:
                     out = analyze_video_creative(
@@ -1028,7 +1200,7 @@ def build_full_agent_graph(
                 "tool_calls": tool_calls,
                 "evidence_references": refs,
                 "video_analyses": analyses,
-                "token_usage": _snapshot_token_usage(client) if client is not None else state.get("token_usage", {}),
+                **_token_metrics_patch(client, state),
             },
         )
 
@@ -1121,7 +1293,7 @@ def build_full_agent_graph(
     # --- Node 19: CANDIDATE_GENERATION ---
     def node_candidate_generation(state: OrchestratorState) -> dict[str, Any]:
         cfg = _effective_cfg(state)
-        client = _get_llm(cfg)
+        client = _get_llm(cfg, state)
         tool_calls = list(state.get("tool_calls", []))
         refs = list(state.get("evidence_references", []))
         cand_out = _invoke_tool(
@@ -1142,17 +1314,42 @@ def build_full_agent_graph(
         tool_iters = int(state.get("tool_iteration_count", 0))
         if client is not None:
             pkg, perf = _load_pkg_and_perf(state)
-            llm_strategy, used_iters = _run_llm_strategy_loop(
-                llm_client=client,
-                registry=reg,
-                pkg=pkg,
-                performance=perf,
-                state={**state, "candidate_strategy": strategy},
-                tool_calls_acc=tool_calls,
-                refs_acc=refs,
-            )
-            tool_iters += used_iters
-            strategy.update(llm_strategy)
+            try:
+                llm_strategy, used_iters = _run_llm_strategy_loop(
+                    llm_client=client,
+                    registry=reg,
+                    pkg=pkg,
+                    performance=perf,
+                    state={**state, "candidate_strategy": strategy},
+                    cfg=cfg,
+                    tool_calls_acc=tool_calls,
+                    refs_acc=refs,
+                )
+                tool_iters += used_iters
+                strategy.update(llm_strategy)
+            except Exception as exc:
+                if isinstance(exc, StructuredOutputError):
+                    fail_cat = "structured_output_error"
+                elif isinstance(exc, LLMClientError):
+                    fail_cat = "llm_client_error"
+                else:
+                    fail_cat = "llm_execution_error"
+                safe_err = sanitize_text(str(exc) or type(exc).__name__, single_line=True)
+                return mark_phase_completed(
+                    state,
+                    ExecutionPhase.CANDIDATE_GENERATION,
+                    summary=f"LLM synthesis failed ({fail_cat}): {safe_err}",
+                    extra_updates={
+                        "tool_calls": tool_calls,
+                        "evidence_references": refs,
+                        "candidate_strategy": strategy,
+                        "tool_iteration_count": tool_iters,
+                        "failure_reason": safe_err,
+                        "failure_category": fail_cat,
+                        "validation_failures": list(state.get("validation_failures", [])) + [safe_err],
+                        **_token_metrics_patch(client, state),
+                    },
+                )
 
         return mark_phase_completed(
             state,
@@ -1163,9 +1360,12 @@ def build_full_agent_graph(
                 "evidence_references": refs,
                 "candidate_strategy": strategy,
                 "tool_iteration_count": tool_iters,
-                "token_usage": _snapshot_token_usage(client) if client is not None else state.get("token_usage", {}),
+                **_token_metrics_patch(client, state),
             },
         )
+
+    def _route_after_candidate_generation(state: OrchestratorState) -> str:
+        return "FAILED" if state.get("failure_reason") else "ALLOCATION_OPTIMIZATION"
 
     # --- Node 20: ALLOCATION_OPTIMIZATION ---
     def node_allocation_optimization(state: OrchestratorState) -> dict[str, Any]:
@@ -1181,15 +1381,29 @@ def build_full_agent_graph(
             refs_acc=refs,
             summary="Solve exact constrained OR-Tools allocation",
         )
-        strategy = state.get("candidate_strategy", {})
+        strategy = dict(state.get("candidate_strategy", {}))
         use_proposed = bool(strategy.get("use_proposed_allocations")) and bool(
             strategy.get("proposed_allocations")
         )
-        chosen_allocs = (
-            list(strategy["proposed_allocations"])
-            if use_proposed
-            else list(opt_out.get("allocations", []))
-        )
+        fallback_allocs = list(opt_out.get("allocations", []))
+        chosen_allocs = fallback_allocs
+        diagnostic_note: str | None = None
+        if use_proposed:
+            raw_proposed = strategy["proposed_allocations"]
+            try:
+                if not isinstance(raw_proposed, list):
+                    raise TypeError("proposed_allocations must be a list")
+                for item in raw_proposed:
+                    Allocation.model_validate(item)
+                chosen_allocs = list(raw_proposed)
+            except (ValidationError, TypeError, ValueError) as exc:
+                diagnostic_note = sanitize_text(
+                    f"Malformed LLM proposed_allocations fell back to deterministic OR-Tools solution: {exc}",
+                    single_line=True,
+                )
+                strategy["malformed_proposed_allocations_warning"] = diagnostic_note
+                chosen_allocs = fallback_allocs
+
         _invoke_tool(
             reg,
             state,
@@ -1207,13 +1421,17 @@ def build_full_agent_graph(
             strategy=strategy,
             creative_evidence=state.get("creative_evidence", {}),
         )
+        summary_msg = f"Prepared {len(chosen_allocs)} allocation leg(s)"
+        if diagnostic_note:
+            summary_msg = f"{summary_msg}; {diagnostic_note}"
         return mark_phase_completed(
             state,
             ExecutionPhase.ALLOCATION_OPTIMIZATION,
-            summary=f"Prepared {len(chosen_allocs)} allocation leg(s)",
+            summary=summary_msg,
             extra_updates={
                 "tool_calls": tool_calls,
                 "evidence_references": refs,
+                "candidate_strategy": strategy,
                 "optimized_allocations": chosen_allocs,
                 "decision_draft": decision_draft,
             },
@@ -1336,8 +1554,9 @@ def build_full_agent_graph(
                 extra_updates={
                     "tool_calls": tool_calls,
                     "evidence_references": refs,
-                    "output_row": row,
+                    "output_row": None,
                     "failure_reason": "; ".join(errs),
+                    "failure_category": "output_schema_error",
                     "validation_failures": list(state.get("validation_failures", [])) + errs,
                 },
             )
@@ -1358,6 +1577,9 @@ def build_full_agent_graph(
 
     # --- Terminal Helpers ---
     def _finalize_trace(cfg: Settings, final_patch_state: OrchestratorState) -> str:
+        key = _run_key(final_patch_state)
+        with client_lock:
+            run_clients.pop(key, None)
         t_dir = traces_dir or cfg.traces_dir
         tm = TraceManager(t_dir)
         trace_file = tm.write_case_trace(final_patch_state)
@@ -1380,11 +1602,14 @@ def build_full_agent_graph(
     def node_failed(state: OrchestratorState) -> dict[str, Any]:
         cfg = _effective_cfg(state)
         reason = state.get("failure_reason") or "; ".join(state.get("validation_failures", [])[-3:]) or "Execution failed"
+        fail_cat = state.get("failure_category") or (
+            "validation_exhausted" if state.get("validation_failures") else "execution_failed"
+        )
         patch = mark_phase_completed(
             state,
             ExecutionPhase.FAILED,
             summary=f"Case failed: {reason}",
-            extra_updates={"failure_reason": reason},
+            extra_updates={"failure_reason": reason, "failure_category": fail_cat},
         )
         merged = {**state, **patch}
         trace_path = _finalize_trace(cfg, merged)  # type: ignore[arg-type]
@@ -1506,7 +1731,14 @@ def build_full_agent_graph(
             "NEEDS_CLARIFICATION": ExecutionPhase.NEEDS_CLARIFICATION.value,
         },
     )
-    graph.add_edge(ExecutionPhase.CANDIDATE_GENERATION.value, ExecutionPhase.ALLOCATION_OPTIMIZATION.value)
+    graph.add_conditional_edges(
+        ExecutionPhase.CANDIDATE_GENERATION.value,
+        _route_after_candidate_generation,
+        {
+            "ALLOCATION_OPTIMIZATION": ExecutionPhase.ALLOCATION_OPTIMIZATION.value,
+            "FAILED": ExecutionPhase.FAILED.value,
+        },
+    )
     graph.add_edge(ExecutionPhase.ALLOCATION_OPTIMIZATION.value, ExecutionPhase.DECISION_VALIDATION.value)
     graph.add_conditional_edges(
         ExecutionPhase.DECISION_VALIDATION.value,
@@ -1530,5 +1762,4 @@ def build_full_agent_graph(
     graph.add_edge(ExecutionPhase.FAILED.value, END)
     graph.add_edge(ExecutionPhase.NEEDS_CLARIFICATION.value, END)
 
-    del base_cfg
     return graph.compile()

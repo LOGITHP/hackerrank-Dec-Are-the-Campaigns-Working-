@@ -236,6 +236,45 @@ class EvidenceManager:
             )
 
         fin = performance.financial_evaluation
+        slot = fin.recommended_test_slot or (fin.test_slot_evaluations[0] if fin.test_slot_evaluations else None)
+
+        def _ground_proposed_financials(entry: dict[str, Any]) -> dict[str, Any]:
+            if slot is not None:
+                if slot.total_test_cost_usd is not None:
+                    entry["estimated_cost_usd"] = _decimal_to_json_number(slot.total_test_cost_usd)
+                elif fin.estimated_question_test_cost_usd is not None:
+                    entry["estimated_cost_usd"] = _decimal_to_json_number(fin.estimated_question_test_cost_usd)
+                else:
+                    entry.pop("estimated_cost_usd", None)
+                entry["available_for_test_usd"] = _decimal_to_json_number(slot.available_for_test_usd)
+                if slot.fits_budget is not None:
+                    entry["fits_budget"] = slot.fits_budget
+                elif fin.question_test_fits_budget is not None:
+                    entry["fits_budget"] = fin.question_test_fits_budget
+                else:
+                    entry.pop("fits_budget", None)
+                if slot.fits_deadline is not None:
+                    entry["fits_deadline"] = slot.fits_deadline
+                else:
+                    entry.pop("fits_deadline", None)
+            elif fin.estimated_question_test_cost_usd is not None:
+                entry["estimated_cost_usd"] = _decimal_to_json_number(fin.estimated_question_test_cost_usd)
+                entry["available_for_test_usd"] = _decimal_to_json_number(fin.available_for_test_usd)
+                if fin.question_test_fits_budget is not None:
+                    entry["fits_budget"] = fin.question_test_fits_budget
+                else:
+                    entry.pop("fits_budget", None)
+                entry.pop("fits_deadline", None)
+            else:
+                for ungrounded_key in (
+                    "estimated_cost_usd",
+                    "available_for_test_usd",
+                    "fits_budget",
+                    "fits_deadline",
+                ):
+                    entry.pop(ungrounded_key, None)
+            return entry
+
         # Merge valid proposed tests from LLM or deterministic test slot evaluations
         has_proposed = False
         for item in llm_comparisons or []:
@@ -258,14 +297,9 @@ class EvidenceManager:
                     "decision_rule",
                     f"Adopt treatment only if primary metric improves and {pkg.request.secondary_metric} remains {pkg.request.secondary_operator} {pkg.request.secondary_limit_pct}%.",
                 )
-                if fin.estimated_question_test_cost_usd is not None and "estimated_cost_usd" not in cleaned:
-                    cleaned["estimated_cost_usd"] = _decimal_to_json_number(fin.estimated_question_test_cost_usd)
-                    cleaned["available_for_test_usd"] = _decimal_to_json_number(fin.available_for_test_usd)
-                    cleaned["fits_budget"] = fin.question_test_fits_budget
-                comparisons.append(cleaned)
+                comparisons.append(_ground_proposed_financials(cleaned))
 
         if not has_proposed and (pkg.instructions.requests_ab_proposal or fin.test_slot_evaluations):
-            slot = fin.recommended_test_slot or (fin.test_slot_evaluations[0] if fin.test_slot_evaluations else None)
             proposed_entry: dict[str, Any] = {
                 "status": "proposed",
                 "comparison_id": None,
@@ -278,19 +312,7 @@ class EvidenceManager:
                     f"{_decimal_to_json_number(pkg.request.secondary_limit_pct)}% after settlement."
                 ),
             }
-            if slot is not None:
-                if slot.total_test_cost_usd is not None:
-                    proposed_entry["estimated_cost_usd"] = _decimal_to_json_number(slot.total_test_cost_usd)
-                proposed_entry["available_for_test_usd"] = _decimal_to_json_number(slot.available_for_test_usd)
-                if slot.fits_budget is not None:
-                    proposed_entry["fits_budget"] = slot.fits_budget
-                if slot.fits_deadline is not None:
-                    proposed_entry["fits_deadline"] = slot.fits_deadline
-            elif fin.estimated_question_test_cost_usd is not None:
-                proposed_entry["estimated_cost_usd"] = _decimal_to_json_number(fin.estimated_question_test_cost_usd)
-                proposed_entry["available_for_test_usd"] = _decimal_to_json_number(fin.available_for_test_usd)
-                proposed_entry["fits_budget"] = fin.question_test_fits_budget
-            comparisons.append(proposed_entry)
+            comparisons.append(_ground_proposed_financials(proposed_entry))
 
         return comparisons
 

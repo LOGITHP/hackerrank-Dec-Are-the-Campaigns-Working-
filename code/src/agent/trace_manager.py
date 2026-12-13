@@ -112,6 +112,11 @@ class TraceManager:
             "execution_duration_ms": float(state.get("execution_duration_ms", 0.0)),
             "dataset_version": str(state.get("dataset_version", "unknown")),
             "model_used": str(state.get("model_used", "")),
+            "prompt_version": str(state.get("prompt_version", "default")),
+            "mode": str(state.get("mode", "llm")),
+            "llm_calls_count": int(state.get("llm_calls_count", 0)),
+            "reasoning_tokens": int(state.get("reasoning_tokens", 0)),
+            "cached_input_tokens": int(state.get("cached_input_tokens", 0)),
             "token_usage": sanitize_payload(state.get("token_usage", {})),
             "decision_summaries": [
                 sanitize_text(s, single_line=True)
@@ -125,6 +130,7 @@ class TraceManager:
                 state.get("failure_reason") or "", single_line=True
             )
             or None,
+            "failure_category": state.get("failure_category"),
         }
         events.append(summary_event)
 

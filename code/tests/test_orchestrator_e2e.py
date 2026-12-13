@@ -20,9 +20,10 @@ from src.agent import (
     run_batch,
     run_case,
 )
-from src.config import get_settings
+from src.analytics import analyze_ad_and_scope_performance
+from src.config import get_settings, load_prompt_variant
 from src.llm import LLMResponse, TokenUsageLedger
-from src.llm.llm_client import ToolCallRecord
+from src.llm.llm_client import StructuredOutputError, ToolCallRecord
 
 EXPECTED_26_STATES: list[str] = [
     "RECEIVED",
@@ -124,6 +125,8 @@ class _FakeNIMClient:
             model=used_model,
             prompt_tokens=300,
             completion_tokens=100,
+            cached_input_tokens=40,
+            reasoning_tokens=25,
             latency_ms=25.0,
             request_id=request_id,
         )
@@ -133,6 +136,8 @@ class _FakeNIMClient:
             model=used_model,
             prompt_tokens=300,
             completion_tokens=100,
+            cached_input_tokens=40,
+            reasoning_tokens=25,
             total_tokens=400,
             estimated_cost_usd=cost,
             finish_reason="stop",
@@ -245,15 +250,20 @@ def test_execution_phase_has_all_26_states_and_state_fields() -> None:
     assert isinstance(TraceManager(traces_dir=Path(".data_cache/traces")), TraceManager)
 
 
-def test_orchestrator_e2e_mocked_llm_with_video_and_ab(tmp_path: Path) -> None:
+def test_orchestrator_e2e_mocked_llm_with_video_and_ab(tmp_path: Path, monkeypatch) -> None:
     cache_dir = tmp_path / ".data_cache"
+    active_secret = "nvapi-LIVE-TEST-REDACT-999"
+    monkeypatch.setenv("NVIDIA_API_KEY", active_secret)
     fake_llm = _FakeNIMClient(
         tool_call_sequence=[
             [{"name": "calculate_ad_performance", "arguments": {"case_id": "case_01", "cache_dir": str(cache_dir)}}]
         ],
         strategy_payloads=[
             {
-                "rationale": "Use Boston text (ad_12) at $55 and Seattle video (ad_13) at $110; Seattle text uninstalls remain pending.",
+                "rationale": (
+                    f"Use Boston text (ad_12) at $55 and Seattle video (ad_13) at $110; "
+                    f"key={active_secret} must be redacted."
+                ),
                 "creative_recommendations": [
                     {
                         "ad_variant_id": "ad_13",
@@ -267,6 +277,7 @@ def test_orchestrator_e2e_mocked_llm_with_video_and_ab(tmp_path: Path) -> None:
                 "use_proposed_allocations": False,
             }
         ],
+        secret_leak_check=active_secret,
     )
 
     result = run_case(
@@ -311,11 +322,20 @@ def test_orchestrator_e2e_mocked_llm_with_video_and_ab(tmp_path: Path) -> None:
     trace_text = result.trace_path.read_text(encoding="utf-8")
     assert "<think>" not in trace_text.lower()
     assert "Hidden chain-of-thought" not in trace_text
-    assert "nvapi-FAKE-SECRET-DO-NOT-LEAK" not in trace_text
+    assert active_secret not in trace_text
     assert "<think>" not in result.csv_row["rationale"].lower()
-    assert "nvapi-FAKE-SECRET-DO-NOT-LEAK" not in result.csv_row["rationale"]
+    assert active_secret not in result.csv_row["rationale"]
+    assert "***REDACTED***" in result.csv_row["rationale"]
     assert result.token_usage["total_tokens"] > 0
     assert result.token_usage["total_calls"] >= 2
+    assert result.llm_calls_count == result.token_usage["total_calls"]
+    assert result.reasoning_tokens >= 25
+    assert result.cached_input_tokens >= 40
+
+    # Verify video_segment and creative_analysis citations were wired into evidence_refs_json
+    ev_ids = {item["source_id"] for item in json.loads(result.csv_row["evidence_refs_json"])}
+    assert "video-segment_02" in ev_ids
+    assert "ad_13" in ev_ids
 
 
 def test_orchestrator_conditional_skip_no_video_and_text_only(tmp_path: Path) -> None:
@@ -333,6 +353,7 @@ def test_orchestrator_conditional_skip_no_video_and_text_only(tmp_path: Path) ->
     completed_02 = [s.value if isinstance(s, ExecutionPhase) else str(s) for s in res_no_vid.completed_states]
     assert "IMAGE_ANALYSIS" in completed_02
     assert "VIDEO_ANALYSIS" not in completed_02
+    assert "AB_TEST_ANALYSIS" not in completed_02
     skipped_02 = {item["state"]: item["reason"] for item in res_no_vid.skipped_states}
     assert "VIDEO_ANALYSIS" in skipped_02
     assert "AB_TEST_ANALYSIS" in skipped_02
@@ -561,3 +582,232 @@ def test_cli_entrypoint_flags(tmp_path: Path, capsys) -> None:
     assert captured["batch_run"]["completed_cases"] == 1
     assert captured["evaluation"]["valid"] is True
     assert out_csv.is_file()
+
+
+def test_deterministic_mode_ignores_llm_and_vl_chat_ledger_accumulates(tmp_path: Path) -> None:
+    cache_dir = tmp_path / ".data_cache"
+
+    # 1. mode="deterministic" must ignore a passed llm_client completely
+    det_llm = _FakeNIMClient()
+    det_res = run_case(
+        "case_02",
+        dataset_dir=DATASET_DIR,
+        cache_dir=cache_dir,
+        llm_client=det_llm,
+        mode="deterministic",
+    )
+    assert det_res.final_state == ExecutionPhase.COMPLETED
+    assert det_llm.chat_calls == 0
+    assert det_llm.vision_calls == 0
+    assert det_res.llm_calls_count == 0
+
+    # 2. mode="llm" on image case accumulates both VL vision_complete + chat_with_tools calls in ledger
+    vl_chat_llm = _FakeNIMClient()
+    llm_res = run_case(
+        "case_02",
+        dataset_dir=DATASET_DIR,
+        cache_dir=cache_dir,
+        llm_client=vl_chat_llm,
+        mode="llm",
+    )
+    assert llm_res.final_state == ExecutionPhase.COMPLETED
+    assert vl_chat_llm.vision_calls >= 1
+    assert vl_chat_llm.chat_calls >= 1
+    assert llm_res.token_usage["total_calls"] == vl_chat_llm.vision_calls + vl_chat_llm.chat_calls
+    assert llm_res.llm_calls_count == llm_res.token_usage["total_calls"]
+
+
+def test_malformed_proposed_allocations_and_grounded_test_financials(tmp_path: Path) -> None:
+    cache_dir = tmp_path / ".data_cache"
+
+    # Malformed proposed_allocations should fall back safely to OR-Tools without ValidationError crash
+    malformed_llm = _FakeNIMClient(
+        strategy_payloads=[
+            {
+                "rationale": "Malformed allocation payload should recover cleanly.",
+                "proposed_allocations": [{"bad_field": "oops", "allocation_usd": "not_a_number"}],
+                "use_proposed_allocations": True,
+                "creative_recommendations": [],
+                "comparisons": [],
+            }
+        ]
+    )
+    res = run_case(
+        "case_01",
+        dataset_dir=DATASET_DIR,
+        cache_dir=cache_dir,
+        llm_client=malformed_llm,
+        mode="llm",
+    )
+    assert res.final_state == ExecutionPhase.COMPLETED
+    assert res.validation_result["valid"] is True
+    assert len(res.allocations) == 2
+
+    # Grounded deterministic test financials always override LLM-hallucinated test costs/budgets (case_138)
+    pkg_138 = build_case_evidence_package_direct("case_138", dataset_dir=DATASET_DIR, cache_dir=cache_dir)
+    perf_138 = analyze_ad_and_scope_performance(pkg_138)
+    expected_slot = perf_138.financial_evaluation.recommended_test_slot or perf_138.financial_evaluation.test_slot_evaluations[0]
+    hallucinated_cmp = [
+        {
+            "status": "proposed",
+            "comparison_id": None,
+            "arms": ["A", "B"],
+            "varied": ["opening"],
+            "held_fixed": ["audience", "offer"],
+            "estimated_cost_usd": 99999,
+            "available_for_test_usd": 1,
+            "fits_budget": not bool(expected_slot.fits_budget),
+            "fits_deadline": not bool(expected_slot.fits_deadline),
+        }
+    ]
+    grounded = EvidenceManager.build_comparisons(
+        pkg_138, perf_138, llm_comparisons=hallucinated_cmp
+    )
+    proposed = next(c for c in grounded if c["status"] == "proposed")
+    assert Decimal(str(proposed["estimated_cost_usd"])) == expected_slot.total_test_cost_usd
+    assert Decimal(str(proposed["available_for_test_usd"])) == expected_slot.available_for_test_usd
+    assert proposed["fits_budget"] is expected_slot.fits_budget
+    assert proposed["fits_deadline"] is expected_slot.fits_deadline
+
+    # When deterministic test financials are absent (case_636), hallucinated LLM cost fields are stripped
+    pkg_636 = build_case_evidence_package_direct("case_636", dataset_dir=DATASET_DIR, cache_dir=cache_dir)
+    perf_636 = analyze_ad_and_scope_performance(pkg_636)
+    stripped_cmp = EvidenceManager.build_comparisons(
+        pkg_636, perf_636, llm_comparisons=hallucinated_cmp
+    )
+    proposed_636 = next(c for c in stripped_cmp if c["status"] == "proposed")
+    assert "estimated_cost_usd" not in proposed_636
+    assert "fits_budget" not in proposed_636
+
+
+def test_llm_error_routes_to_failed_with_trace_and_excludes_from_output_csv(tmp_path: Path) -> None:
+    cache_dir = tmp_path / ".data_cache"
+    out_csv = tmp_path / "output.csv"
+    out_csv.write_text("stale,content\n1,2\n", encoding="utf-8")
+
+    class _FailingLLM(_FakeNIMClient):
+        def chat_with_tools(self, messages, tools, **kwargs):
+            raise StructuredOutputError("Simulated unrecoverable JSON failure")
+
+    summary = run_batch(
+        dataset_split="sample",
+        case_ids=["case_02"],
+        dataset_dir=DATASET_DIR,
+        cache_dir=cache_dir,
+        output_path=out_csv,
+        llm_client=_FailingLLM(),
+        mode="llm",
+    )
+    assert summary["total_cases"] == 1
+    assert summary["failed_cases"] == 1
+    assert summary["rows_written"] == 0
+    res_item = summary["results"][0]
+    assert res_item["final_state"] == "FAILED"
+    assert res_item["failure_category"] == "structured_output_error"
+    assert Path(res_item["trace_path"]).is_file()
+
+    # output.csv must be overwritten with clean 8-column header (no stale content, no failed row)
+    lines = out_csv.read_text(encoding="utf-8").splitlines()
+    assert len(lines) == 1
+    assert lines[0].startswith("case_id,allocations_json,")
+
+
+def test_prompt_variants_reasoning_only_mode_and_cli_benchmark_flags(tmp_path: Path, capsys) -> None:
+    import main as cli_main
+
+    for ver in ("default", "v1", "v2", "v3", "v4"):
+        text = load_prompt_variant(ver)
+        assert len(text) > 50
+
+    cache_dir = tmp_path / ".data_cache"
+    reasoning_llm = _FakeNIMClient()
+    res = run_case(
+        "case_02",
+        dataset_dir=DATASET_DIR,
+        cache_dir=cache_dir,
+        llm_client=reasoning_llm,
+        mode="llm_reasoning_only",
+        model="nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+        prompt_version="v4",
+    )
+    assert res.final_state == ExecutionPhase.COMPLETED
+    assert res.model_used == "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    assert res.prompt_version == "v4"
+    assert reasoning_llm.vision_calls == 0
+    assert reasoning_llm.chat_calls == 1
+
+    out_csv = tmp_path / "bench_out.csv"
+    rc = cli_main.main(
+        [
+            "--run-sample",
+            "--limit",
+            "1",
+            "--mode",
+            "deterministic",
+            "--model",
+            "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "--prompt-version",
+            "v2",
+            "--max-tool-iterations",
+            "5",
+            "--output",
+            str(out_csv),
+            "--evaluate",
+        ]
+    )
+    assert rc == 0
+    payload = json.loads(capsys.readouterr().out)
+    assert payload["batch_run"]["prompt_version"] == "v2"
+    assert payload["batch_run"]["model_used"] == "nvidia/nemotron-3.5-lightning-30b-a3b"
+    assert payload["evaluation"]["valid"] is True
+
+
+def test_llm_client_extracts_cached_and_reasoning_tokens_and_benchmark_pricing() -> None:
+    from types import SimpleNamespace
+
+    from src.llm.llm_client import DEFAULT_MODEL_PRICING, NVIDIANIMClient
+
+    for model_id in (
+        "thinkingmachines/inkling-2-mini",
+        "thinkingmachines/inkling-2-small",
+        "minimaxai/minimax-m3.1-flash",
+        "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+        "nvidia/nemotron-3-ultra-550b-a55b",
+    ):
+        assert model_id in DEFAULT_MODEL_PRICING
+
+    fake_openai = SimpleNamespace(
+        models=SimpleNamespace(list=lambda: SimpleNamespace(data=[])),
+        chat=SimpleNamespace(
+            completions=SimpleNamespace(
+                create=lambda **kwargs: SimpleNamespace(
+                    id="resp_1",
+                    model=kwargs["model"],
+                    choices=[
+                        SimpleNamespace(
+                            finish_reason="stop",
+                            message=SimpleNamespace(content='{"ok": true}', tool_calls=None),
+                        )
+                    ],
+                    usage=SimpleNamespace(
+                        prompt_tokens=200,
+                        completion_tokens=80,
+                        total_tokens=280,
+                        prompt_tokens_details=SimpleNamespace(cached_tokens=50),
+                        completion_tokens_details=SimpleNamespace(reasoning_tokens=30),
+                    ),
+                )
+            )
+        ),
+    )
+    client = NVIDIANIMClient(client=fake_openai)
+    resp = client.chat_complete(
+        [{"role": "user", "content": "hi"}],
+        model="nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+        expect_json=True,
+    )
+    assert resp.cached_input_tokens == 50
+    assert resp.reasoning_tokens == 30
+    summary = client.ledger.get_summary()
+    assert summary.total_cached_input_tokens == 50
+    assert summary.total_reasoning_tokens == 30

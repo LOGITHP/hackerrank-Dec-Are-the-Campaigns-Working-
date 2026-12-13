@@ -83,6 +83,12 @@ def _resolve_cache_dir(worktree_root: Path, main_repo_root: Path, raw_cache_dir:
     return wt_default
 
 
+@lru_cache(maxsize=1)
+def _auto_resolve_tesseract_cmd() -> str:
+    """Resolve system tesseract executable once per process."""
+    return shutil.which("tesseract") or ""
+
+
 def _parse_int_env(name: str, default: int) -> int:
     raw = os.environ.get(name, "").strip()
     if not raw:
@@ -190,7 +196,7 @@ def get_settings(*, env_file: Path | None = None, reload_env: bool = False) -> S
     ffmpeg_path = raw_ffmpeg if raw_ffmpeg else _auto_resolve_ffmpeg_path()
 
     raw_tess = os.environ.get("TESSERACT_CMD", "").strip()
-    tesseract_cmd = raw_tess if raw_tess else (shutil.which("tesseract") or "")
+    tesseract_cmd = raw_tess if raw_tess else _auto_resolve_tesseract_cmd()
 
     return Settings(
         repo_root=worktree_root,
@@ -260,5 +266,40 @@ def load_prompt(name: str) -> str:
         raise ValueError(f"Prompt path escapes prompts directory: {name!r}")
     if not target.is_file():
         raise FileNotFoundError(f"Prompt file not found: {target.name}")
+
+    return target.read_text(encoding="utf-8").replace("\r\n", "\n").rstrip("\n")
+
+
+PROMPT_VARIANT_FILES: dict[str, str] = {
+    "default": "system_prompt.txt",
+    "v1": "variants/v1_basic.txt",
+    "v1_basic": "variants/v1_basic.txt",
+    "v2": "variants/v2_rule_aware.txt",
+    "v2_rule_aware": "variants/v2_rule_aware.txt",
+    "v3": "variants/v3_evidence_first.txt",
+    "v3_evidence_first": "variants/v3_evidence_first.txt",
+    "v4": "variants/v4_compact_optimized.txt",
+    "v4_compact_optimized": "variants/v4_compact_optimized.txt",
+}
+
+
+def load_prompt_variant(version: str = "default", settings: Settings | None = None) -> str:
+    """Safely load a named prompt variant ('default', 'v1'..'v4') from code/src/prompts/."""
+    cleaned = version.strip().lower()
+    if cleaned not in PROMPT_VARIANT_FILES:
+        valid_keys = ", ".join(sorted(PROMPT_VARIANT_FILES))
+        raise ValueError(f"Unknown prompt_version {version!r}. Expected one of: {valid_keys}")
+
+    rel_path = PROMPT_VARIANT_FILES[cleaned]
+    prompts_dir = (
+        settings.prompts_dir.resolve()
+        if settings is not None
+        else (Path(__file__).resolve().parent / "prompts").resolve()
+    )
+    target = (prompts_dir / rel_path).resolve()
+    if not target.is_relative_to(prompts_dir):
+        raise ValueError(f"Prompt variant path escapes prompts directory: {version!r}")
+    if not target.is_file():
+        raise FileNotFoundError(f"Prompt variant file not found: {target}")
 
     return target.read_text(encoding="utf-8").replace("\r\n", "\n").rstrip("\n")

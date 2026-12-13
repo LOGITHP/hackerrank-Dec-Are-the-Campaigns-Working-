@@ -72,6 +72,7 @@ class OrchestratorState(TypedDict, total=False):
     dataset_dir: str | None
     cache_dir: str | None
     mode: str
+    prompt_version: str
     force_sync: bool
 
     current_state: ExecutionPhase
@@ -96,6 +97,9 @@ class OrchestratorState(TypedDict, total=False):
     dataset_version: str
     model_used: str
     token_usage: dict[str, Any]
+    llm_calls_count: int
+    reasoning_tokens: int
+    cached_input_tokens: int
 
     sync_report: dict[str, Any]
     request_data: dict[str, Any]
@@ -127,6 +131,7 @@ class OrchestratorState(TypedDict, total=False):
 
     clarification_reason: str | None
     failure_reason: str | None
+    failure_category: str | None
 
 
 def create_initial_state(
@@ -135,6 +140,7 @@ def create_initial_state(
     dataset_dir: str | None = None,
     cache_dir: str | None = None,
     mode: str = "llm",
+    prompt_version: str = "default",
     force_sync: bool = False,
     max_retries: int = 3,
     max_tool_iterations: int = 12,
@@ -147,6 +153,7 @@ def create_initial_state(
         dataset_dir=dataset_dir,
         cache_dir=cache_dir,
         mode=mode,
+        prompt_version=prompt_version,
         force_sync=force_sync,
         current_state=ExecutionPhase.RECEIVED,
         completed_states=[],
@@ -172,9 +179,14 @@ def create_initial_state(
             "failed_calls": 0,
             "total_prompt_tokens": 0,
             "total_completion_tokens": 0,
+            "total_cached_input_tokens": 0,
+            "total_reasoning_tokens": 0,
             "total_tokens": 0,
             "total_estimated_cost_usd": "0.000000",
         },
+        llm_calls_count=0,
+        reasoning_tokens=0,
+        cached_input_tokens=0,
         has_images=False,
         has_videos=False,
         has_ab_tests=False,
@@ -183,6 +195,7 @@ def create_initial_state(
         optimized_allocations=[],
         clarification_reason=None,
         failure_reason=None,
+        failure_category=None,
     )
 
 
