@@ -269,7 +269,6 @@ class VariantMetricSnapshot(BaseModel):
     net_value_usd: Decimal | None = None
     net_value_per_dollar: Decimal | None = None
     warnings: list[str] = Field(default_factory=list)
-    warnings: list[str] = Field(default_factory=list)
 
 
 def _primary_meta(objective: str) -> tuple[str, str]:

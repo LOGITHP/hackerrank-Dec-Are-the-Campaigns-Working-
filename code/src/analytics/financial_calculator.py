@@ -215,7 +215,7 @@ def _evaluate_test_slot(
         exp_date is not None
         or slot.fits_deadline is not None
         or slot.start_date_text is not None
-        or slot.total_days_needed is not None
+        or total_days is not None
     )
     budget_ok = (fits_budget is True) if has_budget_dim else True
     cap_ok = (meets_cap is True) if has_cap_dim else True
@@ -581,18 +581,26 @@ def _resolve_test_result_deadline(request: RequestRecord) -> str:
     return request.decision_deadline
 
 
+def _first_non_none(*values: object) -> object:
+    for val in values:
+        if val is not None:
+            return val
+    return None
+
+
 def _reconcile_campaign_rules(
     *,
     request: RequestRecord,
     instructions: QuestionInstructions,
     campaign_rules: list[CampaignRule] | None,
-) -> tuple[RequestRecord, QuestionInstructions, list[str], list[str]]:
+) -> tuple[RequestRecord, QuestionInstructions, list[str], set[str], list[str]]:
     """Apply and reconcile structured CampaignRule constraints under as_of cutoff guards."""
     if not campaign_rules:
-        return request, instructions, [], []
+        return request, instructions, [], set(), []
 
     warnings: list[str] = []
     applied_ids: list[str] = []
+    overridden_contrib_ads: set[str] = set()
     per_ad = dict(instructions.per_ad_unit_value_usd)
     signed_contrib = dict(instructions.signed_contribution_per_order_usd)
     shared_cap = instructions.shared_ad_cap
@@ -616,15 +624,15 @@ def _reconcile_campaign_rules(
             )
             continue
 
-        params = rule.parameters or {}
-        applied_ids.append(rule.rule_id)
+        params = rule.parameters if rule.parameters is not None else {}
+        applied = False
 
         if rule.rule_type in {"financial_formula", "ad_limit"}:
             ad_id = params.get("ad_id")
-            raw_unit = (
-                params.get("per_ad_unit_value_usd")
-                or params.get("unit_value_usd")
-                or params.get("value_usd")
+            raw_unit = _first_non_none(
+                params.get("per_ad_unit_value_usd"),
+                params.get("unit_value_usd"),
+                params.get("value_usd"),
             )
             if isinstance(ad_id, str) and raw_unit is not None:
                 val = to_decimal(raw_unit, field_name=f"{rule.rule_id}.unit_value")
@@ -635,6 +643,7 @@ def _reconcile_campaign_rules(
                             f"({per_ad[ad_id]} -> {val})."
                         )
                     per_ad[ad_id] = val
+                    applied = True
 
             raw_contrib = params.get("signed_contribution_per_order_usd")
             if isinstance(ad_id, str) and raw_contrib is not None:
@@ -646,6 +655,8 @@ def _reconcile_campaign_rules(
                             f"({signed_contrib[ad_id]} -> {c_val})."
                         )
                     signed_contrib[ad_id] = c_val
+                    overridden_contrib_ads.add(ad_id)
+                    applied = True
 
             if params.get("incentive_cost_usd") is not None:
                 rule_inc = to_decimal(params["incentive_cost_usd"], field_name=f"{rule.rule_id}.incentive_cost")
@@ -655,14 +666,17 @@ def _reconcile_campaign_rules(
                             f"CampaignRule {rule.rule_id} overrides incentive_cost_usd ({inc_cost} -> {rule_inc})."
                         )
                     inc_cost = rule_inc
+                    applied = True
 
             if "is_reservation_alternative_mode" in params:
                 is_res_mode = bool(params["is_reservation_alternative_mode"])
+                applied = True
             if params.get("reservation_rounding_rule") == "floor":
                 rounding_rule = "floor"
+                applied = True
 
         elif rule.rule_type == "shared_cap":
-            raw_cap = params.get("effective_cap_usd") or params.get("cap_usd")
+            raw_cap = _first_non_none(params.get("effective_cap_usd"), params.get("cap_usd"))
             ad_ids = [str(x) for x in params.get("ad_ids", [])]
             cap_dec = to_decimal(raw_cap, field_name=f"{rule.rule_id}.shared_cap") if raw_cap is not None else None
             if cap_dec is not None and ad_ids:
@@ -677,22 +691,30 @@ def _reconcile_campaign_rules(
                     effective_on=rule.effective_on,
                     dated_caps=(
                         [{"effective_on": rule.effective_on, "cap_usd": str(cap_dec)}]
-                        if rule.effective_on
+                        if rule.effective_on is not None
                         else []
                     ),
                 )
+                applied = True
 
         elif rule.rule_type == "objective":
             if params.get("min_confirmed_outcomes_required") is not None:
                 min_outcomes = int(params["min_confirmed_outcomes_required"])
+                applied = True
 
         elif rule.rule_type == "test_slot":
             if params.get("media_per_arm_usd") is not None:
                 test_media = to_decimal(params["media_per_arm_usd"], field_name=f"{rule.rule_id}.media_per_arm")
+                applied = True
             if params.get("setup_fee_usd") is not None:
                 test_setup = to_decimal(params["setup_fee_usd"], field_name=f"{rule.rule_id}.setup_fee")
+                applied = True
             if params.get("total_test_cost_usd") is not None:
                 est_test_cost = to_decimal(params["total_test_cost_usd"], field_name=f"{rule.rule_id}.total_cost")
+                applied = True
+
+        if applied:
+            applied_ids.append(rule.rule_id)
 
     updated_request = (
         request.model_copy(update={"incentive_cost_usd": inc_cost})
@@ -712,7 +734,7 @@ def _reconcile_campaign_rules(
             "estimated_test_cost_usd": est_test_cost,
         }
     )
-    return updated_request, updated_instructions, applied_ids, warnings
+    return updated_request, updated_instructions, applied_ids, overridden_contrib_ads, warnings
 
 
 def evaluate_campaign_financials(
@@ -724,7 +746,7 @@ def evaluate_campaign_financials(
 ) -> FinancialEvaluationResult:
     """Deterministically evaluate unit values, reservations, indivisible blocks, caps, and test schedules."""
     warnings: list[str] = []
-    request, instructions, applied_rule_ids, rule_warnings = _reconcile_campaign_rules(
+    request, instructions, applied_rule_ids, overridden_contrib_ads, rule_warnings = _reconcile_campaign_rules(
         request=pkg.request,
         instructions=pkg.instructions,
         campaign_rules=campaign_rules,
@@ -735,6 +757,12 @@ def evaluate_campaign_financials(
     for d in pkg.deliveries:
         for lim in (d.active_ad_limit, *d.upcoming_ad_limits):
             if lim is not None:
+                if lim.ad_id in overridden_contrib_ads and lim.ad_id in instructions.signed_contribution_per_order_usd:
+                    reconciled_val = instructions.signed_contribution_per_order_usd[lim.ad_id]
+                    if lim.is_effective_at_cutoff and lim.effective_on <= request.as_of and lim.reported_on <= request.as_of:
+                        lim = lim.model_copy(update={"signed_contribution_per_order_usd": reconciled_val})
+                    else:
+                        continue
                 limits_by_ad.setdefault(lim.ad_id, []).append(lim)
 
     variant_evals: list[VariantFinancialEvaluation] = []

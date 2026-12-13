@@ -600,3 +600,77 @@ def test_review_fix_round_1_regressions(tmp_path: Path) -> None:
             )
         )
     assert len(caught) == 0
+
+
+def test_review_fix_round_2_campaign_rule_precedence_and_minors(tmp_path: Path) -> None:
+    """Verify CampaignRule overrides of signed_contribution_per_order_usd win over ActiveAdLimitRecord."""
+    pkg59 = run_data_foundation_graph("case_59", cache_dir=tmp_path)
+    # case_59 ad_102 has ActiveAdLimitRecord signed_contribution_per_order_usd=$6.30; override to $15.00
+    override_rule = CampaignRule(
+        rule_id="rule_override_102",
+        source_id="src_override",
+        rule_type="financial_formula",
+        description="Override ad_102 signed contribution to $15.00",
+        effective_on=pkg59.as_of,
+        reported_on=pkg59.as_of,
+        parameters={"ad_id": "ad_102", "signed_contribution_per_order_usd": "15.00"},
+    )
+    zero_cap_rule = CampaignRule(
+        rule_id="rule_zero_cap",
+        source_id="src_cap",
+        rule_type="shared_cap",
+        description="Zero shared cap",
+        effective_on=pkg59.as_of,
+        reported_on=pkg59.as_of,
+        parameters={"ad_ids": ["ad_101", "ad_102"], "effective_cap_usd": 0},
+    )
+    noop_rule = CampaignRule(
+        rule_id="rule_noop_other",
+        source_id="src_noop",
+        rule_type="other",
+        description="Informational rule",
+        effective_on=pkg59.as_of,
+        reported_on=pkg59.as_of,
+        parameters={},
+    )
+    fin = evaluate_campaign_financials(
+        pkg59, campaign_rules=[override_rule, zero_cap_rule, noop_rule]
+    )
+    assert "rule_override_102" in fin.applied_rule_ids
+    assert "rule_zero_cap" in fin.applied_rule_ids
+    assert "rule_noop_other" not in fin.applied_rule_ids
+
+    eval_102 = next(
+        e for e in fin.variant_evaluations if e.scope_id == "scope_340" and e.ad_id == "ad_102"
+    )
+    assert eval_102.unit_value_used_usd == Decimal("15.00")
+    assert eval_102.net_unit_value_usd == Decimal("14.45")
+    # 28 * 14.45 - 135 = 404.60 - 135 = 269.60 (beats ad_101's 46.65!)
+    assert eval_102.projected_net_value_usd == Decimal("269.60")
+    assert fin.recommended_mutually_exclusive_winner is not None
+    assert fin.recommended_mutually_exclusive_winner.ad_id == "ad_102"
+
+    # Explicit 0 cap preserved
+    assert fin.shared_cap_evaluation is not None
+    assert fin.shared_cap_evaluation.effective_cap_usd == Decimal("0")
+
+    # Computed total_days without start_date_text marks deadline check incomplete -> feasible=False
+    pkg50 = run_data_foundation_graph("case_50", cache_dir=tmp_path)
+    slot_computed_days = SlotSpec(
+        slot_name="Missing Start Date",
+        source_limit_id="ad-limit_y",
+        ad_id="ad_01",
+        scope_id="scope_287",
+        total_test_cost_usd=Decimal("20"),
+        delivery_days_needed=2,
+        review_days_after_delivery=2,
+        total_days_needed=None,
+        start_date_text=None,
+    )
+    pkg50_days = pkg50.model_copy(
+        update={"instructions": pkg50.instructions.model_copy(update={"test_slot_specs": [slot_computed_days]})}
+    )
+    fin50_days = evaluate_campaign_financials(pkg50_days, planned_rollout_spend_usd=Decimal("100"))
+    assert fin50_days.test_slot_evaluations[0].total_days_needed == 4
+    assert fin50_days.test_slot_evaluations[0].fits_deadline is None
+    assert fin50_days.test_slot_evaluations[0].feasible is False
