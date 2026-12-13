@@ -337,16 +337,18 @@ def test_vision_complete_fallback_routing_and_storyboard_mode(tmp_path: Path):
     mock_openai = MagicMock()
     mock_openai.models.list.return_value = SimpleNamespace(
         data=[
-            SimpleNamespace(id=primary_vl, modalities=["text", "image"]),
+            SimpleNamespace(id=primary_vl, modalities=["text", "image", "video"]),
             SimpleNamespace(id=fallback_vl, modalities=["text", "image"]),
         ]
     )
+    video_400_triggered = {"count": 0}
 
     def completions_side_effect(**kwargs: Any) -> SimpleNamespace:
         used_model = kwargs["model"]
         content_parts = kwargs["messages"][-1]["content"]
         has_video = any(isinstance(p, dict) and p.get("type") == "video_url" for p in content_parts)
         if has_video:
+            video_400_triggered["count"] += 1
             raise openai.BadRequestError(
                 "video_url input not supported by this model",
                 response=_http_response(400),
@@ -405,7 +407,7 @@ def test_vision_complete_fallback_routing_and_storyboard_mode(tmp_path: Path):
     primary_caps = client.check_model_capabilities(primary_vl)
     assert primary_caps.supports_image is False
 
-    # 2) Video input rejected -> falls back to storyboard frames mode
+    # 2) Video input rejected at runtime -> caches video unsupported & falls back to storyboard frames
     resp_vid = client.vision_complete(
         "Analyze this video ad in JSON.",
         video_url="https://example.invalid/ad.mp4",
@@ -413,12 +415,24 @@ def test_vision_complete_fallback_routing_and_storyboard_mode(tmp_path: Path):
         expect_json=True,
         request_id="case_02",
     )
+    assert video_400_triggered["count"] == 1
+    assert client.check_model_capabilities(primary_vl).supports_video is False
     assert resp_vid.fallback_used is True
     assert "storyboard" in (resp_vid.fallback_reason or "")
     assert resp_vid.model == fallback_vl
     assert resp_vid.parsed_json == {"main_subject": "iced coffee cup", "brand_visible": True}
 
-    # 3) If neither native video nor storyboard frames can succeed, raises CapabilityError
+    # 3) Next video call skips native video probe directly without repeating 400
+    _ = client.vision_complete(
+        "Analyze second video ad in JSON.",
+        video_url="https://example.invalid/ad2.mp4",
+        storyboard_frames=[img_path],
+        expect_json=True,
+        request_id="case_03",
+    )
+    assert video_400_triggered["count"] == 1
+
+    # 4) If neither native video nor storyboard frames can succeed, raises CapabilityError
     with pytest.raises(CapabilityError):
         client.vision_complete(
             "Analyze video without frames",
@@ -684,3 +698,109 @@ def test_ledger_merge_and_custom_pricing_update():
     assert merged.total_estimated_cost_usd == Decimal("2.100000")
     assert merged["total_input_tokens"] == 1_000_000
     assert merged["total_output_tokens"] == 250_000
+
+
+def test_response_format_text_skips_json_parsing_for_chat_and_vision(tmp_path: Path):
+    img_path = tmp_path / "plain.png"
+    Image.new("RGB", (8, 8), color=(0, 128, 255)).save(img_path)
+
+    settings = _make_settings(tmp_path)
+    mock_openai = MagicMock()
+    mock_openai.models.list.return_value = SimpleNamespace(data=[])
+    mock_openai.chat.completions.create.side_effect = [
+        _make_completion("Plain text summary without JSON.", model=settings.nvidia_main_model),
+        _make_completion("Plain visual caption without JSON.", model=settings.nvidia_vision_model),
+    ]
+
+    client = NVIDIANIMClient(settings=settings, client=mock_openai, sleep_fn=lambda _: None)
+    chat_resp = client.chat_complete(
+        [{"role": "user", "content": "Summarize"}],
+        response_format="text",
+    )
+    assert chat_resp.content == "Plain text summary without JSON."
+    assert chat_resp.parsed_json is None
+
+    vision_resp = client.vision_complete(
+        "Describe briefly",
+        images=[img_path],
+        response_format={"type": "text"},
+    )
+    assert vision_resp.content == "Plain visual caption without JSON."
+    assert vision_resp.parsed_json is None
+
+
+def test_exhausted_validation_does_not_inflate_ledger_calls_or_dilute_latency(tmp_path: Path):
+    settings = _make_settings(tmp_path)
+    mock_openai = MagicMock()
+    mock_openai.models.list.return_value = SimpleNamespace(data=[])
+    mock_openai.chat.completions.create.side_effect = [
+        _make_completion("not valid json 1", prompt_tokens=100, completion_tokens=10),
+        _make_completion("not valid json 2", prompt_tokens=120, completion_tokens=15),
+    ]
+
+    client = NVIDIANIMClient(settings=settings, client=mock_openai, sleep_fn=lambda _: None)
+    with pytest.raises(StructuredOutputError):
+        client.chat_complete(
+            [{"role": "user", "content": "Return decision JSON"}],
+            response_schema=_SampleDecisionSchema,
+            max_validation_retries=1,
+            request_id="case_bad_json",
+        )
+
+    summary = client.get_usage_summary()
+    model_stats = summary.by_model[settings.nvidia_main_model]
+    # Exactly 2 HTTP calls were made (initial + 1 repair turn); no phantom 3rd call!
+    assert summary.total_calls == 2
+    assert summary.successful_calls == 2
+    assert summary.failed_calls == 0
+    assert model_stats.calls == 2
+    assert model_stats.validation_errors == 2
+    assert summary.total_validation_errors == 2
+    assert summary.total_errors == 2
+    assert model_stats.avg_latency_ms == pytest.approx(model_stats.total_latency_ms / 2, rel=1e-4)
+
+
+def test_provider_model_alias_preserves_requested_model_for_ledger_and_repairs(tmp_path: Path):
+    settings = _make_settings(tmp_path)
+    mock_openai = MagicMock()
+    mock_openai.models.list.return_value = SimpleNamespace(data=[])
+
+    seen_models: list[str] = []
+    seen_timeouts: list[float] = []
+
+    def create_side_effect(**kwargs: Any) -> SimpleNamespace:
+        seen_models.append(kwargs["model"])
+        seen_timeouts.append(kwargs["timeout"])
+        if len(seen_models) == 1:
+            return _make_completion(
+                '{"case_id": "case_01", "confidence": 5.0}',
+                model="nvidia/nemotron-3.5-lightning-30b-a3b-snapshot-202612",
+                prompt_tokens=100,
+                completion_tokens=20,
+            )
+        return _make_completion(
+            '{"case_id": "case_01", "approved": true, "confidence": 0.9}',
+            model="nvidia/nemotron-3.5-lightning-30b-a3b-snapshot-202612",
+            prompt_tokens=150,
+            completion_tokens=30,
+        )
+
+    mock_openai.chat.completions.create.side_effect = create_side_effect
+    client = NVIDIANIMClient(settings=settings, client=mock_openai, sleep_fn=lambda _: None)
+
+    resp = client.chat_complete(
+        [{"role": "user", "content": "Decide"}],
+        response_schema=_SampleDecisionSchema,
+        max_validation_retries=1,
+        timeout_seconds=0.0,
+        request_id="case_01",
+    )
+
+    assert seen_models == [settings.nvidia_main_model, settings.nvidia_main_model]
+    assert seen_timeouts == [0.0, 0.0]
+    assert resp.model == settings.nvidia_main_model
+    assert resp.provider_model == "nvidia/nemotron-3.5-lightning-30b-a3b-snapshot-202612"
+
+    summary = client.get_usage_summary()
+    assert list(summary.by_model.keys()) == [settings.nvidia_main_model]
+    assert summary.by_model[settings.nvidia_main_model].pricing_known is True

@@ -120,6 +120,7 @@ class ModelUsageStats(BaseModel):
     failed_calls: int = 0
     retries: int = 0
     errors: int = 0
+    validation_errors: int = 0
     error_types: dict[str, int] = Field(default_factory=dict)
     prompt_tokens: int = 0
     completion_tokens: int = 0
@@ -148,6 +149,7 @@ class UsageSummary(BaseModel):
     failed_calls: int = 0
     total_retries: int = 0
     total_errors: int = 0
+    total_validation_errors: int = 0
     total_prompt_tokens: int = 0
     total_completion_tokens: int = 0
     total_tokens: int = 0
@@ -188,6 +190,7 @@ class _MutableModelBucket:
         self.failed_calls = 0
         self.retries = 0
         self.errors = 0
+        self.validation_errors = 0
         self.error_types: dict[str, int] = {}
         self.prompt_tokens = 0
         self.completion_tokens = 0
@@ -309,21 +312,44 @@ class TokenUsageLedger:
         request_id: str | None = None,
         retries: int = 0,
         transient: bool = False,
+        count_as_call: bool = True,
+        is_validation_error: bool = False,
     ) -> None:
-        """Record an API or validation error event for a model."""
+        """Record an API or post-response validation error event for a model."""
         elapsed_ms = max(0.0, float(latency_ms))
         retry_count = max(0, int(retries))
         with self._lock:
             bucket = self._get_or_create_bucket(model)
             bucket.errors += 1
+            if is_validation_error:
+                bucket.validation_errors += 1
             bucket.error_types[error_type] = bucket.error_types.get(error_type, 0) + 1
             bucket.retries += retry_count
             bucket.total_latency_ms += elapsed_ms
-            if not transient:
+            if not transient and count_as_call:
                 bucket.calls += 1
                 bucket.failed_calls += 1
             if request_id:
                 self._request_ids.add(request_id)
+
+    def record_validation_error(
+        self,
+        *,
+        model: str,
+        error_type: str,
+        request_id: str | None = None,
+    ) -> None:
+        """Record a post-response JSON/schema validation failure without adding a phantom call."""
+        self.record_error(
+            model=model,
+            error_type=error_type,
+            latency_ms=0.0,
+            request_id=request_id,
+            retries=0,
+            transient=False,
+            count_as_call=False,
+            is_validation_error=True,
+        )
 
     def merge(self, other: TokenUsageLedger) -> None:
         """Merge usage metrics from another ledger into this ledger without lock nesting."""
@@ -340,6 +366,7 @@ class TokenUsageLedger:
                 bucket.failed_calls += stats.failed_calls
                 bucket.retries += stats.retries
                 bucket.errors += stats.errors
+                bucket.validation_errors += stats.validation_errors
                 for err_name, err_cnt in stats.error_types.items():
                     bucket.error_types[err_name] = bucket.error_types.get(err_name, 0) + err_cnt
                 bucket.prompt_tokens += stats.prompt_tokens
@@ -365,6 +392,7 @@ class TokenUsageLedger:
             failed_calls = 0
             total_retries = 0
             total_errors = 0
+            total_validation_errors = 0
             total_prompt = 0
             total_completion = 0
             total_latency = 0.0
@@ -380,6 +408,7 @@ class TokenUsageLedger:
                     failed_calls=bucket.failed_calls,
                     retries=bucket.retries,
                     errors=bucket.errors,
+                    validation_errors=bucket.validation_errors,
                     error_types=dict(bucket.error_types),
                     prompt_tokens=bucket.prompt_tokens,
                     completion_tokens=bucket.completion_tokens,
@@ -397,6 +426,7 @@ class TokenUsageLedger:
                 failed_calls += stats.failed_calls
                 total_retries += stats.retries
                 total_errors += stats.errors
+                total_validation_errors += stats.validation_errors
                 total_prompt += stats.prompt_tokens
                 total_completion += stats.completion_tokens
                 total_latency += bucket.total_latency_ms
@@ -439,6 +469,7 @@ class TokenUsageLedger:
                 failed_calls=failed_calls,
                 total_retries=total_retries,
                 total_errors=total_errors,
+                total_validation_errors=total_validation_errors,
                 total_prompt_tokens=total_prompt,
                 total_completion_tokens=total_completion,
                 total_tokens=total_tokens,
@@ -480,6 +511,7 @@ class LLMResponse(BaseModel):
     parsed_model: Any | None = Field(default=None, exclude=True)
     tool_calls: list[ToolCallRecord] = Field(default_factory=list)
     model: str
+    provider_model: str | None = None
     prompt_tokens: int = 0
     completion_tokens: int = 0
     total_tokens: int = 0
@@ -1109,6 +1141,21 @@ class NVIDIANIMClient:
             return {"type": cleaned}
         return dict(response_format)
 
+    @staticmethod
+    def _should_parse_structured_json(
+        expect_json: bool,
+        response_schema: type[BaseModel] | None,
+        normalized_fmt: Mapping[str, Any] | None,
+    ) -> bool:
+        if expect_json or response_schema is not None:
+            return True
+        if normalized_fmt is not None:
+            return str(normalized_fmt.get("type", "")).strip().lower() in {
+                "json_object",
+                "json_schema",
+            }
+        return False
+
     def _execute_completion(
         self,
         *,
@@ -1128,7 +1175,9 @@ class NVIDIANIMClient:
             "model": model,
             "messages": [dict(m) for m in messages],
             "temperature": temperature,
-            "timeout": float(timeout_seconds or self.settings.llm_timeout_seconds),
+            "timeout": float(
+                timeout_seconds if timeout_seconds is not None else self.settings.llm_timeout_seconds
+            ),
         }
         if max_tokens is not None:
             kwargs["max_tokens"] = max_tokens
@@ -1211,7 +1260,7 @@ class NVIDIANIMClient:
         tool_calls, warnings = _parse_tool_calls(message) if message is not None else ([], [])
 
         raw_model = _safe_str(getattr(raw_resp, "model", None)).strip()
-        used_model = raw_model or model
+        canonical_model = model
         finish_reason = _safe_str(getattr(first_choice, "finish_reason", None)) or None
         raw_id = _safe_str(getattr(raw_resp, "id", None)) or None
 
@@ -1224,7 +1273,7 @@ class NVIDIANIMClient:
         )
 
         cost_usd = self.ledger.record_call(
-            model=used_model,
+            model=canonical_model,
             prompt_tokens=prompt_tokens,
             completion_tokens=completion_tokens,
             latency_ms=elapsed_ms,
@@ -1235,7 +1284,8 @@ class NVIDIANIMClient:
         return LLMResponse(
             content=content,
             tool_calls=tool_calls,
-            model=used_model,
+            model=canonical_model,
+            provider_model=raw_model or None,
             prompt_tokens=prompt_tokens,
             completion_tokens=completion_tokens,
             total_tokens=total_tokens,
@@ -1286,6 +1336,7 @@ class NVIDIANIMClient:
                     parsed_model=parsed_model,
                     tool_calls=current.tool_calls,
                     model=current.model,
+                    provider_model=current.provider_model,
                     prompt_tokens=total_prompt,
                     completion_tokens=total_completion,
                     total_tokens=total_tok,
@@ -1299,11 +1350,10 @@ class NVIDIANIMClient:
                     warnings=warnings,
                 )
             except (StructuredOutputError, ValidationError) as exc:
-                self.ledger.record_error(
+                self.ledger.record_validation_error(
                     model=current.model,
                     error_type=type(exc).__name__,
                     request_id=request_id,
-                    transient=attempts_remaining > 0,
                 )
                 if attempts_remaining <= 0:
                     raise StructuredOutputError(
@@ -1416,7 +1466,7 @@ class NVIDIANIMClient:
                 f"No configured chat model succeeded for request (last error: {last_exc})."
             ) from last_exc
 
-        if expect_json or response_schema is not None or normalized_fmt is not None:
+        if self._should_parse_structured_json(expect_json, response_schema, normalized_fmt):
             return self._resolve_structured_output(
                 response,
                 base_messages=messages,
@@ -1636,7 +1686,7 @@ class NVIDIANIMClient:
                 + "; ".join(rejection_reasons)
             )
 
-        if expect_json or response_schema is not None or normalized_fmt is not None:
+        if self._should_parse_structured_json(expect_json, response_schema, normalized_fmt):
             return self._resolve_structured_output(
                 response,
                 base_messages=used_messages,
