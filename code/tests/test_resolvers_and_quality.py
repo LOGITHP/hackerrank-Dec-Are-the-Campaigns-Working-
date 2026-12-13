@@ -6,7 +6,7 @@ import sqlite3
 from decimal import Decimal
 from pathlib import Path
 
-from data_foundation.config import CACHE_DIR, DATASET_DIR, NORMALIZED_DB_PATH
+from data_foundation.config import DATASET_DIR, NORMALIZED_DB_PATH
 from data_foundation.graph import run_data_foundation_graph
 from data_foundation.ingestion import sync_dataset
 from data_foundation.resolvers import resolve_outcome_snapshots_for_delivery

@@ -372,8 +372,8 @@ def test_report_version_resolver_precedence():
     lim_dec = {d.source_id: d for d in lim_res.row_decisions}
     assert lim_dec["ad-limit_138"].status == "included"
     assert lim_dec["ad-limit_139"].status == "held_upcoming_not_effective"
-    assert [l.limit_id for l in lim_res.active] == ["ad-limit_138"]
-    assert [l.limit_id for l in lim_res.upcoming] == ["ad-limit_139"]
+    assert [lim.limit_id for lim in lim_res.active] == ["ad-limit_138"]
+    assert [lim.limit_id for lim in lim_res.upcoming] == ["ad-limit_139"]
 
     assert case01_audit.case_id == "case_01"
     assert len(case01_audit.deliveries) == 4

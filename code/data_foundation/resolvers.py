@@ -5,7 +5,6 @@ from __future__ import annotations
 import sqlite3
 from collections import defaultdict
 from decimal import Decimal, ROUND_FLOOR, ROUND_HALF_UP
-from typing import Any
 
 from .models import (
     ABComparisonRecord,
@@ -639,8 +638,8 @@ def load_delivery_evidence_records(
 
     lim_by_sa: dict[tuple[str, str], list[sqlite3.Row]] = defaultdict(list)
     if not is_peer:
-        for l in conn.execute(f"SELECT * FROM ad_limits WHERE scope_id IN ({placeholders})", scope_ids):
-            lim_by_sa[(l["scope_id"], l["ad_id"])].append(l)
+        for lim in conn.execute(f"SELECT * FROM ad_limits WHERE scope_id IN ({placeholders})", scope_ids):
+            lim_by_sa[(lim["scope_id"], lim["ad_id"])].append(lim)
 
     records: list[DeliveryEvidenceRecord] = []
     for d in valid_dels:
