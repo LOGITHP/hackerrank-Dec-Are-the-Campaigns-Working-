@@ -553,6 +553,7 @@ class ToolCallRecord(BaseModel):
     arguments: dict[str, Any] = Field(default_factory=dict)
     raw_arguments: str = ""
     parse_error: str | None = None
+    extra_content: dict[str, Any] | None = None
 
     @property
     def args(self) -> dict[str, Any]:
@@ -1010,6 +1011,24 @@ def _parse_tool_calls(message: Any) -> tuple[list[ToolCallRecord], list[str]]:
                     parse_error = str(exc)
                     warnings.append(f"Tool '{name}' returned unparseable JSON arguments.")
 
+        extra_content: dict[str, Any] | None = None
+        if isinstance(call, Mapping):
+            raw_extra = call.get("extra_content")
+            if isinstance(raw_extra, Mapping):
+                extra_content = dict(raw_extra)
+        else:
+            raw_extra = getattr(call, "extra_content", None)
+            if not isinstance(raw_extra, Mapping):
+                model_extra = getattr(call, "model_extra", None)
+                if isinstance(model_extra, Mapping):
+                    raw_extra = model_extra.get("extra_content")
+            if not isinstance(raw_extra, Mapping) and hasattr(call, "model_dump"):
+                dumped = call.model_dump()
+                if isinstance(dumped, Mapping):
+                    raw_extra = dumped.get("extra_content")
+            if isinstance(raw_extra, Mapping):
+                extra_content = dict(raw_extra)
+
         parsed.append(
             ToolCallRecord(
                 id=call_id,
@@ -1017,6 +1036,7 @@ def _parse_tool_calls(message: Any) -> tuple[list[ToolCallRecord], list[str]]:
                 arguments=args_dict,
                 raw_arguments=raw_args_str,
                 parse_error=parse_error,
+                extra_content=extra_content,
             )
         )
     return parsed, warnings

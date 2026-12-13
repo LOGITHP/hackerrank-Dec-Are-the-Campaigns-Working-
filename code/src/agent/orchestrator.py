@@ -403,13 +403,17 @@ def _run_llm_strategy_loop(
             else:
                 tool_out = {"ok": False, "error": f"Unknown tool: {tc_name}"}
 
-            assistant_tool_calls.append(
-                {
-                    "id": tc_id,
-                    "type": "function",
-                    "function": {"name": tc_name, "arguments": json.dumps(args_dict)},
-                }
+            tc_extra = getattr(tc, "extra_content", None) or (
+                tc.get("extra_content") if isinstance(tc, dict) else None
             )
+            tc_entry: dict[str, Any] = {
+                "id": tc_id,
+                "type": "function",
+                "function": {"name": tc_name, "arguments": json.dumps(args_dict)},
+            }
+            if isinstance(tc_extra, dict) and tc_extra:
+                tc_entry["extra_content"] = tc_extra
+            assistant_tool_calls.append(tc_entry)
             tool_messages.append(
                 {
                     "role": "tool",
