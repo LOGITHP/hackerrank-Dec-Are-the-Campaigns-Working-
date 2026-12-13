@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import sys
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from typing import Any, Literal, Mapping
 
@@ -131,6 +132,7 @@ def _execute_one_experiment(
     limit: int | None,
     resume: bool,
     llm_judge: bool,
+    gemini_api_key: str | None = None,
 ) -> ExperimentResult:
     ckpt_path = benchmark_dir / f"{spec.experiment_id}.json"
     if resume and ckpt_path.is_file():
@@ -158,12 +160,19 @@ def _execute_one_experiment(
     )
     exp_out_csv = benchmark_dir / f"{spec.experiment_id}_output.csv"
     exp_traces_dir = benchmark_dir / "traces" / spec.experiment_id
+    exp_settings = None
+    if gemini_api_key and spec.mode != "deterministic":
+        base_cfg = resolve_settings(dataset_dir=dataset_dir, cache_dir=cache_dir)
+        exp_settings = base_cfg.model_copy(
+            update={"gemini_api_key": gemini_api_key, "gemini_api_keys": (gemini_api_key,)}
+        )
     batch_summary = run_batch(
         dataset_split=dataset_split,
         dataset_dir=dataset_dir,
         cache_dir=cache_dir,
         output_path=exp_out_csv,
         traces_dir=exp_traces_dir,
+        settings=exp_settings,
         mode=spec.mode,
         model=None if spec.mode == "deterministic" else spec.model,
         vision_model=None if spec.mode == "deterministic" else spec.vision_model,
@@ -334,6 +343,7 @@ def run_sequential_benchmark(
     resume: bool = True,
     llm_judge: bool = False,
     benchmark_profile: Literal["full", "gemini3"] = "full",
+    workers: int = 1,
 ) -> dict[str, Any]:
     """Run benchmark matrix strictly sequentially with resumable checkpoints.
 
@@ -402,19 +412,41 @@ def run_sequential_benchmark(
                 is_llm=True,
             ),
         ]
-        for spec in gemini_specs:
-            results.append(
-                _execute_one_experiment(
-                    spec,
-                    dataset_split=dataset_split,
-                    dataset_dir=cfg.dataset_dir,
-                    cache_dir=cfg.cache_dir,
-                    benchmark_dir=benchmark_dir,
-                    limit=limit,
-                    resume=resume,
-                    llm_judge=llm_judge,
+        eff_workers = max(1, int(workers))
+        keys = list(cfg.gemini_api_keys)
+        if eff_workers > 1:
+            with ThreadPoolExecutor(max_workers=min(eff_workers, len(gemini_specs))) as pool:
+                futs = [
+                    pool.submit(
+                        _execute_one_experiment,
+                        spec,
+                        dataset_split=dataset_split,
+                        dataset_dir=cfg.dataset_dir,
+                        cache_dir=cfg.cache_dir,
+                        benchmark_dir=benchmark_dir,
+                        limit=limit,
+                        resume=resume,
+                        llm_judge=llm_judge,
+                        gemini_api_key=(keys[idx % len(keys)] if keys else None),
+                    )
+                    for idx, spec in enumerate(gemini_specs)
+                ]
+                for fut in futs:
+                    results.append(fut.result())
+        else:
+            for spec in gemini_specs:
+                results.append(
+                    _execute_one_experiment(
+                        spec,
+                        dataset_split=dataset_split,
+                        dataset_dir=cfg.dataset_dir,
+                        cache_dir=cfg.cache_dir,
+                        benchmark_dir=benchmark_dir,
+                        limit=limit,
+                        resume=resume,
+                        llm_judge=llm_judge,
+                    )
                 )
-            )
         llm_candidates = [r for r in results if r.is_llm and r.mode != "deterministic"]
         winner = max(llm_candidates, key=_ranking_key)
         v_best = winner.prompt_version

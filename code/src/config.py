@@ -149,6 +149,7 @@ class Settings(BaseModel):
     nvidia_asr_url: str = "https://integrate.api.nvidia.com/v1/audio/transcriptions"
     nvidia_asr_model: str = "nvidia/parakeet-tdt-0.6b-v3"
     gemini_api_key: str = Field(default="", repr=False)
+    gemini_api_keys: tuple[str, ...] = Field(default=(), repr=False)
     gemini_base_url: str = "https://generativelanguage.googleapis.com/v1beta/openai/"
     openai_api_key: str = Field(default="", repr=False)
 
@@ -172,6 +173,7 @@ class Settings(BaseModel):
             "nvidia_vision_model": self.nvidia_vision_model,
             "nvidia_api_key_set": bool(self.nvidia_api_key),
             "gemini_api_key_set": bool(self.gemini_api_key),
+            "gemini_api_keys_count": len(self.gemini_api_keys),
             "openai_api_key_set": bool(self.openai_api_key),
             "ffmpeg_path": self.ffmpeg_path,
             "llm_timeout_seconds": self.llm_timeout_seconds,
@@ -200,6 +202,16 @@ def get_settings(*, env_file: Path | None = None, reload_env: bool = False) -> S
 
     raw_tess = os.environ.get("TESSERACT_CMD", "").strip()
     tesseract_cmd = raw_tess if raw_tess else _auto_resolve_tesseract_cmd()
+
+    gemini_keys_raw = [
+        os.environ.get(name, "").strip()
+        for name in ("GEMINI_API_KEY", "GEMINI_API_KEY1", "GEMINI_API_KEY2", "GEMINI_API_KEY3", "GOOGLE_API_KEY")
+    ]
+    deduped_gemini_keys: list[str] = []
+    for gk in gemini_keys_raw:
+        if gk and gk not in deduped_gemini_keys:
+            deduped_gemini_keys.append(gk)
+    primary_gemini_key = deduped_gemini_keys[0] if deduped_gemini_keys else ""
 
     return Settings(
         repo_root=worktree_root,
@@ -245,10 +257,8 @@ def get_settings(*, env_file: Path | None = None, reload_env: bool = False) -> S
             os.environ.get("NVIDIA_ASR_MODEL", "").strip()
             or "nvidia/parakeet-tdt-0.6b-v3"
         ),
-        gemini_api_key=(
-            os.environ.get("GEMINI_API_KEY", "").strip()
-            or os.environ.get("GOOGLE_API_KEY", "").strip()
-        ),
+        gemini_api_key=primary_gemini_key,
+        gemini_api_keys=tuple(deduped_gemini_keys),
         gemini_base_url=(
             os.environ.get("GEMINI_BASE_URL", "").strip()
             or "https://generativelanguage.googleapis.com/v1beta/openai/"

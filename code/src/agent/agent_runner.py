@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import sys
 import time
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 from typing import Any, Literal, Sequence
 
@@ -154,6 +155,8 @@ def run_batch(
     max_tool_iterations: int | None = None,
     traces_dir: Path | None = None,
     limit: int | None = None,
+    max_workers: int = 1,
+    gemini_api_keys: Sequence[str] | None = None,
 ) -> dict[str, Any]:
     """Run the orchestrator across a dataset split or explicit case_ids and write output.csv."""
     t0 = time.perf_counter()
@@ -190,49 +193,111 @@ def run_batch(
         target_ids = target_ids[:limit]
 
     effective_client = llm_client
-    if (
-        effective_client is None
-        and mode in ("llm", "llm_reasoning_only")
-        and (cfg.nvidia_api_key.strip() or cfg.gemini_api_key.strip())
-    ):
-        effective_client = NVIDIANIMClient(settings=cfg, ledger=TokenUsageLedger())
+    key_pool: tuple[str, ...] = tuple(
+        k.strip()
+        for k in (gemini_api_keys if gemini_api_keys is not None else cfg.gemini_api_keys)
+        if k and k.strip()
+    )
+    if not key_pool and cfg.gemini_api_key.strip():
+        key_pool = (cfg.gemini_api_key.strip(),)
 
-    compiled_graph = build_full_agent_graph(
-        registry=registry,
-        llm_client=effective_client,
-        settings=cfg,
-        mode=mode,
-        model=cfg.nvidia_main_model,
-        prompt_version=prompt_version,
-        traces_dir=traces_dir,
+    eff_workers = max(1, int(max_workers))
+    use_parallel_pool = (
+        llm_client is None
+        and eff_workers > 1
+        and mode != "deterministic"
+        and len(target_ids) > 1
     )
 
+    total_cases = len(target_ids)
     results: list[CaseRunResult] = []
     csv_rows: list[dict[str, str]] = []
     completed_cases = 0
     clarification_cases = 0
     failed_cases = 0
+    merged_ledger = TokenUsageLedger()
 
-    total_cases = len(target_ids)
-    with use_case_package_cache():
-        for idx, cid in enumerate(target_ids, start=1):
-            res = run_case(
-                cid,
-                dataset_dir=cfg.dataset_dir,
-                cache_dir=cfg.cache_dir,
-                registry=registry,
-                llm_client=effective_client,
-                settings=cfg,
-                mode=mode,
-                model=cfg.nvidia_main_model,
-                vision_model=cfg.nvidia_vision_model,
-                prompt_version=prompt_version,
-                force_sync=False,
-                max_retries=max_retries,
-                max_tool_iterations=max_tool_iterations,
-                traces_dir=traces_dir,
-                compiled_graph=compiled_graph,
+    if use_parallel_pool:
+        actual_workers = min(eff_workers, len(target_ids))
+        worker_cfgs: list[Settings] = []
+        worker_clients: list[NVIDIANIMClient | None] = []
+        worker_graphs: list[Any] = []
+        for w_idx in range(actual_workers):
+            w_cfg = cfg
+            if key_pool:
+                assigned_key = key_pool[w_idx % len(key_pool)]
+                w_cfg = cfg.model_copy(
+                    update={"gemini_api_key": assigned_key, "gemini_api_keys": (assigned_key,)}
+                )
+            w_client = (
+                NVIDIANIMClient(settings=w_cfg, ledger=TokenUsageLedger())
+                if (w_cfg.nvidia_api_key.strip() or w_cfg.gemini_api_key.strip())
+                else None
             )
+            w_graph = build_full_agent_graph(
+                registry=registry,
+                llm_client=w_client,
+                settings=w_cfg,
+                mode=mode,
+                model=w_cfg.nvidia_main_model,
+                prompt_version=prompt_version,
+                traces_dir=traces_dir,
+            )
+            worker_cfgs.append(w_cfg)
+            worker_clients.append(w_client)
+            worker_graphs.append(w_graph)
+
+        ordered_results: dict[int, CaseRunResult] = {}
+
+        def _run_shard(worker_slot: int, indexed_items: list[tuple[int, str]]) -> list[tuple[int, CaseRunResult]]:
+            w_cfg = worker_cfgs[worker_slot]
+            w_client = worker_clients[worker_slot]
+            w_graph = worker_graphs[worker_slot]
+            shard_out: list[tuple[int, CaseRunResult]] = []
+            with use_case_package_cache():
+                for idx, cid in indexed_items:
+                    if w_client is not None and hasattr(w_client, "ledger") and hasattr(w_client.ledger, "reset"):
+                        w_client.ledger.reset()
+                    res = run_case(
+                        cid,
+                        dataset_dir=w_cfg.dataset_dir,
+                        cache_dir=w_cfg.cache_dir,
+                        registry=registry,
+                        llm_client=w_client,
+                        settings=w_cfg,
+                        mode=mode,
+                        model=w_cfg.nvidia_main_model,
+                        vision_model=w_cfg.nvidia_vision_model,
+                        prompt_version=prompt_version,
+                        force_sync=False,
+                        max_retries=max_retries,
+                        max_tool_iterations=max_tool_iterations,
+                        traces_dir=traces_dir,
+                        compiled_graph=w_graph,
+                    )
+                    if w_client is not None and hasattr(w_client, "ledger"):
+                        merged_ledger.merge(w_client.ledger)
+                    shard_out.append((idx, res))
+                    print(
+                        f"[{dataset_split}:{mode}:{prompt_version} w{worker_slot + 1} {idx}/{total_cases}] "
+                        f"{cid} -> {res.status} ({res.duration_ms:.0f}ms, tokens={res.token_usage.get('total_tokens', 0)})",
+                        file=sys.stderr,
+                        flush=True,
+                    )
+            return shard_out
+
+        shards: list[list[tuple[int, str]]] = [[] for _ in range(actual_workers)]
+        for idx, cid in enumerate(target_ids, start=1):
+            shards[(idx - 1) % actual_workers].append((idx, cid))
+
+        with ThreadPoolExecutor(max_workers=actual_workers) as pool:
+            futs = [pool.submit(_run_shard, w_idx, shard) for w_idx, shard in enumerate(shards) if shard]
+            for fut in as_completed(futs):
+                for idx, res in fut.result():
+                    ordered_results[idx] = res
+
+        for idx in range(1, total_cases + 1):
+            res = ordered_results[idx]
             results.append(res)
             if res.status == "COMPLETED":
                 completed_cases += 1
@@ -240,20 +305,66 @@ def run_batch(
                 clarification_cases += 1
             else:
                 failed_cases += 1
-
             if res.csv_row is not None and res.status != "FAILED":
                 csv_rows.append(res.csv_row)
-            print(
-                f"[{dataset_split}:{mode}:{prompt_version} {idx}/{total_cases}] "
-                f"{cid} -> {res.status} ({res.duration_ms:.0f}ms, tokens={res.token_usage.get('total_tokens', 0)})",
-                file=sys.stderr,
-                flush=True,
-            )
+    else:
+        if (
+            effective_client is None
+            and mode in ("llm", "llm_reasoning_only")
+            and (cfg.nvidia_api_key.strip() or cfg.gemini_api_key.strip())
+        ):
+            effective_client = NVIDIANIMClient(settings=cfg, ledger=TokenUsageLedger())
+
+        compiled_graph = build_full_agent_graph(
+            registry=registry,
+            llm_client=effective_client,
+            settings=cfg,
+            mode=mode,
+            model=cfg.nvidia_main_model,
+            prompt_version=prompt_version,
+            traces_dir=traces_dir,
+        )
+
+        with use_case_package_cache():
+            for idx, cid in enumerate(target_ids, start=1):
+                res = run_case(
+                    cid,
+                    dataset_dir=cfg.dataset_dir,
+                    cache_dir=cfg.cache_dir,
+                    registry=registry,
+                    llm_client=effective_client,
+                    settings=cfg,
+                    mode=mode,
+                    model=cfg.nvidia_main_model,
+                    vision_model=cfg.nvidia_vision_model,
+                    prompt_version=prompt_version,
+                    force_sync=False,
+                    max_retries=max_retries,
+                    max_tool_iterations=max_tool_iterations,
+                    traces_dir=traces_dir,
+                    compiled_graph=compiled_graph,
+                )
+                results.append(res)
+                if res.status == "COMPLETED":
+                    completed_cases += 1
+                elif res.status == "NEEDS_CLARIFICATION":
+                    clarification_cases += 1
+                else:
+                    failed_cases += 1
+
+                if res.csv_row is not None and res.status != "FAILED":
+                    csv_rows.append(res.csv_row)
+                print(
+                    f"[{dataset_split}:{mode}:{prompt_version} {idx}/{total_cases}] "
+                    f"{cid} -> {res.status} ({res.duration_ms:.0f}ms, tokens={res.token_usage.get('total_tokens', 0)})",
+                    file=sys.stderr,
+                    flush=True,
+                )
 
     # Always write output.csv (even if empty -> header only) so stale files never remain.
     write_output_csv(csv_rows, out_csv)
 
-    ledger = getattr(effective_client, "ledger", None)
+    ledger = merged_ledger if use_parallel_pool else getattr(effective_client, "ledger", None)
     if ledger is not None and hasattr(ledger, "get_summary") and mode != "deterministic":
         usage_summary = ledger.get_summary(request_count=len(target_ids)).model_dump(mode="json")
     else:

@@ -221,6 +221,12 @@ def main(argv: list[str] | None = None) -> int:
         help="Benchmark profile: 'full' (9 experiments) or 'gemini3' (F baseline + 3 fast Gemini LLM versions).",
     )
     parser.add_argument(
+        "--workers",
+        type=int,
+        default=1,
+        help="Parallel worker count when multiple Gemini API keys are configured.",
+    )
+    parser.add_argument(
         "--no-resume",
         action="store_true",
         help="Disable checkpoint resume when running --benchmark-sample.",
@@ -280,6 +286,7 @@ def main(argv: list[str] | None = None) -> int:
             resume=not args.no_resume,
             llm_judge=args.llm_judge,
             benchmark_profile=args.benchmark_profile,
+            workers=args.workers,
         )
         output_summary["benchmark"] = {
             k: v for k, v in bench_report.items() if k != "experiments"
@@ -306,6 +313,7 @@ def main(argv: list[str] | None = None) -> int:
             max_tool_iterations=args.max_tool_iterations,
             force_sync=False,
             limit=args.limit,
+            max_workers=args.workers,
         )
         compact_batch = {k: v for k, v in batch_summary.items() if k != "results"}
         output_summary["batch_run"] = compact_batch
