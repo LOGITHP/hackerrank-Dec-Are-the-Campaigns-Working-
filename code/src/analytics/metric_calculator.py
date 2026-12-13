@@ -2,12 +2,14 @@
 
 from __future__ import annotations
 
+from collections.abc import Sequence
 from decimal import Decimal, ROUND_FLOOR, ROUND_HALF_UP
 from typing import Literal
 
 from pydantic import BaseModel, ConfigDict, Field
 
 from data_foundation.models import (
+    ActiveAdLimitRecord,
     DeliveryEvidenceRecord,
     QuestionInstructions,
     RequestRecord,
@@ -107,19 +109,55 @@ def resolve_effective_unit_value_usd(
     ad_id: str,
     request: RequestRecord,
     instructions: QuestionInstructions | None = None,
+    active_limits: Sequence[ActiveAdLimitRecord] | None = None,
 ) -> tuple[Decimal | None, str | None]:
-    """Resolve effective per-outcome unit value USD and flag future-dated signed terms."""
-    if instructions is not None:
-        if ad_id in instructions.per_ad_unit_value_usd:
-            eff_on = instructions.signed_terms_effective_on
-            if eff_on is not None and eff_on > request.as_of:
-                return (
-                    None,
-                    f"Per-ad unit value for {ad_id} effective on {eff_on} > as_of={request.as_of}; excluded.",
-                )
-            return instructions.per_ad_unit_value_usd[ad_id], None
-        if ad_id in instructions.signed_contribution_per_order_usd:
-            return instructions.signed_contribution_per_order_usd[ad_id], None
+    """Resolve effective per-outcome unit value USD and enforce effective_on/reported_on <= as_of."""
+    eff_on = instructions.signed_terms_effective_on if instructions is not None else None
+
+    if instructions is not None and ad_id in instructions.per_ad_unit_value_usd:
+        if eff_on is not None and eff_on > request.as_of:
+            return (
+                None,
+                f"Per-ad unit value for {ad_id} effective on {eff_on} > as_of={request.as_of}; excluded.",
+            )
+        return instructions.per_ad_unit_value_usd[ad_id], None
+
+    matching_limits = [
+        lim
+        for lim in (active_limits or ())
+        if lim.ad_id == ad_id and lim.signed_contribution_per_order_usd is not None
+    ]
+    if matching_limits:
+        valid_limits = [
+            lim
+            for lim in matching_limits
+            if lim.is_effective_at_cutoff
+            and lim.effective_on <= request.as_of
+            and lim.reported_on <= request.as_of
+        ]
+        if not valid_limits:
+            latest = max(matching_limits, key=lambda x: (x.effective_on, x.reported_on))
+            return (
+                None,
+                f"Signed contribution for {ad_id} in {latest.limit_id} not effective at as_of={request.as_of} "
+                f"(effective_on={latest.effective_on}, reported_on={latest.reported_on}); excluded.",
+            )
+        chosen_lim = max(valid_limits, key=lambda x: (x.effective_on, x.reported_on, x.limit_id))
+        if eff_on is not None and eff_on > request.as_of:
+            return (
+                None,
+                f"Signed contribution terms for {ad_id} effective on {eff_on} > as_of={request.as_of}; excluded.",
+            )
+        return chosen_lim.signed_contribution_per_order_usd, None
+
+    if instructions is not None and ad_id in instructions.signed_contribution_per_order_usd:
+        if eff_on is not None and eff_on > request.as_of:
+            return (
+                None,
+                f"Signed contribution for {ad_id} effective on {eff_on} > as_of={request.as_of}; excluded.",
+            )
+        return instructions.signed_contribution_per_order_usd[ad_id], None
+
     return request.outcome_value_usd, None
 
 
@@ -182,6 +220,7 @@ class DeliveryMetricSnapshot(BaseModel):
     incentive_cost_used_usd: Decimal | None = None
     net_value_usd: Decimal | None = None
     net_value_per_dollar: Decimal | None = None
+    warnings: list[str] = Field(default_factory=list)
 
 
 class VariantMetricSnapshot(BaseModel):
@@ -230,6 +269,7 @@ class VariantMetricSnapshot(BaseModel):
     net_value_usd: Decimal | None = None
     net_value_per_dollar: Decimal | None = None
     warnings: list[str] = Field(default_factory=list)
+    warnings: list[str] = Field(default_factory=list)
 
 
 def _primary_meta(objective: str) -> tuple[str, str]:
@@ -266,9 +306,18 @@ def compute_delivery_metrics(
         sec_den, request.secondary_operator, request.secondary_limit_pct
     )
 
-    unit_val, _ = resolve_effective_unit_value_usd(
-        ad_id=delivery.ad_id, request=request, instructions=instructions
+    deliv_limits = [
+        lim
+        for lim in (delivery.active_ad_limit, *delivery.upcoming_ad_limits)
+        if lim is not None
+    ]
+    unit_val, unit_warn = resolve_effective_unit_value_usd(
+        ad_id=delivery.ad_id,
+        request=request,
+        instructions=instructions,
+        active_limits=deliv_limits,
     )
+    warnings = [unit_warn] if unit_warn else []
     inc_cost = request.incentive_cost_usd
     net_val = (
         compute_net_value(outcomes, unit_val, delivery.spend_usd, inc_cost)
@@ -308,6 +357,7 @@ def compute_delivery_metrics(
         incentive_cost_used_usd=inc_cost,
         net_value_usd=net_val,
         net_value_per_dollar=net_per_dollar,
+        warnings=warnings,
     )
 
 
@@ -333,8 +383,17 @@ def compute_variant_scope_metrics(
     primary_name, primary_unit = _primary_meta(request.objective)
     warnings: list[str] = []
 
+    group_limits = [
+        lim
+        for d in deliveries
+        for lim in (d.active_ad_limit, *d.upcoming_ad_limits)
+        if lim is not None
+    ]
     unit_val, unit_warn = resolve_effective_unit_value_usd(
-        ad_id=ad_id, request=request, instructions=instructions
+        ad_id=ad_id,
+        request=request,
+        instructions=instructions,
+        active_limits=group_limits,
     )
     if unit_warn:
         warnings.append(unit_warn)

@@ -4,11 +4,17 @@ from __future__ import annotations
 
 from decimal import Decimal
 from pathlib import Path
+import warnings
 
 import pytest
 
 from data_foundation.graph import run_data_foundation_graph
-from data_foundation.models import ABComparisonRecord, ABTestArmSummary
+from data_foundation.models import (
+    ABComparisonRecord,
+    ABTestArmSummary,
+    SharedAdCapSpec,
+    TestSlotSpec as SlotSpec,
+)
 from src.analytics import (
     ABStatisticalResult,
     FinancialEvaluationResult,
@@ -16,12 +22,15 @@ from src.analytics import (
     analyze_ab_comparison_stats,
     analyze_ad_and_scope_performance,
     compute_cost_per_outcome,
+    compute_delivery_metrics,
     compute_max_secondary_failures_tolerated,
     compute_net_value,
     compute_net_value_per_dollar,
     compute_variant_scope_metrics,
     evaluate_campaign_financials,
+    resolve_effective_unit_value_usd,
 )
+from src.data.canonical_models import CampaignRule
 
 
 def test_decimal_metrics_case_01_03_12_27(tmp_path: Path) -> None:
@@ -388,3 +397,206 @@ def test_edge_cases_zero_counts_fixed_bundles_and_future_terms(tmp_path: Path) -
     )
     fin63_low = evaluate_campaign_financials(pkg63_low)
     assert fin63_low.recommended_mutually_exclusive_winner is None
+
+
+def test_review_fix_round_1_regressions(tmp_path: Path) -> None:
+    """Regression suite for all 5 Important review fixes and minor cleanups."""
+    # 1. Future-dated signed_contribution_per_order_usd & ActiveAdLimitRecord cutoff guards
+    pkg59 = run_data_foundation_graph("case_59", cache_dir=tmp_path)
+    pkg59_future_terms = pkg59.model_copy(
+        update={
+            "instructions": pkg59.instructions.model_copy(
+                update={"signed_terms_effective_on": "2099-01-01"}
+            )
+        }
+    )
+    val_101, warn_101 = resolve_effective_unit_value_usd(
+        ad_id="ad_101",
+        request=pkg59_future_terms.request,
+        instructions=pkg59_future_terms.instructions,
+    )
+    assert val_101 is None
+    assert warn_101 is not None and "2099-01-01" in warn_101
+
+    # Also test ActiveAdLimitRecord effective_on > as_of blocks signed contribution & propagates to delivery warnings
+    d_101 = next(d for d in pkg59.deliveries if d.ad_id == "ad_101" and d.scope_id == "scope_340")
+    assert d_101.active_ad_limit is not None
+    d_101_future = d_101.model_copy(
+        update={
+            "active_ad_limit": d_101.active_ad_limit.model_copy(
+                update={"effective_on": "2099-02-01", "is_effective_at_cutoff": False}
+            )
+        }
+    )
+    deliv_snap = compute_delivery_metrics(d_101_future, pkg59.request, pkg59.instructions)
+    assert deliv_snap.unit_value_used_usd is None
+    assert any("2099-02-01" in w for w in deliv_snap.warnings)
+
+    # 2. campaign_rules reconciliation (applies active rule, excludes future rule)
+    pkg36 = run_data_foundation_graph("case_36", cache_dir=tmp_path)
+    active_rule = CampaignRule(
+        rule_id="rule_override_ad11",
+        source_id="src_1",
+        rule_type="financial_formula",
+        description="Override ad_11 unit value",
+        effective_on=pkg36.as_of,
+        reported_on=pkg36.as_of,
+        parameters={"ad_id": "ad_11", "per_ad_unit_value_usd": "35.00"},
+    )
+    future_rule = CampaignRule(
+        rule_id="rule_future_ad09",
+        source_id="src_2",
+        rule_type="financial_formula",
+        description="Future override",
+        effective_on="2099-01-01",
+        reported_on=pkg36.as_of,
+        parameters={"ad_id": "ad_09", "per_ad_unit_value_usd": "99.00"},
+    )
+    fin_rules = evaluate_campaign_financials(pkg36, campaign_rules=[active_rule, future_rule])
+    assert "rule_override_ad11" in fin_rules.applied_rule_ids
+    assert "rule_future_ad09" not in fin_rules.applied_rule_ids
+    by_ad_rules = {v.ad_id: v for v in fin_rules.variant_evaluations}
+    assert by_ad_rules["ad_11"].unit_value_used_usd == Decimal("35.00")
+    assert by_ad_rules["ad_09"].unit_value_used_usd == Decimal("22")
+    assert any("rule_future_ad09" in w for w in fin_rules.warnings)
+
+    # 3. not_poolable variant must be blocked in financial_calculator and winner selection
+    pkg59_np = pkg59.model_copy(
+        update={
+            "variant_scope_summaries": [
+                v.model_copy(
+                    update={"poolability_status": "not_poolable", "pooling_reason": "Confounded refill"}
+                )
+                if (v.scope_id == "scope_340" and v.ad_id == "ad_101")
+                else v
+                for v in pkg59.variant_scope_summaries
+            ]
+        }
+    )
+    fin59_np = evaluate_campaign_financials(pkg59_np)
+    eval_101 = next(
+        e for e in fin59_np.variant_evaluations if e.scope_id == "scope_340" and e.ad_id == "ad_101"
+    )
+    assert eval_101.blocked_by_pooling is True
+    assert eval_101.projected_outcomes is None
+    assert eval_101.projected_net_value_usd is None
+    assert fin59_np.recommended_mutually_exclusive_winner is not None
+    assert fin59_np.recommended_mutually_exclusive_winner.ad_id == "ad_102"
+
+    # 4. Strict TestSlotEvaluation.feasible when optional constraint fields are missing (None)
+    pkg50 = run_data_foundation_graph("case_50", cache_dir=tmp_path)
+    incomplete_slot = SlotSpec(
+        slot_name="Incomplete Slot",
+        source_limit_id="ad-limit_x",
+        ad_id="ad_01",
+        scope_id="scope_287",
+        total_test_cost_usd=Decimal("20"),
+        min_recipients_per_arm=16,
+        available_recipients_per_arm=None,  # Unknown capacity -> meets_recipient_capacity is None
+    )
+    pkg50_inc = pkg50.model_copy(
+        update={
+            "request": pkg50.request.model_copy(
+                update={"norm_question": "price the test and report by Jan 31"}
+            ),
+            "instructions": pkg50.instructions.model_copy(update={"test_slot_specs": [incomplete_slot]}),
+        }
+    )
+    fin50_inc = evaluate_campaign_financials(pkg50_inc, planned_rollout_spend_usd=Decimal("100"))
+    assert fin50_inc.test_slot_evaluations[0].meets_recipient_capacity is None
+    assert fin50_inc.test_slot_evaluations[0].feasible is False
+
+    # Abbreviated month ('Jan 31') also resolves test deadline cleanly
+    pkg50_abbrev = pkg50.model_copy(
+        update={
+            "request": pkg50.request.model_copy(
+                update={"norm_question": "decide whether both arms can report by Jan 31."}
+            )
+        }
+    )
+    fin50_abbrev = evaluate_campaign_financials(pkg50_abbrev, planned_rollout_spend_usd=Decimal("115"))
+    assert fin50_abbrev.test_slot_evaluations[0].result_deadline == "2026-01-31"
+    assert fin50_abbrev.test_slot_evaluations[0].fits_deadline is True
+
+    # Invalid dated_caps date rejected cleanly
+    pkg82 = run_data_foundation_graph("case_82", cache_dir=tmp_path)
+    pkg82_bad_date = pkg82.model_copy(
+        update={
+            "instructions": pkg82.instructions.model_copy(
+                update={
+                    "shared_ad_cap": SharedAdCapSpec(
+                        ad_ids=["ad_135", "ad_136"],
+                        effective_cap_usd=Decimal("110"),
+                        effective_on=None,
+                        dated_caps=[{"effective_on": "", "cap_usd": "110"}],
+                    )
+                }
+            )
+        }
+    )
+    fin82_bad = evaluate_campaign_financials(pkg82_bad_date)
+    assert fin82_bad.shared_cap_evaluation is not None
+    assert fin82_bad.shared_cap_evaluation.effective_on_valid is False
+    assert fin82_bad.shared_cap_evaluation.effective_cap_usd is None
+
+    # 5. Defensive reported_on <= as_of guard on ab_comparisons + zero RuntimeWarning check
+    pkg01 = run_data_foundation_graph("case_01", cache_dir=tmp_path)
+    future_ab = pkg01.ab_comparisons[0].model_copy(update={"reported_on": "2099-12-31"})
+    ab_res_future = analyze_ab_comparison_stats(future_ab, as_of=pkg01.as_of)
+    assert ab_res_future.temporal_blocked is True
+    assert ab_res_future.valid_for_inference is False
+    assert ab_res_future.primary_rate_comparison is None
+    assert ab_res_future.secondary_comparison is None
+
+    pkg01_future_ab = pkg01.model_copy(update={"ab_comparisons": [future_ab]})
+    summary01_future = analyze_ad_and_scope_performance(pkg01_future_ab)
+    assert summary01_future.ab_statistical_results[0].temporal_blocked is True
+    assert any("reported_on=2099-12-31" in n for n in summary01_future.blocked_or_excluded_notes)
+
+    # Confirm 0-count primary rate-ratio comparison emits zero RuntimeWarnings
+    with warnings.catch_warnings(record=True) as caught:
+        warnings.simplefilter("always", RuntimeWarning)
+        analyze_ab_comparison_stats(
+            ABComparisonRecord(
+                comparison_id="ab-test_warncheck",
+                reported_on="2026-06-05",
+                poolability_status="single_delivery",
+                arms=[
+                    ABTestArmSummary(
+                        arm_id="arm_01",
+                        delivery_ids=["d1"],
+                        ad_ids=["ad_1"],
+                        scope_ids=["s1"],
+                        poolability_status="single_delivery",
+                        raw_assignment_method="rand",
+                        norm_assignment_method="rand",
+                        raw_changed_element="a",
+                        norm_changed_element="a",
+                        raw_held_fixed="b",
+                        norm_held_fixed="b",
+                        total_spend_usd=Decimal("100"),
+                        qualifying_outcomes=0,
+                        outcome_status="confirmed",
+                        secondary_status="unavailable",
+                    ),
+                    ABTestArmSummary(
+                        arm_id="arm_02",
+                        delivery_ids=["d2"],
+                        ad_ids=["ad_2"],
+                        scope_ids=["s1"],
+                        poolability_status="single_delivery",
+                        raw_assignment_method="rand",
+                        norm_assignment_method="rand",
+                        raw_changed_element="a",
+                        norm_changed_element="a",
+                        raw_held_fixed="b",
+                        norm_held_fixed="b",
+                        total_spend_usd=Decimal("120"),
+                        qualifying_outcomes=5,
+                        outcome_status="confirmed",
+                        secondary_status="unavailable",
+                    ),
+                ],
+            )
+        )
+    assert len(caught) == 0

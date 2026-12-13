@@ -120,6 +120,7 @@ class ABStatisticalResult(BaseModel):
     poolability_status: Literal["single_delivery", "poolable", "not_poolable"]
     pooling_reason: str | None = None
     pooling_blocked: bool
+    temporal_blocked: bool = False
     valid_for_inference: bool
     alpha: float = 0.05
     arms: list[ArmStatisticalSummary] = Field(default_factory=list)
@@ -247,20 +248,19 @@ def _compare_primary_rates(
             warnings,
         )
 
-    cond_res = test_poisson_2indep(
-        k_b,
-        s_b,
-        k_a,
-        s_a,
-        method="exact-cond",
-        compare="ratio",
-        alternative="two-sided",
-    )
-    p_exact = float(cond_res.pvalue)
-    ratio = _safe_float(cond_res.ratio)
-    cpo_ratio = (1.0 / ratio) if (ratio is not None and ratio > 0) else None
-
     if k_a > 0 and k_b > 0:
+        cond_res = test_poisson_2indep(
+            k_b,
+            s_b,
+            k_a,
+            s_a,
+            method="exact-cond",
+            compare="ratio",
+            alternative="two-sided",
+        )
+        p_exact = float(cond_res.pvalue)
+        ratio = _safe_float(cond_res.ratio)
+        cpo_ratio = (1.0 / ratio) if (ratio is not None and ratio > 0) else None
         ci_lo, ci_hi = confint_poisson_2indep(
             k_b,
             s_b,
@@ -273,8 +273,14 @@ def _compare_primary_rates(
         ci_lo_safe = _safe_float(ci_lo)
         ci_hi_safe = _safe_float(ci_hi)
     else:
-        # Exact conditional Clopper-Pearson binomial CI transformed to rate ratio
-        b_ci = stats.binomtest(k_b, k_a + k_b).proportion_ci(confidence_level=1.0 - alpha)
+        # Exact conditional two-sided binomial test without divide-by-zero in statsmodels
+        total_k = k_a + k_b
+        p_null = s_b / (s_a + s_b)
+        b_test = stats.binomtest(k_b, total_k, p=p_null, alternative="two-sided")
+        p_exact = float(b_test.pvalue)
+        ratio = 0.0 if k_b == 0 else None
+        cpo_ratio = None
+        b_ci = stats.binomtest(k_b, total_k).proportion_ci(confidence_level=1.0 - alpha)
         scale = s_a / s_b
         ci_lo_safe = (b_ci.low / (1.0 - b_ci.low)) * scale if b_ci.low < 1.0 else None
         ci_hi_safe = (b_ci.high / (1.0 - b_ci.high)) * scale if b_ci.high < 1.0 else None
@@ -404,13 +410,33 @@ def analyze_ab_comparison_stats(
     comparison: ABComparisonRecord,
     *,
     alpha: float = 0.05,
+    as_of: str | None = None,
 ) -> ABStatisticalResult:
     """Run assumption-checked SciPy/Statsmodels A/B statistics on an ABComparisonRecord.
 
     Strictly refuses pooling and statistical inference when ``poolability_status == 'not_poolable'``
-    on either the comparison or any constituent arm.
+    on either the comparison or any constituent arm, or when ``reported_on > as_of``.
     """
     warnings: list[str] = []
+
+    if as_of is not None and comparison.reported_on > as_of:
+        warnings.append(
+            f"{comparison.comparison_id} excluded: reported_on={comparison.reported_on} > as_of={as_of}."
+        )
+        arm_summaries = [_summarize_arm(arm, alpha=alpha, blocked=True) for arm in comparison.arms]
+        return ABStatisticalResult(
+            comparison_id=comparison.comparison_id,
+            reported_on=comparison.reported_on,
+            poolability_status=comparison.poolability_status,
+            pooling_reason=comparison.pooling_reason,
+            pooling_blocked=False,
+            temporal_blocked=True,
+            valid_for_inference=False,
+            alpha=alpha,
+            arms=arm_summaries,
+            warnings=warnings,
+        )
+
     any_arm_non_poolable = any(a.poolability_status == "not_poolable" for a in comparison.arms)
     pooling_blocked = comparison.poolability_status == "not_poolable" or any_arm_non_poolable
 

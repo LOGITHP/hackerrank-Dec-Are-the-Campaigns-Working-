@@ -162,6 +162,10 @@ def _collect_exclusion_notes(
         notes.extend(v.warnings)
 
     for ab in ab_results:
+        if ab.temporal_blocked:
+            notes.append(
+                f"{ab.comparison_id}: A/B comparison excluded (reported_on={ab.reported_on} > as_of)."
+            )
         if ab.pooling_blocked:
             notes.append(
                 f"{ab.comparison_id}: A/B statistical inference blocked ({ab.pooling_reason or 'not_poolable'})."
@@ -206,7 +210,8 @@ def analyze_ad_and_scope_performance(
         )
 
     ab_results = [
-        analyze_ab_comparison_stats(comp, alpha=alpha) for comp in pkg.ab_comparisons
+        analyze_ab_comparison_stats(comp, alpha=alpha, as_of=pkg.as_of)
+        for comp in pkg.ab_comparisons
     ]
 
     fin_eval = evaluate_campaign_financials(

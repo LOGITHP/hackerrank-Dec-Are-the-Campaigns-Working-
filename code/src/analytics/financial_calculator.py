@@ -17,13 +17,16 @@ from typing import Literal
 from pydantic import BaseModel, ConfigDict, Field
 
 from data_foundation.models import (
+    ActiveAdLimitRecord,
     CaseEvidencePackage,
     FixedBookingOption,
     QuestionInstructions,
     RequestRecord,
+    SharedAdCapSpec,
     TestSlotSpec,
     VariantScopeSummary,
 )
+from data_foundation.normalizer import is_valid_iso_date, to_decimal
 from data_foundation.question_extractor import parse_month_day_or_iso
 from src.analytics.metric_calculator import (
     compute_cost_per_outcome,
@@ -45,6 +48,8 @@ class VariantFinancialEvaluation(BaseModel):
 
     scope_id: str
     ad_id: str
+    poolability_status: Literal["single_delivery", "poolable", "not_poolable"] = "single_delivery"
+    blocked_by_pooling: bool = False
     bookable: bool
     secondary_meets_limit: bool | None = None
     effective_max_spend_usd: Decimal
@@ -148,6 +153,7 @@ class FinancialEvaluationResult(BaseModel):
     question_test_fits_budget: bool | None = None
     test_slot_evaluations: list[TestSlotEvaluation] = Field(default_factory=list)
     recommended_test_slot: TestSlotEvaluation | None = None
+    applied_rule_ids: list[str] = Field(default_factory=list)
     warnings: list[str] = Field(default_factory=list)
 
 
@@ -199,11 +205,26 @@ def _evaluate_test_slot(
         meets_cap = slot.available_recipients_per_arm >= slot.min_recipients_per_arm
 
     fits_ddl = (exp_date <= result_deadline) if exp_date is not None else slot.fits_deadline
+    has_budget_dim = total_cost is not None
+    has_cap_dim = (
+        slot.min_recipients_per_arm is not None
+        or slot.available_recipients_per_arm is not None
+        or slot.meets_recipient_capacity is not None
+    )
+    has_ddl_dim = (
+        exp_date is not None
+        or slot.fits_deadline is not None
+        or slot.start_date_text is not None
+        or slot.total_days_needed is not None
+    )
+    budget_ok = (fits_budget is True) if has_budget_dim else True
+    cap_ok = (meets_cap is True) if has_cap_dim else True
+    ddl_ok = (fits_ddl is True) if has_ddl_dim else True
     feasible = (
-        (fits_budget is not False)
-        and (meets_cap is not False)
-        and (fits_ddl is not False)
-        and (total_cost is not None or exp_date is not None)
+        (has_budget_dim or has_cap_dim or has_ddl_dim)
+        and budget_ok
+        and cap_ok
+        and ddl_ok
     )
 
     return TestSlotEvaluation(
@@ -240,19 +261,26 @@ def _evaluate_shared_cap(
         return None, []
     warnings: list[str] = []
 
-    eligible_dated = [c for c in cap_spec.dated_caps if c.get("effective_on", "") <= request.as_of]
-    eligible_dated.sort(key=lambda c: c.get("effective_on", ""))
+    eligible_dated = [
+        c
+        for c in cap_spec.dated_caps
+        if is_valid_iso_date(c.get("effective_on")) and str(c["effective_on"]) <= request.as_of
+    ]
+    eligible_dated.sort(key=lambda c: str(c["effective_on"]))
     if eligible_dated:
-        eff_on = eligible_dated[-1]["effective_on"]
-        eff_cap = Decimal(eligible_dated[-1]["cap_usd"])
+        eff_on = str(eligible_dated[-1]["effective_on"])
+        eff_cap = to_decimal(eligible_dated[-1].get("cap_usd"), field_name="dated_cap_usd")
         eff_valid = True
     else:
         eff_on = cap_spec.effective_on
         eff_cap = cap_spec.effective_cap_usd
-        eff_valid = eff_on is None or eff_on <= request.as_of
+        eff_valid = (eff_on is None or eff_on <= request.as_of) and (
+            not cap_spec.dated_caps
+            or any(is_valid_iso_date(c.get("effective_on")) for c in cap_spec.dated_caps)
+        )
         if not eff_valid:
             warnings.append(
-                f"Shared ad cap effective_on={eff_on} > as_of={request.as_of}; cap not yet active."
+                f"Shared ad cap effective_on={eff_on} > as_of={request.as_of} or missing valid date; cap excluded."
             )
             eff_cap = None
 
@@ -313,17 +341,73 @@ def _evaluate_fixed_option(
     )
 
 
+def _project_floor_outcomes_and_net_value(
+    *,
+    quoted_spend: Decimal | None,
+    historical_outcomes: int | None,
+    historical_spend: Decimal | None,
+    net_unit_value: Decimal | None,
+) -> tuple[int | None, Decimal | None, bool | None]:
+    """Shared deterministic floor projection for reservation and indivisible block quotes."""
+    if (
+        quoted_spend is None
+        or quoted_spend <= Decimal("0")
+        or historical_outcomes is None
+        or historical_spend is None
+        or historical_spend <= Decimal("0")
+    ):
+        return None, None, None
+
+    raw_proj = (quoted_spend * Decimal(historical_outcomes)) / historical_spend
+    proj_outcomes = floor_decimal_int(raw_proj)
+    proj_net: Decimal | None = None
+    is_pos_net: bool | None = None
+    if net_unit_value is not None:
+        proj_net = round_decimal(Decimal(proj_outcomes) * net_unit_value - quoted_spend)
+        is_pos_net = proj_net > Decimal("0")
+    return proj_outcomes, proj_net, is_pos_net
+
+
 def _evaluate_variant(
     v: VariantScopeSummary,
     *,
     request: RequestRecord,
     instructions: QuestionInstructions,
+    active_limits: list[ActiveAdLimitRecord] | None = None,
 ) -> tuple[VariantFinancialEvaluation, list[str]]:
     notes: list[str] = []
     warnings: list[str] = []
 
+    if v.poolability_status == "not_poolable":
+        msg = (
+            f"({v.scope_id}, {v.ad_id}) blocked from financial evaluation: "
+            f"poolability_status='not_poolable' ({v.pooling_reason or 'confounded deliveries'})."
+        )
+        warnings.append(msg)
+        notes.append(msg)
+        return (
+            VariantFinancialEvaluation(
+                scope_id=v.scope_id,
+                ad_id=v.ad_id,
+                poolability_status=v.poolability_status,
+                blocked_by_pooling=True,
+                bookable=v.bookable,
+                secondary_meets_limit=v.secondary_meets_limit,
+                effective_max_spend_usd=v.effective_max_spend_usd,
+                is_reservation_alternative=instructions.is_reservation_alternative_mode,
+                is_indivisible_block=v.is_indivisible_block,
+                indivisible_block_price_usd=v.indivisible_block_price_usd,
+                fits_budget=False,
+                notes=notes,
+            ),
+            warnings,
+        )
+
     unit_val, unit_warn = resolve_effective_unit_value_usd(
-        ad_id=v.ad_id, request=request, instructions=instructions
+        ad_id=v.ad_id,
+        request=request,
+        instructions=instructions,
+        active_limits=active_limits,
     )
     if unit_warn:
         warnings.append(unit_warn)
@@ -355,31 +439,22 @@ def _evaluate_variant(
     if is_indiv and v.indivisible_block_price_usd is not None:
         quoted_spend = v.indivisible_block_price_usd
         fits_budget = quoted_spend <= request.budget_usd and v.effective_max_spend_usd >= quoted_spend
-        if (
-            v.total_qualifying_outcomes is not None
-            and v.total_spend_usd is not None
-            and v.total_spend_usd > Decimal("0")
-        ):
-            raw_proj = (quoted_spend * Decimal(v.total_qualifying_outcomes)) / v.total_spend_usd
-            proj_outcomes = floor_decimal_int(raw_proj)
-            if net_unit is not None:
-                proj_net = round_decimal(Decimal(proj_outcomes) * net_unit - quoted_spend)
-                is_pos_net = proj_net > Decimal("0")
+        proj_outcomes, proj_net, is_pos_net = _project_floor_outcomes_and_net_value(
+            quoted_spend=quoted_spend,
+            historical_outcomes=v.total_qualifying_outcomes,
+            historical_spend=v.total_spend_usd,
+            net_unit_value=net_unit,
+        )
         notes.append(f"Indivisible block price=${quoted_spend}, fits_budget={fits_budget}.")
     elif is_res:
         quoted_spend = min(request.budget_usd, v.effective_max_spend_usd)
         fits_budget = quoted_spend > Decimal("0") and quoted_spend <= request.budget_usd
-        if (
-            v.total_qualifying_outcomes is not None
-            and v.total_spend_usd is not None
-            and v.total_spend_usd > Decimal("0")
-            and quoted_spend > Decimal("0")
-        ):
-            raw_proj = (quoted_spend * Decimal(v.total_qualifying_outcomes)) / v.total_spend_usd
-            proj_outcomes = floor_decimal_int(raw_proj)
-            if net_unit is not None:
-                proj_net = round_decimal(Decimal(proj_outcomes) * net_unit - quoted_spend)
-                is_pos_net = proj_net > Decimal("0")
+        proj_outcomes, proj_net, is_pos_net = _project_floor_outcomes_and_net_value(
+            quoted_spend=quoted_spend,
+            historical_outcomes=v.total_qualifying_outcomes,
+            historical_spend=v.total_spend_usd,
+            net_unit_value=net_unit,
+        )
         notes.append(
             f"Reservation alternative price=${quoted_spend}, floor_outcomes={proj_outcomes}, "
             f"projected_net_value=${proj_net}."
@@ -389,6 +464,8 @@ def _evaluate_variant(
         VariantFinancialEvaluation(
             scope_id=v.scope_id,
             ad_id=v.ad_id,
+            poolability_status=v.poolability_status,
+            blocked_by_pooling=False,
             bookable=v.bookable,
             secondary_meets_limit=v.secondary_meets_limit,
             effective_max_spend_usd=v.effective_max_spend_usd,
@@ -423,6 +500,8 @@ def _select_mutually_exclusive_winner(
         e
         for e in evals
         if e.bookable
+        and not e.blocked_by_pooling
+        and e.poolability_status != "not_poolable"
         and e.secondary_meets_limit is True
         and e.fits_budget
         and (e.is_reservation_alternative or e.is_indivisible_block)
@@ -465,6 +544,177 @@ def _select_mutually_exclusive_winner(
     return valid[0]
 
 
+_ABBREV_MONTHS = {
+    "jan": "January",
+    "feb": "February",
+    "mar": "March",
+    "apr": "April",
+    "may": "May",
+    "jun": "June",
+    "jul": "July",
+    "aug": "August",
+    "sep": "September",
+    "sept": "September",
+    "oct": "October",
+    "nov": "November",
+    "dec": "December",
+}
+
+_DDL_PATTERN = re.compile(
+    r"(?:report|settle|result|readout|results?)\s+(?:by|before)\s+(?:the\s+)?"
+    r"((?:\d{4}-\d{2}-\d{2})|(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|"
+    r"Jul(?:y)?|Aug(?:ust)?|Sept(?:ember)?|Sep|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\.?\s+\d{1,2})",
+    re.I,
+)
+
+
+def _resolve_test_result_deadline(request: RequestRecord) -> str:
+    ddl_m = _DDL_PATTERN.search(request.norm_question)
+    if ddl_m:
+        raw_tok = ddl_m.group(1).replace(".", "")
+        parts = raw_tok.split()
+        if len(parts) == 2 and parts[0].lower() in _ABBREV_MONTHS:
+            raw_tok = f"{_ABBREV_MONTHS[parts[0].lower()]} {parts[1]}"
+        parsed = parse_month_day_or_iso(raw_tok, reference_as_of=request.as_of)
+        if parsed is not None:
+            return parsed
+    return request.decision_deadline
+
+
+def _reconcile_campaign_rules(
+    *,
+    request: RequestRecord,
+    instructions: QuestionInstructions,
+    campaign_rules: list[CampaignRule] | None,
+) -> tuple[RequestRecord, QuestionInstructions, list[str], list[str]]:
+    """Apply and reconcile structured CampaignRule constraints under as_of cutoff guards."""
+    if not campaign_rules:
+        return request, instructions, [], []
+
+    warnings: list[str] = []
+    applied_ids: list[str] = []
+    per_ad = dict(instructions.per_ad_unit_value_usd)
+    signed_contrib = dict(instructions.signed_contribution_per_order_usd)
+    shared_cap = instructions.shared_ad_cap
+    is_res_mode = instructions.is_reservation_alternative_mode
+    rounding_rule = instructions.reservation_rounding_rule
+    min_outcomes = instructions.min_confirmed_outcomes_required
+    test_media = instructions.test_media_per_arm_usd
+    test_setup = instructions.test_setup_fee_usd
+    est_test_cost = instructions.estimated_test_cost_usd
+    inc_cost = request.incentive_cost_usd
+
+    for rule in campaign_rules:
+        if rule.reported_on is not None and rule.reported_on > request.as_of:
+            warnings.append(
+                f"CampaignRule {rule.rule_id} excluded: reported_on={rule.reported_on} > as_of={request.as_of}."
+            )
+            continue
+        if rule.effective_on is not None and rule.effective_on > request.as_of:
+            warnings.append(
+                f"CampaignRule {rule.rule_id} excluded: effective_on={rule.effective_on} > as_of={request.as_of}."
+            )
+            continue
+
+        params = rule.parameters or {}
+        applied_ids.append(rule.rule_id)
+
+        if rule.rule_type in {"financial_formula", "ad_limit"}:
+            ad_id = params.get("ad_id")
+            raw_unit = (
+                params.get("per_ad_unit_value_usd")
+                or params.get("unit_value_usd")
+                or params.get("value_usd")
+            )
+            if isinstance(ad_id, str) and raw_unit is not None:
+                val = to_decimal(raw_unit, field_name=f"{rule.rule_id}.unit_value")
+                if val is not None:
+                    if ad_id in per_ad and per_ad[ad_id] != val:
+                        warnings.append(
+                            f"CampaignRule {rule.rule_id} overrides per_ad_unit_value_usd[{ad_id}] "
+                            f"({per_ad[ad_id]} -> {val})."
+                        )
+                    per_ad[ad_id] = val
+
+            raw_contrib = params.get("signed_contribution_per_order_usd")
+            if isinstance(ad_id, str) and raw_contrib is not None:
+                c_val = to_decimal(raw_contrib, field_name=f"{rule.rule_id}.signed_contribution")
+                if c_val is not None:
+                    if ad_id in signed_contrib and signed_contrib[ad_id] != c_val:
+                        warnings.append(
+                            f"CampaignRule {rule.rule_id} overrides signed_contribution_per_order_usd[{ad_id}] "
+                            f"({signed_contrib[ad_id]} -> {c_val})."
+                        )
+                    signed_contrib[ad_id] = c_val
+
+            if params.get("incentive_cost_usd") is not None:
+                rule_inc = to_decimal(params["incentive_cost_usd"], field_name=f"{rule.rule_id}.incentive_cost")
+                if rule_inc is not None:
+                    if inc_cost is not None and inc_cost != rule_inc:
+                        warnings.append(
+                            f"CampaignRule {rule.rule_id} overrides incentive_cost_usd ({inc_cost} -> {rule_inc})."
+                        )
+                    inc_cost = rule_inc
+
+            if "is_reservation_alternative_mode" in params:
+                is_res_mode = bool(params["is_reservation_alternative_mode"])
+            if params.get("reservation_rounding_rule") == "floor":
+                rounding_rule = "floor"
+
+        elif rule.rule_type == "shared_cap":
+            raw_cap = params.get("effective_cap_usd") or params.get("cap_usd")
+            ad_ids = [str(x) for x in params.get("ad_ids", [])]
+            cap_dec = to_decimal(raw_cap, field_name=f"{rule.rule_id}.shared_cap") if raw_cap is not None else None
+            if cap_dec is not None and ad_ids:
+                if shared_cap is not None and shared_cap.effective_cap_usd != cap_dec:
+                    warnings.append(
+                        f"CampaignRule {rule.rule_id} reconciles shared_ad_cap "
+                        f"({shared_cap.effective_cap_usd} -> {cap_dec})."
+                    )
+                shared_cap = SharedAdCapSpec(
+                    ad_ids=ad_ids,
+                    effective_cap_usd=cap_dec,
+                    effective_on=rule.effective_on,
+                    dated_caps=(
+                        [{"effective_on": rule.effective_on, "cap_usd": str(cap_dec)}]
+                        if rule.effective_on
+                        else []
+                    ),
+                )
+
+        elif rule.rule_type == "objective":
+            if params.get("min_confirmed_outcomes_required") is not None:
+                min_outcomes = int(params["min_confirmed_outcomes_required"])
+
+        elif rule.rule_type == "test_slot":
+            if params.get("media_per_arm_usd") is not None:
+                test_media = to_decimal(params["media_per_arm_usd"], field_name=f"{rule.rule_id}.media_per_arm")
+            if params.get("setup_fee_usd") is not None:
+                test_setup = to_decimal(params["setup_fee_usd"], field_name=f"{rule.rule_id}.setup_fee")
+            if params.get("total_test_cost_usd") is not None:
+                est_test_cost = to_decimal(params["total_test_cost_usd"], field_name=f"{rule.rule_id}.total_cost")
+
+    updated_request = (
+        request.model_copy(update={"incentive_cost_usd": inc_cost})
+        if inc_cost != request.incentive_cost_usd
+        else request
+    )
+    updated_instructions = instructions.model_copy(
+        update={
+            "per_ad_unit_value_usd": per_ad,
+            "signed_contribution_per_order_usd": signed_contrib,
+            "shared_ad_cap": shared_cap,
+            "is_reservation_alternative_mode": is_res_mode,
+            "reservation_rounding_rule": rounding_rule,
+            "min_confirmed_outcomes_required": min_outcomes,
+            "test_media_per_arm_usd": test_media,
+            "test_setup_fee_usd": test_setup,
+            "estimated_test_cost_usd": est_test_cost,
+        }
+    )
+    return updated_request, updated_instructions, applied_ids, warnings
+
+
 def evaluate_campaign_financials(
     pkg: CaseEvidencePackage,
     *,
@@ -473,14 +723,28 @@ def evaluate_campaign_financials(
     result_deadline: str | None = None,
 ) -> FinancialEvaluationResult:
     """Deterministically evaluate unit values, reservations, indivisible blocks, caps, and test schedules."""
-    del campaign_rules  # Rules are reconciled alongside CaseEvidencePackage.instructions
-    request = pkg.request
-    instructions = pkg.instructions
     warnings: list[str] = []
+    request, instructions, applied_rule_ids, rule_warnings = _reconcile_campaign_rules(
+        request=pkg.request,
+        instructions=pkg.instructions,
+        campaign_rules=campaign_rules,
+    )
+    warnings.extend(rule_warnings)
+
+    limits_by_ad: dict[str, list[ActiveAdLimitRecord]] = {}
+    for d in pkg.deliveries:
+        for lim in (d.active_ad_limit, *d.upcoming_ad_limits):
+            if lim is not None:
+                limits_by_ad.setdefault(lim.ad_id, []).append(lim)
 
     variant_evals: list[VariantFinancialEvaluation] = []
     for v in pkg.variant_scope_summaries:
-        ev, ev_warns = _evaluate_variant(v, request=request, instructions=instructions)
+        ev, ev_warns = _evaluate_variant(
+            v,
+            request=request,
+            instructions=instructions,
+            active_limits=limits_by_ad.get(v.ad_id),
+        )
         variant_evals.append(ev)
         warnings.extend(ev_warns)
 
@@ -517,16 +781,7 @@ def evaluate_campaign_financials(
         (question_test_cost <= available_for_test) if question_test_cost is not None else None
     )
 
-    ddl_m = re.search(
-        r"(?:report|settle|result|readout|results?)\s+(?:by|before)\s+(?:the\s+)?"
-        r"((?:\d{4}-\d{2}-\d{2})|(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2})",
-        request.norm_question,
-        re.I,
-    )
-    parsed_ddl = (
-        parse_month_day_or_iso(ddl_m.group(1), reference_as_of=request.as_of) if ddl_m else None
-    )
-    deadline = result_deadline or parsed_ddl or request.decision_deadline
+    deadline = result_deadline or _resolve_test_result_deadline(request)
     slot_evals = [
         _evaluate_test_slot(
             slot,
@@ -567,5 +822,6 @@ def evaluate_campaign_financials(
         question_test_fits_budget=question_fits_budget,
         test_slot_evaluations=slot_evals,
         recommended_test_slot=recommended_slot,
+        applied_rule_ids=applied_rule_ids,
         warnings=warnings,
     )
