@@ -1,0 +1,17 @@
+.data_cache/
+.env
+.env.*
+!.env.example
+.superpowers/
+.worktrees/
+worktrees/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+log.txt
+output.csv
+code.zip
+chat_transcript.zip
+agent-trace/
+agent-trace.zip
