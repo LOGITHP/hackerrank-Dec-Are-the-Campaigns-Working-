@@ -21,16 +21,56 @@ from src.tools import get_default_registry  # noqa: E402
 from src.tools.tool_registry import resolve_settings  # noqa: E402
 
 
-def _run_evaluation_hook(output_csv: Path, *, dataset_dir: Path, cache_dir: Path) -> dict[str, Any]:
-    """Invoke evaluation.main when populated (Task 8), else run built-in schema/gate verification."""
+def _run_evaluation_hook(
+    output_csv: Path,
+    *,
+    dataset_dir: Path,
+    cache_dir: Path,
+    dataset_split: str | None = None,
+    require_complete_split: bool | None = None,
+    llm_judge: bool = False,
+    batch_results: list[dict[str, Any]] | None = None,
+    usage_summary: dict[str, Any] | None = None,
+    traces_dir: Path | None = None,
+    write_reports: bool = True,
+    evaluation_md_path: Path | None = None,
+    usage_md_path: Path | None = None,
+) -> dict[str, Any]:
+    """Invoke the 3-layer whole-agent evaluator in evaluation.main."""
     eval_note: str | None = None
     try:
         eval_mod = importlib.import_module("evaluation.main")
+        eval_fn = getattr(eval_mod, "evaluate_run", None)
+        if callable(eval_fn):
+            res = eval_fn(
+                output_csv=output_csv,
+                dataset_dir=dataset_dir,
+                cache_dir=cache_dir,
+                traces_dir=traces_dir,
+                dataset_split=dataset_split,
+                require_complete_split=require_complete_split,
+                usage_summary=usage_summary,
+                batch_results=batch_results,
+                llm_judge=llm_judge,
+                write_reports=write_reports,
+                evaluation_md_path=evaluation_md_path,
+                usage_md_path=usage_md_path,
+            )
+            compact = {k: v for k, v in res.items() if k not in {"per_request", "case_verdicts"}}
+            return {
+                "evaluator": "evaluation.main.evaluate_run",
+                "result": compact,
+                "valid": bool(res.get("valid", False)),
+            }
         for fn_name in ("run_evaluation", "evaluate", "main"):
             fn = getattr(eval_mod, fn_name, None)
             if callable(fn):
                 res = fn()
-                return {"evaluator": f"evaluation.main.{fn_name}", "result": res, "valid": True}
+                return {
+                    "evaluator": f"evaluation.main.{fn_name}",
+                    "result": res,
+                    "valid": bool(res.get("valid", True)) if isinstance(res, dict) else True,
+                }
     except Exception as exc:
         eval_note = str(exc)
 
@@ -153,7 +193,24 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument(
         "--evaluate",
         action="store_true",
-        help="Run evaluator / schema validation against the generated output.csv.",
+        help="Run 3-layer whole-agent evaluator against the generated output.csv.",
+    )
+    parser.add_argument(
+        "--llm-judge",
+        action="store_true",
+        help="Enable optional auxiliary qualitative LLM judge during --evaluate (OFF by default).",
+    )
+    parser.add_argument(
+        "--benchmark-sample",
+        "--run-benchmark",
+        dest="benchmark_sample",
+        action="store_true",
+        help="Run the sequential model/prompt benchmark matrix (F, A_v1..A_v4, C, B, E, D) on the sample split.",
+    )
+    parser.add_argument(
+        "--no-resume",
+        action="store_true",
+        help="Disable checkpoint resume when running --benchmark-sample.",
     )
     args = parser.parse_args(argv)
 
@@ -197,9 +254,31 @@ def main(argv: list[str] | None = None) -> int:
             "extraction_warnings": warnings_count,
         }
 
+    if args.benchmark_sample:
+        from evaluation.benchmark import run_sequential_benchmark
+
+        bench_split = args.dataset_split or "sample"
+        bench_report = run_sequential_benchmark(
+            dataset_split=bench_split,
+            dataset_dir=cfg.dataset_dir,
+            cache_dir=cfg.cache_dir,
+            limit=args.limit,
+            resume=not args.no_resume,
+            llm_judge=args.llm_judge,
+        )
+        output_summary["benchmark"] = {
+            k: v for k, v in bench_report.items() if k != "experiments"
+        }
+        output_summary["benchmark"]["experiment_ids"] = [
+            e["experiment_id"] for e in bench_report.get("experiments", [])
+        ]
+
     out_path = Path(args.output).resolve() if args.output else cfg.output_csv_path
+    batch_summary: dict[str, Any] | None = None
+    eff_split: str | None = args.dataset_split
     if args.run_sample or args.run_all or args.dataset_split:
         split = args.dataset_split or ("sample" if args.run_sample else "scored")
+        eff_split = split
         batch_summary = run_batch(
             dataset_split=split,
             dataset_dir=cfg.dataset_dir,
@@ -218,8 +297,31 @@ def main(argv: list[str] | None = None) -> int:
             exit_code = 1
 
     if args.evaluate:
+        is_default_out = out_path == cfg.output_csv_path.resolve()
+        eval_md_dest = (
+            (CODE_DIR / "evaluation" / "evaluation.md")
+            if is_default_out
+            else (out_path.parent / "evaluation.md")
+        )
+        usage_md_dest = (
+            (CODE_DIR / "evaluation" / "usage_report.md")
+            if is_default_out
+            else (out_path.parent / "usage_report.md")
+        )
+        req_complete = False if args.limit is not None else (True if eff_split in {"sample", "scored"} else None)
         eval_res = _run_evaluation_hook(
-            out_path, dataset_dir=cfg.dataset_dir, cache_dir=cfg.cache_dir
+            out_path,
+            dataset_dir=cfg.dataset_dir,
+            cache_dir=cfg.cache_dir,
+            dataset_split=eff_split,
+            require_complete_split=req_complete,
+            llm_judge=args.llm_judge,
+            batch_results=batch_summary.get("results") if batch_summary else None,
+            usage_summary=batch_summary.get("token_usage") if batch_summary else None,
+            traces_dir=Path(batch_summary["traces_dir"]) if batch_summary and batch_summary.get("traces_dir") else None,
+            write_reports=True,
+            evaluation_md_path=eval_md_dest,
+            usage_md_path=usage_md_dest,
         )
         output_summary["evaluation"] = eval_res
         if eval_res.get("valid") is False:
