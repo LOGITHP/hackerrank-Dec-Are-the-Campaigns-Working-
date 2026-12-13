@@ -1682,16 +1682,18 @@ class NVIDIANIMClient:
                     response.fallback_used = True
                     response.fallback_reason = f"fallback_from_{primary_model}"
                 break
-            except openai.NotFoundError as exc:
+            except (openai.NotFoundError, openai.RateLimitError) as exc:
                 last_exc = exc
                 logger.warning(
-                    "Model %s unavailable; trying fallback if configured: %s",
+                    "Model %s unavailable or rate-limited; trying fallback if configured: %s",
                     candidate,
                     redact_secrets(str(exc), secrets=self._secrets()),
                 )
                 continue
 
         if response is None:
+            if isinstance(last_exc, openai.RateLimitError):
+                raise last_exc
             raise CapabilityError(
                 f"No configured chat model succeeded for request (last error: {last_exc})."
             ) from last_exc
@@ -1728,18 +1730,39 @@ class NVIDIANIMClient:
         """Run a function/tool-calling chat completion and return parsed tool call records."""
         target_model = model or self.settings.nvidia_main_model
         converted_tools = [_convert_tool_definition(tool) for tool in tools]
-        return self._execute_completion(
-            model=target_model,
-            messages=messages,
-            temperature=temperature,
-            max_tokens=max_tokens,
-            timeout_seconds=timeout_seconds,
-            tools=converted_tools,
-            tool_choice=tool_choice,
-            parallel_tool_calls=parallel_tool_calls,
-            request_id=request_id,
-            extra_body=extra_body,
-        )
+        candidates = self._ordered_candidates(target_model, self._fallback_chat_models)
+        last_exc: Exception | None = None
+        for idx, candidate in enumerate(candidates):
+            try:
+                resp = self._execute_completion(
+                    model=candidate,
+                    messages=messages,
+                    temperature=temperature,
+                    max_tokens=max_tokens,
+                    timeout_seconds=timeout_seconds,
+                    tools=converted_tools,
+                    tool_choice=tool_choice,
+                    parallel_tool_calls=parallel_tool_calls,
+                    request_id=request_id,
+                    extra_body=extra_body,
+                )
+                if idx > 0:
+                    resp.fallback_used = True
+                    resp.fallback_reason = f"fallback_from_{target_model}"
+                return resp
+            except (openai.NotFoundError, openai.RateLimitError) as exc:
+                last_exc = exc
+                if idx + 1 >= len(candidates):
+                    raise
+                logger.warning(
+                    "Tool model %s unavailable or rate-limited; trying fallback: %s",
+                    candidate,
+                    redact_secrets(str(exc), secrets=self._secrets()),
+                )
+                continue
+        if last_exc is not None:  # pragma: no cover
+            raise last_exc
+        raise CapabilityError(f"No chat model succeeded for {target_model}")
 
     def _run_multimodal_over_candidates(
         self,
@@ -1790,10 +1813,12 @@ class NVIDIANIMClient:
             except (
                 openai.BadRequestError,
                 openai.NotFoundError,
+                openai.RateLimitError,
                 openai.UnprocessableEntityError,
             ) as exc:
-                if _is_modality_or_model_rejection(exc):
-                    self._mark_runtime_unsupported(candidate, modality)
+                if isinstance(exc, openai.RateLimitError) or _is_modality_or_model_rejection(exc):
+                    if not isinstance(exc, openai.RateLimitError):
+                        self._mark_runtime_unsupported(candidate, modality)
                     msg = redact_secrets(str(exc), secrets=self._secrets())
                     logger.warning(
                         "Model %s rejected %s payload; routing via fallback if available: %s",

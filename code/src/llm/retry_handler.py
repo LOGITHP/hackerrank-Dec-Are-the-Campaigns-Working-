@@ -50,6 +50,10 @@ def redact_secrets(text: str, *, secrets: Sequence[str] = ()) -> str:
 
 def is_transient_nim_error(exc: BaseException) -> bool:
     """Return True only for transient rate-limit, timeout, 5xx, or connection errors."""
+    msg_lower = str(exc).lower()
+    if "perday" in msg_lower or "generaterequestsperday" in msg_lower:
+        return False
+
     if isinstance(
         exc,
         (
@@ -86,25 +90,38 @@ def is_transient_nim_error(exc: BaseException) -> bool:
 
 
 def extract_retry_after_seconds(exc: BaseException | None) -> float | None:
-    """Parse numeric Retry-After header from HTTP/OpenAI error responses when present."""
+    """Parse numeric Retry-After header or Gemini RetryInfo delay from error responses."""
     if exc is None:
         return None
     response = getattr(exc, "response", None)
     headers = getattr(response, "headers", None)
-    if not headers:
-        return None
-
     raw_val: Any = None
-    if hasattr(headers, "get"):
+    if headers and hasattr(headers, "get"):
         raw_val = headers.get("retry-after") or headers.get("Retry-After")
-    if raw_val is None:
-        return None
 
-    try:
-        parsed = float(str(raw_val).strip())
-    except (TypeError, ValueError):
+    if raw_val is not None:
+        try:
+            parsed = float(str(raw_val).strip())
+            return max(0.0, parsed)
+        except (TypeError, ValueError):
+            pass
+
+    text = str(exc)
+    if "perday" in text.lower() or "generaterequestsperday" in text.lower():
         return None
-    return max(0.0, parsed)
+    for pat in (
+        r"retry in\s+([0-9]+(?:\.[0-9]+)?)s",
+        r"retryDelay['\"]?\s*:\s*['\"]([0-9]+(?:\.[0-9]+)?)s",
+    ):
+        match = re.search(pat, text, flags=re.IGNORECASE)
+        if match:
+            try:
+                sec = float(match.group(1))
+                if 0.0 <= sec <= 35.0:
+                    return sec + 0.5
+            except ValueError:
+                pass
+    return None
 
 
 @dataclass(frozen=True)
