@@ -623,3 +623,173 @@ def test_end_to_end_tools_on_case_01_and_case_32(tmp_path: Path):
     assert "sync_data_foundation" in logged_tools
     assert "optimize_allocation" in logged_tools
     assert "correlate_creative_features_with_performance" in logged_tools
+
+
+def test_fix_round_1_regressions(tmp_path: Path):
+    cache_dir = tmp_path / ".data_cache"
+    log_path = cache_dir / "tool_executions.jsonl"
+    registry = get_default_registry()
+
+    registry.invoke(
+        "sync_data_foundation",
+        {"dataset_dir": str(DATASET_DIR), "cache_dir": str(cache_dir)},
+        log_path=log_path,
+    )
+
+    # 1. validate_campaign_constraints strictly checks Gates 1-4 (ignoring Gate 5/6 failures)
+    opt_01 = registry.invoke(
+        "optimize_allocation",
+        {"case_id": "case_01", "dataset_dir": str(DATASET_DIR), "cache_dir": str(cache_dir)},
+        log_path=log_path,
+    )
+    bad_g6_decision = {
+        "case_id": "case_01",
+        "allocations": opt_01["allocations"],
+        "unallocated_budget_usd": opt_01["unallocated_budget_usd"],
+        "decision_metrics": [
+            {
+                "ad_variant_id": "ad_13",
+                "scope": {"scope_id": "scope_29"},
+                "primary": {"name": "cost_per_outcome", "value": 10.0, "unit": "USD", "status": "pending"},
+                "secondary": {
+                    "name": "uninstall_rate",
+                    "value": None,
+                    "unit": "percent",
+                    "operator": "<=",
+                    "limit": 10,
+                    "meets_limit": None,
+                    "status": "pending",
+                },
+            }
+        ],
+        "evidence_refs": [{"source_id": "case_01", "record_type": "request", "detail": "Request case_01"}],
+        "rationale": "Gate 1-4 valid, Gate 6 pending-value invalid.",
+    }
+    g14_out = registry.invoke(
+        "validate_campaign_constraints",
+        {
+            "case_id": "case_01",
+            "decision": bad_g6_decision,
+            "dataset_dir": str(DATASET_DIR),
+            "cache_dir": str(cache_dir),
+        },
+        log_path=log_path,
+    )
+    assert g14_out["ok"] is True
+    assert set(g14_out["validation"]["gate_results"].keys()) == {
+        "gate_1_eligibility",
+        "gate_2_budget_and_scope_capacity",
+        "gate_3_ad_limits",
+        "gate_4_temporal_validity",
+    }
+    assert g14_out["validation"]["valid"] is True
+    assert g14_out["validation"]["errors"] == []
+
+    full_val = registry.invoke(
+        "validate_allocation",
+        {
+            "case_id": "case_01",
+            "decision": bad_g6_decision,
+            "dataset_dir": str(DATASET_DIR),
+            "cache_dir": str(cache_dir),
+        },
+        log_path=log_path,
+    )
+    assert full_val["validation"]["valid"] is False
+
+    # 2. analyze_creative_consistency fails cleanly when case_id has no creative analyses,
+    #    and inspects cached creative analyses when populated via analyze_visual_creative.
+    empty_cons = registry.invoke(
+        "analyze_creative_consistency",
+        {"case_id": "case_32", "dataset_dir": str(DATASET_DIR), "cache_dir": str(cache_dir)},
+        log_path=log_path,
+    )
+    assert empty_cons["ok"] is False
+    assert empty_cons["error_code"] == "validation_error"
+
+    mock_img_payload = _sample_image_analysis()
+
+    class _FakeNIMClient:
+        def __init__(self, *args: Any, **kwargs: Any) -> None:
+            self.ledger = None
+
+        def vision_complete(self, *args: Any, **kwargs: Any) -> LLMResponse:
+            return LLMResponse(
+                content=json.dumps(mock_img_payload),
+                model="nvidia/nemotron-3.5-super-vl-120b-a12b",
+                parsed_json=mock_img_payload,
+            )
+
+    with patch("src.media.creative_analyzer.NVIDIANIMClient", _FakeNIMClient):
+        registry.invoke(
+            "analyze_visual_creative",
+            {
+                "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+                "ad_id": "ad_102",
+                "run_ocr": False,
+                "dataset_dir": str(DATASET_DIR),
+                "cache_dir": str(cache_dir),
+            },
+            log_path=log_path,
+        )
+
+    cached_cons = registry.invoke(
+        "analyze_creative_consistency",
+        {"case_id": "case_32", "dataset_dir": str(DATASET_DIR), "cache_dir": str(cache_dir)},
+        log_path=log_path,
+    )
+    assert cached_cons["ok"] is True
+    assert len(cached_cons["ad_comparisons"]) >= 1
+
+    # 3. validate_report_effective_dates inspects ad_limits alongside outcome/secondary reports
+    eff_out = registry.invoke(
+        "validate_report_effective_dates",
+        {"case_id": "case_01", "dataset_dir": str(DATASET_DIR), "cache_dir": str(cache_dir)},
+        log_path=log_path,
+    )
+    assert eff_out["ok"] is True
+    assert eff_out["valid"] is True
+    assert "active_ad_limit_ids" in eff_out
+    assert "upcoming_ad_limit_ids" in eff_out
+    assert "excluded_future_ad_limit_ids" in eff_out
+    assert len(eff_out["active_ad_limit_ids"]) >= 1
+
+    # 4. validate_output_schema row-mode parity checks case_id, numeric unallocated, rationale newline, pending/null
+    bad_row = {
+        "case_id": "",
+        "allocations_json": "[]",
+        "unallocated_budget_usd": "not-a-number",
+        "decision_metrics_json": json.dumps(bad_g6_decision["decision_metrics"]),
+        "creative_recommendations_json": "[]",
+        "comparisons_json": "[]",
+        "evidence_refs_json": "[]",
+        "rationale": "Line1\nLine2",
+    }
+    row_val = registry.invoke("validate_output_schema", {"row": bad_row}, log_path=log_path)
+    assert row_val["ok"] is True
+    assert row_val["valid"] is False
+    assert any("case_id" in e for e in row_val["errors"])
+    assert any("unallocated_budget_usd" in e for e in row_val["errors"])
+    assert any("rationale" in e for e in row_val["errors"])
+    assert any("pending" in e for e in row_val["errors"])
+
+    # 5. ToolRegistry(log_path=...) is honored by as_langchain_tool()
+    custom_log = tmp_path / "custom_lc_log.jsonl"
+    isolated_reg = ToolRegistry(log_path=custom_log)
+    isolated_reg.register(
+        RegisteredTool(
+            name="ping_tool",
+            category="request",
+            description="Ping test tool",
+            input_schema=registry.get("parse_request").input_schema,
+            output_schema=registry.get("parse_request").output_schema,
+            func=registry.get("parse_request").func,
+        )
+    )
+    lc_ping = isolated_reg.get("ping_tool").as_langchain_tool()
+    lc_res = lc_ping.invoke(
+        {"case_id": "case_01", "dataset_dir": str(DATASET_DIR), "cache_dir": str(cache_dir)}
+    )
+    assert lc_res["ok"] is True
+    assert custom_log.is_file()
+    assert "ping_tool" in custom_log.read_text(encoding="utf-8")

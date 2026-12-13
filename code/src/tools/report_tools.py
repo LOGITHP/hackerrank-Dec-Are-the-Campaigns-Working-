@@ -86,6 +86,9 @@ class ValidateReportEffectiveDatesOutput(ToolOutputBase):
     valid: bool
     violations: list[str] = Field(default_factory=list)
     pending_settlement_ids: list[str] = Field(default_factory=list)
+    active_ad_limit_ids: list[str] = Field(default_factory=list)
+    upcoming_ad_limit_ids: list[str] = Field(default_factory=list)
+    excluded_future_ad_limit_ids: list[str] = Field(default_factory=list)
 
 
 class ReconcileOutcomeReportsOutput(ToolOutputBase):
@@ -325,6 +328,32 @@ def validate_report_effective_dates(
             if s.settles_on > req.as_of and s.numerator is None:
                 pending_settlement.append(s.report_id)
 
+    active_limit_ids: list[str] = []
+    for lim in audit.ad_limits.active:
+        active_limit_ids.append(lim.limit_id)
+        if lim.reported_on > req.as_of:
+            violations.append(
+                f"{lim.limit_id}: active ad_limit reported_on={lim.reported_on} > as_of={req.as_of}."
+            )
+        if lim.effective_on > req.as_of:
+            violations.append(
+                f"{lim.limit_id}: active ad_limit effective_on={lim.effective_on} > as_of={req.as_of}."
+            )
+
+    upcoming_limit_ids: list[str] = []
+    for lim in audit.ad_limits.upcoming:
+        upcoming_limit_ids.append(lim.limit_id)
+        if lim.reported_on > req.as_of:
+            violations.append(
+                f"{lim.limit_id}: upcoming ad_limit reported_on={lim.reported_on} > as_of={req.as_of}."
+            )
+
+    excluded_limit_ids = [
+        dec.source_id
+        for dec in audit.ad_limits.row_decisions
+        if dec.status == "excluded_future_reported"
+    ]
+
     return ValidateReportEffectiveDatesOutput(
         case_id=req.case_id,
         as_of=req.as_of,
@@ -332,10 +361,14 @@ def validate_report_effective_dates(
         valid=len(violations) == 0,
         violations=violations,
         pending_settlement_ids=dedupe_source_ids(pending_settlement),
+        active_ad_limit_ids=dedupe_source_ids(active_limit_ids),
+        upcoming_ad_limit_ids=dedupe_source_ids(upcoming_limit_ids),
+        excluded_future_ad_limit_ids=dedupe_source_ids(excluded_limit_ids),
         source_ids=dedupe_source_ids(
             req.case_id,
             [r.report_id for r in audit.outcomes.selected],
             [s.report_id for s in audit.secondary.selected],
+            active_limit_ids,
         ),
     )
 

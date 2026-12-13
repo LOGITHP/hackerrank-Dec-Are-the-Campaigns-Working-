@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 from typing import Any
 
 from pydantic import BaseModel, Field, model_validator
@@ -882,6 +883,35 @@ def analyze_message_clarity(params: CreativeFacetInput) -> AnalyzeMessageClarity
     )
 
 
+def _load_cached_creative_analyses(
+    *,
+    creative_cache_dir: Any,
+    ad_ids: set[str],
+) -> list[ImageAnalysisOutput | VideoStoryboardOutput]:
+    """Load cached creative analyses matching ad_ids from creative_cache_dir."""
+    if not creative_cache_dir.is_dir():
+        return []
+    loaded: list[ImageAnalysisOutput | VideoStoryboardOutput] = []
+    seen_keys: set[tuple[str, str]] = set()
+    for cache_file in sorted(creative_cache_dir.glob("*.json")):
+        try:
+            raw = json.loads(cache_file.read_text(encoding="utf-8"))
+            result = raw.get("result")
+            if not isinstance(result, dict):
+                continue
+            model = _parse_creative_model(result)
+        except Exception:
+            continue
+        if ad_ids and model.ad_id not in ad_ids:
+            continue
+        dedup_key = (model.ad_id, model.asset_sha256 or model.asset_id)
+        if dedup_key in seen_keys:
+            continue
+        seen_keys.add(dedup_key)
+        loaded.append(model)
+    return loaded
+
+
 @registered_tool(
     name="analyze_creative_consistency",
     category="media",
@@ -892,6 +922,7 @@ def analyze_message_clarity(params: CreativeFacetInput) -> AnalyzeMessageClarity
 def analyze_creative_consistency(
     params: AnalyzeCreativeConsistencyInput,
 ) -> AnalyzeCreativeConsistencyOutput:
+    cfg = resolve_settings(dataset_dir=params.dataset_dir, cache_dir=params.cache_dir)
     parsed = [_parse_creative_model(item) for item in params.creative_analyses]
     ad_map: dict[str, Any] = {}
     if params.case_id:
@@ -899,14 +930,27 @@ def analyze_creative_consistency(
             params.case_id, dataset_dir=params.dataset_dir, cache_dir=params.cache_dir
         )
         ad_map = {a.ad_id: a for a in pkg.campaign_ads}
+        if not parsed:
+            target_ad_ids = set(params.ad_ids) if params.ad_ids else set(ad_map.keys())
+            parsed = _load_cached_creative_analyses(
+                creative_cache_dir=cfg.creative_cache_dir,
+                ad_ids=target_ad_ids,
+            )
+
+    if params.ad_ids:
+        wanted = set(params.ad_ids)
+        parsed = [m for m in parsed if m.ad_id in wanted]
+
+    if not parsed:
+        raise ValueError(
+            f"No creative analyses provided or found in creative cache for case_id={params.case_id!r}."
+        )
 
     discrepancies: list[str] = []
     comparisons: list[dict[str, Any]] = []
     align_scores: list[float] = []
 
     for m in parsed:
-        if params.ad_ids and m.ad_id not in params.ad_ids:
-            continue
         ad_obj = ad_map.get(m.ad_id)
         align_scores.append(m.campaign_alignment)
         if isinstance(m, ImageAnalysisOutput):
@@ -932,7 +976,7 @@ def analyze_creative_consistency(
             }
         )
 
-    avg_score = round(sum(align_scores) / len(align_scores), 3) if align_scores else 1.0
+    avg_score = round(sum(align_scores) / len(align_scores), 3)
     return AnalyzeCreativeConsistencyOutput(
         consistent=len(discrepancies) == 0,
         consistency_score=avg_score,

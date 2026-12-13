@@ -504,7 +504,7 @@ class RegisteredTool:
             tool_ref = self
 
             def _runner(**kwargs: Any) -> dict[str, Any]:
-                return tool_ref.invoke(kwargs)
+                return tool_ref.invoke(kwargs, log_path=tool_ref.default_log_path)
 
             self._lc_tool = StructuredTool.from_function(
                 func=_runner,

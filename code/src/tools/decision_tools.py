@@ -8,6 +8,7 @@ from typing import Any
 
 from pydantic import BaseModel, Field, model_validator
 
+from data_foundation.normalizer import to_decimal
 from src.analytics import analyze_ad_and_scope_performance
 from src.data.canonical_models import Allocation, Decision, EvidenceRecord
 from src.decision import (
@@ -299,6 +300,15 @@ def enforce_ad_limits(
     )
 
 
+_CAMPAIGN_CONSTRAINT_GATES: tuple[str, ...] = (
+    "gate_1_eligibility",
+    "gate_2_budget_and_scope_capacity",
+    "gate_3_ad_limits",
+    "gate_4_temporal_validity",
+)
+_CAMPAIGN_ERROR_PREFIXES: tuple[str, ...] = ("Gate 1:", "Gate 2:", "Gate 3:", "Gate 4:")
+
+
 @registered_tool(
     name="validate_campaign_constraints",
     category="decision",
@@ -317,9 +327,18 @@ def validate_campaign_constraints(
         pkg=pkg, decision_dict=params.decision, allocations_list=params.allocations
     )
     val = validate_decision_constraints(decision, pkg, perf)
+    g14_results = {
+        gate: bool(val.gate_results.get(gate, False))
+        for gate in _CAMPAIGN_CONSTRAINT_GATES
+    }
+    g14_errors = [e for e in val.errors if e.startswith(_CAMPAIGN_ERROR_PREFIXES)]
+    g14_valid = (len(g14_errors) == 0) and all(g14_results.values())
+    scoped_val = val.model_copy(
+        update={"valid": g14_valid, "gate_results": g14_results, "errors": g14_errors}
+    )
     return ValidationResultOutput(
         case_id=pkg.case_id,
-        validation=val.model_dump(mode="json"),
+        validation=scoped_val.model_dump(mode="json"),
         source_ids=dedupe_source_ids(pkg.case_id, val.checked_source_ids),
         warnings=list(val.warnings),
     )
@@ -475,6 +494,56 @@ def format_final_response(params: FormatFinalResponseInput) -> FormatFinalRespon
     )
 
 
+def _validate_decision_metrics_rows(metrics: list[Any]) -> list[str]:
+    """Check Gate 6 decision_metrics contract on parsed JSON objects."""
+    errors: list[str] = []
+    for idx, dm in enumerate(metrics):
+        if not isinstance(dm, dict):
+            errors.append(f"Gate 6: decision_metrics[{idx}] must be an object.")
+            continue
+        if (
+            not dm.get("ad_variant_id")
+            or not isinstance(dm.get("scope"), dict)
+            or not dm["scope"].get("scope_id")
+        ):
+            errors.append(
+                f"Gate 6: decision_metrics[{idx}] missing ad_variant_id or scope.scope_id."
+            )
+        for role in ("primary", "secondary"):
+            block = dm.get(role)
+            if not isinstance(block, dict):
+                errors.append(f"Gate 6: decision_metrics[{idx}] missing '{role}' object.")
+                continue
+            for req_key in ("name", "value", "unit", "status"):
+                if req_key not in block:
+                    errors.append(f"Gate 6: decision_metrics[{idx}].{role} missing '{req_key}'.")
+            status = block.get("status")
+            val = block.get("value")
+            if status == "pending" and val is not None:
+                errors.append(
+                    f"Gate 6: decision_metrics[{idx}].{role} is pending so value must be null, got {val!r}."
+                )
+            if status == "confirmed" and val is None:
+                errors.append(
+                    f"Gate 6: decision_metrics[{idx}].{role} is confirmed so value cannot be null."
+                )
+            if role == "secondary":
+                for sec_key in ("operator", "limit", "meets_limit"):
+                    if sec_key not in block:
+                        errors.append(
+                            f"Gate 6: decision_metrics[{idx}].secondary missing '{sec_key}'."
+                        )
+                if status == "pending" and block.get("meets_limit") is not None:
+                    errors.append(
+                        f"Gate 6: decision_metrics[{idx}].secondary is pending so meets_limit must be null."
+                    )
+                if status == "confirmed" and not isinstance(block.get("meets_limit"), bool):
+                    errors.append(
+                        f"Gate 6: decision_metrics[{idx}].secondary is confirmed so meets_limit must be boolean."
+                    )
+    return errors
+
+
 @registered_tool(
     name="validate_output_schema",
     category="decision",
@@ -490,12 +559,28 @@ def validate_output_schema(params: ValidateOutputSchemaInput) -> ValidateOutputS
         cid = decision.case_id
         errors.extend(_validate_output_schema(decision))
     elif params.row is not None:
-        cid = params.row.get("case_id") or cid
+        raw_cid = str(params.row.get("case_id") or "").strip()
+        cid = raw_cid or cid
+        if not raw_cid:
+            errors.append("Gate 6: row case_id must be non-empty.")
         if tuple(params.row.keys()) != OUTPUT_CSV_COLUMNS:
             errors.append(
                 f"Row columns {tuple(params.row.keys())} do not match {OUTPUT_CSV_COLUMNS}."
             )
 
+        raw_unalloc = params.row.get("unallocated_budget_usd")
+        try:
+            unalloc_dec = to_decimal(raw_unalloc, field_name="unallocated_budget_usd")
+            if unalloc_dec is None or unalloc_dec < Decimal("0"):
+                errors.append("Gate 6: unallocated_budget_usd must be a non-negative number.")
+        except (ValueError, TypeError) as exc:
+            errors.append(f"Gate 6: invalid unallocated_budget_usd: {exc}")
+
+        raw_rationale = params.row.get("rationale")
+        if not isinstance(raw_rationale, str) or "\n" in raw_rationale or "\r" in raw_rationale:
+            errors.append("Gate 6: rationale must be a single-line string without newlines.")
+
+        parsed_cells: dict[str, list[Any]] = {}
         for col in (
             "allocations_json",
             "decision_metrics_json",
@@ -510,8 +595,22 @@ def validate_output_schema(params: ValidateOutputSchemaInput) -> ValidateOutputS
                 parsed = json.loads(raw)
                 if not isinstance(parsed, list):
                     errors.append(f"{col} must parse to a JSON array.")
+                else:
+                    parsed_cells[col] = parsed
             except Exception as exc:
                 errors.append(f"{col} invalid JSON: {exc}")
+
+        if "decision_metrics_json" in parsed_cells:
+            errors.extend(_validate_decision_metrics_rows(parsed_cells["decision_metrics_json"]))
+        for idx, ref in enumerate(parsed_cells.get("evidence_refs_json", [])):
+            if (
+                not isinstance(ref, dict)
+                or not str(ref.get("source_id") or "").strip()
+                or not str(ref.get("detail") or "").strip()
+            ):
+                errors.append(
+                    f"Gate 6: evidence_refs[{idx}] requires non-empty source_id and detail."
+                )
 
     return ValidateOutputSchemaOutput(
         valid=len(errors) == 0,
