@@ -1,0 +1,76 @@
+"""Deterministic metrics, SciPy/Statsmodels A/B statistics, and safe financial evaluators."""
+
+from src.analytics.ab_statistics import (
+    ABStatisticalResult,
+    ArmStatisticalSummary,
+    PrimaryRateRatioTestResult,
+    SecondaryProportionTestResult,
+    analyze_ab_comparison_stats,
+)
+from src.analytics.financial_calculator import (
+    FinancialEvaluationResult,
+    FixedBookingOptionEvaluation,
+    SharedCapEvaluation,
+    TestSlotEvaluation,
+    VariantFinancialEvaluation,
+    compute_test_cost_usd,
+    evaluate_campaign_financials,
+)
+from src.analytics.metric_calculator import (
+    DeliveryMetricSnapshot,
+    VariantMetricSnapshot,
+    compute_click_to_outcome_rate_pct,
+    compute_cost_per_outcome,
+    compute_cpc_usd,
+    compute_cpm_usd,
+    compute_ctr_pct,
+    compute_delivery_metrics,
+    compute_marginal_outcome_value_impact,
+    compute_max_secondary_failures_tolerated,
+    compute_net_value,
+    compute_net_value_per_dollar,
+    compute_outcomes_per_dollar,
+    compute_secondary_rate_pct,
+    compute_variant_scope_metrics,
+    evaluate_secondary_limit,
+    resolve_effective_unit_value_usd,
+)
+from src.analytics.performance_analyzer import (
+    PerformanceSummary,
+    analyze_ad_and_scope_performance,
+)
+
+__all__ = [
+    "ABStatisticalResult",
+    "ArmStatisticalSummary",
+    "DeliveryMetricSnapshot",
+    "FinancialEvaluationResult",
+    "FixedBookingOptionEvaluation",
+    "PerformanceSummary",
+    "PrimaryRateRatioTestResult",
+    "SecondaryProportionTestResult",
+    "SharedCapEvaluation",
+    "TestSlotEvaluation",
+    "VariantFinancialEvaluation",
+    "VariantMetricSnapshot",
+    "analyze_ab_comparison_stats",
+    "analyze_ad_and_scope_performance",
+    "compute_click_to_outcome_rate_pct",
+    "compute_cost_per_outcome",
+    "compute_cpc_usd",
+    "compute_cpm_usd",
+    "compute_ctr_pct",
+    "compute_delivery_metrics",
+    "compute_marginal_outcome_value_impact",
+    "compute_max_secondary_failures_tolerated",
+    "compute_net_value",
+    "compute_net_value_per_dollar",
+    "compute_outcomes_per_dollar",
+    "compute_secondary_rate_pct",
+    "compute_test_cost_usd",
+    "compute_variant_scope_metrics",
+    "evaluate_campaign_financials",
+    "evaluate_secondary_limit",
+    "resolve_effective_unit_value_usd",
+]
+
