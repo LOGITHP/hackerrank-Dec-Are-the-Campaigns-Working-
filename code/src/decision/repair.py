@@ -6,15 +6,18 @@ from decimal import Decimal
 from typing import Any
 
 from data_foundation.models import CaseEvidencePackage
+from data_foundation.normalizer import to_decimal
 from src.analytics import (
     PerformanceSummary,
     VariantFinancialEvaluation,
     VariantMetricSnapshot,
     analyze_ad_and_scope_performance,
 )
+from src.analytics.metric_calculator import evaluate_secondary_limit
 from src.data.canonical_models import Allocation, CampaignRule, Decision
 from src.decision.optimizer import (
     _variant_efficiency_rate,
+    active_shared_cap_usd,
     is_variant_fundable,
     optimize_campaign_allocation,
 )
@@ -85,17 +88,7 @@ def repair_allocation(
         for sc in pkg.eligible_scopes
         if sc.eligible is not False and sc.effective_scope_cap_usd is not None
     }
-    shared = performance.financial_evaluation.shared_cap_evaluation
-    shared_ad_ids = (
-        set(shared.ad_ids)
-        if shared is not None and shared.effective_on_valid and shared.effective_cap_usd is not None
-        else set()
-    )
-    shared_rem = (
-        shared.effective_cap_usd
-        if shared is not None and shared.effective_on_valid and shared.effective_cap_usd is not None
-        else None
-    )
+    shared_ad_ids, shared_rem = active_shared_cap_usd(performance)
 
     is_res_mode = pkg.instructions.is_reservation_alternative_mode
     deduped: dict[tuple[str, str], Allocation] = {}
@@ -170,24 +163,111 @@ def repair_allocation(
     return repaired
 
 
-def _sanitize_decision_metrics(metrics: list[dict[str, Any]]) -> list[dict[str, Any]]:
+_VALID_METRIC_STATUSES = {"confirmed", "pending", "unavailable", "partial_window", "projected"}
+
+
+def _sanitize_decision_metrics(
+    metrics: list[dict[str, Any]],
+    pkg: CaseEvidencePackage,
+    performance: PerformanceSummary,
+) -> list[dict[str, Any]]:
+    """Deterministically repair malformed or incomplete decision_metrics rows."""
+    variant_map = {(v.scope_id, v.ad_id): v for v in performance.variant_metrics}
     cleaned: list[dict[str, Any]] = []
     for dm in metrics:
         if not isinstance(dm, dict):
             continue
+        ad_id = dm.get("ad_variant_id")
+        raw_scope = dm.get("scope")
+        scope_id = (
+            raw_scope.get("scope_id")
+            if isinstance(raw_scope, dict)
+            else dm.get("scope_id")
+        )
+        if not isinstance(ad_id, str) or not ad_id.strip():
+            continue
+        if not isinstance(scope_id, str) or not scope_id.strip():
+            continue
+
+        v = variant_map.get((scope_id, ad_id))
         item = dict(dm)
-        for role in ("primary", "secondary"):
-            block = item.get(role)
-            if isinstance(block, dict):
-                upd = dict(block)
-                status = upd.get("status")
-                if status == "pending":
-                    upd["value"] = None
-                    if role == "secondary":
-                        upd["meets_limit"] = None
-                elif status == "confirmed" and upd.get("value") is None:
-                    upd["value"] = 0
-                item[role] = upd
+        item["ad_variant_id"] = ad_id
+        scope_obj = dict(raw_scope) if isinstance(raw_scope, dict) else {}
+        scope_obj["scope_id"] = scope_id
+        item["scope"] = scope_obj
+
+        raw_p = item.get("primary") if isinstance(item.get("primary"), dict) else {}
+        p_upd = dict(raw_p)
+        p_status = p_upd.get("status")
+        if p_status not in _VALID_METRIC_STATUSES:
+            p_status = v.primary_status if v is not None else "unavailable"
+        p_upd["status"] = p_status
+        if not p_upd.get("name"):
+            p_upd["name"] = v.primary_metric_name if v is not None else pkg.request.objective
+        if not p_upd.get("unit"):
+            p_upd["unit"] = (
+                v.primary_metric_unit
+                if v is not None
+                else ("count" if pkg.request.objective == "max_confirmed_outcomes" else "USD")
+            )
+        if p_status == "pending":
+            p_upd["value"] = None
+        elif p_status == "confirmed" and p_upd.get("value") is None:
+            p_upd["value"] = (
+                v.primary_metric_value
+                if v is not None and v.primary_metric_value is not None
+                else 0
+            )
+        elif "value" not in p_upd:
+            p_upd["value"] = None
+        item["primary"] = p_upd
+
+        raw_s = item.get("secondary") if isinstance(item.get("secondary"), dict) else {}
+        s_upd = dict(raw_s)
+        s_status = s_upd.get("status")
+        if s_status not in _VALID_METRIC_STATUSES:
+            s_status = v.secondary_status if v is not None else "unavailable"
+        s_upd["status"] = s_status
+        if not s_upd.get("name"):
+            s_upd["name"] = (
+                v.secondary_metric_name if v is not None else pkg.request.secondary_metric
+            )
+        if not s_upd.get("unit"):
+            s_upd["unit"] = "percent"
+        s_op = s_upd.get("operator")
+        if s_op not in {"<=", ">="}:
+            s_op = pkg.request.secondary_operator
+        s_upd["operator"] = s_op
+        if s_upd.get("limit") is None:
+            s_upd["limit"] = pkg.request.secondary_limit_pct
+
+        if s_status == "pending":
+            s_upd["value"] = None
+            s_upd["meets_limit"] = None
+        elif s_status == "confirmed":
+            if s_upd.get("value") is None:
+                s_upd["value"] = (
+                    v.secondary_rate_pct
+                    if v is not None and v.secondary_rate_pct is not None
+                    else 0
+                )
+            if not isinstance(s_upd.get("meets_limit"), bool):
+                if v is not None and isinstance(v.secondary_meets_limit, bool):
+                    s_upd["meets_limit"] = v.secondary_meets_limit
+                else:
+                    val_dec = to_decimal(str(s_upd["value"]), field_name="secondary.value")
+                    lim_dec = to_decimal(str(s_upd["limit"]), field_name="secondary.limit")
+                    computed = (
+                        evaluate_secondary_limit(val_dec, s_op, lim_dec)
+                        if val_dec is not None and lim_dec is not None
+                        else None
+                    )
+                    s_upd["meets_limit"] = bool(computed) if computed is not None else False
+        else:
+            s_upd.setdefault("value", None)
+            s_upd.setdefault("meets_limit", None)
+        item["secondary"] = s_upd
+
         cleaned.append(item)
     return cleaned
 
@@ -232,7 +312,7 @@ def repair_invalid_decision(
         for cmp_item in decision.comparisons
         if isinstance(cmp_item, dict) and cmp_item.get("comparison_id") not in forbidden_ids
     ]
-    clean_metrics = _sanitize_decision_metrics(decision.decision_metrics)
+    clean_metrics = _sanitize_decision_metrics(decision.decision_metrics, pkg, performance)
 
     candidate = decision.model_copy(
         update={

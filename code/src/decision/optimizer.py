@@ -14,6 +14,7 @@ from src.analytics import (
     VariantFinancialEvaluation,
     VariantMetricSnapshot,
     analyze_ad_and_scope_performance,
+    resolve_effective_unit_value_usd,
 )
 from src.data.canonical_models import Allocation, CampaignRule
 
@@ -145,18 +146,29 @@ def _variant_efficiency_rate(
     return outcomes / spend
 
 
-def _active_shared_cap_cents(
-    pkg: CaseEvidencePackage,
+def active_shared_cap_usd(
     performance: PerformanceSummary,
-) -> tuple[set[str], int | None]:
+) -> tuple[set[str], Decimal | None]:
+    """Return active (ad_ids, effective_cap_usd) when shared_ad_cap is valid at cutoff."""
     shared = performance.financial_evaluation.shared_cap_evaluation
     if (
         shared is not None
         and shared.effective_on_valid
         and shared.effective_cap_usd is not None
     ):
-        return set(shared.ad_ids), to_cents(shared.effective_cap_usd)
+        return set(shared.ad_ids), shared.effective_cap_usd
     return set(), None
+
+
+def _active_shared_cap_cents(
+    pkg: CaseEvidencePackage,
+    performance: PerformanceSummary,
+) -> tuple[set[str], int | None]:
+    del pkg
+    ad_ids, cap_usd = active_shared_cap_usd(performance)
+    if cap_usd is None:
+        return set(), None
+    return ad_ids, to_cents(cap_usd)
 
 
 def _scope_caps_cents(pkg: CaseEvidencePackage) -> dict[str, int]:
@@ -181,8 +193,20 @@ def _solve_fixed_booking_options(
         return []
 
     variant_map = {(v.scope_id, v.ad_id): v for v in performance.variant_metrics}
+    fin_by_sa = {
+        (ev.scope_id, ev.ad_id): ev
+        for ev in performance.financial_evaluation.variant_evaluations
+    }
+    limits_by_ad: dict[str, list] = {}
+    for d in pkg.deliveries:
+        for lim in (d.active_ad_limit, *d.upcoming_ad_limits):
+            if lim is not None:
+                limits_by_ad.setdefault(lim.ad_id, []).append(lim)
+
     scope_caps = _scope_caps_cents(pkg)
     shared_ad_ids, shared_cap_cents = _active_shared_cap_cents(pkg, performance)
+    min_req = pkg.instructions.min_confirmed_outcomes_required
+    objective = pkg.request.objective
 
     model = cp_model.CpModel()
     x_vars = [model.NewBoolVar(f"fixed_opt_{i}") for i in range(len(options))]
@@ -190,18 +214,48 @@ def _solve_fixed_booking_options(
 
     # Resolve component scopes and force infeasible options to 0.
     resolved_components: list[list[tuple[str, str, int, str, int, int]]] = []
+    option_net_cents: list[int | None] = []
     for idx, opt in enumerate(options):
         comp_tuples: list[tuple[str, str, int, str, int, int]] = []
         valid_opt = True
+        gross_contrib = Decimal("0")
+        unit_ok = True
         for comp in opt.components:
             sid = resolve_fixed_option_scope_id(comp.market_label, pkg)
             if sid is None:
                 valid_opt = False
                 break
             v = variant_map.get((sid, comp.ad_id))
-            if v is not None and (not v.eligible_scope or not v.bookable or v.poolability_status == "not_poolable"):
+            if (
+                v is None
+                or not v.eligible_scope
+                or not v.bookable
+                or v.poolability_status == "not_poolable"
+                or v.metrics_blocked_by_pooling
+            ):
                 valid_opt = False
                 break
+            if min_req is not None and (
+                v.total_qualifying_outcomes is None or v.total_qualifying_outcomes < min_req
+            ):
+                valid_opt = False
+                break
+            if objective == "net_value":
+                fin_ev = fin_by_sa.get((sid, comp.ad_id))
+                net_unit = fin_ev.net_unit_value_usd if fin_ev is not None else None
+                if net_unit is None:
+                    unit_val, _ = resolve_effective_unit_value_usd(
+                        ad_id=comp.ad_id,
+                        request=pkg.request,
+                        instructions=pkg.instructions,
+                        active_limits=limits_by_ad.get(comp.ad_id),
+                    )
+                    if unit_val is not None:
+                        net_unit = unit_val - (pkg.request.incentive_cost_usd or Decimal("0"))
+                if net_unit is None:
+                    unit_ok = False
+                else:
+                    gross_contrib += Decimal(comp.qualifying_outcomes) * net_unit
             comp_tuples.append(
                 (
                     sid,
@@ -213,6 +267,20 @@ def _solve_fixed_booking_options(
                 )
             )
         resolved_components.append(comp_tuples)
+        if min_req is not None and opt.total_qualifying_outcomes < min_req:
+            valid_opt = False
+        net_cents_val: int | None = None
+        if objective == "net_value":
+            if not unit_ok or not opt.components:
+                valid_opt = False
+            else:
+                net_cents_val = to_cents(gross_contrib - opt.total_spend_usd)
+                if net_cents_val <= 0:
+                    valid_opt = False
+        elif objective == "cost_per_outcome":
+            if opt.total_spend_usd <= Decimal("0") or opt.total_qualifying_outcomes <= 0:
+                valid_opt = False
+        option_net_cents.append(net_cents_val)
         if not valid_opt or to_cents(opt.total_spend_usd) > budget_cents:
             model.Add(x_vars[idx] == 0)
 
@@ -289,11 +357,21 @@ def _solve_fixed_booking_options(
             else:
                 model.Add(10000 * mkt_uninst >= mkt_bp * mkt_inst)
 
-    # Objective: maximize qualifying outcomes (tie-break: lower spend, deterministic index).
+    # Objective aligned to pkg.request.objective.
     obj_terms = []
     for i, opt in enumerate(options):
         spend_c = to_cents(opt.total_spend_usd)
-        weight = opt.total_qualifying_outcomes * 1_000_000 - spend_c
+        if objective == "net_value":
+            net_c = option_net_cents[i] or 0
+            weight = net_c * 1_000 - spend_c
+        elif objective == "cost_per_outcome" and opt.total_spend_usd > Decimal("0"):
+            opd_scaled = int(
+                ((Decimal(opt.total_qualifying_outcomes) / opt.total_spend_usd) * Decimal("1000000"))
+                .quantize(Decimal("1"), rounding=ROUND_HALF_UP)
+            )
+            weight = opd_scaled * 1_000 + opt.total_qualifying_outcomes
+        else:
+            weight = opt.total_qualifying_outcomes * 1_000_000 - spend_c
         obj_terms.append(x_vars[i] * weight)
     model.Maximize(sum(obj_terms))
 
@@ -317,6 +395,20 @@ def _solve_fixed_booking_options(
         for (scope_id, ad_id), cents in aggregated_cents.items()
         if cents > 0
     ]
+
+
+def _build_exclusive_objective_term(
+    flag: cp_model.IntVar,
+    objective: str,
+    cand: _CandidateSpec,
+    tie_bonus: int,
+) -> cp_model.LinearExpr:
+    """Build objective term for mutually exclusive indivisible/reservation binary choice."""
+    if objective == "net_value":
+        return flag * (cand.projected_net_cents * 1_000 + tie_bonus)
+    if objective == "max_confirmed_outcomes":
+        return flag * (cand.projected_outcomes * 1_000_000 + tie_bonus)
+    return flag * (cand.rate_scaled * 1_000 + tie_bonus)
 
 
 def optimize_campaign_allocation(
@@ -436,12 +528,9 @@ def optimize_campaign_allocation(
             model.Add(s == b * block_units)
             spend_vars.append(s)
             mutually_exclusive_flags.append(b)
-            if pkg.request.objective == "net_value":
-                obj_terms.append(b * (cand.projected_net_cents * 1_000 + tie_bonus))
-            elif pkg.request.objective == "max_confirmed_outcomes":
-                obj_terms.append(b * (cand.projected_outcomes * 1_000_000 + tie_bonus))
-            else:
-                obj_terms.append(s * (cand.rate_scaled * 1_000 + tie_bonus))
+            obj_terms.append(
+                _build_exclusive_objective_term(b, pkg.request.objective, cand, tie_bonus)
+            )
         elif is_res_mode and cand.reservation_cents is not None:
             res_units = cand.reservation_cents // unit_cents
             b = model.NewBoolVar(f"res_{sid}_{ad_id}")
@@ -449,12 +538,9 @@ def optimize_campaign_allocation(
             model.Add(s == b * res_units)
             spend_vars.append(s)
             mutually_exclusive_flags.append(b)
-            if pkg.request.objective == "net_value":
-                obj_terms.append(b * (cand.projected_net_cents * 1_000 + tie_bonus))
-            elif pkg.request.objective == "max_confirmed_outcomes":
-                obj_terms.append(b * (cand.projected_outcomes * 1_000_000 + tie_bonus))
-            else:
-                obj_terms.append(s * (cand.rate_scaled * 1_000 + tie_bonus))
+            obj_terms.append(
+                _build_exclusive_objective_term(b, pkg.request.objective, cand, tie_bonus)
+            )
         else:
             s = model.NewIntVar(0, max_units, f"spend_{sid}_{ad_id}")
             spend_vars.append(s)

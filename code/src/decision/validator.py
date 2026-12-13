@@ -40,6 +40,10 @@ def extract_forbidden_temporal_source_ids(
     for d in (*pkg.deliveries, *pkg.peer_deliveries):
         for up in d.upcoming_ad_limits:
             forbidden.add(up.limit_id)
+
+    for ab in pkg.ab_comparisons:
+        if ab.reported_on > pkg.as_of:
+            forbidden.add(ab.comparison_id)
     return forbidden
 
 
@@ -232,10 +236,13 @@ class DecisionValidator:
                     )
             if pkg.instructions.is_reservation_alternative_mode:
                 res_count += 1
-                expected_res = min(
-                    pkg.request.budget_usd,
-                    v.effective_max_spend_usd or pkg.request.budget_usd,
-                )
+                fin_v = fin_map.get(key)
+                if fin_v is not None and fin_v.quoted_spend_usd is not None:
+                    expected_res = fin_v.quoted_spend_usd
+                elif v.effective_max_spend_usd is not None:
+                    expected_res = min(pkg.request.budget_usd, v.effective_max_spend_usd)
+                else:
+                    expected_res = pkg.request.budget_usd
                 if alloc.allocation_usd != expected_res:
                     g3_errors.append(
                         f"Gate 3: reservation {key} funded at ${alloc.allocation_usd}, "

@@ -36,8 +36,7 @@ def normalize_json_value(value: Any) -> Any:
 def to_compact_json(payload: Any) -> str:
     """Serialize payload as a compact single-line UTF-8 JSON string."""
     normalized = normalize_json_value(payload)
-    serialized = json.dumps(normalized, separators=(",", ":"), ensure_ascii=False)
-    return serialized.replace("\r", " ").replace("\n", " ")
+    return json.dumps(normalized, separators=(",", ":"), ensure_ascii=False)
 
 
 def format_challenge_row(decision: Decision) -> dict[str, str]:

@@ -10,7 +10,7 @@ from pathlib import Path
 import pytest
 
 from data_foundation.evidence_builder import build_case_evidence_package_direct
-from data_foundation.models import CaseEvidencePackage
+from data_foundation.models import ABComparisonRecord, CaseEvidencePackage
 from src.analytics import PerformanceSummary, analyze_ad_and_scope_performance
 from src.data.canonical_models import Allocation, Decision, EvidenceRecord
 from src.decision import (
@@ -549,4 +549,243 @@ def test_validator_and_repair_edge_cases() -> None:
     assert rep_cr.validation is not None and rep_cr.validation.valid is True
     assert rep_cr.creative_recommendations == []
     assert all(ref.source_id != "manual_future_ref" for ref in rep_cr.evidence_refs)
+
+
+def test_indivisible_cost_per_outcome_picks_lowest_cpo_not_highest_spend() -> None:
+    pkg63, perf63 = _build_case("case_63")
+    cpo_pkg = pkg63.model_copy(
+        update={"request": pkg63.request.model_copy(update={"objective": "cost_per_outcome"})}
+    )
+    # Give cheaper block ad_29 ($62) higher efficiency (opd=0.35, CPO~$2.86)
+    # than expensive block ad_28 ($131, opd=0.20, CPO=$5.00).
+    tweaked_variants = []
+    for v in perf63.variant_metrics:
+        if v.scope_id == "scope_345" and v.ad_id == "ad_28":
+            tweaked_variants.append(
+                v.model_copy(
+                    update={
+                        "total_spend_usd": Decimal("100"),
+                        "total_qualifying_outcomes": 20,
+                        "cost_per_outcome_usd": Decimal("5.00"),
+                        "outcomes_per_dollar": Decimal("0.2000"),
+                        "primary_metric_name": "cost_per_outcome",
+                        "primary_metric_value": Decimal("5.00"),
+                    }
+                )
+            )
+        elif v.scope_id == "scope_345" and v.ad_id == "ad_29":
+            tweaked_variants.append(
+                v.model_copy(
+                    update={
+                        "total_spend_usd": Decimal("100"),
+                        "total_qualifying_outcomes": 35,
+                        "cost_per_outcome_usd": Decimal("2.86"),
+                        "outcomes_per_dollar": Decimal("0.3500"),
+                        "primary_metric_name": "cost_per_outcome",
+                        "primary_metric_value": Decimal("2.86"),
+                    }
+                )
+            )
+        else:
+            tweaked_variants.append(v)
+
+    cpo_perf = perf63.model_copy(
+        update={"objective": "cost_per_outcome", "variant_metrics": tweaked_variants}
+    )
+    allocs = optimize_campaign_allocation(cpo_pkg, cpo_perf)
+    assert _allocs_to_map(allocs) == {("scope_345", "ad_29"): Decimal("62")}
+
+
+def test_fixed_booking_objectives_pooling_and_min_outcomes() -> None:
+    pkg293, perf293 = _build_case("case_293")
+
+    # 1. Under cost_per_outcome, when standalone Seattle video ($60, 12 orders -> CPO $5)
+    #    competes with mutually-exclusive Two-market bundle ($100, 14 orders -> CPO $7.14)
+    #    and Boston text is not eligible, Seattle video wins on efficiency.
+    only_two = [
+        opt
+        for opt in pkg293.instructions.fixed_booking_options
+        if opt.option_name != "Boston text"
+    ]
+    two_opts = [
+        opt.model_copy(update={"total_qualifying_outcomes": 14})
+        if opt.option_name == "Two-market bundle"
+        else opt
+        for opt in only_two
+    ]
+    cpo_pkg = pkg293.model_copy(
+        update={
+            "request": pkg293.request.model_copy(
+                update={"objective": "cost_per_outcome", "secondary_limit_pct": Decimal("20")}
+            ),
+            "instructions": pkg293.instructions.model_copy(update={"fixed_booking_options": two_opts}),
+        }
+    )
+    cpo_perf = analyze_ad_and_scope_performance(cpo_pkg)
+    allocs_cpo = optimize_campaign_allocation(cpo_pkg, cpo_perf)
+    assert _allocs_to_map(allocs_cpo) == {("scope_291", "ad_13"): Decimal("60")}
+
+    # 2. Under net_value, negative unit value yields [] and positive unit value picks best net value.
+    nv_bad_pkg = pkg293.model_copy(
+        update={
+            "request": pkg293.request.model_copy(
+                update={"objective": "net_value", "outcome_value_usd": Decimal("1")}
+            )
+        }
+    )
+    assert optimize_campaign_allocation(nv_bad_pkg) == []
+
+    nv_good_pkg = pkg293.model_copy(
+        update={
+            "request": pkg293.request.model_copy(
+                update={"objective": "net_value", "outcome_value_usd": Decimal("20")}
+            )
+        }
+    )
+    allocs_nv = optimize_campaign_allocation(nv_good_pkg)
+    assert _allocs_to_map(allocs_nv) == {
+        ("scope_291", "ad_13"): Decimal("60"),
+        ("scope_292", "ad_12"): Decimal("60"),
+    }
+
+    # 3. min_confirmed_outcomes_required=15 excludes standalone options (12 and 8 < 15), leaving bundle (17).
+    min_pkg = pkg293.model_copy(
+        update={
+            "instructions": pkg293.instructions.model_copy(
+                update={"min_confirmed_outcomes_required": 15}
+            )
+        }
+    )
+    allocs_min = optimize_campaign_allocation(min_pkg, analyze_ad_and_scope_performance(min_pkg))
+    assert _allocs_to_map(allocs_min) == {
+        ("scope_291", "ad_13"): Decimal("42"),
+        ("scope_292", "ad_12"): Decimal("58"),
+    }
+
+    # 4. Component with metrics_blocked_by_pooling=True or missing from variant_metrics is rejected.
+    blocked_variants = [
+        v.model_copy(update={"metrics_blocked_by_pooling": True})
+        if (v.scope_id, v.ad_id) == ("scope_291", "ad_13")
+        else v
+        for v in perf293.variant_metrics
+    ]
+    blocked_perf = perf293.model_copy(update={"variant_metrics": blocked_variants})
+    allocs_blocked = optimize_campaign_allocation(pkg293, blocked_perf)
+    assert _allocs_to_map(allocs_blocked) == {("scope_292", "ad_12"): Decimal("60")}
+
+    missing_perf = perf293.model_copy(
+        update={
+            "variant_metrics": [
+                v for v in perf293.variant_metrics if (v.scope_id, v.ad_id) != ("scope_291", "ad_13")
+            ]
+        }
+    )
+    allocs_missing = optimize_campaign_allocation(pkg293, missing_perf)
+    assert _allocs_to_map(allocs_missing) == {("scope_292", "ad_12"): Decimal("60")}
+
+
+def test_validator_gate3_reservation_and_gate4_future_ab_comparison() -> None:
+    # Gate 3 reservation quoted_spend alignment and Decimal("0") cap handling
+    pkg59, perf59, dec59 = _valid_decision_for("case_59")
+    assert validate_decision_constraints(dec59, pkg59, perf59).valid is True
+
+    # If effective_max_spend_usd is Decimal("0") and quoted_spend_usd is None, Gate 3 must expect $0 (not budget_usd)
+    zero_variants = [
+        v.model_copy(update={"effective_max_spend_usd": Decimal("0")})
+        if (v.scope_id, v.ad_id) == ("scope_340", "ad_101")
+        else v
+        for v in perf59.variant_metrics
+    ]
+    zero_fin = [
+        ev.model_copy(update={"quoted_spend_usd": None, "effective_max_spend_usd": Decimal("0")})
+        if (ev.scope_id, ev.ad_id) == ("scope_340", "ad_101")
+        else ev
+        for ev in perf59.financial_evaluation.variant_evaluations
+    ]
+    zero_perf = perf59.model_copy(
+        update={
+            "variant_metrics": zero_variants,
+            "financial_evaluation": perf59.financial_evaluation.model_copy(
+                update={"variant_evaluations": zero_fin}
+            ),
+        }
+    )
+    res_zero = validate_decision_constraints(dec59, pkg59, zero_perf)
+    assert res_zero.gate_results["gate_3_ad_limits"] is False
+    assert any("expected full reservation price $0" in err for err in res_zero.errors)
+
+    # Gate 4 catches future ABComparisonRecord (reported_on > pkg.as_of)
+    pkg01, perf01, dec01 = _valid_decision_for("case_01")
+    future_ab = ABComparisonRecord(
+        comparison_id="ab-test_future_99",
+        reported_on="2099-12-31",
+        poolability_status="single_delivery",
+        arms=[],
+    )
+    pkg_future_ab = pkg01.model_copy(
+        update={"ab_comparisons": [*pkg01.ab_comparisons, future_ab]}
+    )
+    bad_ab_dec = dec01.model_copy(
+        update={
+            "evidence_refs": [
+                *dec01.evidence_refs,
+                EvidenceRecord(
+                    source_id="ab-test_future_99",
+                    record_type="ab_test",
+                    detail="Future AB test",
+                ),
+            ]
+        }
+    )
+    res_ab = validate_decision_constraints(bad_ab_dec, pkg_future_ab, perf01)
+    assert res_ab.valid is False
+    assert res_ab.gate_results["gate_4_temporal_validity"] is False
+
+
+def test_repair_reconstructs_incomplete_decision_metrics_for_gate6() -> None:
+    pkg01, perf01, dec01 = _valid_decision_for("case_01")
+    malformed_dec = dec01.model_copy(
+        update={
+            "decision_metrics": [
+                {
+                    "ad_variant_id": "ad_12",
+                    "scope_id": "scope_110",  # missing nested scope dict
+                    "primary": {"status": "confirmed", "value": None},  # missing name, unit; None value
+                    "secondary": {"status": "confirmed"},  # missing name, unit, operator, limit, value, meets_limit
+                },
+                {
+                    "ad_variant_id": "ad_12",
+                    "scope": {"scope_id": "scope_29"},
+                    "primary": {},  # completely empty primary
+                    "secondary": {"status": "pending", "value": 99, "meets_limit": True},  # pending with values
+                },
+                {"bad": "unidentifiable"},  # dropped
+            ]
+        }
+    )
+    pre_val = validate_decision_constraints(malformed_dec, pkg01, perf01)
+    assert pre_val.valid is False
+    assert pre_val.gate_results["gate_6_output_schema"] is False
+
+    repaired = repair_invalid_decision(malformed_dec, pkg01, perf01)
+    assert repaired.validation is not None
+    assert repaired.validation.valid is True
+    assert repaired.validation.repaired is True
+    assert repaired.validation.gate_results["gate_6_output_schema"] is True
+    assert len(repaired.decision_metrics) == 2
+
+    m0 = repaired.decision_metrics[0]
+    assert m0["scope"] == {"scope_id": "scope_110"}
+    assert m0["primary"]["name"] == "cost_per_outcome"
+    assert m0["primary"]["unit"] == "USD"
+    assert m0["primary"]["value"] == Decimal("9.00")
+    assert m0["secondary"]["operator"] == "<="
+    assert m0["secondary"]["limit"] == Decimal("10.0")
+    assert m0["secondary"]["meets_limit"] is True
+
+    m1 = repaired.decision_metrics[1]
+    assert m1["secondary"]["status"] == "pending"
+    assert m1["secondary"]["value"] is None
+    assert m1["secondary"]["meets_limit"] is None
+
 
