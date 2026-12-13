@@ -74,13 +74,14 @@ class PandasAnalyticsLoader:
         *,
         dataset_dir: Path | None = None,
         cache_dir: Path | None = None,
+        auto_sync: bool = False,
     ) -> None:
         settings = get_settings()
         resolved_cache = cache_dir or (db_path.parent if db_path else settings.cache_dir)
         resolved_db = db_path or (resolved_cache / "normalized.sqlite")
         resolved_dataset = dataset_dir or settings.dataset_dir
 
-        if not resolved_db.is_file():
+        if auto_sync or not resolved_db.is_file():
             sync_dataset(dataset_dir=resolved_dataset, cache_dir=resolved_cache)
 
         if not resolved_db.is_file():
@@ -94,6 +95,12 @@ class PandasAnalyticsLoader:
             return pd.read_sql_query(sql, conn, params=list(params))
         finally:
             conn.close()
+
+    def _empty_table_frame(self, table_name: str) -> pd.DataFrame:
+        if table_name not in ALLOWED_TABLES:
+            raise ValueError(f"Table {table_name!r} is not in allowlisted normalized tables")
+        df = self._query(f'SELECT * FROM "{table_name}" WHERE 1 = 0')
+        return _apply_table_types(df, table_name)
 
     def load_table(self, table_name: str) -> pd.DataFrame:
         """Load any allowlisted table with exact Decimal and boolean conversions."""
@@ -150,19 +157,7 @@ class PandasAnalyticsLoader:
             )
         elif scope_ids is not None:
             if not scope_ids:
-                return pd.DataFrame(
-                    columns=[
-                        "delivery_id",
-                        "scope_id",
-                        "ad_id",
-                        "delivery_date",
-                        "impressions",
-                        "clicks",
-                        "interactions",
-                        "video_starts",
-                        "spend_usd",
-                    ]
-                )
+                return self._empty_table_frame("deliveries")
             placeholders = ",".join("?" for _ in scope_ids)
             df = self._query(
                 f"SELECT * FROM deliveries WHERE scope_id IN ({placeholders}) ORDER BY delivery_id",
@@ -176,7 +171,7 @@ class PandasAnalyticsLoader:
         if delivery_ids is None:
             return self._query("SELECT * FROM outcome_reports ORDER BY reported_on, report_id")
         if not delivery_ids:
-            return pd.DataFrame()
+            return self._empty_table_frame("outcome_reports")
         placeholders = ",".join("?" for _ in delivery_ids)
         return self._query(
             f"SELECT * FROM outcome_reports WHERE delivery_id IN ({placeholders}) ORDER BY reported_on, report_id",
@@ -187,7 +182,7 @@ class PandasAnalyticsLoader:
         if delivery_ids is None:
             return self._query("SELECT * FROM secondary_reports ORDER BY reported_on, report_id")
         if not delivery_ids:
-            return pd.DataFrame()
+            return self._empty_table_frame("secondary_reports")
         placeholders = ",".join("?" for _ in delivery_ids)
         return self._query(
             f"SELECT * FROM secondary_reports WHERE delivery_id IN ({placeholders}) ORDER BY reported_on, report_id",
@@ -198,7 +193,7 @@ class PandasAnalyticsLoader:
         if scope_ids is None:
             df = self._query("SELECT * FROM ad_limits ORDER BY effective_on, reported_on, limit_id")
         elif not scope_ids:
-            return pd.DataFrame()
+            return self._empty_table_frame("ad_limits")
         else:
             placeholders = ",".join("?" for _ in scope_ids)
             df = self._query(
@@ -298,11 +293,13 @@ class PandasAnalyticsLoader:
                 if impr > 0
                 else None
             )
+            raw_eligible = group["eligible"].iloc[0]
+            eligible_val = None if pd.isna(raw_eligible) else bool(raw_eligible)
             rows.append(
                 {
                     "scope_id": scope_id,
                     "ad_id": ad_id,
-                    "eligible": bool(group["eligible"].iloc[0]),
+                    "eligible": eligible_val,
                     "delivery_count": int(len(group)),
                     "delivery_ids": list(group["delivery_id"]),
                     "total_impressions": impr,

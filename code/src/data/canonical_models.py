@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from decimal import Decimal
+from decimal import Decimal, ROUND_HALF_UP
 from typing import Any, Literal
 
 from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
@@ -28,10 +28,11 @@ def _coerce_required_decimal(value: Any, field_name: str) -> Decimal:
 
 
 def _decimal_to_json_number(val: Decimal) -> int | float:
-    """Convert exact Decimal to clean int when whole-dollar, else 2-decimal float."""
-    if val == val.to_integral_value():
-        return int(val)
-    return float(val)
+    """Convert exact Decimal to clean int when whole-dollar, else 2-decimal rounded float."""
+    quantized = val.quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+    if quantized == quantized.to_integral_value():
+        return int(quantized)
+    return float(quantized)
 
 
 class MarketingRequest(BaseModel):
@@ -362,13 +363,24 @@ class ABTestArm(BaseModel):
     delivery_ids: list[str] = Field(default_factory=list)
     raw_assignment_method: str
     norm_assignment_method: str
+    raw_assignment_methods: list[str] = Field(default_factory=list)
+    norm_assignment_methods: list[str] = Field(default_factory=list)
     raw_changed_element: str
     norm_changed_element: str
     raw_held_fixed: str
     norm_held_fixed: str
     reported_on: str
+    per_delivery_metadata: list[dict[str, str]] = Field(default_factory=list)
     poolability_status: Literal["single_delivery", "poolable", "not_poolable"] | None = None
     pooling_reason: str | None = None
+
+    @model_validator(mode="after")
+    def _populate_method_lists(self) -> ABTestArm:
+        if not self.raw_assignment_methods and self.raw_assignment_method:
+            self.raw_assignment_methods = [self.raw_assignment_method]
+        if not self.norm_assignment_methods and self.norm_assignment_method:
+            self.norm_assignment_methods = [self.norm_assignment_method]
+        return self
 
     @model_validator(mode="before")
     @classmethod
@@ -502,7 +514,10 @@ class Allocation(BaseModel):
         if isinstance(data, dict) and "scope_id" not in data and isinstance(data.get("scope"), dict):
             updated = dict(data)
             scope_obj = dict(updated["scope"])
-            updated["scope_id"] = scope_obj.pop("scope_id")
+            scope_id = scope_obj.pop("scope_id", None)
+            if not isinstance(scope_id, str) or not scope_id.strip():
+                raise ValueError("Allocation.scope must include non-empty 'scope_id'")
+            updated["scope_id"] = scope_id
             if scope_obj and "scope_details" not in updated:
                 updated["scope_details"] = {str(k): str(v) for k, v in scope_obj.items()}
             return updated

@@ -205,7 +205,7 @@ def build_data_quality_report(
     resolved_dataset = dataset_dir or settings.dataset_dir
     db_path = resolved_cache / "normalized.sqlite"
 
-    if auto_sync and not db_path.is_file():
+    if auto_sync or not db_path.is_file():
         sync_dataset(dataset_dir=resolved_dataset, cache_dir=resolved_cache)
 
     if not db_path.is_file():

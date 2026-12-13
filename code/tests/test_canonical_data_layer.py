@@ -2,11 +2,13 @@
 
 from __future__ import annotations
 
+import sqlite3
 from decimal import Decimal
 from pathlib import Path
 
 import imageio_ffmpeg
 import pytest
+from pydantic import ValidationError
 
 from src.config import Settings, get_settings, load_prompt
 from src.data import (
@@ -409,3 +411,233 @@ def test_build_data_quality_report_exact_18_rules():
     assert report.invalid_or_orphan_ids_count == 0
     assert report.rules["normalization_counts"].subcounts["age_band_normalized"] == 34
     assert "##" in report.to_markdown()
+
+
+def test_load_env_files_reads_temporary_env_and_redacted_summary(
+    monkeypatch: pytest.MonkeyPatch, tmp_path: Path
+):
+    env_file = tmp_path / ".env"
+    env_file.write_text(
+        "NVIDIA_MAIN_MODEL=custom/test-model\nLLM_TIMEOUT_SECONDS=99\n",
+        encoding="utf-8",
+    )
+    monkeypatch.delenv("NVIDIA_MAIN_MODEL", raising=False)
+    monkeypatch.delenv("LLM_TIMEOUT_SECONDS", raising=False)
+    settings = get_settings(env_file=env_file)
+    assert settings.nvidia_main_model == "custom/test-model"
+    assert settings.llm_timeout_seconds == 99
+
+    summary = settings.redacted_summary()
+    assert isinstance(summary["nvidia_api_key_set"], bool)
+    assert all(isinstance(v, (str, int, bool)) for v in summary.values())
+
+
+def test_allocation_nested_scope_rounding_and_validation_guard():
+    alloc = Allocation.model_validate(
+        {
+            "ad_variant_id": "ad_12",
+            "scope": {"scope_id": "scope_110", "region": "Seattle"},
+            "allocation_usd": "55.126",
+        }
+    )
+    assert alloc.scope_id == "scope_110"
+    assert alloc.scope_details == {"region": "Seattle"}
+    assert alloc.to_output_dict() == {
+        "ad_variant_id": "ad_12",
+        "scope": {"scope_id": "scope_110", "region": "Seattle"},
+        "allocation_usd": 55.13,
+    }
+
+    whole = Allocation(ad_variant_id="ad_12", scope_id="scope_110", allocation_usd=Decimal("55.001"))
+    assert whole.to_output_dict()["allocation_usd"] == 55
+
+    with pytest.raises(ValidationError):
+        Allocation.model_validate(
+            {
+                "ad_variant_id": "ad_12",
+                "scope": {"region": "Seattle"},
+                "allocation_usd": 10,
+            }
+        )
+
+
+def test_sqlalchemy_repository_ab_tests_peer_scopes_and_sample_output():
+    settings = get_settings()
+    with SQLAlchemyRepository(db_path=settings.normalized_db_path) as repo:
+        ab_tests = repo.get_ab_tests(["delivery_540", "delivery_541"])
+        assert len(ab_tests) == 1
+        ab219 = ab_tests[0]
+        assert ab219.comparison_id == "ab-test_219"
+        arm2 = next(a for a in ab219.arms if a.arm_id == "arm_02")
+        assert arm2.delivery_ids == ["delivery_540", "delivery_541"]
+        assert len(arm2.norm_assignment_methods) == 2
+        assert len(arm2.per_delivery_metadata) == 2
+        assert "refill delivery" in arm2.norm_assignment_method.lower()
+        assert any("refill delivery" in m.lower() for m in arm2.norm_assignment_methods)
+
+        peers = repo.get_peer_scopes("campaign_02")
+        assert len(peers) == 4
+        assert all(p.case_id is None and p.eligible is None for p in peers)
+
+        sample_out = repo.get_sample_output("case_01")
+        assert sample_out is not None
+        assert sample_out["case_id"] == "case_01"
+        assert len(sample_out["allocations"]) == 2
+        assert repo.get_sample_output("case_does_not_exist") is None
+
+
+def test_pandas_loader_empty_frames_nullable_eligible_and_auto_sync(
+    monkeypatch: pytest.MonkeyPatch, tmp_path: Path
+):
+    settings = get_settings()
+    loader = PandasAnalyticsLoader(db_path=settings.normalized_db_path)
+
+    for df in (
+        loader.load_deliveries(scope_ids=[]),
+        loader.load_outcome_reports([]),
+        loader.load_secondary_reports([]),
+        loader.load_ad_limits([]),
+    ):
+        assert df.empty
+        assert len(df.columns) > 0
+
+    # Verify eligible=NULL in DB does not become True via bool(np.nan)
+    synth_db = tmp_path / "synth.sqlite"
+    conn = sqlite3.connect(synth_db)
+    conn.executescript(
+        """
+        CREATE TABLE case_scopes (
+            scope_id TEXT PRIMARY KEY, case_id TEXT, country TEXT, raw_region TEXT,
+            norm_region TEXT, raw_audience TEXT, norm_audience TEXT, platform TEXT,
+            channel TEXT, device TEXT, os TEXT, raw_language TEXT, norm_language TEXT,
+            raw_age_band TEXT, norm_age_band TEXT, eligible INTEGER, max_spend_usd TEXT
+        );
+        CREATE TABLE ads (
+            ad_id TEXT PRIMARY KEY, campaign_id TEXT, ad_source TEXT, raw_brand TEXT,
+            norm_brand TEXT, raw_ad_copy TEXT, norm_ad_copy TEXT, has_ad_copy INTEGER,
+            raw_cta TEXT, norm_cta TEXT, has_cta INTEGER, raw_media_path TEXT,
+            media_status TEXT, is_carousel INTEGER
+        );
+        CREATE TABLE deliveries (
+            delivery_id TEXT PRIMARY KEY, scope_id TEXT, ad_id TEXT, delivery_date TEXT,
+            impressions INTEGER, clicks INTEGER, interactions INTEGER, video_starts INTEGER,
+            spend_usd TEXT
+        );
+        INSERT INTO case_scopes VALUES ('s1', 'case_x', 'US', 'NYC', 'NYC', 'All', 'All', 'Meta', 'Feed', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+        INSERT INTO ads VALUES ('a1', 'c1', 'peer', 'Brand', 'Brand', NULL, NULL, 0, NULL, NULL, 0, '', 'empty_text_only', 0);
+        INSERT INTO deliveries VALUES ('d1', 's1', 'a1', '2026-01-01', 100, 10, NULL, NULL, '12.50');
+        """
+    )
+    conn.commit()
+    conn.close()
+
+    synth_loader = PandasAnalyticsLoader(db_path=synth_db)
+    summary = synth_loader.summarize_case_deliveries("case_x")
+    assert len(summary) == 1
+    assert summary["eligible"].iloc[0] is None
+
+    # Verify auto_sync=True invokes sync_dataset even when normalized.sqlite exists
+    import src.data.quality_report as qr_mod
+    import src.data.pandas_loader as pl_mod
+
+    calls: list[str] = []
+
+    def _fake_sync(*, dataset_dir: Path, cache_dir: Path, force_rebuild: bool = False):
+        calls.append(f"{dataset_dir}:{cache_dir}")
+        return None
+
+    monkeypatch.setattr(qr_mod, "sync_dataset", _fake_sync)
+    monkeypatch.setattr(pl_mod, "sync_dataset", _fake_sync)
+    build_data_quality_report(settings.cache_dir, auto_sync=True)
+    PandasAnalyticsLoader(db_path=settings.normalized_db_path, auto_sync=True)
+    assert len(calls) == 2
+
+
+def test_resolve_secondary_reports_target_filter_statuses_and_operators():
+    resolver = ReportVersionResolver()
+    sample = [
+        SecondaryMetric(
+            report_id="secondary-report_1",
+            delivery_id="delivery_1",
+            metric="target_rate",
+            numerator=2,
+            denominator=50,
+            window_days=7,
+            reported_on="2026-01-10",
+        ),
+        SecondaryMetric(
+            report_id="secondary-report_2",
+            delivery_id="delivery_1",
+            metric="non_target_rate",
+            numerator=20,
+            denominator=50,
+            window_days=7,
+            reported_on="2026-01-10",
+        ),
+        SecondaryMetric(
+            report_id="secondary-report_3",
+            delivery_id="delivery_2",
+            metric="target_rate",
+            numerator=None,
+            denominator=None,
+            window_days=7,
+            reported_on="2026-01-10",
+        ),
+        SecondaryMetric(
+            report_id="secondary-report_4",
+            delivery_id="delivery_3",
+            metric="target_rate",
+            numerator=0,
+            denominator=0,
+            window_days=7,
+            reported_on="2026-01-10",
+        ),
+    ]
+
+    res_le = resolver.resolve_secondary_reports(
+        sample,
+        as_of="2026-01-15",
+        target_metric="target_rate",
+        operator="<=",
+        limit_pct=Decimal("10"),
+    )
+    by_id = {r.report_id: r for r in res_le.selected}
+    assert by_id["secondary-report_1"].status == "confirmed"
+    assert by_id["secondary-report_1"].rate_pct == Decimal("4.00")
+    assert by_id["secondary-report_1"].meets_limit is True
+    assert by_id["secondary-report_2"].status == "confirmed"
+    assert by_id["secondary-report_2"].rate_pct == Decimal("40.00")
+    assert by_id["secondary-report_2"].meets_limit is None
+    assert by_id["secondary-report_3"].status == "pending"
+    assert by_id["secondary-report_3"].meets_limit is None
+    assert by_id["secondary-report_4"].status == "unavailable"
+    assert by_id["secondary-report_4"].meets_limit is None
+
+    res_ge = resolver.resolve_secondary_reports(
+        sample[:1],
+        as_of="2026-01-15",
+        target_metric="target_rate",
+        operator=">=",
+        limit_pct=Decimal("5"),
+    )
+    assert res_ge.selected[0].meets_limit is False
+
+    with pytest.raises(ValueError):
+        resolver.resolve_secondary_reports(
+            sample,
+            as_of="2026-01-15",
+            target_metric="target_rate",
+            operator="==",
+            limit_pct=Decimal("10"),
+        )
+
+    # Integration check on case_76: target metric is evaluated, non-target stays meets_limit=None
+    settings = get_settings()
+    with SQLAlchemyRepository(db_path=settings.normalized_db_path) as repo:
+        audit76 = resolver.audit_case(repo, "case_76")
+    target_secs = [s for s in audit76.secondary.selected if s.metric == "approved_poster_share_of_qr_entries"]
+    non_target_secs = [s for s in audit76.secondary.selected if s.metric != "approved_poster_share_of_qr_entries"]
+    assert len(target_secs) > 0
+    assert all(s.meets_limit is not None for s in target_secs)
+    assert len(non_target_secs) > 0
+    assert all(s.meets_limit is None for s in non_target_secs)

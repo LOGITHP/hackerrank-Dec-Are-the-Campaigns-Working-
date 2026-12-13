@@ -484,19 +484,45 @@ class SQLAlchemyRepository:
 
             arms: list[ABTestArm] = []
             for arm_id, arm_rows in sorted(by_arm.items()):
-                first = arm_rows[0]
+                def _merge_distinct(values: list[str]) -> str:
+                    unique = [v for v in dict.fromkeys(values) if v]
+                    return " | ".join(unique) if unique else ""
+
                 arms.append(
                     ABTestArm(
                         comparison_id=comp_id,
                         arm_id=arm_id,
                         delivery_ids=[r.delivery_id for r in arm_rows],
-                        raw_assignment_method=first.raw_assignment_method,
-                        norm_assignment_method=first.norm_assignment_method,
-                        raw_changed_element=first.raw_changed_element,
-                        norm_changed_element=first.norm_changed_element,
-                        raw_held_fixed=first.raw_held_fixed,
-                        norm_held_fixed=first.norm_held_fixed,
+                        raw_assignment_method=_merge_distinct(
+                            [r.raw_assignment_method for r in arm_rows]
+                        ),
+                        norm_assignment_method=_merge_distinct(
+                            [r.norm_assignment_method for r in arm_rows]
+                        ),
+                        raw_assignment_methods=[r.raw_assignment_method for r in arm_rows],
+                        norm_assignment_methods=[r.norm_assignment_method for r in arm_rows],
+                        raw_changed_element=_merge_distinct(
+                            [r.raw_changed_element for r in arm_rows]
+                        ),
+                        norm_changed_element=_merge_distinct(
+                            [r.norm_changed_element for r in arm_rows]
+                        ),
+                        raw_held_fixed=_merge_distinct([r.raw_held_fixed for r in arm_rows]),
+                        norm_held_fixed=_merge_distinct([r.norm_held_fixed for r in arm_rows]),
                         reported_on=max(r.reported_on for r in arm_rows),
+                        per_delivery_metadata=[
+                            {
+                                "delivery_id": r.delivery_id,
+                                "raw_assignment_method": r.raw_assignment_method,
+                                "norm_assignment_method": r.norm_assignment_method,
+                                "raw_changed_element": r.raw_changed_element,
+                                "norm_changed_element": r.norm_changed_element,
+                                "raw_held_fixed": r.raw_held_fixed,
+                                "norm_held_fixed": r.norm_held_fixed,
+                                "reported_on": r.reported_on,
+                            }
+                            for r in arm_rows
+                        ],
                     )
                 )
             tests.append(

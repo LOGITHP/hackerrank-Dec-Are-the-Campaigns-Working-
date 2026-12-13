@@ -204,9 +204,13 @@ class ReportVersionResolver:
         reports: Sequence[SecondaryMetric],
         *,
         as_of: str,
+        target_metric: str | None = None,
         operator: str | None = None,
         limit_pct: Decimal | None = None,
     ) -> SecondaryResolutionResult:
+        if operator is not None and operator not in {"<=", ">="}:
+            raise ValueError(f"Unsupported secondary_operator: {operator!r}; expected '<=' or '>='")
+
         decisions: list[RowAuditDecision] = []
         eligible_by_group: dict[tuple[str, str], list[SecondaryMetric]] = defaultdict(list)
 
@@ -248,8 +252,11 @@ class ReportVersionResolver:
                 exact_pct = (Decimal(chosen.numerator) / Decimal(chosen.denominator)) * Decimal("100")
                 rate_pct = _round2(exact_pct)
                 status = "confirmed"
-                if operator is not None and limit_pct is not None:
+                is_target = target_metric is None or metric == target_metric
+                if is_target and operator is not None and limit_pct is not None:
                     meets = exact_pct <= limit_pct if operator == "<=" else exact_pct >= limit_pct
+                elif not is_target:
+                    meets = None
                 else:
                     meets = chosen.meets_limit
 
@@ -413,6 +420,7 @@ class ReportVersionResolver:
         sec_res = self.resolve_secondary_reports(
             repo.get_secondary_metrics(del_ids),
             as_of=req.as_of,
+            target_metric=req.secondary_metric,
             operator=req.secondary_operator,
             limit_pct=req.secondary_limit_pct,
         )

@@ -153,7 +153,7 @@ class Settings(BaseModel):
     max_video_frames: int = 8
     max_image_edge_px: int = 1280
 
-    def redacted_summary(self) -> dict[str, str | int]:
+    def redacted_summary(self) -> dict[str, str | int | bool]:
         """Return safe diagnostics dictionary with secrets redacted."""
         return {
             "repo_root": str(self.repo_root),
