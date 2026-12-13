@@ -811,3 +811,31 @@ def test_llm_client_extracts_cached_and_reasoning_tokens_and_benchmark_pricing()
     summary = client.ledger.get_summary()
     assert summary.total_cached_input_tokens == 50
     assert summary.total_reasoning_tokens == 30
+
+
+def test_build_default_llm_client_and_aiza_secret_redaction() -> None:
+    from src.config import get_settings
+    from src.llm.llm_client import build_default_llm_client
+    from src.llm.retry_handler import redact_secrets
+
+    cfg = get_settings().model_copy(
+        update={
+            "nvidia_api_key": "",
+            "gemini_api_key": "AIzaFakePrimaryKey1234567890",
+            "gemini_api_keys": ("AIzaFakePrimaryKey1234567890", "AIzaFakeSecondaryKey987654"),
+            "nvidia_main_model": "gemini-3.5-flash-lite",
+            "nvidia_vision_model": "gemini-3.5-flash-lite",
+            "llm_max_retries": 2,
+        }
+    )
+    client = build_default_llm_client(cfg)
+    assert client is not None
+    assert "gemini-3.1-flash-lite" in client._fallback_chat_models
+    assert "gemini-3.1-flash-lite" in client._fallback_vision_models
+    assert client._retry_config.max_retries == 4
+    assert client._retry_config.max_wait_seconds == 35.0
+    assert "AIzaFakeSecondaryKey987654" in client._secrets()
+
+    redacted = redact_secrets("failed with key AIzaFakeUnlistedKey1234567890ab")
+    assert "AIzaFakeUnlistedKey" not in redacted
+    assert "***REDACTED***" in redacted

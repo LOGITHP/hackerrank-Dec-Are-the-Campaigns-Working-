@@ -35,6 +35,7 @@ from src.llm.llm_client import (
     LLMClientError,
     NVIDIANIMClient,
     StructuredOutputError,
+    build_default_llm_client,
     extract_json_from_text,
 )
 from src.media import analyze_image_creative, analyze_video_creative
@@ -614,7 +615,9 @@ def build_full_agent_graph(
             with client_lock:
                 cached = run_clients.get(key)
                 if cached is None:
-                    cached = NVIDIANIMClient(settings=cfg)
+                    cached = build_default_llm_client(cfg)
+                    if cached is None:
+                        return None
                     run_clients[key] = cached
                 return cached
         return None

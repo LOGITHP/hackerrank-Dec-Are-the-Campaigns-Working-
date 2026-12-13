@@ -14,8 +14,7 @@ from src.agent.execution_state import ExecutionPhase, create_initial_state
 from src.agent.orchestrator import CaseRunResult, build_full_agent_graph
 from src.config import Settings
 from src.decision.output_formatter import write_output_csv
-from src.llm.llm_client import NVIDIANIMClient, TokenUsageLedger
-from src.llm.retry_handler import RetryConfig
+from src.llm.llm_client import NVIDIANIMClient, TokenUsageLedger, build_default_llm_client
 from src.tools.tool_registry import ToolRegistry, resolve_settings, use_case_package_cache
 
 
@@ -230,49 +229,7 @@ def run_batch(
                 w_cfg = cfg.model_copy(
                     update={"gemini_api_key": assigned_key, "gemini_api_keys": (assigned_key,)}
                 )
-            chat_fbs = (
-                [
-                    m
-                    for m in (
-                        "gemini-3.5-flash-lite",
-                        "gemini-3.1-flash-lite",
-                        *(
-                            ["minimaxai/minimax-m3.1-flash", "nvidia/nemotron-3.5-lightning-30b-a3b"]
-                            if w_cfg.nvidia_api_key.strip()
-                            else []
-                        ),
-                    )
-                    if m != w_cfg.nvidia_main_model
-                ]
-                if w_cfg.nvidia_main_model.lower().startswith(("gemini-", "gemma-"))
-                else []
-            )
-            vis_fbs = (
-                [
-                    "gemini-3.1-flash-lite",
-                    *(
-                        ["nvidia/nemotron-3.5-super-vl-120b-a12b"]
-                        if w_cfg.nvidia_api_key.strip()
-                        else []
-                    ),
-                ]
-                if w_cfg.nvidia_vision_model.lower().startswith(("gemini-", "gemma-"))
-                else []
-            )
-            w_client = (
-                NVIDIANIMClient(
-                    settings=w_cfg,
-                    ledger=TokenUsageLedger(),
-                    fallback_chat_models=chat_fbs,
-                    fallback_vision_models=vis_fbs,
-                    retry_config=RetryConfig(
-                        max_retries=max(w_cfg.llm_max_retries, 4),
-                        max_wait_seconds=35.0,
-                    ),
-                )
-                if (w_cfg.nvidia_api_key.strip() or w_cfg.gemini_api_key.strip())
-                else None
-            )
+            w_client = build_default_llm_client(w_cfg, ledger=TokenUsageLedger())
             w_graph = build_full_agent_graph(
                 registry=registry,
                 llm_client=w_client,
@@ -347,12 +304,8 @@ def run_batch(
             if res.csv_row is not None and res.status != "FAILED":
                 csv_rows.append(res.csv_row)
     else:
-        if (
-            effective_client is None
-            and mode in ("llm", "llm_reasoning_only")
-            and (cfg.nvidia_api_key.strip() or cfg.gemini_api_key.strip())
-        ):
-            effective_client = NVIDIANIMClient(settings=cfg, ledger=TokenUsageLedger())
+        if effective_client is None and mode in ("llm", "llm_reasoning_only"):
+            effective_client = build_default_llm_client(cfg, ledger=TokenUsageLedger())
 
         compiled_graph = build_full_agent_graph(
             registry=registry,

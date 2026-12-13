@@ -1125,7 +1125,14 @@ class NVIDIANIMClient:
         )
 
     def _secrets(self) -> tuple[str, ...]:
-        return tuple(s for s in (self._api_key, self._gemini_api_key) if s)
+        extra = getattr(self.settings, "gemini_api_keys", ()) or ()
+        return tuple(
+            dict.fromkeys(
+                s.strip()
+                for s in (self._api_key, self._gemini_api_key, *extra)
+                if isinstance(s, str) and s.strip()
+            )
+        )
 
     def _client_for_model(self, model_id: str) -> Any:
         if self._has_injected_client:
@@ -1981,3 +1988,59 @@ class NVIDIANIMClient:
     def get_usage_summary(self, *, request_count: int | None = None) -> UsageSummary:
         """Return aggregated token, latency, error, and cost summary from the ledger."""
         return self.ledger.get_summary(request_count=request_count)
+
+
+def build_default_llm_client(
+    settings: Settings,
+    *,
+    ledger: TokenUsageLedger | None = None,
+) -> NVIDIANIMClient | None:
+    """Build the default multi-provider client with fallbacks and retry config."""
+    has_nim = bool(settings.nvidia_api_key.strip())
+    has_gem = bool(settings.gemini_api_key.strip())
+    if not (has_nim or has_gem):
+        return None
+
+    chat_fallbacks = (
+        [
+            m
+            for m in (
+                "gemini-3.5-flash-lite",
+                "gemini-3.1-flash-lite",
+                *(
+                    ["minimaxai/minimax-m3.1-flash", "nvidia/nemotron-3.5-lightning-30b-a3b"]
+                    if has_nim
+                    else []
+                ),
+            )
+            if m != settings.nvidia_main_model
+        ]
+        if _is_gemini_model(settings.nvidia_main_model)
+        else []
+    )
+    vision_fallbacks = (
+        [
+            m
+            for m in (
+                "gemini-3.1-flash-lite",
+                *(
+                    ["nvidia/nemotron-3.5-super-vl-120b-a12b"]
+                    if has_nim
+                    else []
+                ),
+            )
+            if m != settings.nvidia_vision_model
+        ]
+        if _is_gemini_model(settings.nvidia_vision_model)
+        else []
+    )
+    return NVIDIANIMClient(
+        settings=settings,
+        ledger=ledger or TokenUsageLedger(),
+        fallback_chat_models=chat_fallbacks,
+        fallback_vision_models=vision_fallbacks,
+        retry_config=RetryConfig(
+            max_retries=max(settings.llm_max_retries, 4),
+            max_wait_seconds=35.0,
+        ),
+    )

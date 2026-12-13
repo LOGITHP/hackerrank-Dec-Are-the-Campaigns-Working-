@@ -7,7 +7,6 @@ import json
 import logging
 import os
 import threading
-from contextlib import contextmanager
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Literal, Mapping
@@ -35,20 +34,6 @@ from src.media.video_processor import (
 )
 
 logger = logging.getLogger(__name__)
-_CACHE_MAP_LOCK = threading.Lock()
-_CACHE_KEY_LOCKS: dict[str, threading.RLock] = {}
-
-
-@contextmanager
-def _asset_cache_guard(cache_file: Path):
-    key = str(cache_file)
-    with _CACHE_MAP_LOCK:
-        lock = _CACHE_KEY_LOCKS.get(key)
-        if lock is None:
-            lock = threading.RLock()
-            _CACHE_KEY_LOCKS[key] = lock
-    with lock:
-        yield
 
 _CACHE_SCHEMA_VERSION = "v1"
 

@@ -22,11 +22,15 @@ T = TypeVar("T")
 
 TRANSIENT_STATUS_CODES: frozenset[int] = frozenset({408, 429, 500, 502, 503, 504})
 
-_SECRET_PATTERNS: tuple[re.Pattern[str], ...] = (
-    re.compile(r"nvapi-[A-Za-z0-9_-]+"),
-    re.compile(r"sk-[A-Za-z0-9_-]{8,}"),
-    re.compile(r"(?i)(Bearer\s+)[A-Za-z0-9._~+/=-]+"),
-    re.compile(r"(?i)(api[_-]?key\s*[:=]\s*['\"]?)[^\s,'\"]+"),
+_SECRET_REPLACEMENTS: tuple[tuple[re.Pattern[str], str], ...] = (
+    (re.compile(r"nvapi-[A-Za-z0-9_-]+"), "***REDACTED***"),
+    (re.compile(r"AIza[A-Za-z0-9_-]{16,}"), "***REDACTED***"),
+    (re.compile(r"sk-[A-Za-z0-9_-]{8,}"), "***REDACTED***"),
+    (re.compile(r"(?i)(Bearer\s+)[A-Za-z0-9._~+/=-]+"), r"\1***REDACTED***"),
+    (re.compile(r"(?i)(api[_-]?key\s*[:=]\s*['\"]?)[^\s,'\"]+"), r"\1***REDACTED***"),
+)
+_SECRET_PATTERNS: tuple[re.Pattern[str], ...] = tuple(
+    pattern for pattern, _ in _SECRET_REPLACEMENTS
 )
 
 
@@ -41,10 +45,8 @@ def redact_secrets(text: str, *, secrets: Sequence[str] = ()) -> str:
         if len(cleaned) >= 4:
             redacted = redacted.replace(cleaned, "***REDACTED***")
 
-    redacted = _SECRET_PATTERNS[0].sub("***REDACTED***", redacted)
-    redacted = _SECRET_PATTERNS[1].sub("***REDACTED***", redacted)
-    redacted = _SECRET_PATTERNS[2].sub(r"\1***REDACTED***", redacted)
-    redacted = _SECRET_PATTERNS[3].sub(r"\1***REDACTED***", redacted)
+    for pattern, repl in _SECRET_REPLACEMENTS:
+        redacted = pattern.sub(repl, redacted)
     return redacted
 
 
