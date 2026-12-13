@@ -854,3 +854,197 @@ def test_correlation_with_delivery_evidence_record_net_value_and_ab_confounders(
     assert summary["total_ads"] == 2
     assert summary["confounded_ads"] == ["ad_25"]
     assert summary["insufficient_data_ads"] == ["ad_25"]
+
+
+def test_correlation_regression_empty_deliveries_and_ab_scoping_as_of(tmp_path: Path):
+    settings = _make_settings(tmp_path)
+    video_output = VideoStoryboardOutput(
+        asset_id="ad_13:media_0",
+        ad_id="ad_13",
+        asset_type="video",
+        duration_seconds=10.0,
+        storyboard=_sample_video_payload()["storyboard"],
+        hook_strength=0.78,
+        message_clarity=0.86,
+        product_visibility=0.84,
+        cta_visibility=0.82,
+        cta_timestamp_seconds=8.0,
+        campaign_alignment=0.85,
+        creative_strengths=["Clear app demo"],
+        creative_weaknesses=[],
+        confidence=0.87,
+        spoken_transcript="Order ahead",
+        transcript_status="ok",
+        ocr_overlays=["Order ahead"],
+        uncertainties=[],
+        model_used=settings.nvidia_vision_model,
+    )
+
+    # Regression 1: shared video_segments from another ad/delivery must NOT align when ad_13 has 0 deliveries at as_of
+    future_delivery = Delivery(
+        delivery_id="delivery_future",
+        scope_id="scope_01",
+        ad_id="ad_13",
+        delivery_date="2026-02-10",
+        impressions=1000,
+        clicks=50,
+        spend_usd=Decimal("50.00"),
+    )
+    unrelated_segment = VideoSegmentMetric(
+        segment_report_id="video-segment_unrelated",
+        delivery_id="delivery_other_ad",
+        segment_start_ms=0,
+        segment_end_ms=3000,
+        playbacks_at_start=500,
+        playbacks_at_end=350,
+        cta_clicks=12,
+        reported_on="2026-01-25",
+    )
+    zero_del_corr = correlate_creative_with_performance(
+        creative_analysis=video_output,
+        deliveries=[future_delivery],
+        video_segments=[unrelated_segment],
+        as_of="2026-01-30",
+    )
+    assert zero_del_corr.performance_evidence["delivery_count"] == 0
+    assert zero_del_corr.video_segment_alignment == []
+
+    # Regression 2: future-dated or unrelated ab_comparisons must NOT falsely confound target ad
+    valid_delivery = Delivery(
+        delivery_id="delivery_13",
+        scope_id="scope_01",
+        ad_id="ad_13",
+        delivery_date="2026-01-20",
+        impressions=1500,
+        clicks=60,
+        spend_usd=Decimal("60.00"),
+    )
+    valid_outcome = OutcomeReport(
+        report_id="outcome_13",
+        delivery_id="delivery_13",
+        event="fulfilled_first_order",
+        stage="outcome",
+        count=12,
+        reported_on="2026-01-29",
+        status="confirmed",
+    )
+    future_ab_for_ad13 = ABComparisonRecord(
+        comparison_id="ab_future_13",
+        reported_on="2026-02-15",
+        poolability_status="not_poolable",
+        pooling_reason="future mismatch",
+        arms=[
+            ABTestArmSummary(
+                arm_id="arm_f1",
+                delivery_ids=["delivery_13"],
+                ad_ids=["ad_13"],
+                scope_ids=["scope_01"],
+                poolability_status="not_poolable",
+                raw_assignment_method="geo",
+                norm_assignment_method="geo",
+                raw_changed_element="opening scene and copy",
+                norm_changed_element="opening scene and copy",
+                raw_held_fixed="audience",
+                norm_held_fixed="audience",
+                outcome_status="confirmed",
+                secondary_status="confirmed",
+            )
+        ],
+    )
+    unrelated_ab_in_cutoff = ABComparisonRecord(
+        comparison_id="ab_unrelated_99",
+        reported_on="2026-01-25",
+        poolability_status="not_poolable",
+        pooling_reason="unrelated delivery heterogeneity",
+        arms=[
+            ABTestArmSummary(
+                arm_id="arm_u1",
+                delivery_ids=["delivery_999"],
+                ad_ids=["ad_999"],
+                scope_ids=["scope_99"],
+                poolability_status="not_poolable",
+                raw_assignment_method="geo",
+                norm_assignment_method="geo",
+                raw_changed_element="headline and offer",
+                norm_changed_element="headline and offer",
+                raw_held_fixed="platform",
+                norm_held_fixed="platform",
+                outcome_status="confirmed",
+                secondary_status="confirmed",
+            )
+        ],
+    )
+
+    clean_corr = correlate_creative_with_performance(
+        creative_analysis=video_output,
+        deliveries=[valid_delivery],
+        outcomes=[valid_outcome],
+        ab_comparisons=[future_ab_for_ad13, unrelated_ab_in_cutoff],
+        as_of="2026-01-30",
+    )
+    assert clean_corr.correlation_status == "sufficient_data"
+    assert not any("ab_future_13" in note for note in clean_corr.confounding_notes)
+    assert not any("ab_unrelated_99" in note for note in clean_corr.confounding_notes)
+
+
+def test_creative_cache_dir_override_and_video_options_in_prompt_hash(tmp_path: Path):
+    custom_creative_cache = tmp_path / "custom_creative_cache_root"
+    settings = _make_settings(tmp_path, creative_cache_dir=custom_creative_cache)
+
+    mock_img_llm = MagicMock()
+    mock_img_llm.vision_complete.return_value = LLMResponse(
+        content=json.dumps(_sample_image_payload()),
+        parsed_json=_sample_image_payload(),
+        model=settings.nvidia_vision_model,
+    )
+    res_img = analyze_image_creative(
+        "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+        ad_id="ad_cache_override",
+        settings=settings,
+        llm_client=mock_img_llm,
+        run_ocr=False,
+    )
+    assert res_img.cache_hit is False
+    written_files = list(custom_creative_cache.glob("image_*.json"))
+    assert len(written_files) == 1
+    assert not (settings.cache_dir / "creative_cache").exists()
+
+    # Video prompt_hash must change when max_frames, run_ocr, or run_asr changes
+    mock_vid_llm = MagicMock()
+    mock_vid_llm.vision_complete.return_value = LLMResponse(
+        content=json.dumps(_sample_video_payload()),
+        parsed_json=_sample_video_payload(),
+        model=settings.nvidia_vision_model,
+    )
+    v1 = analyze_video_creative(
+        "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+        ad_id="ad_vid_opts",
+        settings=settings,
+        llm_client=mock_vid_llm,
+        run_ocr=False,
+        run_asr=False,
+        max_frames=8,
+    )
+    v2 = analyze_video_creative(
+        "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+        ad_id="ad_vid_opts",
+        settings=settings,
+        llm_client=mock_vid_llm,
+        run_ocr=False,
+        run_asr=False,
+        max_frames=4,
+    )
+    v3 = analyze_video_creative(
+        "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+        ad_id="ad_vid_opts",
+        settings=settings,
+        llm_client=mock_vid_llm,
+        run_ocr=True,
+        run_asr=False,
+        max_frames=8,
+    )
+    assert v1.cache_hit is False
+    assert v2.cache_hit is False
+    assert v3.cache_hit is False
+    assert len({v1.prompt_hash, v2.prompt_hash, v3.prompt_hash}) == 3
+    assert mock_vid_llm.vision_complete.call_count == 3

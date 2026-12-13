@@ -195,6 +195,40 @@ def _resolve_secondary_by_delivery(
     return chosen_by_delivery
 
 
+def _arm_matches_target(
+    arm: Any,
+    *,
+    ad_id: str,
+    delivery_ids: set[str],
+) -> bool:
+    raw_del_ids = _get_attr(arm, "delivery_ids")
+    arm_dels: set[str] = (
+        {str(x) for x in raw_del_ids if x}
+        if isinstance(raw_del_ids, (Sequence, set, frozenset))
+        and not isinstance(raw_del_ids, (str, bytes))
+        else set()
+    )
+    single_del = _get_attr(arm, "delivery_id")
+    if single_del:
+        arm_dels.add(str(single_del))
+
+    if delivery_ids and (arm_dels & delivery_ids):
+        return True
+
+    raw_ad_ids = _get_attr(arm, "ad_ids")
+    arm_ads: set[str] = (
+        {str(x) for x in raw_ad_ids if x}
+        if isinstance(raw_ad_ids, (Sequence, set, frozenset))
+        and not isinstance(raw_ad_ids, (str, bytes))
+        else set()
+    )
+    single_ad = _get_attr(arm, "ad_id")
+    if single_ad:
+        arm_ads.add(str(single_ad))
+
+    return bool(ad_id and (ad_id in arm_ads))
+
+
 def _align_video_segments(
     creative: VideoStoryboardOutput,
     raw_segments: Sequence[VideoSegmentMetric | VideoSegmentRecord | Mapping[str, Any]],
@@ -205,7 +239,7 @@ def _align_video_segments(
     filtered: list[Any] = []
     for seg in raw_segments:
         did = _get_attr(seg, "delivery_id")
-        if delivery_ids and did not in delivery_ids:
+        if did not in delivery_ids:
             continue
         reported_on = _get_attr(seg, "reported_on")
         if as_of is not None and isinstance(reported_on, str) and reported_on > as_of:
@@ -463,6 +497,30 @@ def correlate_creative_with_performance(
 
     if ab_comparisons:
         for comp in ab_comparisons:
+            comp_reported_on = _get_attr(comp, "reported_on")
+            if (
+                as_of is not None
+                and isinstance(comp_reported_on, str)
+                and comp_reported_on > as_of
+            ):
+                continue
+
+            raw_arms = _get_attr(comp, "arms") or []
+            valid_arms = [
+                arm
+                for arm in raw_arms
+                if not (
+                    as_of is not None
+                    and isinstance(_get_attr(arm, "reported_on"), str)
+                    and _get_attr(arm, "reported_on") > as_of
+                )
+            ]
+            if not any(
+                _arm_matches_target(arm, ad_id=ad_id, delivery_ids=delivery_id_set)
+                for arm in valid_arms
+            ):
+                continue
+
             pool_status = _get_attr(comp, "poolability_status")
             comp_id = _get_attr(comp, "comparison_id") or "ab_test"
             if pool_status == "not_poolable":
@@ -470,8 +528,7 @@ def correlate_creative_with_performance(
                 confounding_notes.append(
                     f"Comparison {comp_id} marked not_poolable ({_get_attr(comp, 'pooling_reason') or 'heterogeneous deliveries'})."
                 )
-            arms = _get_attr(comp, "arms") or []
-            for arm in arms:
+            for arm in valid_arms:
                 varied_txt = str(_get_attr(arm, "norm_changed_element") or "")
                 if any(sep in varied_txt.lower() for sep in (",", " and ", ";", "+")):
                     is_confounded = True

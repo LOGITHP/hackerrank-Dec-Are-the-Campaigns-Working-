@@ -285,8 +285,9 @@ def _compute_prompt_hash(
     ad_id: str,
     campaign_context: Mapping[str, Any] | str | None,
     ad_metadata: Mapping[str, Any] | None,
+    extra_options: Mapping[str, Any] | None = None,
 ) -> str:
-    payload = {
+    payload: dict[str, Any] = {
         "schema_version": _CACHE_SCHEMA_VERSION,
         "asset_type": asset_type,
         "system_prompt_sha256": _sha256_text(system_prompt),
@@ -294,12 +295,14 @@ def _compute_prompt_hash(
         "campaign_context": campaign_context,
         "ad_metadata": ad_metadata,
     }
+    if extra_options:
+        payload["extra_options"] = dict(extra_options)
     canonical = json.dumps(payload, sort_keys=True, default=str, ensure_ascii=True)
     return _sha256_text(canonical)
 
 
 def _creative_cache_file(
-    cache_dir: Path,
+    creative_cache_dir: Path,
     *,
     asset_type: Literal["image", "video"],
     asset_sha256: str,
@@ -308,7 +311,7 @@ def _creative_cache_file(
 ) -> Path:
     model_hash = _sha256_text(model_id)[:12]
     filename = f"{asset_type}_{asset_sha256[:16]}_{model_hash}_{prompt_hash[:16]}.json"
-    return cache_dir / "creative_cache" / filename
+    return creative_cache_dir / filename
 
 
 def _read_creative_cache(
@@ -544,7 +547,7 @@ def analyze_image_creative(
         ad_metadata=ad_metadata,
     )
     cache_file = _creative_cache_file(
-        cfg.cache_dir,
+        cfg.creative_cache_dir,
         asset_type="image",
         asset_sha256=resolved.sha256,
         model_id=model_id,
@@ -602,7 +605,8 @@ def analyze_image_creative(
         request_id=request_id,
     )
     parsed = _parse_vision_payload(llm_resp, _ImageVisionPayload)
-    assert isinstance(parsed, _ImageVisionPayload)
+    if not isinstance(parsed, _ImageVisionPayload):
+        raise TypeError(f"Expected _ImageVisionPayload, got {type(parsed).__name__}")
 
     uncertainties = list(parsed.uncertainties)
     if ocr_res.ocr_status == "ocr_unavailable":
@@ -719,15 +723,23 @@ def analyze_video_creative(
 
     system_prompt = load_prompt("video_analysis_prompt")
     model_id = cfg.nvidia_vision_model
+    effective_max_frames = max(
+        1, cfg.max_video_frames if max_frames is None else int(max_frames)
+    )
     prompt_hash = _compute_prompt_hash(
         system_prompt=system_prompt,
         asset_type="video",
         ad_id=resolved_ad_id,
         campaign_context=campaign_context,
         ad_metadata=ad_metadata,
+        extra_options={
+            "max_frames": effective_max_frames,
+            "run_ocr": run_ocr,
+            "run_asr": run_asr,
+        },
     )
     cache_file = _creative_cache_file(
-        cfg.cache_dir,
+        cfg.creative_cache_dir,
         asset_type="video",
         asset_sha256=resolved.sha256,
         model_id=model_id,
@@ -822,7 +834,8 @@ def analyze_video_creative(
         request_id=request_id,
     )
     parsed = _parse_vision_payload(llm_resp, _VideoVisionPayload)
-    assert isinstance(parsed, _VideoVisionPayload)
+    if not isinstance(parsed, _VideoVisionPayload):
+        raise TypeError(f"Expected _VideoVisionPayload, got {type(parsed).__name__}")
 
     uncertainties = list(parsed.uncertainties)
     if asr_res.transcript_status == "audio_transcript_unavailable":
