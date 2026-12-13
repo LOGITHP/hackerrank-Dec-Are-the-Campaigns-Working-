@@ -19,17 +19,16 @@ python -m pip install -r code/requirements.txt
 ```
 
 ### Configure Environment Variables
-Copy `code/.env.example` to `.env` at the repository root and set your NVIDIA NIM API key (never commit `.env` or hardcode keys):
+Copy `code/.env.example` to `.env` at the repository root and set your API key(s) (never commit `.env` or hardcode keys):
 
 ```bash
 cp code/.env.example .env
-# Edit .env and set NVIDIA_API_KEY=<your-nvidia-nim-key>
+# Edit .env and set GEMINI_API_KEY=<your-gemini-key> and/or NVIDIA_API_KEY=<your-nvidia-nim-key>
 ```
 
 Key configuration variables:
-- `NVIDIA_API_KEY`: API key for NVIDIA NIM (`https://integrate.api.nvidia.com/v1`)
-- `NVIDIA_MAIN_MODEL`: default `nvidia/nemotron-3.5-lightning-30b-a3b`
-- `NVIDIA_VISION_MODEL`: default `nvidia/nemotron-3.5-super-vl-120b-a12b`
+- `NVIDIA_API_KEY`: API key for NVIDIA NIM (`https://integrate.api.nvidia.com/v1`, OCR `nvidia/nemotron-ocr-v2` / `baidu/paddleocr`, main `nvidia/nemotron-3.5-lightning-30b-a3b`, vision `nvidia/nemotron-3.5-super-vl-120b-a12b`)
+- `GEMINI_API_KEY` (and optional `GEMINI_API_KEY1`–`GEMINI_API_KEY3`): Google Gemini OpenAI-compatible keys (`https://generativelanguage.googleapis.com/v1beta/openai/`)
 - `LANGGRAPH_MAX_TOOL_ITERATIONS`: tool-loop bound (default `12`)
 - `CACHE_DIR`: local incremental cache directory (default `.data_cache`)
 
@@ -37,26 +36,37 @@ Key configuration variables:
 
 ## 2. Reproducing `output.csv` & Running Benchmarks
 
-### Reproduce Scored `output.csv` (Single Command)
-Run the full 500-case scored pipeline and execute the 3-layer evaluator (writes `output.csv`, `code/evaluation/evaluation.md`, and `code/evaluation/usage_report.md`):
+### Reproduce Submitted `output.csv` (Single Command)
+Run the winning LLM setup (`G1_flash_lite_v4`: `gemini-3.5-flash-lite` with `v4` compact optimized prompt and automatic `gemini-3.1-flash-lite` quota fallback) across all 500 scored requests and execute the 3-layer evaluator (writes `output.csv`, `code/evaluation/evaluation.md`, and `code/evaluation/usage_report.md`):
 
 ```bash
-python code/main.py --run-all --evaluate
+python code/main.py --run-all --mode llm --model gemini-3.5-flash-lite --vision-model gemini-3.5-flash-lite --prompt-version v4 --workers 4 --evaluate
 ```
 
-### Sample Run & Sequential Model/Prompt Benchmark
-Run the 37-case sample split or execute the strictly sequential 9-variant benchmark matrix (`F`, `A_v1..A_v4`, `C`, `B`, `E`, `D`):
+*(Replace `--workers 4` with `--workers 1` if running with a single API key, or omit `--model`/`--vision-model` to run the default NVIDIA NIM models.)*
+
+### Sample Run & Benchmark Profiles
+Run the 37-case sample split, the 3-variant Gemini benchmark (`F`, `G1_flash_lite_v4`, `G2_flash3_v3`, `G3_hydrogen_v2`), or the full 9-variant NIM matrix:
 
 ```bash
 # Evaluate on the 37 sample requests
 python code/main.py --run-sample --evaluate
 
-# Run the sequential benchmark suite on the sample split (resumable checkpoints in .data_cache/benchmark/)
-python code/main.py --benchmark-sample
+# Run the 3-variant Gemini benchmark comparison on the sample split
+python code/main.py --benchmark-sample --benchmark-profile gemini3 --workers 3
 
 # Run the standalone 3-layer evaluator against an existing output.csv
 python code/evaluation/main.py --output output.csv --dataset-split scored
 ```
+
+### Benchmark Summary (`sample` split = 37 cases; `scored` split = 500 cases)
+- **37-Case Sample Comparison** (full table in `code/evaluation/benchmark_comparison.md`):
+  - `F` (Python-only baseline, excluded from LLM selection): `37/37` (`Challenge Score 1.0000`, `0` tokens)
+  - **`G1_flash_lite_v4`** (`gemini-3.5-flash-lite` + `v4`, **selected LLM winner**): `36/37` (`Challenge Score 0.9730`, `0.0000` hallucination, `$0.0796`, Cost-Norm Perf `452.18`) — single miss was a 6.9s RPM delay subsequently handled via `RetryInfo` parsing.
+  - `G2_flash3_v3` (`gemini-3-flash-preview` + `v3`): `23/37` (`Challenge Score 0.6216`, capped at 20 RPD free-tier quota)
+  - `G3_hydrogen_v2` (`gemini-4-hydrogen` + `v2`): `4/37` (`Challenge Score 0.1081`, capped at 20 RPD free-tier quota)
+  - Partial NVIDIA `A_v1` (`nvidia/nemotron-3.5-lightning-30b-a3b` + `v1`) completed early sample cases cleanly (`~104.7s/case` cold cache) before switching to Gemini under time constraints.
+- **Final 500-Case Scored Run (`output.csv`)**: `500/500` rows generated (`497/500` exact oracle match, `Challenge Score 0.9970`, `Constraint Compliance 1.0000` / `0` violations, `Evidence Correctness 1.0000`, `Output Schema Validity 1.0000`, `Hallucination Rate 0.0000`, `3,031,253` total tokens, `$0.269119` est. cost).
 
 ---
 
@@ -87,9 +97,13 @@ python code/evaluation/main.py --output output.csv --dataset-split scored
 
 | Model ID | Role | Input / 1M | Output / 1M |
 | --- | --- | ---: | ---: |
-| `nvidia/nemotron-3.5-lightning-30b-a3b` | Main reasoning & tool-calling | $0.15 | $0.60 |
+| `gemini-3.5-flash-lite` | Primary LLM & multimodal vision | $0.075 | $0.30 |
+| `gemini-3.1-flash-lite` | Automatic high-quota LLM/vision fallback | $0.075 | $0.30 |
+| `gemini-3-flash-preview` | Gemini 3 Flash benchmark variant | $0.15 | $0.60 |
+| `gemini-4-hydrogen` | Gemini 4 Hydrogen benchmark variant | $0.30 | $1.20 |
+| `nvidia/nemotron-3.5-lightning-30b-a3b` | NVIDIA NIM main model / fallback | $0.15 | $0.60 |
 | `thinkingmachines/inkling-2-mini` | Benchmark comparison candidate | $0.05 | $0.20 |
-| `nvidia/nemotron-3.5-super-vl-120b-a12b` | Multimodal image/video VL | $0.60 | $2.40 |
+| `nvidia/nemotron-3.5-super-vl-120b-a12b` | NVIDIA NIM multimodal VL / fallback | $0.60 | $2.40 |
 | `nvidia/nemotron-ocr-v2` | Creative OCR | $0.10 | $0.10 |
 | `baidu/paddleocr` | OCR fallback | $0.05 | $0.05 |
 | `nvidia/parakeet-tdt-0.6b-v3` | Video audio ASR | $0.10 | $0.10 |
