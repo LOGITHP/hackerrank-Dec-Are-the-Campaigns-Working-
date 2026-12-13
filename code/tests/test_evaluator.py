@@ -518,3 +518,378 @@ def test_cli_evaluate_integration_end_to_end(tmp_path: Path, capsys) -> None:
     assert payload["evaluation"]["evaluator"].startswith("evaluation.main")
     assert payload["evaluation"]["result"]["total_cases"] == 2
     assert payload["evaluation"]["result"]["passed_cases"] == 2
+
+
+def test_cumulative_delta_with_zero_token_clarification_cases(tmp_path: Path) -> None:
+    from evaluation.main import evaluate_run
+
+    sample_rows = _load_sample_rows()[:4]
+    fieldnames = list(sample_rows[0].keys())
+    csv_path = tmp_path / "mixed_batch.csv"
+    _write_csv(csv_path, fieldnames, sample_rows)
+
+    # Batch order: [case_01 (400 tok), case_02 (0 tok NEEDS_CLARIFICATION), case_03 (+600=1000 tok), case_04 (0 tok NEEDS_CLARIFICATION)]
+    batch_results = [
+        {
+            "case_id": sample_rows[0]["case_id"],
+            "status": "COMPLETED",
+            "model_used": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "prompt_version": "v4",
+            "llm_calls_count": 2,
+            "token_usage": {
+                "total_calls": 2,
+                "total_prompt_tokens": 300,
+                "total_completion_tokens": 100,
+                "total_cached_input_tokens": 20,
+                "total_reasoning_tokens": 10,
+                "total_tokens": 400,
+            },
+        },
+        {
+            "case_id": sample_rows[1]["case_id"],
+            "status": "NEEDS_CLARIFICATION",
+            "model_used": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "prompt_version": "v4",
+            "llm_calls_count": 0,
+            "token_usage": {
+                "total_calls": 0,
+                "total_prompt_tokens": 0,
+                "total_completion_tokens": 0,
+                "total_cached_input_tokens": 0,
+                "total_reasoning_tokens": 0,
+                "total_tokens": 0,
+            },
+        },
+        {
+            "case_id": sample_rows[2]["case_id"],
+            "status": "COMPLETED",
+            "model_used": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "prompt_version": "v4",
+            "llm_calls_count": 5,
+            "token_usage": {
+                "total_calls": 5,
+                "total_prompt_tokens": 750,
+                "total_completion_tokens": 250,
+                "total_cached_input_tokens": 50,
+                "total_reasoning_tokens": 30,
+                "total_tokens": 1000,
+            },
+        },
+        {
+            "case_id": sample_rows[3]["case_id"],
+            "status": "NEEDS_CLARIFICATION",
+            "model_used": "nvidia/nemotron-3.5-lightning-30b-a3b",
+            "prompt_version": "v4",
+            "llm_calls_count": 0,
+            "token_usage": {
+                "total_calls": 0,
+                "total_prompt_tokens": 0,
+                "total_completion_tokens": 0,
+                "total_cached_input_tokens": 0,
+                "total_reasoning_tokens": 0,
+                "total_tokens": 0,
+            },
+        },
+    ]
+    auth_usage = {
+        "total_calls": 5,
+        "total_prompt_tokens": 750,
+        "total_completion_tokens": 250,
+        "total_cached_input_tokens": 50,
+        "total_reasoning_tokens": 30,
+        "total_tokens": 1000,
+        "total_estimated_cost_usd": "0.000263",
+        "request_count": 4,
+        "by_model": {},
+    }
+
+    report = evaluate_run(
+        output_csv=csv_path,
+        dataset_dir=DATASET_DIR,
+        cache_dir=tmp_path / "cache",
+        batch_results=batch_results,
+        usage_summary=auth_usage,
+    )
+    by_cid = {r["case_id"]: r for r in report["per_request"]}
+    assert by_cid[sample_rows[0]["case_id"]]["total_tokens"] == 400
+    assert by_cid[sample_rows[0]["case_id"]]["llm_calls"] == 2
+    assert by_cid[sample_rows[1]["case_id"]]["total_tokens"] == 0
+    assert by_cid[sample_rows[1]["case_id"]]["llm_calls"] == 0
+    # Must subtract prev=(400, ...), NOT reset to 0 after zero-token case_02!
+    assert by_cid[sample_rows[2]["case_id"]]["total_tokens"] == 600
+    assert by_cid[sample_rows[2]["case_id"]]["input_tokens"] == 450
+    assert by_cid[sample_rows[2]["case_id"]]["output_tokens"] == 150
+    assert by_cid[sample_rows[2]["case_id"]]["llm_calls"] == 3
+    assert by_cid[sample_rows[3]["case_id"]]["total_tokens"] == 0
+    assert by_cid[sample_rows[3]["case_id"]]["llm_calls"] == 0
+
+
+def test_needs_clarification_trace_scoped_tools_pass_reasoning_verdict(tmp_path: Path) -> None:
+    from evaluation.main import evaluate_run
+
+    sample_rows = _load_sample_rows()
+    fieldnames = list(sample_rows[0].keys())
+    csv_path = tmp_path / "clar_case.csv"
+    _write_csv(csv_path, fieldnames, [sample_rows[0]])
+
+    traces_dir = tmp_path / "traces_clar"
+    traces_dir.mkdir(parents=True, exist_ok=True)
+    clar_events = [
+        {
+            "event_type": "tool_call",
+            "case_id": "case_01",
+            "tool_name": tname,
+            "category": "data",
+            "status": "success",
+            "source_ids": ["case_01"],
+            "summary": f"Ran {tname}",
+        }
+        for tname in (
+            "validate_request",
+            "load_campaign_brief",
+            "build_evidence_package",
+            "extract_campaign_objective",
+        )
+    ] + [
+        {
+            "event_type": "run_summary",
+            "case_id": "case_01",
+            "final_state": "NEEDS_CLARIFICATION",
+            "completed_states": ["RECEIVED", "VALIDATING", "CONTEXT_LOADING", "RULE_EXTRACTION", "NEEDS_CLARIFICATION"],
+            "tool_calls_count": 4,
+            "retry_count": 0,
+            "execution_duration_ms": 25.0,
+        }
+    ]
+    (traces_dir / "case_01.jsonl").write_text(
+        "\n".join(json.dumps(e) for e in clar_events) + "\n",
+        encoding="utf-8",
+    )
+
+    rep = evaluate_run(
+        output_csv=csv_path,
+        dataset_dir=DATASET_DIR,
+        cache_dir=tmp_path / "cache_clar",
+        traces_dir=traces_dir,
+    )
+    l2 = rep["per_request"][0]["layer2"]
+    assert l2["tool_selection_accuracy"] == pytest.approx(1.0)
+    assert l2["tool_argument_accuracy"] == pytest.approx(1.0)
+    assert rep["case_verdicts"][0]["evidence_verdict"] == "PASS"
+    assert rep["case_verdicts"][0]["reasoning_verdict"] == "PASS"
+
+
+def test_proposed_test_uses_planned_rollout_spend_and_catches_status_mismatch(
+    tmp_path: Path,
+) -> None:
+    from decimal import Decimal
+    from evaluation.main import evaluate_run
+    from src.analytics import analyze_ad_and_scope_performance
+    from src.agent.evidence_manager import EvidenceManager
+    from src.decision import optimize_campaign_allocation
+    from src.decision.output_formatter import OUTPUT_CSV_COLUMNS, format_challenge_row
+    from src.data.canonical_models import Decision
+
+    # 1. Multi-slot case_138: test available_for_test_usd evaluated at planned_rollout_spend_usd=spent
+    pkg_138 = build_case_evidence_package_direct("case_138", dataset_dir=DATASET_DIR, cache_dir=tmp_path / "c138")
+    perf_base = analyze_ad_and_scope_performance(pkg_138)
+    allocs_138 = optimize_campaign_allocation(pkg_138, perf_base)
+    spent_138 = sum((a.allocation_usd for a in allocs_138), Decimal("0"))
+    perf_spent = analyze_ad_and_scope_performance(pkg_138, planned_rollout_spend_usd=spent_138)
+    slot = perf_spent.financial_evaluation.recommended_test_slot or perf_spent.financial_evaluation.test_slot_evaluations[0]
+
+    mgr = EvidenceManager(case_id="case_138")
+    dec_138 = Decision(
+        case_id="case_138",
+        allocations=allocs_138,
+        unallocated_budget_usd=max(Decimal("0"), pkg_138.request.budget_usd - spent_138),
+        decision_metrics=mgr.build_decision_metrics(pkg_138, perf_spent),
+        creative_recommendations=[],
+        comparisons=mgr.build_comparisons(pkg_138, perf_spent),
+        evidence_refs=mgr.build_evidence_refs(pkg_138, allocs_138),
+        rationale="Grounded rollout and multi-slot test evaluation for case_138.",
+    )
+    row_ok = format_challenge_row(dec_138)
+    csv_ok = tmp_path / "case138_ok.csv"
+    _write_csv(csv_ok, list(OUTPUT_CSV_COLUMNS), [row_ok])
+    rep_ok = evaluate_run(output_csv=csv_ok, dataset_dir=DATASET_DIR, cache_dir=tmp_path / "c138")
+    assert rep_ok["valid"] is True
+    assert rep_ok["case_verdicts"][0]["reasoning_verdict"] == "PASS"
+
+    # Inject wrong available_for_test_usd (failing planned_rollout_spend_usd check)
+    bad_cmp = json.loads(row_ok["comparisons_json"])
+    for item in bad_cmp:
+        if item.get("status") == "proposed":
+            item["available_for_test_usd"] = float(slot.available_for_test_usd) + 500.0
+    row_bad_slot = dict(row_ok)
+    row_bad_slot["comparisons_json"] = json.dumps(bad_cmp)
+    csv_bad_slot = tmp_path / "case138_bad_slot.csv"
+    _write_csv(csv_bad_slot, list(OUTPUT_CSV_COLUMNS), [row_bad_slot])
+    rep_bad_slot = evaluate_run(output_csv=csv_bad_slot, dataset_dir=DATASET_DIR, cache_dir=tmp_path / "c138")
+    assert rep_bad_slot["valid"] is False
+    assert rep_bad_slot["case_verdicts"][0]["reasoning_verdict"] == "FAIL"
+
+    # 2. Flag confirmed vs pending status mismatch in decision_metrics_json
+    sample_rows = _load_sample_rows()
+    bad_status = dict(sample_rows[0])
+    dms = json.loads(bad_status["decision_metrics_json"])
+    flipped = False
+    for dm in dms:
+        if dm["secondary"]["status"] == "confirmed":
+            dm["secondary"]["status"] = "pending"
+            dm["secondary"]["value"] = None
+            dm["secondary"]["meets_limit"] = None
+            flipped = True
+            break
+    assert flipped
+    bad_status["decision_metrics_json"] = json.dumps(dms)
+    csv_status = tmp_path / "bad_status.csv"
+    _write_csv(csv_status, list(sample_rows[0].keys()), [bad_status])
+    rep_status = evaluate_run(output_csv=csv_status, dataset_dir=DATASET_DIR, cache_dir=tmp_path / "c_stat")
+    assert rep_status["valid"] is False
+    assert rep_status["case_verdicts"][0]["reasoning_verdict"] == "FAIL"
+
+
+def test_standalone_cli_scored_split_enforces_completeness(tmp_path: Path, capsys) -> None:
+    from evaluation.main import main as eval_cli_main
+    from src.agent import run_batch
+
+    out_csv = tmp_path / "partial_scored.csv"
+    run_batch(
+        dataset_split="scored",
+        limit=1,
+        mode="deterministic",
+        dataset_dir=DATASET_DIR,
+        cache_dir=tmp_path / "c_scored",
+        output_path=out_csv,
+    )
+
+    rc_fail = eval_cli_main(
+        [
+            "--output",
+            str(out_csv),
+            "--dataset-split",
+            "scored",
+            "--evaluation-md",
+            str(tmp_path / "eval_fail.md"),
+            "--usage-md",
+            str(tmp_path / "usage_fail.md"),
+        ]
+    )
+    assert rc_fail == 1
+    out_payload = json.loads(capsys.readouterr().out)
+    assert out_payload["valid"] is False
+    assert out_payload["total_cases"] == 500
+    assert out_payload["failed_cases"] >= 499
+
+    rc_partial = eval_cli_main(
+        [
+            "--output",
+            str(out_csv),
+            "--dataset-split",
+            "scored",
+            "--allow-partial",
+            "--evaluation-md",
+            str(tmp_path / "eval_part.md"),
+            "--usage-md",
+            str(tmp_path / "usage_part.md"),
+        ]
+    )
+    assert rc_partial == 0
+    partial_payload = json.loads(capsys.readouterr().out)
+    assert partial_payload["valid"] is True
+    assert partial_payload["total_cases"] == 1
+
+
+def test_oracle_tied_optimal_allocation_equivalence(tmp_path: Path) -> None:
+    from decimal import Decimal
+    from evaluation.main import evaluate_run
+    from src.analytics import analyze_ad_and_scope_performance
+    from src.agent.evidence_manager import EvidenceManager
+    from src.data.canonical_models import Allocation, Decision
+    from src.decision.output_formatter import OUTPUT_CSV_COLUMNS, format_challenge_row
+
+    # Build a clean cost_per_outcome scored case with two fundable variants forced to equal efficiency rate & cap
+    pkg = build_case_evidence_package_direct("case_38", dataset_dir=DATASET_DIR, cache_dir=tmp_path / "c_tie")
+    perf = analyze_ad_and_scope_performance(pkg)
+    fundable = [v for v in perf.variant_metrics if v.eligible_scope and v.bookable and v.secondary_meets_limit is True]
+    assert len(fundable) >= 2, "case_38 must have >= 2 fundable variants for tie test"
+    v_a, v_b = fundable[0], fundable[1]
+    tied_variants = []
+    for v in perf.variant_metrics:
+        if (v.scope_id, v.ad_id) in {(v_a.scope_id, v_a.ad_id), (v_b.scope_id, v_b.ad_id)}:
+            tied_variants.append(
+                v.model_copy(
+                    update={
+                        "total_spend_usd": Decimal("50"),
+                        "total_qualifying_outcomes": 10,
+                        "primary_metric_value": Decimal("5.00"),
+                        "effective_max_spend_usd": pkg.request.budget_usd,
+                    }
+                )
+            )
+        else:
+            tied_variants.append(v.model_copy(update={"bookable": False}))
+    tied_perf = perf.model_copy(update={"variant_metrics": tied_variants})
+
+    mgr = EvidenceManager(case_id="case_38")
+    # Pick v_b at full budget (tied with v_a, while OR-Tools tie-breaks deterministically to v_a)
+    alt_allocs = [
+        Allocation(
+            ad_variant_id=v_b.ad_id,
+            scope_id=v_b.scope_id,
+            allocation_usd=pkg.request.budget_usd,
+        )
+    ]
+    dec_tie = Decision(
+        case_id="case_38",
+        allocations=alt_allocs,
+        unallocated_budget_usd=Decimal("0"),
+        decision_metrics=mgr.build_decision_metrics(pkg, tied_perf),
+        creative_recommendations=[],
+        comparisons=[],
+        evidence_refs=mgr.build_evidence_refs(pkg, alt_allocs),
+        rationale="Tied optimal variant selection with equal CPO and full compliance.",
+    )
+    csv_tie = tmp_path / "tied_opt.csv"
+    _write_csv(csv_tie, list(OUTPUT_CSV_COLUMNS), [format_challenge_row(dec_tie)])
+
+    with patch("evaluation.main.analyze_ad_and_scope_performance", return_value=tied_perf):
+        rep_tie = evaluate_run(
+            output_csv=csv_tie,
+            dataset_dir=DATASET_DIR,
+            cache_dir=tmp_path / "c_tie",
+        )
+    assert rep_tie["valid"] is True
+    assert rep_tie["case_verdicts"][0]["decision_verdict"] == "PASS"
+    assert rep_tie["per_request"][0]["layer1"]["decision_correct"] is True
+
+    # Suboptimal allocation (under-spending budget when equal-rate capacity remains) must still fail
+    sub_allocs = [
+        Allocation(
+            ad_variant_id=v_b.ad_id,
+            scope_id=v_b.scope_id,
+            allocation_usd=Decimal("50"),
+        )
+    ]
+    dec_sub = Decision(
+        case_id="case_38",
+        allocations=sub_allocs,
+        unallocated_budget_usd=pkg.request.budget_usd - Decimal("50"),
+        decision_metrics=mgr.build_decision_metrics(pkg, tied_perf),
+        creative_recommendations=[],
+        comparisons=[],
+        evidence_refs=mgr.build_evidence_refs(pkg, sub_allocs),
+        rationale="Suboptimal under-allocation leaving budget unused.",
+    )
+    csv_sub = tmp_path / "sub_opt.csv"
+    _write_csv(csv_sub, list(OUTPUT_CSV_COLUMNS), [format_challenge_row(dec_sub)])
+    with patch("evaluation.main.analyze_ad_and_scope_performance", return_value=tied_perf):
+        rep_sub = evaluate_run(
+            output_csv=csv_sub,
+            dataset_dir=DATASET_DIR,
+            cache_dir=tmp_path / "c_tie",
+        )
+    assert rep_sub["valid"] is False
+    assert rep_sub["case_verdicts"][0]["decision_verdict"] == "FAIL"
+    assert rep_sub["per_request"][0]["layer1"]["decision_correct"] is False

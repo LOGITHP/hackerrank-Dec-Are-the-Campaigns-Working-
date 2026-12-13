@@ -96,7 +96,9 @@ def _checkpoint_matches(
     *,
     spec: ExperimentSpec,
     dataset_split: str,
+    dataset_dir: Path,
     limit: int | None,
+    llm_judge: bool,
 ) -> bool:
     meta = payload.get("_checkpoint_meta")
     if not isinstance(meta, dict):
@@ -104,7 +106,9 @@ def _checkpoint_matches(
     return (
         meta.get("experiment_id") == spec.experiment_id
         and meta.get("dataset_split") == dataset_split
+        and meta.get("dataset_dir") == str(dataset_dir.resolve())
         and meta.get("limit") == limit
+        and meta.get("llm_judge") == bool(llm_judge)
         and meta.get("mode") == spec.mode
         and meta.get("model") == spec.model
         and meta.get("prompt_version") == spec.prompt_version
@@ -128,7 +132,12 @@ def _execute_one_experiment(
         try:
             cached = json.loads(ckpt_path.read_text(encoding="utf-8"))
             if isinstance(cached, dict) and _checkpoint_matches(
-                cached, spec=spec, dataset_split=dataset_split, limit=limit
+                cached,
+                spec=spec,
+                dataset_split=dataset_split,
+                dataset_dir=dataset_dir,
+                limit=limit,
+                llm_judge=llm_judge,
             ):
                 loaded = ExperimentResult.model_validate(
                     {k: v for k, v in cached.items() if k != "_checkpoint_meta"}
@@ -219,7 +228,9 @@ def _execute_one_experiment(
     ckpt_payload["_checkpoint_meta"] = {
         "experiment_id": spec.experiment_id,
         "dataset_split": dataset_split,
+        "dataset_dir": str(dataset_dir.resolve()),
         "limit": limit,
+        "llm_judge": bool(llm_judge),
         "mode": spec.mode,
         "model": spec.model,
         "prompt_version": spec.prompt_version,

@@ -32,7 +32,11 @@ from src.decision import (  # noqa: E402
     DecisionValidator,
     optimize_campaign_allocation,
 )
-from src.decision.validator import extract_forbidden_temporal_source_ids  # noqa: E402
+from src.decision.optimizer import _variant_efficiency_rate  # noqa: E402
+from src.decision.validator import (  # noqa: E402
+    extract_forbidden_temporal_source_ids,
+    find_matching_fixed_option_subset,
+)
 from src.llm.llm_client import (  # noqa: E402
     DEFAULT_FALLBACK_PRICING,
     DEFAULT_MODEL_PRICING,
@@ -333,6 +337,63 @@ def _alloc_map_from_items(items: Sequence[dict[str, Any]]) -> dict[tuple[str, st
     return out
 
 
+def _compute_allocation_objective_value(
+    allocs: Sequence[Allocation],
+    pkg: CaseEvidencePackage,
+    perf: PerformanceSummary,
+) -> Decimal:
+    """Compute exact deterministic optimization objective value for an allocation list."""
+    if not allocs:
+        return Decimal("0")
+
+    objective = pkg.request.objective
+    if pkg.instructions.fixed_booking_options:
+        matched = find_matching_fixed_option_subset(list(allocs), pkg)
+        if matched is None:
+            return Decimal("-1")
+        if objective == "net_value":
+            fin_by_sa = {
+                (ev.scope_id, ev.ad_id): ev
+                for ev in perf.financial_evaluation.variant_evaluations
+            }
+            vmap = {(v.scope_id, v.ad_id): v for v in perf.variant_metrics}
+            total = Decimal("0")
+            for a in allocs:
+                k = (a.scope_id, a.ad_variant_id)
+                v = vmap.get(k)
+                if v is not None:
+                    total += _variant_efficiency_rate(v, fin_by_sa.get(k), objective) * a.allocation_usd
+            return total
+        if objective == "cost_per_outcome":
+            tot_spend = sum((o.total_spend_usd for o in matched), Decimal("0"))
+            tot_out = sum(o.total_qualifying_outcomes for o in matched)
+            return (Decimal(tot_out) / tot_spend) if tot_spend > Decimal("0") else Decimal("0")
+        return Decimal(sum(o.total_qualifying_outcomes for o in matched))
+
+    vmap = {(v.scope_id, v.ad_id): v for v in perf.variant_metrics}
+    fin_by_sa = {
+        (ev.scope_id, ev.ad_id): ev
+        for ev in perf.financial_evaluation.variant_evaluations
+    }
+    total_obj = Decimal("0")
+    for a in allocs:
+        k = (a.scope_id, a.ad_variant_id)
+        v = vmap.get(k)
+        if v is None:
+            continue
+        fin_ev = fin_by_sa.get(k)
+        if (v.is_indivisible_block or pkg.instructions.is_reservation_alternative_mode) and fin_ev is not None:
+            if objective == "net_value" and fin_ev.projected_net_value_usd is not None:
+                total_obj += fin_ev.projected_net_value_usd
+                continue
+            if objective == "max_confirmed_outcomes" and fin_ev.projected_outcomes is not None:
+                total_obj += Decimal(fin_ev.projected_outcomes)
+                continue
+        rate = _variant_efficiency_rate(v, fin_ev, objective)
+        total_obj += rate * a.allocation_usd
+    return total_obj
+
+
 def _evaluate_layer1_case(
     *,
     case_id: str,
@@ -421,7 +482,12 @@ def _evaluate_layer1_case(
         primary = dm.get("primary") if isinstance(dm.get("primary"), dict) else {}
         p_val = primary.get("value")
         p_stat = primary.get("status")
-        if v.primary_status == "confirmed" and v.primary_metric_value is not None and p_stat == "confirmed":
+        if p_stat != v.primary_status:
+            calc_checks += 1
+            calc_errors.append(
+                f"Primary metric status mismatch for ({scope_id}, {ad_id}): got {p_stat!r}, expected {v.primary_status!r}."
+            )
+        elif v.primary_status == "confirmed" and v.primary_metric_value is not None:
             calc_checks += 1
             if p_val is None or abs(Decimal(str(p_val)) - v.primary_metric_value) > Decimal("0.05"):
                 calc_errors.append(
@@ -434,7 +500,12 @@ def _evaluate_layer1_case(
         secondary = dm.get("secondary") if isinstance(dm.get("secondary"), dict) else {}
         s_val = secondary.get("value")
         s_stat = secondary.get("status")
-        if v.secondary_status == "confirmed" and v.secondary_rate_pct is not None and s_stat == "confirmed":
+        if s_stat != v.secondary_status:
+            calc_checks += 1
+            calc_errors.append(
+                f"Secondary metric status mismatch for ({scope_id}, {ad_id}): got {s_stat!r}, expected {v.secondary_status!r}."
+            )
+        elif v.secondary_status == "confirmed" and v.secondary_rate_pct is not None:
             calc_checks += 1
             if s_val is None or abs(Decimal(str(s_val)) - v.secondary_rate_pct) > Decimal("0.05"):
                 calc_errors.append(
@@ -449,8 +520,13 @@ def _evaluate_layer1_case(
             calc_checks += 1
             calc_errors.append(f"Pending secondary metric for ({scope_id}, {ad_id}) must have null value/meets_limit.")
 
-    # Proposed test cost & deadline verification when deterministic slot/cost exists
-    fin = perf.financial_evaluation
+    # Proposed test cost & deadline verification evaluated at planned_rollout_spend_usd=spent
+    effective_perf = (
+        analyze_ad_and_scope_performance(pkg, planned_rollout_spend_usd=spent)
+        if spent > Decimal("0") and perf.financial_evaluation.planned_rollout_spend_usd != spent
+        else perf
+    )
+    fin = effective_perf.financial_evaluation
     slot = fin.recommended_test_slot or (fin.test_slot_evaluations[0] if fin.test_slot_evaluations else None)
     for cmp_item in cmp_items:
         if str(cmp_item.get("status") or "").strip().lower() != "proposed":
@@ -466,6 +542,29 @@ def _evaluate_layer1_case(
             if got_cost is None or abs(got_cost - expected_cost) > Decimal("0.05"):
                 calc_errors.append(
                     f"Proposed test estimated_cost_usd={got_cost} != expected {expected_cost}."
+                )
+        expected_avail = (
+            slot.available_for_test_usd
+            if slot is not None and slot.available_for_test_usd is not None
+            else fin.available_for_test_usd
+        )
+        if "available_for_test_usd" in cmp_item and cmp_item["available_for_test_usd"] is not None:
+            calc_checks += 1
+            got_avail = to_decimal(cmp_item["available_for_test_usd"], field_name="available_for_test_usd")
+            if got_avail is None or abs(got_avail - expected_avail) > Decimal("0.05"):
+                calc_errors.append(
+                    f"Proposed test available_for_test_usd={got_avail} != expected {expected_avail}."
+                )
+        expected_fits_budget = (
+            slot.fits_budget
+            if slot is not None and slot.fits_budget is not None
+            else fin.question_test_fits_budget
+        )
+        if "fits_budget" in cmp_item and expected_fits_budget is not None:
+            calc_checks += 1
+            if bool(cmp_item["fits_budget"]) != bool(expected_fits_budget):
+                calc_errors.append(
+                    f"Proposed test fits_budget={cmp_item['fits_budget']} != expected {expected_fits_budget}."
                 )
         if "fits_deadline" in cmp_item and slot is not None and slot.fits_deadline is not None:
             calc_checks += 1
@@ -488,18 +587,37 @@ def _evaluate_layer1_case(
         ref_allocs = json.loads(sample_reference_row["allocations_json"])
         ref_map = _alloc_map_from_items(ref_allocs)
         ref_unalloc = to_decimal(sample_reference_row["unallocated_budget_usd"], field_name="unallocated_budget_usd")
+        if actual_map != ref_map:
+            decision_errors.append(f"Allocation mismatch vs {matched_source}: got {actual_map}, expected {ref_map}.")
+        if actual_unalloc is None or ref_unalloc is None or round_decimal(actual_unalloc) != round_decimal(ref_unalloc):
+            decision_errors.append(
+                f"Unallocated budget mismatch vs {matched_source}: got {actual_unalloc}, expected {ref_unalloc}."
+            )
     else:
         matched_source = "oracle_baseline"
         oracle_allocs = optimize_campaign_allocation(pkg, perf)
         ref_map = {(a.scope_id, a.ad_variant_id): a.allocation_usd for a in oracle_allocs}
         ref_unalloc = max(Decimal("0"), pkg.request.budget_usd - sum(ref_map.values(), Decimal("0")))
-
-    if actual_map != ref_map:
-        decision_errors.append(f"Allocation mismatch vs {matched_source}: got {actual_map}, expected {ref_map}.")
-    if actual_unalloc is None or ref_unalloc is None or round_decimal(actual_unalloc) != round_decimal(ref_unalloc):
-        decision_errors.append(
-            f"Unallocated budget mismatch vs {matched_source}: got {actual_unalloc}, expected {ref_unalloc}."
-        )
+        if actual_map != ref_map or actual_unalloc is None or round_decimal(actual_unalloc) != round_decimal(ref_unalloc):
+            # Allow tied optimal allocations when constraints are 100% satisfied and objective value matches oracle
+            oracle_obj = _compute_allocation_objective_value(oracle_allocs, pkg, perf)
+            actual_obj = _compute_allocation_objective_value(allocs, pkg, perf)
+            tied_optimal = (
+                len(constraint_errors) == 0
+                and schema_ok
+                and abs(actual_obj - oracle_obj) <= Decimal("0.0001")
+                and (not ref_map or bool(actual_map))
+            )
+            if not tied_optimal:
+                if actual_map != ref_map:
+                    decision_errors.append(
+                        f"Allocation mismatch vs {matched_source}: got {actual_map} (obj={actual_obj}), "
+                        f"expected {ref_map} (obj={oracle_obj})."
+                    )
+                if actual_unalloc is None or round_decimal(actual_unalloc) != round_decimal(ref_unalloc):
+                    decision_errors.append(
+                        f"Unallocated budget mismatch vs {matched_source}: got {actual_unalloc}, expected {ref_unalloc}."
+                    )
 
     constraint_violations = len(constraint_errors)
     if constraint_violations == 0:
@@ -539,7 +657,22 @@ def _evaluate_layer1_case(
     )
 
 
-def _expected_tools_for_case(pkg: CaseEvidencePackage) -> set[str]:
+def _expected_tools_for_case(
+    pkg: CaseEvidencePackage,
+    *,
+    final_state: str | None = None,
+) -> set[str]:
+    """Return expected tool names for a case, scoped for early NEEDS_CLARIFICATION/FAILED stops."""
+    if final_state == "NEEDS_CLARIFICATION":
+        return {
+            "validate_request",
+            "load_campaign_brief",
+            "build_evidence_package",
+            "extract_campaign_objective",
+        }
+    if final_state == "FAILED":
+        return {"validate_request"}
+
     expected = set(_CORE_REQUIRED_TOOLS)
     if pkg.ab_comparisons:
         expected.add("load_ab_tests")
@@ -692,6 +825,7 @@ def _evaluate_layer2_case(
     repaired = False
     relevant_steps: list[str] = []
     trace_meta: dict[str, Any] = {}
+    called_names: set[str] = set()
 
     if trace_available and trace_path is not None:
         events = TraceManager.load_trace(trace_path)
@@ -707,7 +841,8 @@ def _evaluate_layer2_case(
         repaired = bool(val_events[-1].get("repaired", False)) if val_events else (retry_count > 0)
 
         called_names = {str(tc.get("tool_name") or "") for tc in tool_events if tc.get("tool_name")}
-        expected_tools = _expected_tools_for_case(pkg)
+        final_state_str = str(run_sum.get("final_state") or "").strip() or None
+        expected_tools = _expected_tools_for_case(pkg, final_state=final_state_str)
         missing_tools = sorted(expected_tools - called_names)
         if expected_tools:
             tool_selection_accuracy = round(len(expected_tools & called_names) / len(expected_tools), 6)
@@ -779,8 +914,7 @@ def _evaluate_layer2_case(
         ]
 
     evidence_correctness = (len(evidence_errors) == 0) and (
-        not trace_available
-        or ("load_campaign_brief" in {str(e.get("tool_name")) for e in TraceManager.load_trace(trace_path)} if trace_path else True)
+        not trace_available or ("load_campaign_brief" in called_names)
     )
     evidence_verdict: Literal["PASS", "FAIL"] = "PASS" if evidence_correctness else "FAIL"
 
@@ -905,7 +1039,7 @@ def _extract_per_case_usage_from_results(
                 raw_by_case[cid] = d
                 ordered_dicts.append(d)
 
-    # Detect cumulative shared-ledger snapshots (non-decreasing totals matching authoritative total)
+    # Detect cumulative shared-ledger snapshots, skipping zero-token cases (e.g. NEEDS_CLARIFICATION)
     auth_tokens = int(authoritative_usage.get("total_tokens", 0) or 0)
     snaps = [
         (
@@ -914,16 +1048,17 @@ def _extract_per_case_usage_from_results(
             int((d.get("token_usage") or {}).get("total_completion_tokens", 0) or 0),
             int((d.get("token_usage") or {}).get("total_cached_input_tokens", 0) or 0),
             int((d.get("token_usage") or {}).get("total_reasoning_tokens", 0) or 0),
-            int((d.get("token_usage") or {}).get("total_calls", 0) or 0),
+            int(d.get("llm_calls_count", (d.get("token_usage") or {}).get("total_calls", 0)) or 0),
         )
         for d in ordered_dicts
     ]
+    active_snaps = [s for s in snaps if s[0] > 0 or s[5] > 0]
     is_cumulative = (
-        len(snaps) > 1
+        len(active_snaps) > 1
         and auth_tokens > 0
-        and snaps[-1][0] == auth_tokens
-        and all(snaps[i][0] >= snaps[i - 1][0] for i in range(1, len(snaps)))
-        and sum(s[0] for s in snaps) > auth_tokens
+        and active_snaps[-1][0] == auth_tokens
+        and all(active_snaps[i][0] >= active_snaps[i - 1][0] for i in range(1, len(active_snaps)))
+        and sum(s[0] for s in active_snaps) > auth_tokens
     )
 
     per_case: dict[str, dict[str, Any]] = {}
@@ -938,15 +1073,18 @@ def _extract_per_case_usage_from_results(
         reas = int(d.get("reasoning_tokens", tu.get("total_reasoning_tokens", 0)) or 0)
         llm_calls = int(d.get("llm_calls_count", tu.get("total_calls", 0)) or 0)
 
-        if is_cumulative and d in ordered_dicts:
+        if is_cumulative and cid in raw_by_case:
             cur = (tot, inp, out, cached, reas, llm_calls)
-            tot = max(0, cur[0] - prev[0])
-            inp = max(0, cur[1] - prev[1])
-            out = max(0, cur[2] - prev[2])
-            cached = max(0, cur[3] - prev[3])
-            reas = max(0, cur[4] - prev[4])
-            llm_calls = max(0, cur[5] - prev[5])
-            prev = cur
+            if cur[0] > 0 or cur[5] > 0:
+                tot = max(0, cur[0] - prev[0])
+                inp = max(0, cur[1] - prev[1])
+                out = max(0, cur[2] - prev[2])
+                cached = max(0, cur[3] - prev[3])
+                reas = max(0, cur[4] - prev[4])
+                llm_calls = max(0, cur[5] - prev[5])
+                prev = cur
+            else:
+                tot = inp = out = cached = reas = llm_calls = 0
 
         per_case[cid] = {
             "model": str(d.get("model_used") or "deterministic"),
@@ -1100,7 +1238,7 @@ def evaluate_run(
     if expected_case_ids is not None:
         target_case_ids = list(expected_case_ids)
         enforce_completeness = True if require_complete_split is None else bool(require_complete_split)
-    elif require_complete_split is True:
+    elif require_complete_split is True or (dataset_split is not None and require_complete_split is None):
         if eff_split == "sample":
             target_case_ids = sample_req_ids
         elif eff_split == "scored":
@@ -1150,6 +1288,12 @@ def evaluate_run(
 
     if duplicate_case_ids:
         top_errors.append(f"Duplicate case_ids in output CSV: {duplicate_case_ids}")
+    if enforce_completeness:
+        unexpected_ids = sorted(set(row_by_id) - set(target_case_ids))
+        if unexpected_ids:
+            top_errors.append(
+                f"Unexpected case_ids not belonging to split '{eff_split}': {unexpected_ids[:10]}"
+            )
     if tuple(fieldnames) != OUTPUT_CSV_COLUMNS:
         top_errors.append(f"Invalid CSV header {tuple(fieldnames)} != {OUTPUT_CSV_COLUMNS}")
 
@@ -1686,6 +1830,11 @@ def main(argv: list[str] | None = None) -> int:
         help="Run sequential model/prompt benchmark suite on sample split.",
     )
     parser.add_argument("--limit", type=int, default=None, help="Optional case limit for benchmark.")
+    parser.add_argument(
+        "--allow-partial",
+        action="store_true",
+        help="Allow partial subset when --dataset-split is specified without failing completeness.",
+    )
     parser.add_argument("--no-resume", action="store_true", help="Ignore existing benchmark checkpoints.")
     args = parser.parse_args(argv)
 
@@ -1696,10 +1845,16 @@ def main(argv: list[str] | None = None) -> int:
         print(json.dumps(bench, indent=2, default=str))
         return 0
 
+    req_complete = (
+        (args.limit is None and not args.allow_partial)
+        if args.dataset_split is not None
+        else None
+    )
     report = evaluate_run(
         output_csv=args.output,
         traces_dir=args.traces_dir,
         dataset_split=args.dataset_split,
+        require_complete_split=req_complete,
         llm_judge=args.llm_judge,
         write_reports=True,
         evaluation_md_path=args.evaluation_md,
