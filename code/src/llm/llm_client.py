@@ -1667,6 +1667,9 @@ class NVIDIANIMClient:
         last_exc: Exception | None = None
         response: LLMResponse | None = None
         for idx, candidate in enumerate(candidates):
+            with self._capability_lock:
+                if "daily_quota" in self._runtime_unsupported.get(candidate, set()) and idx + 1 < len(candidates):
+                    continue
             try:
                 response = self._execute_completion(
                     model=candidate,
@@ -1683,6 +1686,10 @@ class NVIDIANIMClient:
                     response.fallback_reason = f"fallback_from_{primary_model}"
                 break
             except (openai.NotFoundError, openai.RateLimitError) as exc:
+                if isinstance(exc, openai.RateLimitError) and (
+                    "perday" in str(exc).lower() or "generaterequestsperday" in str(exc).lower()
+                ):
+                    self._mark_runtime_unsupported(candidate, "daily_quota")
                 last_exc = exc
                 logger.warning(
                     "Model %s unavailable or rate-limited; trying fallback if configured: %s",
@@ -1733,6 +1740,9 @@ class NVIDIANIMClient:
         candidates = self._ordered_candidates(target_model, self._fallback_chat_models)
         last_exc: Exception | None = None
         for idx, candidate in enumerate(candidates):
+            with self._capability_lock:
+                if "daily_quota" in self._runtime_unsupported.get(candidate, set()) and idx + 1 < len(candidates):
+                    continue
             try:
                 resp = self._execute_completion(
                     model=candidate,
@@ -1751,6 +1761,10 @@ class NVIDIANIMClient:
                     resp.fallback_reason = f"fallback_from_{target_model}"
                 return resp
             except (openai.NotFoundError, openai.RateLimitError) as exc:
+                if isinstance(exc, openai.RateLimitError) and (
+                    "perday" in str(exc).lower() or "generaterequestsperday" in str(exc).lower()
+                ):
+                    self._mark_runtime_unsupported(candidate, "daily_quota")
                 last_exc = exc
                 if idx + 1 >= len(candidates):
                     raise
@@ -1780,7 +1794,11 @@ class NVIDIANIMClient:
         fallback_reason_override: str | None = None,
     ) -> tuple[LLMResponse | None, list[str]]:
         rejection_reasons: list[str] = []
-        for candidate in candidates:
+        for idx, candidate in enumerate(candidates):
+            with self._capability_lock:
+                if "daily_quota" in self._runtime_unsupported.get(candidate, set()) and idx + 1 < len(candidates):
+                    rejection_reasons.append(f"{candidate}: daily quota exhausted")
+                    continue
             caps = self.check_model_capabilities(candidate)
             if not caps.available:
                 rejection_reasons.append(f"{candidate}: unavailable in /models")
@@ -1817,7 +1835,11 @@ class NVIDIANIMClient:
                 openai.UnprocessableEntityError,
             ) as exc:
                 if isinstance(exc, openai.RateLimitError) or _is_modality_or_model_rejection(exc):
-                    if not isinstance(exc, openai.RateLimitError):
+                    if isinstance(exc, openai.RateLimitError) and (
+                        "perday" in str(exc).lower() or "generaterequestsperday" in str(exc).lower()
+                    ):
+                        self._mark_runtime_unsupported(candidate, "daily_quota")
+                    elif not isinstance(exc, openai.RateLimitError):
                         self._mark_runtime_unsupported(candidate, modality)
                     msg = redact_secrets(str(exc), secrets=self._secrets())
                     logger.warning(

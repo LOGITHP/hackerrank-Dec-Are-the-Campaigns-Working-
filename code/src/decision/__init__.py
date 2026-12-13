@@ -16,6 +16,7 @@ from src.decision.output_formatter import (
 from src.decision.repair import repair_allocation, repair_invalid_decision
 from src.decision.validator import (
     DecisionValidator,
+    compute_allocation_objective_value,
     extract_forbidden_temporal_source_ids,
     validate_decision_constraints,
 )
@@ -24,6 +25,7 @@ __all__ = [
     "DecisionValidator",
     "OUTPUT_CSV_COLUMNS",
     "cents_to_decimal",
+    "compute_allocation_objective_value",
     "extract_forbidden_temporal_source_ids",
     "format_challenge_row",
     "is_variant_fundable",

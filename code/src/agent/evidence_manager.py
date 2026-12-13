@@ -334,8 +334,47 @@ class EvidenceManager:
     ) -> list[dict[str, Any]]:
         """Assemble grounded creative_recommendations_json entries without future leaks or overclaiming."""
         blocked = forbidden_ids if forbidden_ids is not None else extract_forbidden_temporal_source_ids(pkg)
-        recs: list[dict[str, Any]] = []
+        allowed_ids: set[str] = {pkg.case_id, pkg.request.campaign_id}
+        if pkg.campaign_brief and pkg.campaign_brief.brief_file:
+            allowed_ids.add(pkg.campaign_brief.brief_file)
+        for sc in pkg.eligible_scopes:
+            allowed_ids.add(sc.scope_id)
+        for ad in pkg.campaign_ads:
+            allowed_ids.add(ad.ad_id)
+        ad_default_source: dict[str, str] = {}
+        for d in (*pkg.deliveries, *pkg.peer_deliveries):
+            for cand_id in (d.delivery_id, d.ad_id, d.scope_id):
+                if cand_id not in blocked:
+                    allowed_ids.add(cand_id)
+            if d.ad_id not in ad_default_source and d.ad_id not in blocked:
+                ad_default_source[d.ad_id] = d.ad_id
+            for rep in (d.target_outcome, d.target_secondary, *d.funnel_snapshots):
+                if rep is not None and rep.report_id not in blocked:
+                    allowed_ids.add(rep.report_id)
+            for seg in d.video_segments:
+                if seg.segment_report_id not in blocked:
+                    allowed_ids.add(seg.segment_report_id)
+                    ad_default_source.setdefault(d.ad_id, seg.segment_report_id)
+        for ab in pkg.ab_comparisons:
+            if ab.comparison_id not in blocked:
+                allowed_ids.add(ab.comparison_id)
+        if creative_evidence:
+            for rec in creative_evidence.get("evidence_records", []):
+                if isinstance(rec, dict):
+                    rsid = str(rec.get("source_id") or "").strip()
+                    if rsid and rsid not in blocked:
+                        allowed_ids.add(rsid)
+            for rec in creative_evidence.get("creative_recommendations", []):
+                if isinstance(rec, dict):
+                    rsid = str(rec.get("source_id") or "").strip()
+                    vad = str(rec.get("ad_variant_id") or "").strip()
+                    if rsid and rsid not in blocked:
+                        allowed_ids.add(rsid)
+                        if vad:
+                            ad_default_source.setdefault(vad, rsid)
+        allowed_ids -= blocked
 
+        recs: list[dict[str, Any]] = []
         for item in llm_recs or []:
             if not isinstance(item, dict):
                 continue
@@ -346,17 +385,25 @@ class EvidenceManager:
             change = sanitize_text(item.get("proposed_change") or "", single_line=True)
             if not element or not change:
                 continue
+            vad = item.get("ad_variant_id")
+            vad_str = str(vad).strip() if vad is not None else ""
+            cleaned_sid = sid.strip() if isinstance(sid, str) and sid.strip() else ""
+            if cleaned_sid not in allowed_ids:
+                cleaned_sid = (
+                    ad_default_source.get(vad_str)
+                    or (vad_str if vad_str in allowed_ids else "")
+                    or pkg.case_id
+                )
             entry: dict[str, Any] = {
-                "ad_variant_id": item.get("ad_variant_id"),
+                "ad_variant_id": vad,
                 "element": element,
                 "proposed_change": change,
+                "source_id": cleaned_sid,
             }
             if item.get("reference"):
                 entry["reference"] = sanitize_text(item["reference"], single_line=True)
             if item.get("reason"):
                 entry["reason"] = sanitize_text(item["reason"], single_line=True)
-            if isinstance(sid, str) and sid.strip():
-                entry["source_id"] = sid.strip()
             recs.append(entry)
 
         if recs:

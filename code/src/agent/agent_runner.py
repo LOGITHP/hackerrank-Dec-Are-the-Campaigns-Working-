@@ -232,12 +232,17 @@ def run_batch(
                 )
             chat_fbs = (
                 [
-                    "gemini-3.1-flash-lite",
-                    *(
-                        ["minimaxai/minimax-m3.1-flash", "nvidia/nemotron-3.5-lightning-30b-a3b"]
-                        if w_cfg.nvidia_api_key.strip()
-                        else []
-                    ),
+                    m
+                    for m in (
+                        "gemini-3.5-flash-lite",
+                        "gemini-3.1-flash-lite",
+                        *(
+                            ["minimaxai/minimax-m3.1-flash", "nvidia/nemotron-3.5-lightning-30b-a3b"]
+                            if w_cfg.nvidia_api_key.strip()
+                            else []
+                        ),
+                    )
+                    if m != w_cfg.nvidia_main_model
                 ]
                 if w_cfg.nvidia_main_model.lower().startswith(("gemini-", "gemma-"))
                 else []

@@ -26,7 +26,11 @@ from src.analytics import PerformanceSummary, analyze_ad_and_scope_performance
 from src.config import Settings, load_prompt_variant
 from src.data.canonical_models import Allocation, Decision, EvidenceRecord
 from src.decision.output_formatter import format_challenge_row
-from src.decision.validator import extract_forbidden_temporal_source_ids
+from src.decision.validator import (
+    DecisionValidator,
+    compute_allocation_objective_value,
+    extract_forbidden_temporal_source_ids,
+)
 from src.llm.llm_client import (
     LLMClientError,
     NVIDIANIMClient,
@@ -1392,14 +1396,37 @@ def build_full_agent_graph(
         fallback_allocs = list(opt_out.get("allocations", []))
         chosen_allocs = fallback_allocs
         diagnostic_note: str | None = None
+        pkg, perf = _load_pkg_and_perf(state)
         if use_proposed:
             raw_proposed = strategy["proposed_allocations"]
             try:
                 if not isinstance(raw_proposed, list):
                     raise TypeError("proposed_allocations must be a list")
-                for item in raw_proposed:
-                    Allocation.model_validate(item)
-                chosen_allocs = list(raw_proposed)
+                proposed_objs = [Allocation.model_validate(item) for item in raw_proposed]
+                fallback_objs = [Allocation.model_validate(item) for item in fallback_allocs]
+                probe_decision = _build_decision_dict(
+                    pkg=pkg,
+                    performance=perf,
+                    allocations_raw=raw_proposed,
+                    strategy=strategy,
+                    creative_evidence=state.get("creative_evidence", {}),
+                )
+                probe_val = DecisionValidator().validate(
+                    Decision.model_validate(probe_decision), pkg, perf
+                )
+                if probe_val.valid and fallback_objs:
+                    prop_obj_val = compute_allocation_objective_value(proposed_objs, pkg, perf)
+                    opt_obj_val = compute_allocation_objective_value(fallback_objs, pkg, perf)
+                    if prop_obj_val + Decimal("0.0001") < opt_obj_val:
+                        chosen_allocs = fallback_allocs
+                        diagnostic_note = (
+                            "LLM candidate was strictly suboptimal vs deterministic OR-Tools optimum; "
+                            "upgraded to OR-Tools optimal allocation."
+                        )
+                    else:
+                        chosen_allocs = list(raw_proposed)
+                else:
+                    chosen_allocs = list(raw_proposed)
             except (ValidationError, TypeError, ValueError) as exc:
                 diagnostic_note = sanitize_text(
                     f"Malformed LLM proposed_allocations fell back to deterministic OR-Tools solution: {exc}",
@@ -1417,7 +1444,6 @@ def build_full_agent_graph(
             refs_acc=refs,
             summary="Evaluate projected outcomes and net value of chosen allocation",
         )
-        pkg, perf = _load_pkg_and_perf(state)
         decision_draft = _build_decision_dict(
             pkg=pkg,
             performance=perf,

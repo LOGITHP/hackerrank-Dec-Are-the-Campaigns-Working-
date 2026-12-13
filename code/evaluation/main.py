@@ -30,12 +30,11 @@ from src.data.canonical_models import Allocation, Decision, EvidenceRecord  # no
 from src.decision import (  # noqa: E402
     OUTPUT_CSV_COLUMNS,
     DecisionValidator,
+    compute_allocation_objective_value,
     optimize_campaign_allocation,
 )
-from src.decision.optimizer import _variant_efficiency_rate  # noqa: E402
 from src.decision.validator import (  # noqa: E402
     extract_forbidden_temporal_source_ids,
-    find_matching_fixed_option_subset,
 )
 from src.llm.llm_client import (  # noqa: E402
     DEFAULT_FALLBACK_PRICING,
@@ -346,55 +345,7 @@ def _compute_allocation_objective_value(
     perf: PerformanceSummary,
 ) -> Decimal:
     """Compute exact deterministic optimization objective value for an allocation list."""
-    if not allocs:
-        return Decimal("0")
-
-    objective = pkg.request.objective
-    if pkg.instructions.fixed_booking_options:
-        matched = find_matching_fixed_option_subset(list(allocs), pkg)
-        if matched is None:
-            return Decimal("-1")
-        if objective == "net_value":
-            fin_by_sa = {
-                (ev.scope_id, ev.ad_id): ev
-                for ev in perf.financial_evaluation.variant_evaluations
-            }
-            vmap = {(v.scope_id, v.ad_id): v for v in perf.variant_metrics}
-            total = Decimal("0")
-            for a in allocs:
-                k = (a.scope_id, a.ad_variant_id)
-                v = vmap.get(k)
-                if v is not None:
-                    total += _variant_efficiency_rate(v, fin_by_sa.get(k), objective) * a.allocation_usd
-            return total
-        if objective == "cost_per_outcome":
-            tot_spend = sum((o.total_spend_usd for o in matched), Decimal("0"))
-            tot_out = sum(o.total_qualifying_outcomes for o in matched)
-            return (Decimal(tot_out) / tot_spend) if tot_spend > Decimal("0") else Decimal("0")
-        return Decimal(sum(o.total_qualifying_outcomes for o in matched))
-
-    vmap = {(v.scope_id, v.ad_id): v for v in perf.variant_metrics}
-    fin_by_sa = {
-        (ev.scope_id, ev.ad_id): ev
-        for ev in perf.financial_evaluation.variant_evaluations
-    }
-    total_obj = Decimal("0")
-    for a in allocs:
-        k = (a.scope_id, a.ad_variant_id)
-        v = vmap.get(k)
-        if v is None:
-            continue
-        fin_ev = fin_by_sa.get(k)
-        if (v.is_indivisible_block or pkg.instructions.is_reservation_alternative_mode) and fin_ev is not None:
-            if objective == "net_value" and fin_ev.projected_net_value_usd is not None:
-                total_obj += fin_ev.projected_net_value_usd
-                continue
-            if objective == "max_confirmed_outcomes" and fin_ev.projected_outcomes is not None:
-                total_obj += Decimal(fin_ev.projected_outcomes)
-                continue
-        rate = _variant_efficiency_rate(v, fin_ev, objective)
-        total_obj += rate * a.allocation_usd
-    return total_obj
+    return compute_allocation_objective_value(allocs, pkg, perf)
 
 
 def _evaluate_layer1_case(
