@@ -25,6 +25,7 @@ from src.media.asset_loader import (
 )
 
 logger = logging.getLogger(__name__)
+_UNAVAILABLE_ASR_URLS: set[str] = set()
 
 _PLACEHOLDER_KEYS: frozenset[str] = frozenset(
     {
@@ -371,6 +372,17 @@ def transcribe_audio_file(
             warnings=["NVIDIA_ASR_URL is empty; ASR skipped."],
         )
 
+    if http_client is None and asr_url in _UNAVAILABLE_ASR_URLS:
+        msg = f"NVIDIA ASR unavailable (cached 404/405 for {asr_url})"
+        return AsrResult(
+            transcript_status="audio_transcript_unavailable",
+            transcript=None,
+            model=model_id,
+            provider="nvidia_asr",
+            error=msg,
+            warnings=[msg],
+        )
+
     wav_bytes = wav_file.read_bytes()
     secrets = (api_key,)
     retry_cfg = RetryConfig(max_retries=cfg.llm_max_retries)
@@ -422,6 +434,13 @@ def transcribe_audio_file(
         )
     except Exception as exc:
         latency_ms = (time.perf_counter() - t0) * 1000.0
+        if (
+            http_client is None
+            and isinstance(exc, httpx.HTTPStatusError)
+            and exc.response is not None
+            and exc.response.status_code in (404, 405)
+        ):
+            _UNAVAILABLE_ASR_URLS.add(asr_url)
         if ledger is not None:
             ledger.record_error(
                 model=model_id,

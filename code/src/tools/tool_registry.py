@@ -2,10 +2,12 @@
 
 from __future__ import annotations
 
+import contextvars
 import json
 import threading
 import time
-from collections.abc import Callable, Iterable, Sequence
+from collections.abc import Callable, Iterable, Iterator, Sequence
+from contextlib import contextmanager
 from pathlib import Path
 from typing import Any, Literal
 
@@ -273,6 +275,26 @@ def open_pandas_loader(
     )
 
 
+_CASE_PKG_CACHE: contextvars.ContextVar[
+    dict[tuple[str, str, str], CaseEvidencePackage] | None
+] = contextvars.ContextVar("tool_registry_case_pkg_cache", default=None)
+
+
+@contextmanager
+def use_case_package_cache() -> Iterator[dict[tuple[str, str, str], CaseEvidencePackage]]:
+    """Scope an in-memory CaseEvidencePackage cache across one case or batch run."""
+    existing = _CASE_PKG_CACHE.get()
+    if existing is not None:
+        yield existing
+        return
+    scoped: dict[tuple[str, str, str], CaseEvidencePackage] = {}
+    token = _CASE_PKG_CACHE.set(scoped)
+    try:
+        yield scoped
+    finally:
+        _CASE_PKG_CACHE.reset(token)
+
+
 def load_case_package(
     case_id: str,
     *,
@@ -282,12 +304,22 @@ def load_case_package(
 ) -> CaseEvidencePackage:
     """Load or build the deterministic CaseEvidencePackage for one case_id."""
     cfg = resolve_settings(dataset_dir=dataset_dir, cache_dir=cache_dir)
-    return build_case_evidence_package_direct(
+    cache = _CASE_PKG_CACHE.get()
+    key = (case_id, str(cfg.dataset_dir), str(cfg.cache_dir))
+    if cache is not None:
+        if force_sync:
+            cache.clear()
+        elif key in cache:
+            return cache[key]
+    pkg = build_case_evidence_package_direct(
         case_id,
         dataset_dir=cfg.dataset_dir,
         cache_dir=cfg.cache_dir,
         force_sync=force_sync,
     )
+    if cache is not None:
+        cache[key] = pkg
+    return pkg
 
 
 def _active_secrets() -> tuple[str, ...]:

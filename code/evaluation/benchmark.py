@@ -146,6 +146,11 @@ def _execute_one_experiment(
         except Exception:
             pass
 
+    print(
+        f"[benchmark] Starting {spec.experiment_id}: {spec.label} (split={dataset_split}, mode={spec.mode})",
+        file=sys.stderr,
+        flush=True,
+    )
     exp_out_csv = benchmark_dir / f"{spec.experiment_id}_output.csv"
     exp_traces_dir = benchmark_dir / "traces" / spec.experiment_id
     batch_summary = run_batch(

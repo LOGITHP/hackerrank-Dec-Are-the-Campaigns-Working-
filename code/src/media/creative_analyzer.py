@@ -671,10 +671,18 @@ def _collect_video_frame_ocr(
     if not extracted.frames:
         return [], "ocr_unavailable"
 
+    frames_for_ocr = extracted.frames
+    if len(frames_for_ocr) > 3:
+        frames_for_ocr = [
+            frames_for_ocr[0],
+            frames_for_ocr[len(frames_for_ocr) // 2],
+            frames_for_ocr[-1],
+        ]
+
     overlays: list[str] = []
     seen: set[str] = set()
     any_ok = False
-    for idx, frame in enumerate(extracted.frames):
+    for idx, frame in enumerate(frames_for_ocr):
         ocr_res = run_ocr_on_image(
             frame.image_bytes,
             settings=settings,

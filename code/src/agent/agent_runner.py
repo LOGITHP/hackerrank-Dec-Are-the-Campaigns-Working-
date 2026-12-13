@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import sys
 import time
 from pathlib import Path
 from typing import Any, Literal, Sequence
@@ -13,7 +14,7 @@ from src.agent.orchestrator import CaseRunResult, build_full_agent_graph
 from src.config import Settings
 from src.decision.output_formatter import write_output_csv
 from src.llm.llm_client import NVIDIANIMClient, TokenUsageLedger
-from src.tools.tool_registry import ToolRegistry, resolve_settings
+from src.tools.tool_registry import ToolRegistry, resolve_settings, use_case_package_cache
 
 
 def _result_from_final_state(final_state: dict[str, Any]) -> CaseRunResult:
@@ -123,7 +124,8 @@ def run_case(
         model_used=cfg.nvidia_main_model,
     )
     recursion_limit = max(60, 35 + max(0, int(max_retries)) * 5)
-    final_state = graph.invoke(initial_state, config={"recursion_limit": recursion_limit})
+    with use_case_package_cache():
+        final_state = graph.invoke(initial_state, config={"recursion_limit": recursion_limit})
     return _result_from_final_state(final_state)
 
 
@@ -195,33 +197,41 @@ def run_batch(
     clarification_cases = 0
     failed_cases = 0
 
-    for cid in target_ids:
-        res = run_case(
-            cid,
-            dataset_dir=cfg.dataset_dir,
-            cache_dir=cfg.cache_dir,
-            registry=registry,
-            llm_client=effective_client,
-            settings=cfg,
-            mode=mode,
-            model=cfg.nvidia_main_model,
-            prompt_version=prompt_version,
-            force_sync=False,
-            max_retries=max_retries,
-            max_tool_iterations=max_tool_iterations,
-            traces_dir=traces_dir,
-            compiled_graph=compiled_graph,
-        )
-        results.append(res)
-        if res.status == "COMPLETED":
-            completed_cases += 1
-        elif res.status == "NEEDS_CLARIFICATION":
-            clarification_cases += 1
-        else:
-            failed_cases += 1
+    total_cases = len(target_ids)
+    with use_case_package_cache():
+        for idx, cid in enumerate(target_ids, start=1):
+            res = run_case(
+                cid,
+                dataset_dir=cfg.dataset_dir,
+                cache_dir=cfg.cache_dir,
+                registry=registry,
+                llm_client=effective_client,
+                settings=cfg,
+                mode=mode,
+                model=cfg.nvidia_main_model,
+                prompt_version=prompt_version,
+                force_sync=False,
+                max_retries=max_retries,
+                max_tool_iterations=max_tool_iterations,
+                traces_dir=traces_dir,
+                compiled_graph=compiled_graph,
+            )
+            results.append(res)
+            if res.status == "COMPLETED":
+                completed_cases += 1
+            elif res.status == "NEEDS_CLARIFICATION":
+                clarification_cases += 1
+            else:
+                failed_cases += 1
 
-        if res.csv_row is not None and res.status != "FAILED":
-            csv_rows.append(res.csv_row)
+            if res.csv_row is not None and res.status != "FAILED":
+                csv_rows.append(res.csv_row)
+            print(
+                f"[{dataset_split}:{mode}:{prompt_version} {idx}/{total_cases}] "
+                f"{cid} -> {res.status} ({res.duration_ms:.0f}ms, tokens={res.token_usage.get('total_tokens', 0)})",
+                file=sys.stderr,
+                flush=True,
+            )
 
     # Always write output.csv (even if empty -> header only) so stale files never remain.
     write_output_csv(csv_rows, out_csv)
