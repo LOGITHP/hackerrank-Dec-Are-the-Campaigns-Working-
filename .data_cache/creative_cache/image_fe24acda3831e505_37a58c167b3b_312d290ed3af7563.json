@@ -1,0 +1,65 @@
+{
+  "cache_key": {
+    "asset_sha256": "fe24acda3831e505153c723d89e9e56fa6adddc9e090254ba65a2d2d8404466b",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "312d290ed3af75639119ada0be9b194d75763dafb6bc2f8723225a97b132d105"
+  },
+  "cached_at": "2026-12-13T13:25:56.918650+00:00",
+  "result": {
+    "asset_id": "ad_75:discover-kangoo-28046608111677272.jpg",
+    "ad_id": "ad_75",
+    "asset_type": "image",
+    "main_subject": "A white Renault Kangoo Van positioned centrally against a gradient grey background.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "RENAULT KANGOO VAN",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Renault Kangoo Van",
+      "secondary_element": "Headline text (RENAULT KANGOO VAN)",
+      "tertiary_element": "Renault diamond logo in bottom right"
+    },
+    "message_clarity": 0.85,
+    "campaign_alignment": 0.7,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clean and minimalist design",
+      "Clear product visibility",
+      "Strong brand presence with prominent logo and typography"
+    ],
+    "weaknesses": [
+      "Lacks a clear call-to-action (CTA)",
+      "No specific offer or engagement details visible"
+    ],
+    "observations": [
+      "The van is shown in white on a neutral studio-style background",
+      "Renault logo appears both on the front grille and as a large graphic element in the bottom right corner"
+    ],
+    "uncertainties": [
+      "Exact trim level cannot be definitively confirmed from the exterior view alone",
+      "Whether this specific version is the E-Tech electric variant is not explicitly labeled in the text"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "RENAULT",
+      "KANGOO VAN",
+      "KANGOO ANN"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Bottom right corner and center of the vehicle's front grille",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+    "asset_sha256": "fe24acda3831e505153c723d89e9e56fa6adddc9e090254ba65a2d2d8404466b",
+    "prompt_hash": "312d290ed3af75639119ada0be9b194d75763dafb6bc2f8723225a97b132d105",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

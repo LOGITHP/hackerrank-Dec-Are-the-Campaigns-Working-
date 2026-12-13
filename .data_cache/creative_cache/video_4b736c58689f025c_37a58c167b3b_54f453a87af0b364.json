@@ -1,0 +1,122 @@
+{
+  "cache_key": {
+    "asset_sha256": "4b736c58689f025cc7bbd5288845167dfdccc734f601bd87d1fef7f49fd187a6",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "54f453a87af0b36431990e96da3e5dea48bb994203679af184f4bb06bdf49b56"
+  },
+  "cached_at": "2026-12-13T11:44:05.998377+00:00",
+  "result": {
+    "asset_id": "ad_117:soundgear-sisters-getaway-1148597707925628.mp4",
+    "ad_id": "ad_117",
+    "asset_type": "video",
+    "duration_seconds": 43.067,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 10.7,
+        "scene": "Airport terminal entry",
+        "visual_description": "A woman walks through an airport terminal carrying luggage and holding the camera in selfie mode, smiling.",
+        "text_overlay": "My fiance picked",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 10.7,
+        "end_seconds": 13.3,
+        "scene": "Airport greeting",
+        "visual_description": "The woman embraces her sister inside the airport terminal, holding luggage.",
+        "text_overlay": "I have a yes sister",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 13.3,
+        "end_seconds": 21.5,
+        "scene": "Outdoor running / 5K",
+        "visual_description": "Two women running outdoors on a sunny street, wearing athletic gear and open-ear headphones.",
+        "text_overlay": "and do a 5K",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 21.5,
+        "end_seconds": 25.2,
+        "scene": "Night concert / festival",
+        "visual_description": "The two women dancing and enjoying a music festival or concert at night under bright stage lighting.",
+        "text_overlay": "And she was like",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 25.2,
+        "end_seconds": 32.2,
+        "scene": "Night celebration",
+        "visual_description": "A woman dances outdoors at night near a stage or crowd with colorful lighting.",
+        "text_overlay": "like we both needed",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 32.2,
+        "end_seconds": 39.7,
+        "scene": "Outdoor running day",
+        "visual_description": "Close up of a woman running outdoors with blue open-ear headphones clearly visible on her ear.",
+        "text_overlay": "to talk and",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 39.7,
+        "end_seconds": 43.0,
+        "scene": "Photo review / editing screen",
+        "visual_description": "A tablet screen showing a photo of the two sisters in front of fireworks, with a JBL brand logo sticker in the corner.",
+        "text_overlay": "which was so",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.75,
+    "message_clarity": 0.7,
+    "product_visibility": 0.6,
+    "cta_visibility": 0.1,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.65,
+    "creative_strengths": [
+      "Engaging user-generated content (UGC) style travel and lifestyle narrative",
+      "Clear integration of the product during active lifestyle shots (running)",
+      "Strong emotional connection showcasing sisterly bonding and shared activities"
+    ],
+    "creative_weaknesses": [
+      "Lack of clear spoken transcript or audio narration in the provided metadata",
+      "Absence of an explicit call-to-action (CTA)",
+      "Product brand is subtle and might be missed by casual viewers until the very end"
+    ],
+    "confidence": 0.85,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "SSSU",
+      "like we both needed",
+      "ITOP",
+      "I",
+      "have a yes sister"
+    ],
+    "uncertainties": [
+      "Audio transcript was unavailable, limiting analysis of spoken dialogue details",
+      "Exact timestamp for call-to-action is absent as no spoken or text CTA appeared",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+    "asset_sha256": "4b736c58689f025cc7bbd5288845167dfdccc734f601bd87d1fef7f49fd187a6",
+    "prompt_hash": "54f453a87af0b36431990e96da3e5dea48bb994203679af184f4bb06bdf49b56",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      10.733,
+      13.3,
+      21.467,
+      25.2,
+      32.2,
+      39.667,
+      43.033
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "My fiance picked up at the airport to go on a sister getaway.",
+    "closing_frame_summary": "A tablet displays a photo of the two sisters hugging with fireworks in the background, featuring a JBL logo sticker."
+  }
+}

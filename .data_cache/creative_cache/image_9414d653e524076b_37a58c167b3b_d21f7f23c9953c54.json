@@ -1,0 +1,69 @@
+{
+  "cache_key": {
+    "asset_sha256": "9414d653e524076b956c1c3d8d7ae76eb603e9555f6ec33fefab3b640895a415",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "d21f7f23c9953c54d97c3075f0a291baf96940087f656231db6ca173655cdd2f"
+  },
+  "cached_at": "2026-12-13T12:00:47.049308+00:00",
+  "result": {
+    "asset_id": "ad_33:stack-leatherette-fit-and-finish-2566306807184176-05.jpg",
+    "ad_id": "ad_33",
+    "asset_type": "image",
+    "main_subject": "Exploded view of phone case materials and camera control features",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "Always In Control",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Exploded material layers of the phone case",
+      "secondary_element": "Headline and subheadline text at the top left",
+      "tertiary_element": "Brand logo at the top right"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.8,
+    "visual_quality": 0.95,
+    "strengths": [
+      "Clean, minimalist layout with professional product rendering",
+      "Clear callouts explaining the product's internal layers and materials",
+      "Strong value proposition focusing on control and material quality"
+    ],
+    "weaknesses": [
+      "No explicit call to action (CTA) present in the image"
+    ],
+    "observations": [
+      "The image shows an exploded 3D-style diagram of a pinkish-red phone case highlighting layers like Matte Glass, Metal Frame, Silicone, Printed Circuit Board, and Silicone Coating.",
+      "Brand logo 'DX' is located in the top right corner."
+    ],
+    "uncertainties": [
+      "Exact brand identity beyond the stylized 'DX' monogram is not fully spelled out in text."
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "Always In Control",
+      "DX",
+      "Intuitive Camera Control For Effortless Interaction.",
+      "100",
+      "Matte Glass",
+      "Metal Frame",
+      "Silicone",
+      "Printed Circuit Board",
+      "Silicone Coating"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top right corner",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg",
+    "asset_sha256": "9414d653e524076b956c1c3d8d7ae76eb603e9555f6ec33fefab3b640895a415",
+    "prompt_hash": "d21f7f23c9953c54d97c3075f0a291baf96940087f656231db6ca173655cdd2f",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

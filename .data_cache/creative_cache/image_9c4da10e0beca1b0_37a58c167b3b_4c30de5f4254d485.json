@@ -1,0 +1,70 @@
+{
+  "cache_key": {
+    "asset_sha256": "9c4da10e0beca1b0b9a2e599e97571a2522e463030147905b445d904bdb1e0ec",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "4c30de5f4254d485cf658b53df0b4c2036983d4703907614d8381cf71dae96da"
+  },
+  "cached_at": "2026-12-13T11:45:09.607081+00:00",
+  "result": {
+    "asset_id": "ad_72:parbhani-parlour-1705825387657865.jpg",
+    "ad_id": "ad_72",
+    "asset_type": "image",
+    "main_subject": "Amul Parlour grand opening announcement in Parbhani, Maharashtra",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "ALL OF AMUL. ALL IN ONE PLACE.",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline text and illustration of Amul parlour storefront",
+      "secondary_element": "Location announcement text",
+      "tertiary_element": "Red map pin icon"
+    },
+    "message_clarity": 0.95,
+    "campaign_alignment": 0.8,
+    "visual_quality": 0.85,
+    "strengths": [
+      "Clear branding with recognizable Amul mascot and logo",
+      "Specific location address provided for local targeting",
+      "Clean layout and high contrast colors"
+    ],
+    "weaknesses": [
+      "No direct call-to-action (CTA) text present",
+      "No specific promotional offer displayed"
+    ],
+    "observations": [
+      "The ad highlights a newly opened physical parlour with its exact address",
+      "Store interior displaying various Amul products is visible"
+    ],
+    "uncertainties": [
+      "Exact opening date is not visible"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "ALL OF AMUL.",
+      "ALL IN ONE PLACE.",
+      "Amul",
+      "Amull",
+      "Milk",
+      "AMUL PARLOUR NOW OPEN AT",
+      "VIDYA NAGAR, NANDKHEDA ROAD, PARBHANI, MAHARASHTRA -431001"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top center on the storefront signboard",
+    "offer_visibility": null,
+    "distractions": [
+      "Red and white dotted pattern at the bottom frame edge"
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/amul/parbhani-parlour-1705825387657865.jpg",
+    "asset_sha256": "9c4da10e0beca1b0b9a2e599e97571a2522e463030147905b445d904bdb1e0ec",
+    "prompt_hash": "4c30de5f4254d485cf658b53df0b4c2036983d4703907614d8381cf71dae96da",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "cache_key": {
+    "asset_sha256": "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "2cb0b4a986fa2330b4e0669bd412b18a00823ad0d13c09253d332ee85b01accc"
+  },
+  "cached_at": "2026-12-13T13:31:04.495551+00:00",
+  "result": {
+    "asset_id": "ad_85:apparel-first-order-2747340085716616.jpg",
+    "ad_id": "ad_85",
+    "asset_type": "image",
+    "main_subject": "A young man wearing a black Nike polo shirt against a plain light grey background.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The model wearing the black polo shirt",
+      "secondary_element": "The Nike logo on the chest",
+      "tertiary_element": null
+    },
+    "message_clarity": 0.2,
+    "campaign_alignment": 0.1,
+    "visual_quality": 0.9,
+    "strengths": [
+      "High-quality, professional studio photography",
+      "Clear product visibility",
+      "Clean, minimalist aesthetic"
+    ],
+    "weaknesses": [
+      "No text, headline, or call-to-action",
+      "Lack of campaign context or promotional messaging",
+      "Does not communicate a specific offer or value proposition"
+    ],
+    "observations": [
+      "The image is a standard product catalog shot",
+      "The Nike logo is clearly visible on the left chest",
+      "There is no branding or text related to Flipkart or an app-first order incentive"
+    ],
+    "uncertainties": [
+      "It is unclear how this specific image relates to a 'first app order' campaign without additional overlays or context"
+    ],
+    "confidence": 1.0,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Left chest of the shirt",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+    "asset_sha256": "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46",
+    "prompt_hash": "2cb0b4a986fa2330b4e0669bd412b18a00823ad0d13c09253d332ee85b01accc",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

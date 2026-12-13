@@ -1,0 +1,70 @@
+{
+  "cache_key": {
+    "asset_sha256": "9cbb12cb2f6e639f51b6b21e70e61bf560bd34804bf26165ff4c13316f29eca5",
+    "model_id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "prompt_hash": "9862771851fd3bc88378f00d326a553369ce501824b71ad714e3aedbc874ec51"
+  },
+  "cached_at": "2026-12-13T10:58:41.586316+00:00",
+  "result": {
+    "asset_id": "ad_08:apple-holiday-assortment-1332346628909092.jpg",
+    "ad_id": "ad_08",
+    "asset_type": "image",
+    "main_subject": "Apple holiday product assortment featuring iPhones, MacBook, and AirTag",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "Give the gift of whoa!",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline text 'Give the gift of whoa!'",
+      "secondary_element": "Three iPhones with colorful cases",
+      "tertiary_element": "MacBook and AirTag product tiles"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.4,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clear holiday-themed headline",
+      "High-quality product photography",
+      "Good color contrast between products and background",
+      "Multiple product categories showcased"
+    ],
+    "weaknesses": [
+      "No visible call-to-action button or text",
+      "No retailer branding visible despite campaign context mentioning Target",
+      "No pricing or offer details",
+      "No pickup slot or location information visible"
+    ],
+    "observations": [
+      "Image shows three iPhones with orange, black, and yellow cases",
+      "MacBook displayed open on green background",
+      "AirTag displayed on green background",
+      "Headline centered at top in black text",
+      "Beige/cream background color",
+      "Apple logos visible on product backs"
+    ],
+    "uncertainties": [
+      "Whether this is specifically a Target ad despite campaign context mentioning Target",
+      "If there are additional frames or carousel elements not visible in this static image"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "Give the gift of whoa!"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Apple logos visible on back of iPhone cases, MacBook lid area, and AirTag surface",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "asset_path": "media/target/apple-holiday-assortment-1332346628909092.jpg",
+    "asset_sha256": "9cbb12cb2f6e639f51b6b21e70e61bf560bd34804bf26165ff4c13316f29eca5",
+    "prompt_hash": "9862771851fd3bc88378f00d326a553369ce501824b71ad714e3aedbc874ec51",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

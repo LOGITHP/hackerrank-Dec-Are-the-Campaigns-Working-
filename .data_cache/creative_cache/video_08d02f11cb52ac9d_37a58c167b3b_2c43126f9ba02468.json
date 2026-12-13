@@ -1,0 +1,103 @@
+{
+  "cache_key": {
+    "asset_sha256": "08d02f11cb52ac9dce6da9fce9ba23812b932fb6633b96cbd634d91009188d23",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "2c43126f9ba0246870fc579f760b012ce585b756b08b2cae679faaf548d28976"
+  },
+  "cached_at": "2026-12-13T13:29:18.163716+00:00",
+  "result": {
+    "asset_id": "ad_192:scheduled-pickup-1094349916323568.mp4",
+    "ad_id": "ad_192",
+    "asset_type": "video",
+    "duration_seconds": 10.0,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 2.033,
+        "scene": "Opening Hook",
+        "visual_description": "A smiling woman holding up a Starbucks iced green drink towards the camera.",
+        "text_overlay": "STARBUCKS REWARDS",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 2.033,
+        "end_seconds": 4.033,
+        "scene": "Product demonstration",
+        "visual_description": "Close-up of a person holding a smartphone and car keys outdoors.",
+        "text_overlay": "Order ahead in the app",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 4.033,
+        "end_seconds": 7.367,
+        "scene": "Feature showcase",
+        "visual_description": "Macro shot of coffee swirling with milk, displaying schedule and pickup time options.",
+        "text_overlay": "Pick the time that works for you",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 7.367,
+        "end_seconds": 10.0,
+        "scene": "Call to Action",
+        "visual_description": "Close-up coffee surface background with app download prompt.",
+        "text_overlay": "Download the app and join",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.8,
+    "message_clarity": 0.9,
+    "product_visibility": 0.8,
+    "cta_visibility": 0.9,
+    "cta_timestamp_seconds": 7.367,
+    "campaign_alignment": 0.85,
+    "creative_strengths": [
+      "Clear value proposition regarding mobile ordering and pickup times",
+      "High-quality visual transitions between lifestyle and product shots",
+      "Strong branding present throughout"
+    ],
+    "creative_weaknesses": [
+      "Audio transcript unavailable limiting multi-sensory analysis",
+      "Fast pacing might require re-watching to absorb all text details"
+    ],
+    "confidence": 0.95,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "STARBUCKS' REWARDS",
+      "[FUNKY MUSIC]",
+      "Pick the time that",
+      "works for you",
+      "Pickup time",
+      "3-6 mins",
+      "or schedule",
+      "ASAP in 3-6 mins",
+      "Download",
+      "the app",
+      "and join",
+      "At participating stores.Ressrictions applyy See Starbucks.com/rewards/terms for detailss"
+    ],
+    "uncertainties": [
+      "Exact spoken audio content is unavailable due to missing transcript.",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "asset_sha256": "08d02f11cb52ac9dce6da9fce9ba23812b932fb6633b96cbd634d91009188d23",
+    "prompt_hash": "2c43126f9ba0246870fc579f760b012ce585b756b08b2cae679faaf548d28976",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      2.033,
+      2.5,
+      4.033,
+      5.0,
+      7.367,
+      7.767,
+      9.967
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "A smiling customer holding up a Starbucks beverage to camera.",
+    "closing_frame_summary": "Coffee background with text overlay 'Download the app and join' and Starbucks Rewards branding."
+  }
+}

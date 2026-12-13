@@ -1,0 +1,65 @@
+{
+  "cache_key": {
+    "asset_sha256": "555558fb98409d134305b82e0a97e9c6b32d1a08da4d2c454493972ef3d4e929",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "b9a7ff841013eb2882cbc0e4c7ef684de727fc1d512d1b5a0c4e5fa331ab7d94"
+  },
+  "cached_at": "2026-12-13T13:42:26.799864+00:00",
+  "result": {
+    "asset_id": "ad_05:wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+    "ad_id": "ad_05",
+    "asset_type": "image",
+    "main_subject": "A woman standing next to a white dresser with multiple drawers open, gesturing towards it.",
+    "brand_visible": false,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The woman",
+      "secondary_element": "The white dresser",
+      "tertiary_element": "The open drawers and items inside"
+    },
+    "message_clarity": 0.5,
+    "campaign_alignment": 0.6,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clear, high-quality photography",
+      "Strong human element creates relatability",
+      "The open drawers clearly demonstrate the furniture's function"
+    ],
+    "weaknesses": [
+      "No brand identification",
+      "No call to action or instructional text",
+      "The purpose of the image (wall-anchoring safety) is not explicitly communicated without external context"
+    ],
+    "observations": [
+      "The woman is gesturing with her hand, possibly indicating a warning or instruction",
+      "The dresser is shown in a slightly unstable-looking position due to the open drawers",
+      "No text is present in the image"
+    ],
+    "uncertainties": [
+      "The specific intent of the woman's gesture is ambiguous without accompanying text",
+      "It is unclear if this is intended to be a safety warning or a product demonstration"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": null,
+    "offer_visibility": null,
+    "distractions": [
+      "The clutter inside the drawers might distract from the structural focus of the furniture"
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+    "asset_sha256": "555558fb98409d134305b82e0a97e9c6b32d1a08da4d2c454493972ef3d4e929",
+    "prompt_hash": "b9a7ff841013eb2882cbc0e4c7ef684de727fc1d512d1b5a0c4e5fa331ab7d94",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "cache_key": {
+    "asset_sha256": "5f5dc21e8c6925dad8cd04a84ce4e2d41fc129476507396210f61b27bc8a14ae",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "354769e19ed1ce6ca35a6f15e8aa7b46a8eae93258aea7abb111915c5fbbc53c"
+  },
+  "cached_at": "2026-12-13T11:52:02.000706+00:00",
+  "result": {
+    "asset_id": "ad_76:kangoo-electric-test-drive-958576530566999.jpg",
+    "ad_id": "ad_76",
+    "asset_type": "image",
+    "main_subject": "A white Renault Kangoo E-Tech Electric van parked outdoors against a backdrop of modern buildings.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "RENAULT KANGOO E-TECH ELECTRIC",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "White Renault Kangoo E-Tech Electric van",
+      "secondary_element": "Headline text in upper left",
+      "tertiary_element": "Renault logo in lower right"
+    },
+    "message_clarity": 0.85,
+    "campaign_alignment": 0.7,
+    "visual_quality": 0.85,
+    "strengths": [
+      "Clean product display",
+      "Clear branding with logo and vehicle name",
+      "Professional lighting and setting"
+    ],
+    "weaknesses": [
+      "No call-to-action text visible",
+      "No specific offer or next steps provided for test drives"
+    ],
+    "observations": [
+      "The vehicle is clearly shown parked in an urban environment.",
+      "The Renault diamond logo is prominently displayed in the lower right.",
+      "The text overlays clearly state the model name."
+    ],
+    "uncertainties": [
+      "Exact trim level cannot be confirmed beyond the exterior E-Tech Electric badge and styling."
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "RENAULT KANGOO",
+      "E-TECH ELECTRIC"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Lower right corner",
+    "offer_visibility": "Not visible",
+    "distractions": [
+      "Harsh diagonal shadow cutting across the lower portion of the image"
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+    "asset_sha256": "5f5dc21e8c6925dad8cd04a84ce4e2d41fc129476507396210f61b27bc8a14ae",
+    "prompt_hash": "354769e19ed1ce6ca35a6f15e8aa7b46a8eae93258aea7abb111915c5fbbc53c",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

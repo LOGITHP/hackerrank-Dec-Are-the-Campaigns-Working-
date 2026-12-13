@@ -1,0 +1,71 @@
+{
+  "cache_key": {
+    "asset_sha256": "ed212e2f50c41f0e578bb2216f518f11baaf5faa44a54157422d616297410221",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "421607e8d52cac69a7a3d7ad10adb3e77d4aed4fcf9df8b01a04b1c2bd1f9585"
+  },
+  "cached_at": "2026-12-13T11:46:12.867497+00:00",
+  "result": {
+    "asset_id": "ad_09:apple-watch-series-12-1413050974101019.jpg",
+    "ad_id": "ad_09",
+    "asset_type": "image",
+    "main_subject": "Apple Watch Series 12 showing heart rate sensing features",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "The most accurate heart rate sensing in a wearable.",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline and New badge",
+      "secondary_element": "Apple Watch Series 12 product close-up",
+      "tertiary_element": "Brand logo and small legal text"
+    },
+    "message_clarity": 0.95,
+    "campaign_alignment": 0.8,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clean minimalist design characteristic of the brand",
+      "Clear product focus with close-up view",
+      "Strong value proposition in headline"
+    ],
+    "weaknesses": [
+      "No explicit call-to-action text",
+      "No holiday pickup availability mentioned as requested by context"
+    ],
+    "observations": [
+      "Features two views of the watch showing both the screen and the green sensor light on the back",
+      "Includes standard legal disclaimer text at the bottom"
+    ],
+    "uncertainties": [
+      "Exact URL in disclaimer text has minor artifact blurring"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "New",
+      "The most accurate heart rate sensing",
+      "in a wearable.",
+      "62",
+      "WATCH SERIES 12",
+      "Appie Watch Series 12 requires iPhone 11 or later with iOS 27 or latec Apple-conducted study  of",
+      "heart rate accuracy  Juy-Aug  200,  uinn wwerrates commeeccallyaaaaaaable    o  uune 2222.",
+      "Visit httpo//apple.comHHAAccrracy"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Center below the product image",
+    "offer_visibility": null,
+    "distractions": [
+      "None"
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/target/apple-watch-series-12-1413050974101019.jpg",
+    "asset_sha256": "ed212e2f50c41f0e578bb2216f518f11baaf5faa44a54157422d616297410221",
+    "prompt_hash": "421607e8d52cac69a7a3d7ad10adb3e77d4aed4fcf9df8b01a04b1c2bd1f9585",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

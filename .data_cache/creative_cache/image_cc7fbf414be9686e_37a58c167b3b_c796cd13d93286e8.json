@@ -1,0 +1,61 @@
+{
+  "cache_key": {
+    "asset_sha256": "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "c796cd13d93286e89b5e47f719b1c01983e0b3d87217cb8e451d8709824ffe8a"
+  },
+  "cached_at": "2026-12-13T11:40:28.430158+00:00",
+  "result": {
+    "asset_id": "ad_85:apparel-first-order-2747340085716616.jpg",
+    "ad_id": "ad_85",
+    "asset_type": "image",
+    "main_subject": "A male model wearing a black polo shirt against a plain background",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Model wearing the black polo shirt",
+      "secondary_element": "Nike swoosh logo on the shirt",
+      "tertiary_element": "Plain light background"
+    },
+    "message_clarity": 0.5,
+    "campaign_alignment": 0.4,
+    "visual_quality": 0.8,
+    "strengths": [
+      "Clean product display",
+      "Clear brand visibility via logo",
+      "Professional studio lighting"
+    ],
+    "weaknesses": [
+      "Lack of text overlays, headlines, or call-to-action",
+      "No specific offer or promotional incentive visible"
+    ],
+    "observations": [
+      "The model is centrally positioned",
+      "The Nike logo is clearly visible on the left chest of the polo shirt",
+      "No text or promotional messaging is present in the image"
+    ],
+    "uncertainties": [
+      "Specific product pricing or delivery terms are not visible"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Upper left chest on the polo shirt",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+    "asset_sha256": "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46",
+    "prompt_hash": "c796cd13d93286e89b5e47f719b1c01983e0b3d87217cb8e451d8709824ffe8a",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

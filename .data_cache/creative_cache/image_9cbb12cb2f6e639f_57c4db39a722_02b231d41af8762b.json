@@ -1,0 +1,72 @@
+{
+  "cache_key": {
+    "asset_sha256": "9cbb12cb2f6e639f51b6b21e70e61bf560bd34804bf26165ff4c13316f29eca5",
+    "model_id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "prompt_hash": "02b231d41af8762b1a9aa3c6ece1d165a2dfde364efaeeef24f59e4866540353"
+  },
+  "cached_at": "2026-12-13T10:58:19.165776+00:00",
+  "result": {
+    "asset_id": "ad_06:apple-holiday-assortment-1332346628909092.jpg",
+    "ad_id": "ad_06",
+    "asset_type": "image",
+    "main_subject": "Apple holiday product assortment featuring three iPhones, a MacBook, and an AirTag",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "Give the gift of whoa!",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline text 'Give the gift of whoa!' at top center",
+      "secondary_element": "Three iPhone models in orange, black, and yellow arranged horizontally",
+      "tertiary_element": "Two square product tiles below showing a MacBook and an AirTag"
+    },
+    "message_clarity": 0.95,
+    "campaign_alignment": 0.35,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clear holiday-themed headline",
+      "High-quality product photography with clean background",
+      "Strong color contrast between devices and background",
+      "Multiple Apple product categories displayed",
+      "Centered, readable typography"
+    ],
+    "weaknesses": [
+      "No visible call-to-action button or text",
+      "No Target retailer branding visible despite campaign context mentioning Target",
+      "No pricing, offer details, or pickup slot information",
+      "No conversion-oriented elements visible"
+    ],
+    "observations": [
+      "Image displays three iPhone models in distinct colors: orange, black, and yellow",
+      "Apple logos are visible on the back of each iPhone, on the MacBook lid, and on the AirTag",
+      "Bottom left tile shows a MacBook with a colorful abstract display",
+      "Bottom right tile shows a circular AirTag on a dark green background",
+      "Background is a solid light beige/cream color",
+      "Headline is centered at the top in black sans-serif text"
+    ],
+    "uncertainties": [
+      "Whether this is Target co-branded creative or Apple-only creative used within a Target campaign",
+      "If a CTA exists outside the visible image frame",
+      "Specific iPhone models and generations shown"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "Give the gift of whoa!"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Apple logos on the rear of each iPhone, on the MacBook lid, and centered on the AirTag",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "asset_path": "media/target/apple-holiday-assortment-1332346628909092.jpg",
+    "asset_sha256": "9cbb12cb2f6e639f51b6b21e70e61bf560bd34804bf26165ff4c13316f29eca5",
+    "prompt_hash": "02b231d41af8762b1a9aa3c6ece1d165a2dfde364efaeeef24f59e4866540353",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "cache_key": {
+    "asset_sha256": "a2df500572ea8c0ce9c336acfbc6d9ef93f4d2ad3a80897f7fb1cb822d1217c3",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "56711916c901a2ff2774a1ef8c6adcd2ea14cd1cb322ff83581dc99f3bec312e"
+  },
+  "cached_at": "2026-12-13T11:46:01.908249+00:00",
+  "result": {
+    "asset_id": "ad_11:airpods-max-sound-waves-3648227128660176.jpg",
+    "ad_id": "ad_11",
+    "asset_type": "image",
+    "main_subject": "AirPods Max 2 headphones nested in multiple colors creating a wave-like or tunnel effect",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "AirPods Max 2",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Nested AirPods Max 2 headphones in various colors",
+      "secondary_element": "Apple logo and 'AirPods Max 2' text at the top",
+      "tertiary_element": "Plain light background"
+    },
+    "message_clarity": 0.95,
+    "campaign_alignment": 0.8,
+    "visual_quality": 0.95,
+    "strengths": [
+      "Clean, minimalist Apple-style aesthetic",
+      "Creative nesting visual demonstrates multiple color options effectively",
+      "Clear product naming and brand presence"
+    ],
+    "weaknesses": [
+      "No call to action (CTA)",
+      "No pricing or purchase information visible"
+    ],
+    "observations": [
+      "The headphones are layered concentrically to resemble sound waves or color options cascading",
+      "Apple logo is positioned directly to the left of the text headline at the top center"
+    ],
+    "uncertainties": [
+      "Exact release date or purchasing link absent from the creative"
+    ],
+    "confidence": 0.98,
+    "ocr_text": [
+      "AirPods Max 2"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top center, next to the headline text",
+    "offer_visibility": "None",
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/target/airpods-max-sound-waves-3648227128660176.jpg",
+    "asset_sha256": "a2df500572ea8c0ce9c336acfbc6d9ef93f4d2ad3a80897f7fb1cb822d1217c3",
+    "prompt_hash": "56711916c901a2ff2774a1ef8c6adcd2ea14cd1cb322ff83581dc99f3bec312e",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

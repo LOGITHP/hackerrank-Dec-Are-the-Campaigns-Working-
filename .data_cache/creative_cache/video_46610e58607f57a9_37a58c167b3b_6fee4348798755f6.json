@@ -1,0 +1,114 @@
+{
+  "cache_key": {
+    "asset_sha256": "46610e58607f57a96862153b7f4da939d22b9127288c64ecdc7800546e414e4d",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "6fee4348798755f63028e35151ec7f48668934e95ff9d21266333f7a0608175b"
+  },
+  "cached_at": "2026-12-13T12:12:24.417463+00:00",
+  "result": {
+    "asset_id": "ad_67:festive-plans-1-1141689365129194.mp4",
+    "ad_id": "ad_67",
+    "asset_type": "video",
+    "duration_seconds": 6.0,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 1.48,
+        "scene": "Animated party scene with reindeer and festive characters dancing.",
+        "visual_description": "An illustrated holiday scene showing dancing reindeer, a person in reindeer antlers, and a person holding a Red Bull can under fairy lights.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 1.48,
+        "end_seconds": 2.8,
+        "scene": "Continued dancing and celebration.",
+        "visual_description": "The characters continue dancing with musical notes floating around them.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 2.8,
+        "end_seconds": 3.68,
+        "scene": "Close-up of a reindeer dancing and turning around.",
+        "visual_description": "A reindeer wearing a red and white scarf is shown from behind while dancing.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 3.68,
+        "end_seconds": 4.64,
+        "scene": "Reindeer holding a Red Bull can.",
+        "visual_description": "The reindeer turns around holding a Red Bull Zero can, with brand tagline text appearing.",
+        "text_overlay": "Red Bull gives you wiiings.",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 4.64,
+        "end_seconds": 5.96,
+        "scene": "Product shot in a small pink sleigh.",
+        "visual_description": "A Red Bull Zero can and a Red Bull The Pink Edition Sugarfree Forest Fruits can sitting in a miniature pink festive sleigh.",
+        "text_overlay": "Red Bull gives you wiiings.",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.8,
+    "message_clarity": 0.9,
+    "product_visibility": 0.95,
+    "cta_visibility": 0.0,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.5,
+    "creative_strengths": [
+      "Engaging and festive animated illustrations",
+      "Clear product placement towards the end",
+      "Strong brand consistency with signature tagline"
+    ],
+    "creative_weaknesses": [
+      "No explicit call to action (CTA) or purchasing instruction",
+      "Audio transcript unavailable"
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "5",
+      "Red Bu",
+      "you",
+      "ZIRO CALORIES",
+      "RedBu",
+      "THE",
+      "PINK",
+      "ZER",
+      "R",
+      "RedBBll",
+      "EDITION",
+      "SUGARFSEE",
+      "Forist Fruits",
+      "ENERGY",
+      "Red Bull gives you wiiings."
+    ],
+    "uncertainties": [
+      "Audio track and spoken messaging could not be evaluated due to missing transcript data.",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+    "asset_sha256": "46610e58607f57a96862153b7f4da939d22b9127288c64ecdc7800546e414e4d",
+    "prompt_hash": "6fee4348798755f63028e35151ec7f48668934e95ff9d21266333f7a0608175b",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      1.48,
+      2.8,
+      3.04,
+      3.68,
+      4.4,
+      4.64,
+      5.96
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "Festive animated characters and reindeer dancing under holiday lights.",
+    "closing_frame_summary": "Red Bull Zero and Pink Edition cans resting in a tiny pink festive sleigh with the text 'Red Bull gives you wiiings.'"
+  }
+}

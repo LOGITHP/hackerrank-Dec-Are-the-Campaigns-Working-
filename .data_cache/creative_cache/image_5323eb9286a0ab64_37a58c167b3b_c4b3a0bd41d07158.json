@@ -1,0 +1,64 @@
+{
+  "cache_key": {
+    "asset_sha256": "5323eb9286a0ab649c8d3d11720c318541ad16b6c48bbf77cf75e57dad464807",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "c4b3a0bd41d071584227d94e0a974515cd0f289a334764edace6e68e4acb5fdc"
+  },
+  "cached_at": "2026-12-13T13:36:08.213442+00:00",
+  "result": {
+    "asset_id": "ad_86:pet-accessory-first-order-4829636330599991.jpg",
+    "ad_id": "ad_86",
+    "asset_type": "image",
+    "main_subject": "A red plastic waist twisting exercise disc with foot placement markers and magnetic nodes.",
+    "brand_visible": false,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Red waist twisting disc",
+      "secondary_element": null,
+      "tertiary_element": null
+    },
+    "message_clarity": 0.2,
+    "campaign_alignment": 0.1,
+    "visual_quality": 0.8,
+    "strengths": [
+      "Clear, high-quality product image",
+      "Neutral background allows for easy isolation"
+    ],
+    "weaknesses": [
+      "No branding or logo",
+      "No call to action",
+      "No promotional text or offer details",
+      "Lacks context for the campaign objective"
+    ],
+    "observations": [
+      "The image is a standard e-commerce product shot",
+      "There is no text or graphic overlay present",
+      "The product is centered against a white background"
+    ],
+    "uncertainties": [
+      "The specific brand or manufacturer is not identifiable from the image"
+    ],
+    "confidence": 1.0,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": null,
+    "offer_visibility": null,
+    "distractions": [
+      "None"
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+    "asset_sha256": "5323eb9286a0ab649c8d3d11720c318541ad16b6c48bbf77cf75e57dad464807",
+    "prompt_hash": "c4b3a0bd41d071584227d94e0a974515cd0f289a334764edace6e68e4acb5fdc",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 396,
+    "audience_relevance": null
+  }
+}

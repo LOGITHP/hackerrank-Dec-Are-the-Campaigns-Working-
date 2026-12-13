@@ -1,0 +1,73 @@
+{
+  "cache_key": {
+    "asset_sha256": "9c4da10e0beca1b0b9a2e599e97571a2522e463030147905b445d904bdb1e0ec",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "233f453602895339859e5e60517010bd416cd2ea6d86a74502493a5224eca59d"
+  },
+  "cached_at": "2026-12-13T14:07:40.635663+00:00",
+  "result": {
+    "asset_id": "ad_72:parbhani-parlour-1705825387657865.jpg",
+    "ad_id": "ad_72",
+    "asset_type": "image",
+    "main_subject": "Amul Parlour storefront",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "ALL OF AMUL. ALL IN ONE PLACE.",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline text",
+      "secondary_element": "Amul Parlour storefront image",
+      "tertiary_element": "Location address"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.2,
+    "visual_quality": 0.8,
+    "strengths": [
+      "Clear branding",
+      "High contrast text",
+      "Professional photography of the parlour"
+    ],
+    "weaknesses": [
+      "Incorrect location address for the target campaign (Panchvati, Nashik)",
+      "No call to action",
+      "Cluttered bottom section with red dots"
+    ],
+    "observations": [
+      "The image displays a specific address in Parbhani, Maharashtra",
+      "The Amul logo is prominently displayed on the storefront signage",
+      "Two employees are visible inside the parlour",
+      "The background is a stylized blue with clouds"
+    ],
+    "uncertainties": [
+      "None"
+    ],
+    "confidence": 1.0,
+    "ocr_text": [
+      "ALL OF AMUL.",
+      "ALL IN ONE PLACE.",
+      "Amul",
+      "Amull",
+      "Milk",
+      "AMUL PARLOUR NOW OPEN AT",
+      "VIDYA NAGAR, NANDKHEDA ROAD, PARBHANI, MAHARASHTRA -431001"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top center on the storefront signage",
+    "offer_visibility": "Not applicable",
+    "distractions": [
+      "Red polka dot pattern at the bottom of the image"
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/amul/parbhani-parlour-1705825387657865.jpg",
+    "asset_sha256": "9c4da10e0beca1b0b9a2e599e97571a2522e463030147905b445d904bdb1e0ec",
+    "prompt_hash": "233f453602895339859e5e60517010bd416cd2ea6d86a74502493a5224eca59d",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "cache_key": {
+    "asset_sha256": "10992cfb1827925cf34289d6e01a79e6822657451ac396ec366e75e441a21367",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "255cde26622f2df6a01e98890d746d5fa8fed7996ac0096a8e0ed76c1cfc57e9"
+  },
+  "cached_at": "2026-12-13T11:55:44.643996+00:00",
+  "result": {
+    "asset_id": "ad_136:demo-first-review-1533986461599660.mp4",
+    "ad_id": "ad_136",
+    "asset_type": "video",
+    "duration_seconds": 26.36,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 3.754,
+        "scene": "Opening hook",
+        "visual_description": "A man sits at a wooden table in front of a laptop and chalkboard, speaking and gesturing.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 3.754,
+        "end_seconds": 6.632,
+        "scene": "Discussion continuation",
+        "visual_description": "Close-up of the man speaking directly to the camera.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 6.632,
+        "end_seconds": 13.138,
+        "scene": "Mid-discussion",
+        "visual_description": "Medium close-up of the man talking and gesturing with his hands.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 13.138,
+        "end_seconds": 15.766,
+        "scene": "Wider shot continuation",
+        "visual_description": "Man at table with laptop, continuing his explanation.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 15.766,
+        "end_seconds": 19.77,
+        "scene": "Close-up speech",
+        "visual_description": "Close-up of the man talking.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 19.77,
+        "end_seconds": 23.398,
+        "scene": "Final close-up",
+        "visual_description": "Close-up of the man concluding his dialogue.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 23.398,
+        "end_seconds": 26.318,
+        "scene": "Brand transition",
+        "visual_description": "White background displaying a black geometric logo cube.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 26.318,
+        "end_seconds": 26.36,
+        "scene": "Closing frame",
+        "visual_description": "White background showing the geometric cube logo alongside the brand name CURSOR.",
+        "text_overlay": "CURSOR",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.4,
+    "message_clarity": 0.5,
+    "product_visibility": 0.3,
+    "cta_visibility": 0.1,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.5,
+    "creative_strengths": [
+      "Clean and professional studio setting",
+      "Clear brand logo reveal at the end"
+    ],
+    "creative_weaknesses": [
+      "No spoken transcript or audio context available",
+      "Static visual pacing centered around a talking head for most of the duration",
+      "Lack of explicit call to action"
+    ],
+    "confidence": 0.8,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "\u25c6",
+      "CURSOR"
+    ],
+    "uncertainties": [
+      "Audio transcript is unavailable, making it difficult to assess the exact spoken messaging and value proposition.",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/cursor/demo-first-review-1533986461599660.mp4",
+    "asset_sha256": "10992cfb1827925cf34289d6e01a79e6822657451ac396ec366e75e441a21367",
+    "prompt_hash": "255cde26622f2df6a01e98890d746d5fa8fed7996ac0096a8e0ed76c1cfc57e9",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      3.754,
+      6.632,
+      13.138,
+      15.766,
+      19.77,
+      23.398,
+      26.318
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "A man at a desk speaking directly to the camera with expressive gestures.",
+    "closing_frame_summary": "The brand logo and name CURSOR presented centrally on a solid white background."
+  }
+}

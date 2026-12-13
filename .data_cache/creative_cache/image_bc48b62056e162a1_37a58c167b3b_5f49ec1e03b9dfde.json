@@ -1,0 +1,74 @@
+{
+  "cache_key": {
+    "asset_sha256": "bc48b62056e162a1f0544210309bbb1f4ee10de0aa98268d96493ab2a8e10dac",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "5f49ec1e03b9dfdefc7455e9d814ac92ba8caa9fe505cc8859b39627878c5748"
+  },
+  "cached_at": "2026-12-13T13:26:34.601360+00:00",
+  "result": {
+    "asset_id": "ad_101:tiramisu-teas-1-1714832280077078-02.jpg",
+    "ad_id": "ad_101",
+    "asset_type": "image",
+    "main_subject": "Two variations of Tiramisu Matcha Latte drinks displayed inside a polaroid frame with explanatory text labels and arrows.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "tea'ramisu Matcha Latte",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The central polaroid image showing the two matcha latte drinks",
+      "secondary_element": "The brand logo and name 'CHAGEE' at the top",
+      "tertiary_element": "Descriptive text labels pointing to the drink layers"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.8,
+    "visual_quality": 0.85,
+    "strengths": [
+      "Clear breakdown of drink layers and components",
+      "Clean and appealing product photography",
+      "Strong branding at the top"
+    ],
+    "weaknesses": [
+      "No clear call to action (CTA)",
+      "Handwritten font style can occasionally require closer reading"
+    ],
+    "observations": [
+      "The ad compares tea'ramisu Matcha Latte without cap vs with cap",
+      "Highlights specific ingredients like tiramisu base, matcha tea base, and silky cap"
+    ],
+    "uncertainties": [
+      "Exact promotional pricing or purchase channels are not visible"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "CHAGEE",
+      "1",
+      "Otairamiou matcha Satte",
+      "(earthy, creamy. smooth)",
+      "tiraniou base",
+      "2",
+      "matcha tea base",
+      "dilky cap",
+      "\u00a9tearamioa matcha fatte",
+      "with Cap",
+      "(layered. creamy, indulgent)"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top center",
+    "offer_visibility": null,
+    "distractions": [
+      "None"
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+    "asset_sha256": "bc48b62056e162a1f0544210309bbb1f4ee10de0aa98268d96493ab2a8e10dac",
+    "prompt_hash": "5f49ec1e03b9dfdefc7455e9d814ac92ba8caa9fe505cc8859b39627878c5748",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

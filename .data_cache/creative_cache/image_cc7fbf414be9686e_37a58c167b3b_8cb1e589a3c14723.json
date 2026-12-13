@@ -1,0 +1,63 @@
+{
+  "cache_key": {
+    "asset_sha256": "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "8cb1e589a3c14723cbfebe29e2099cc6c9a715803a6e7aeaf65491dbc4bf7c0c"
+  },
+  "cached_at": "2026-12-13T12:12:46.344520+00:00",
+  "result": {
+    "asset_id": "ad_85:apparel-first-order-2747340085716616.jpg",
+    "ad_id": "ad_85",
+    "asset_type": "image",
+    "main_subject": "A young man wearing a black Nike polo shirt against a plain light grey background.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The model wearing the black polo shirt",
+      "secondary_element": "Nike logo on the chest",
+      "tertiary_element": null
+    },
+    "message_clarity": 0.2,
+    "campaign_alignment": 0.1,
+    "visual_quality": 0.9,
+    "strengths": [
+      "High-quality, professional studio photography",
+      "Clear product visibility",
+      "Clean, minimalist aesthetic"
+    ],
+    "weaknesses": [
+      "No call to action",
+      "No promotional text or offer details",
+      "Lacks context for a 'first order' campaign",
+      "No brand identity beyond the logo"
+    ],
+    "observations": [
+      "The image is a standard product catalog shot",
+      "There is no text overlay or marketing copy present",
+      "The Nike logo is clearly visible on the left chest of the shirt"
+    ],
+    "uncertainties": [
+      "Whether this image is intended to be a standalone ad or part of a larger carousel"
+    ],
+    "confidence": 1.0,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Left chest of the polo shirt",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+    "asset_sha256": "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46",
+    "prompt_hash": "8cb1e589a3c14723cbfebe29e2099cc6c9a715803a6e7aeaf65491dbc4bf7c0c",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

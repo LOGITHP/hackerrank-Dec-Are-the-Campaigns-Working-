@@ -1,0 +1,113 @@
+{
+  "cache_key": {
+    "asset_sha256": "8cb7d7203b3bbdac35a47a4a9ddc0f239b4279b04f3c8df212de08aea75f4108",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "d47d8f4e389044ef4ffd63aa188d74e2b043bffdd0b82c66568eb79835785b1b"
+  },
+  "cached_at": "2026-12-13T13:39:11.548975+00:00",
+  "result": {
+    "asset_id": "ad_124:coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "ad_id": "ad_124",
+    "asset_type": "video",
+    "duration_seconds": 13.067,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 1.733,
+        "scene": "Product Showcase",
+        "visual_description": "A stack of Bose Coastal Collection products (headphones and earbuds) on a blue background.",
+        "text_overlay": "COASTAL LIMITED-EDITION COLLECTION",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 1.733,
+        "end_seconds": 3.267,
+        "scene": "Model Introduction",
+        "visual_description": "A model wearing the light blue QuietComfort headphones, adjusting her denim jacket.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 3.267,
+        "end_seconds": 6.533,
+        "scene": "Product Focus",
+        "visual_description": "Close-up of the model wearing the headphones, looking directly at the camera.",
+        "text_overlay": "Soak up epic sound",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 6.533,
+        "end_seconds": 7.733,
+        "scene": "Product Detail",
+        "visual_description": "Model turns slightly, showing the side profile of the headphones.",
+        "text_overlay": "QuietComfort Headphones (2nd Gen)",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 7.733,
+        "end_seconds": 9.467,
+        "scene": "Product Still",
+        "visual_description": "The headphones resting on a denim jacket.",
+        "text_overlay": "QuietComfort Headphones (2nd Gen)",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 9.467,
+        "end_seconds": 13.033,
+        "scene": "Closing Sequence",
+        "visual_description": "Model with hair blowing in the wind, wearing the headphones.",
+        "text_overlay": "BOSE",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.7,
+    "message_clarity": 0.9,
+    "product_visibility": 1.0,
+    "cta_visibility": 0.0,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.6,
+    "creative_strengths": [
+      "Strong visual aesthetic matching the 'Coastal' theme",
+      "Clear product identification",
+      "Consistent branding throughout"
+    ],
+    "creative_weaknesses": [
+      "Lack of a clear call-to-action (CTA)",
+      "No audio transcript provided to assess verbal messaging",
+      "Very short duration limits depth of information"
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "BOSE",
+      "COASTAL",
+      "LIMITED-EDITION COLLECTION",
+      "QuietComfort",
+      "Headphones (2nd Gen)"
+    ],
+    "uncertainties": [
+      "Audio content is unavailable, which may contain the CTA or additional brand messaging.",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "asset_sha256": "8cb7d7203b3bbdac35a47a4a9ddc0f239b4279b04f3c8df212de08aea75f4108",
+    "prompt_hash": "d47d8f4e389044ef4ffd63aa188d74e2b043bffdd0b82c66568eb79835785b1b",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      1.733,
+      3.267,
+      6.533,
+      7.733,
+      9.467,
+      10.0,
+      13.033
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "The high-quality, stylized product shot of the Coastal Collection stack.",
+    "closing_frame_summary": "The Bose logo appears over a shot of the model wearing the headphones, serving as a final brand reinforcement."
+  }
+}

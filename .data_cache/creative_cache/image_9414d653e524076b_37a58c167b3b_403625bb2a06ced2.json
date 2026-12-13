@@ -1,0 +1,74 @@
+{
+  "cache_key": {
+    "asset_sha256": "9414d653e524076b956c1c3d8d7ae76eb603e9555f6ec33fefab3b640895a415",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "403625bb2a06ced2f0beffa2f9e9861ecca2939e52937c9e3b867dfafc21f35b"
+  },
+  "cached_at": "2026-12-13T13:24:38.227604+00:00",
+  "result": {
+    "asset_id": "ad_33:stack-leatherette-fit-and-finish-2566306807184176-05.jpg",
+    "ad_id": "ad_33",
+    "asset_type": "image",
+    "main_subject": "Exploded view diagram of a phone case component",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "Always In Control",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Exploded view diagram of the product layers",
+      "secondary_element": "Headline and sub-headline text",
+      "tertiary_element": "Brand logo"
+    },
+    "message_clarity": 0.8,
+    "campaign_alignment": 0.4,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clean, minimalist aesthetic",
+      "Clear technical breakdown of product materials",
+      "High-quality product rendering"
+    ],
+    "weaknesses": [
+      "Lack of a clear call-to-action",
+      "Does not address the campaign objective of phone model compatibility",
+      "No visual indication of the full product context"
+    ],
+    "observations": [
+      "The image uses an exploded view to highlight material layers: Matte Glass, Metal Frame, Silicone, Printed Circuit Board, and Silicone Coating.",
+      "The brand logo 'DX' is visible in the top right corner.",
+      "The text focuses on 'Intuitive Camera Control' rather than product selection or compatibility.",
+      "The color palette is consistent and professional."
+    ],
+    "uncertainties": [
+      "The specific phone model for which this case is designed is not mentioned or shown.",
+      "The relevance of 'Printed Circuit Board' in a phone case is unclear from the visual alone."
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "Always In Control",
+      "DX",
+      "Intuitive Camera Control For Effortless Interaction.",
+      "100",
+      "Matte Glass",
+      "Metal Frame",
+      "Silicone",
+      "Printed Circuit Board",
+      "Silicone Coating"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top right",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg",
+    "asset_sha256": "9414d653e524076b956c1c3d8d7ae76eb603e9555f6ec33fefab3b640895a415",
+    "prompt_hash": "403625bb2a06ced2f0beffa2f9e9861ecca2939e52937c9e3b867dfafc21f35b",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

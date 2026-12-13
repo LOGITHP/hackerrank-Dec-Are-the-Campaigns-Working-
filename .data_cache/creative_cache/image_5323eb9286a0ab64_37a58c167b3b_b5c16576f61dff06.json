@@ -1,0 +1,64 @@
+{
+  "cache_key": {
+    "asset_sha256": "5323eb9286a0ab649c8d3d11720c318541ad16b6c48bbf77cf75e57dad464807",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "b5c16576f61dff06c3cbb54f5da8049be6a9303897225e575d3aa4c59ac17eb3"
+  },
+  "cached_at": "2026-12-13T14:09:22.404918+00:00",
+  "result": {
+    "asset_id": "ad_86:pet-accessory-first-order-4829636330599991.jpg",
+    "ad_id": "ad_86",
+    "asset_type": "image",
+    "main_subject": "A red plastic waist twisting exercise disc with foot-shaped textured patterns and magnetic points.",
+    "brand_visible": false,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Red waist twisting disc",
+      "secondary_element": null,
+      "tertiary_element": null
+    },
+    "message_clarity": 0.2,
+    "campaign_alignment": 0.1,
+    "visual_quality": 0.8,
+    "strengths": [
+      "Clear, high-resolution product photography",
+      "Neutral background allows for easy isolation"
+    ],
+    "weaknesses": [
+      "No branding or logo present",
+      "No call to action or promotional text",
+      "Lacks context or lifestyle application",
+      "Does not communicate any value proposition or campaign objective"
+    ],
+    "observations": [
+      "The image is a standard e-commerce product shot",
+      "The product features textured foot placements and small circular magnetic nodes",
+      "There is no text or graphic overlay on the image"
+    ],
+    "uncertainties": [
+      "The specific brand or manufacturer is not identifiable from the image"
+    ],
+    "confidence": 1.0,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": null,
+    "offer_visibility": null,
+    "distractions": [
+      "None"
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+    "asset_sha256": "5323eb9286a0ab649c8d3d11720c318541ad16b6c48bbf77cf75e57dad464807",
+    "prompt_hash": "b5c16576f61dff06c3cbb54f5da8049be6a9303897225e575d3aa4c59ac17eb3",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 396,
+    "audience_relevance": null
+  }
+}

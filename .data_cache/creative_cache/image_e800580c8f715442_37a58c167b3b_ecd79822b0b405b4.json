@@ -1,0 +1,77 @@
+{
+  "cache_key": {
+    "asset_sha256": "e800580c8f71544240a20d229a49fc1e23c3746bc4bad96c4450549f72e0906f",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "ecd79822b0b405b423cbe88f5db91f20282965b1705210cab10862a238160bd2"
+  },
+  "cached_at": "2026-12-13T11:52:35.327695+00:00",
+  "result": {
+    "asset_id": "ad_164:battle-royale-app-1697032385453118.jpg",
+    "ad_id": "ad_164",
+    "asset_type": "image",
+    "main_subject": "Introduction of DraftKings Battle Royale feature",
+    "brand_visible": true,
+    "product_visible": false,
+    "headline": "INTRODUCING BATTLE ROYALE",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Battle Royale logo text",
+      "secondary_element": "Introducing banner",
+      "tertiary_element": "DraftKings logo and legal text"
+    },
+    "message_clarity": 0.6,
+    "campaign_alignment": 0.5,
+    "visual_quality": 0.8,
+    "strengths": [
+      "Bold, clean typography for the main title",
+      "High contrast color palette"
+    ],
+    "weaknesses": [
+      "Lacks explanation of what Battle Royale actually is",
+      "No call-to-action to drive app opens or installs"
+    ],
+    "observations": [
+      "The ad features a dark textured background resembling dragon scales or armor",
+      "Mandatory gambling help text and disclaimers are present at the bottom left"
+    ],
+    "uncertainties": [
+      "Exact mechanics or value proposition of the Battle Royale feature are not shown"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "INTRODUCING",
+      "BATTLE",
+      "ROYALE",
+      "GAMBLING PROBLEM? CALL 1-800-GAMBLER",
+      "or 877-8-HOPENY/text HOPENY (467369)",
+      "Call (888) 789-7777 or visit copg.org (CT).",
+      "iNY). Help av alabbe foro oobllem abbambggg.",
+      "Eligibility restrictions apply. Void where proobbited. See",
+      "18+",
+      "termi at drafttings.com",
+      "18+ in most eligible states, but age aanes by uuridiiction",
+      "DRAFT",
+      "KINGS",
+      "Officcl SSaly Raitaay Porteee of the MML",
+      "NFL"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Bottom right",
+    "offer_visibility": null,
+    "distractions": [
+      "Extensive legal and problem gambling text takes up significant space"
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+    "asset_sha256": "e800580c8f71544240a20d229a49fc1e23c3746bc4bad96c4450549f72e0906f",
+    "prompt_hash": "ecd79822b0b405b423cbe88f5db91f20282965b1705210cab10862a238160bd2",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

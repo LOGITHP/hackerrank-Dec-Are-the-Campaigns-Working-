@@ -1,0 +1,120 @@
+{
+  "cache_key": {
+    "asset_sha256": "091501a2a5173d7235facd65a23b7415700d96cecfc9ac07d485c5f61906bca5",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "f43dc5760349cc273493f40eb7f1e158062220275ede7fefff9b75f267bd1594"
+  },
+  "cached_at": "2026-12-13T11:44:13.179549+00:00",
+  "result": {
+    "asset_id": "ad_118:soundgear-sisters-training-1022795287549995.mp4",
+    "ad_id": "ad_118",
+    "asset_type": "video",
+    "duration_seconds": 53.933,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 13.6,
+        "scene": "Introduction & Running Setup",
+        "visual_description": "A woman in pink athletic wear walking outside, wearing a running vest and talking to the camera.",
+        "text_overlay": "Signed up for a 5K with my runner sister... accidentally joined training camp",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 13.6,
+        "end_seconds": 15.733,
+        "scene": "Preparation in Room",
+        "visual_description": "The woman adjusting her running vest equipment inside a room.",
+        "text_overlay": "...her two seconds later",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 15.733,
+        "end_seconds": 26.933,
+        "scene": "Different Sister Appearance",
+        "visual_description": "Another woman in black athletic wear appearing in a bedroom setting.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 26.933,
+        "end_seconds": 36.0,
+        "scene": "Outdoor Training Run",
+        "visual_description": "First woman running outdoors on a sunny suburban street.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 36.0,
+        "end_seconds": 40.533,
+        "scene": "Dog Walking Interlude",
+        "visual_description": "POV shot walking a small dog on a sidewalk.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 40.533,
+        "end_seconds": 44.8,
+        "scene": "Event Gathering",
+        "visual_description": "Woman outside at a branded event or fitness pop-up area.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 44.8,
+        "end_seconds": 53.9,
+        "scene": "Product Display",
+        "visual_description": "JBL branded display booths and product showcases outdoors.",
+        "text_overlay": null,
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.8,
+    "message_clarity": 0.6,
+    "product_visibility": 0.5,
+    "cta_visibility": 0.0,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.5,
+    "creative_strengths": [
+      "Relatable and humorous storytelling about training with a sibling",
+      "Dynamic UGC-style camera work and natural pacing",
+      "Good integration of real-world outdoor workout locations"
+    ],
+    "creative_weaknesses": [
+      "Audio transcript is unavailable",
+      "Product or brand connection only appears very late in the video",
+      "No explicit call to action"
+    ],
+    "confidence": 0.85,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "Signed up for a 5K with my",
+      "runner sister... accidentally",
+      "ooned training camp"
+    ],
+    "uncertainties": [
+      "Spoken audio and voiceover could not be transcribed automatically",
+      "Exact intent behind the JBL display booth at the end is unverified without audio",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+    "asset_sha256": "091501a2a5173d7235facd65a23b7415700d96cecfc9ac07d485c5f61906bca5",
+    "prompt_hash": "f43dc5760349cc273493f40eb7f1e158062220275ede7fefff9b75f267bd1594",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      13.6,
+      15.733,
+      26.933,
+      36.0,
+      40.533,
+      44.8,
+      53.9
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "Signed up for a 5K with my runner sister... accidentally joined training camp",
+    "closing_frame_summary": "A black screen with no visible text or branding elements at the very end."
+  }
+}

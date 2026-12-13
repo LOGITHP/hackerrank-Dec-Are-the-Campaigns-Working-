@@ -1,0 +1,63 @@
+{
+  "cache_key": {
+    "asset_sha256": "c926cfa439764c5913253a374d8002cf8c819f0d08738139107c6aabb9858c55",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "f28525356edb3cbfa517e2aa8f4993a5f4125bfc3f23c86dace2b22086be5d01"
+  },
+  "cached_at": "2026-12-13T13:28:08.323408+00:00",
+  "result": {
+    "asset_id": "ad_97:app-early-access-1829335934289583.jpg",
+    "ad_id": "ad_97",
+    "asset_type": "image",
+    "main_subject": "Two models showcasing Puma apparel and footwear in a vintage-styled room",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Male model sitting on a speaker in the foreground",
+      "secondary_element": "Female model standing in the background",
+      "tertiary_element": "Puma logo in the top left corner"
+    },
+    "message_clarity": 0.4,
+    "campaign_alignment": 0.3,
+    "visual_quality": 0.8,
+    "strengths": [
+      "High aesthetic appeal with a consistent retro theme",
+      "Clear brand visibility via the prominent Puma logo",
+      "Good product visibility showing shoes and apparel clearly"
+    ],
+    "weaknesses": [
+      "No explicit headline or call to action present",
+      "Does not communicate specific app early access details visually"
+    ],
+    "observations": [
+      "The Puma leaping cat logo is placed prominently in the top left corner in white",
+      "Models are wearing matching red and blue patterned Puma tracksuits and sneakers",
+      "The setting features vintage props like a boombox, fan, and wall art"
+    ],
+    "uncertainties": [
+      "Exact app-related promotion details are entirely absent from the visual evidence"
+    ],
+    "confidence": 0.9,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Top left corner",
+    "offer_visibility": null,
+    "distractions": [
+      "Busy background elements such as posters and furniture"
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/puma/app-early-access-1829335934289583.jpg",
+    "asset_sha256": "c926cfa439764c5913253a374d8002cf8c819f0d08738139107c6aabb9858c55",
+    "prompt_hash": "f28525356edb3cbfa517e2aa8f4993a5f4125bfc3f23c86dace2b22086be5d01",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 314,
+    "audience_relevance": null
+  }
+}

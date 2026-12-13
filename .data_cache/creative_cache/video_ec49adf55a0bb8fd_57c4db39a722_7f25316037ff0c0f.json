@@ -1,0 +1,136 @@
+{
+  "cache_key": {
+    "asset_sha256": "ec49adf55a0bb8fd3909f1a644a63b9ef5e7ff88ba9f06535c49ca80f28147a0",
+    "model_id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "prompt_hash": "7f25316037ff0c0f52e4f6fccf2aa8dae0d207b73b7c4808a942bf6efa664b1b"
+  },
+  "cached_at": "2026-12-13T11:08:11.070101+00:00",
+  "result": {
+    "asset_id": "ad_30:bring-your-phone-video-1001434886017838.mp4",
+    "ad_id": "ad_30",
+    "asset_type": "video",
+    "duration_seconds": 12.0,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 1.133,
+        "scene": "Opening",
+        "visual_description": "Solid bright blue background fills the screen.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 1.133,
+        "end_seconds": 2.4,
+        "scene": "Logo Animation",
+        "visual_description": "The AT&T globe logo animates onto the blue background.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 2.4,
+        "end_seconds": 4.8,
+        "scene": "Value Proposition",
+        "visual_description": "White text 'Same phones.' appears above blue text 'New plan.' centered on the blue background.",
+        "text_overlay": "Same phones. New plan.",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 4.8,
+        "end_seconds": 5.6,
+        "scene": "Product Showcase",
+        "visual_description": "A hand holds four colorful smartphones (white, green, purple, yellow) fanned out against the blue background.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 5.6,
+        "end_seconds": 7.2,
+        "scene": "Transition",
+        "visual_description": "The phones move out of the frame to the right while the text 'Same phone New plan.' remains visible.",
+        "text_overlay": "Same phone New plan.",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 7.2,
+        "end_seconds": 9.6,
+        "scene": "Offer Introduction",
+        "visual_description": "AT&T logo at top center. Text 'Learn how to get AT&T unlimited starting at' appears. Hands exchanging phones are visible at the bottom.",
+        "text_overlay": "AT&T Learn how to get AT&T unlimited starting at",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 9.6,
+        "end_seconds": 11.967,
+        "scene": "Pricing and Disclaimer",
+        "visual_description": "Large text '$25 mo per line for 4 lines' appears. Small legal disclaimer text is at the bottom. Hands exchanging phones remain at the bottom.",
+        "text_overlay": "AT&T Learn how to get AT&T unlimited starting at $25 mo per line for 4 lines AT&T may temporarily slow data speeds if the network is busy. Taxes & fees extrr Terms& rest's apply",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 11.967,
+        "end_seconds": 12.0,
+        "scene": "Closing",
+        "visual_description": "Static end card displaying the pricing offer and disclaimer text on blue background.",
+        "text_overlay": "AT&T Learn how to get AT&T unlimited starting at $25 mo per line for 4 lines AT&T may temporarily slow data speeds if the network is busy. Taxes & fees extrr Terms& rest's apply",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.75,
+    "message_clarity": 0.95,
+    "product_visibility": 0.8,
+    "cta_visibility": 0.6,
+    "cta_timestamp_seconds": 7.2,
+    "campaign_alignment": 0.85,
+    "creative_strengths": [
+      "High contrast blue and white color scheme ensures readability.",
+      "Immediate value proposition 'Same phones. New plan.' communicates the core offer quickly.",
+      "Clear pricing breakdown for multi-line households."
+    ],
+    "creative_weaknesses": [
+      "Reliance on text-only CTA ('Learn how to get') without a clickable button or voiceover direction.",
+      "Small legal disclaimer text may be difficult to read on mobile devices.",
+      "No audio transcript available to confirm spoken messaging reinforcement."
+    ],
+    "confidence": 0.95,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "Same phone",
+      "New plan.",
+      "AT&T",
+      "Learn how to get",
+      "AT&T unlimited",
+      "starting at",
+      "$25",
+      "mo",
+      "per line",
+      "for 4 lines",
+      "AT&T may temporarily slow data speeds if the network is busy. Taxes & fees extrr",
+      "Terms& rest's apply"
+    ],
+    "uncertainties": [
+      "Audio transcript is unavailable, so spoken messaging cannot be verified.",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "asset_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+    "asset_sha256": "ec49adf55a0bb8fd3909f1a644a63b9ef5e7ff88ba9f06535c49ca80f28147a0",
+    "prompt_hash": "7f25316037ff0c0f52e4f6fccf2aa8dae0d207b73b7c4808a942bf6efa664b1b",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      1.133,
+      2.4,
+      4.8,
+      5.6,
+      7.2,
+      9.6,
+      11.967
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "Same phones. New plan.",
+    "closing_frame_summary": "Final static frame showing AT&T logo, offer details '$25 mo per line for 4 lines', and legal disclaimers."
+  }
+}

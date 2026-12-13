@@ -1,0 +1,67 @@
+{
+  "cache_key": {
+    "asset_sha256": "92e01a8abb7320e4d6b83290a9a3ab34dc833a8659e0e5aa9bd7739dde492268",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "4ec6a1efcee4689f8729bb1217b32f2fc526cd3ff4bedbabefea49064dc5a6c8"
+  },
+  "cached_at": "2026-12-13T13:43:16.712992+00:00",
+  "result": {
+    "asset_id": "ad_132:views-without-conversions-1132163459198338.jpg",
+    "ad_id": "ad_132",
+    "asset_type": "image",
+    "main_subject": "A woman in a rust-colored sweater standing in an office setting, looking upward with a thoughtful expression, with steam rising from a coffee setup in the foreground.",
+    "brand_visible": true,
+    "product_visible": false,
+    "headline": "Cut the bull$pend.",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline text 'Cut the bull$pend.'",
+      "secondary_element": "The woman's face and expression",
+      "tertiary_element": "LinkedIn logo"
+    },
+    "message_clarity": 0.8,
+    "campaign_alignment": 0.6,
+    "visual_quality": 0.9,
+    "strengths": [
+      "High-quality photography",
+      "Strong, provocative headline that uses wordplay related to business spending",
+      "Clear brand identification"
+    ],
+    "weaknesses": [
+      "Lack of a clear call-to-action",
+      "The connection between the coffee/steam imagery and the 'bullspend' message is abstract and potentially confusing"
+    ],
+    "observations": [
+      "The word 'bullspend' uses a dollar sign for the 's', reinforcing the financial theme",
+      "The setting appears to be a modern office environment",
+      "The LinkedIn logo is prominently placed below the headline"
+    ],
+    "uncertainties": [
+      "The specific intent behind the steam/coffee imagery is not explicitly explained by the text"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "Cut the",
+      "bullspend.",
+      "Linked in"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Bottom left, below the headline",
+    "offer_visibility": null,
+    "distractions": [
+      "The steam rising from the coffee setup is visually dominant and competes with the headline for attention"
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+    "asset_sha256": "92e01a8abb7320e4d6b83290a9a3ab34dc833a8659e0e5aa9bd7739dde492268",
+    "prompt_hash": "4ec6a1efcee4689f8729bb1217b32f2fc526cd3ff4bedbabefea49064dc5a6c8",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

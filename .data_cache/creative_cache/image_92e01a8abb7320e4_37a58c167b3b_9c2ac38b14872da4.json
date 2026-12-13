@@ -1,0 +1,68 @@
+{
+  "cache_key": {
+    "asset_sha256": "92e01a8abb7320e4d6b83290a9a3ab34dc833a8659e0e5aa9bd7739dde492268",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "9c2ac38b14872da4d4a9490ae40027e59b4387ccecc23f01959a25bf8acc48ac"
+  },
+  "cached_at": "2026-12-13T13:43:38.180033+00:00",
+  "result": {
+    "asset_id": "ad_132:views-without-conversions-1132163459198338.jpg",
+    "ad_id": "ad_132",
+    "asset_type": "image",
+    "main_subject": "A woman in an office setting looking upward with a steaming coffee mug in her hand, with a coffee-related apparatus on the table in front of her.",
+    "brand_visible": true,
+    "product_visible": false,
+    "headline": "Cut the bull$pend.",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline text",
+      "secondary_element": "Woman's face and expression",
+      "tertiary_element": "LinkedIn logo"
+    },
+    "message_clarity": 0.7,
+    "campaign_alignment": 0.3,
+    "visual_quality": 0.9,
+    "strengths": [
+      "High-quality photography",
+      "Bold, attention-grabbing headline",
+      "Clear brand identification"
+    ],
+    "weaknesses": [
+      "Lack of clear call-to-action",
+      "Message is abstract and does not clearly communicate the campaign objective of sandbox campaign verification",
+      "No visible product or service offering"
+    ],
+    "observations": [
+      "The headline uses a play on words ('bull$pend') to imply waste reduction in advertising spend.",
+      "The LinkedIn logo is prominently placed below the headline.",
+      "The visual setting is a modern office environment."
+    ],
+    "uncertainties": [
+      "The connection between the coffee imagery and the 'bull$pend' message is metaphorical and potentially ambiguous to the viewer."
+    ],
+    "confidence": 0.9,
+    "ocr_text": [
+      "Cut the",
+      "bullspend.",
+      "Linked in"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Center-left, below the headline",
+    "offer_visibility": null,
+    "distractions": [
+      "The steaming coffee apparatus in the foreground is visually prominent but lacks a clear connection to the brand's core service."
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+    "asset_sha256": "92e01a8abb7320e4d6b83290a9a3ab34dc833a8659e0e5aa9bd7739dde492268",
+    "prompt_hash": "9c2ac38b14872da4d4a9490ae40027e59b4387ccecc23f01959a25bf8acc48ac",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "cache_key": {
+    "asset_sha256": "5f5dc21e8c6925dad8cd04a84ce4e2d41fc129476507396210f61b27bc8a14ae",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "c79223c4def33ecf121a5a7360959a1a93fc14ab1257b9d22029ea2186c23b21"
+  },
+  "cached_at": "2026-12-13T13:40:23.771410+00:00",
+  "result": {
+    "asset_id": "ad_76:kangoo-electric-test-drive-958576530566999.jpg",
+    "ad_id": "ad_76",
+    "asset_type": "image",
+    "main_subject": "White Renault Kangoo E-Tech Electric van parked in an outdoor setting",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "RENAULT KANGOO E-TECH ELECTRIC",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "White Renault Kangoo E-Tech Electric van",
+      "secondary_element": "Headline text",
+      "tertiary_element": "Renault logo"
+    },
+    "message_clarity": 0.7,
+    "campaign_alignment": 0.4,
+    "visual_quality": 0.9,
+    "strengths": [
+      "High-quality product photography",
+      "Clean and minimalist design",
+      "Clear branding"
+    ],
+    "weaknesses": [
+      "Missing call-to-action (CTA)",
+      "No information regarding the test drive offer",
+      "Lack of urgency or incentive for the target audience"
+    ],
+    "observations": [
+      "The image features the vehicle prominently",
+      "The Renault logo is placed in the lower right quadrant",
+      "The text is clearly legible against the sky background"
+    ],
+    "uncertainties": [
+      "The ad does not contain any information about test drives, which is the primary campaign objective"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "RENAULT KANGOO",
+      "E-TECH ELECTRIC"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Lower right",
+    "offer_visibility": "None",
+    "distractions": [
+      "None"
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+    "asset_sha256": "5f5dc21e8c6925dad8cd04a84ce4e2d41fc129476507396210f61b27bc8a14ae",
+    "prompt_hash": "c79223c4def33ecf121a5a7360959a1a93fc14ab1257b9d22029ea2186c23b21",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

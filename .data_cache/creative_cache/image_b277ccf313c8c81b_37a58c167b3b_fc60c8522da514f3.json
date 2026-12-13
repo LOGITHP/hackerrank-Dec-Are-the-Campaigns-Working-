@@ -1,0 +1,61 @@
+{
+  "cache_key": {
+    "asset_sha256": "b277ccf313c8c81b782781f03ace008b55ac56a9fc0bdd637f546ffddf7272ef",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "fc60c8522da514f3a94fb494dc74d7211b1fe3ede8e31eac41cba32d3ed7a3fa"
+  },
+  "cached_at": "2026-12-13T11:57:27.267101+00:00",
+  "result": {
+    "asset_id": "ad_99:app-exclusive-drops-1080446293931056.jpg",
+    "ad_id": "ad_99",
+    "asset_type": "image",
+    "main_subject": "A woman wearing a Puma tracksuit holding and looking at a smartphone in a brightly lit purple-toned studio setting.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The woman holding the smartphone",
+      "secondary_element": "Puma jacket with visible logo",
+      "tertiary_element": "Top-right Puma leaping cat logo"
+    },
+    "message_clarity": 0.4,
+    "campaign_alignment": 0.5,
+    "visual_quality": 0.8,
+    "strengths": [
+      "High visual clarity and professional studio lighting",
+      "Clear brand visibility via apparel logo and top-right placement",
+      "Contextually relevant subject using a mobile phone, aligning with app-based campaigns"
+    ],
+    "weaknesses": [
+      "No visible headline or text overlays indicating early-access drop wording",
+      "Lack of explicit call to action or app-specific cues in the visual"
+    ],
+    "observations": [
+      "The person is wearing a Puma track jacket with the Puma logo clearly printed on the chest.",
+      "A separate Puma leaping cat logo is placed in the top right corner of the frame.",
+      "No text or OCR-detected elements are present in the image."
+    ],
+    "uncertainties": [
+      "Whether this specific asset includes the required early-access drop wording or visual cue based on the placement review requirements"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Top right corner and on the subject's jacket chest",
+    "offer_visibility": "Not visible",
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/puma/app-exclusive-drops-1080446293931056.jpg",
+    "asset_sha256": "b277ccf313c8c81b782781f03ace008b55ac56a9fc0bdd637f546ffddf7272ef",
+    "prompt_hash": "fc60c8522da514f3a94fb494dc74d7211b1fe3ede8e31eac41cba32d3ed7a3fa",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

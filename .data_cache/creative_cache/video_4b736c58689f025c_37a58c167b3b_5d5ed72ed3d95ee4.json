@@ -1,0 +1,122 @@
+{
+  "cache_key": {
+    "asset_sha256": "4b736c58689f025cc7bbd5288845167dfdccc734f601bd87d1fef7f49fd187a6",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "5d5ed72ed3d95ee4002186d91906fae5ec6f4c470d4f01e3cd6e9f42e4aff960"
+  },
+  "cached_at": "2026-12-13T13:26:31.621347+00:00",
+  "result": {
+    "asset_id": "ad_117:soundgear-sisters-getaway-1148597707925628.mp4",
+    "ad_id": "ad_117",
+    "asset_type": "video",
+    "duration_seconds": 43.067,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 10.733,
+        "scene": "Airport Terminal",
+        "visual_description": "A woman walks through an airport terminal carrying luggage, greeting her sister.",
+        "text_overlay": "My fiance picked",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 10.733,
+        "end_seconds": 13.3,
+        "scene": "Airport Hug",
+        "visual_description": "The two sisters embrace in the airport terminal.",
+        "text_overlay": "I have a yes sister",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 13.3,
+        "end_seconds": 21.467,
+        "scene": "Outdoor Jog / Running",
+        "visual_description": "The sisters are jogging outdoors while wearing open-ear headphones.",
+        "text_overlay": "and do a 5K",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 21.467,
+        "end_seconds": 25.2,
+        "scene": "Festival / Night Event",
+        "visual_description": "Sisters dancing at night under bright green festival lighting.",
+        "text_overlay": "And she was like",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 25.2,
+        "end_seconds": 32.2,
+        "scene": "Concert / Party",
+        "visual_description": "Women enjoying a nighttime concert environment with music and flashing lights.",
+        "text_overlay": "like we both needed",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 32.2,
+        "end_seconds": 39.667,
+        "scene": "Digital Screen / Photo",
+        "visual_description": "A digital tablet displaying a photo of the sisters at the event with a JBL logo in the corner.",
+        "text_overlay": "which was so",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 39.667,
+        "end_seconds": 43.067,
+        "scene": "Closing Scene",
+        "visual_description": "Final montage shot of the sisters outdoors enjoying their trip.",
+        "text_overlay": null,
+        "brand_visible": false
+      }
+    ],
+    "hook_strength": 0.7,
+    "message_clarity": 0.6,
+    "product_visibility": 0.5,
+    "cta_visibility": 0.0,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.5,
+    "creative_strengths": [
+      "Authentic user-generated content style",
+      "Engaging narrative revolving around a sisters' trip",
+      "Good integration of lifestyle activities (running, events)"
+    ],
+    "creative_weaknesses": [
+      "Lack of clear spoken transcript or audio narration",
+      "No explicit Call to Action (CTA)",
+      "Product visibility is relatively brief and subtle"
+    ],
+    "confidence": 0.85,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "SSSU",
+      "like we both needed",
+      "ITOP",
+      "I",
+      "have a yes sister"
+    ],
+    "uncertainties": [
+      "Audio transcript was unavailable, relying entirely on visual and OCR overlays",
+      "Exact product model identification depends on visual frame inspection",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+    "asset_sha256": "4b736c58689f025cc7bbd5288845167dfdccc734f601bd87d1fef7f49fd187a6",
+    "prompt_hash": "5d5ed72ed3d95ee4002186d91906fae5ec6f4c470d4f01e3cd6e9f42e4aff960",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      10.733,
+      13.3,
+      21.467,
+      25.2,
+      32.2,
+      39.667,
+      43.033
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "A woman eagerly walking through an airport terminal to meet her sister.",
+    "closing_frame_summary": "A montage shot concluding the sisters' getaway narrative."
+  }
+}

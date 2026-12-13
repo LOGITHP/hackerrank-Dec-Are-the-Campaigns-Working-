@@ -1,0 +1,62 @@
+{
+  "cache_key": {
+    "asset_sha256": "05e4be2f1dbec68878f5411224639ada6a65303067f853fdf3c183b93ec07953",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "3e8e8a097b843be2028fe99d4d81b6d35894d3e0f14645215c0af47abd221a63"
+  },
+  "cached_at": "2026-12-13T11:58:11.408545+00:00",
+  "result": {
+    "asset_id": "ad_33:stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+    "ad_id": "ad_33",
+    "asset_type": "image",
+    "main_subject": "A woman holding a maroon leatherette phone case",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The maroon phone case",
+      "secondary_element": "The woman holding the phone case",
+      "tertiary_element": "The woman's professional attire"
+    },
+    "message_clarity": 0.8,
+    "campaign_alignment": 0.85,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clean, premium lifestyle framing",
+      "Clear product visibility highlighting the fit and finish",
+      "Strong professional aesthetic"
+    ],
+    "weaknesses": [
+      "Lack of textual headline or clear call to action",
+      "No explicit brand name visible besides a small monogram logo"
+    ],
+    "observations": [
+      "The woman is dressed in professional black attire, matching the premium lifestyle positioning.",
+      "The phone case has a distinct maroon/wine color and a cut-out design on the back."
+    ],
+    "uncertainties": [
+      "Exact brand name corresponding to the 'DX' logo monogram is assumed from context metadata rather than explicitly spelled out in full."
+    ],
+    "confidence": 0.9,
+    "ocr_text": [
+      "DX"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Small monogram logo 'DX' visible on the lower section of the phone case",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+    "asset_sha256": "05e4be2f1dbec68878f5411224639ada6a65303067f853fdf3c183b93ec07953",
+    "prompt_hash": "3e8e8a097b843be2028fe99d4d81b6d35894d3e0f14645215c0af47abd221a63",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

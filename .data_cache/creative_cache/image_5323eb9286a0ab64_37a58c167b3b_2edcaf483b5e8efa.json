@@ -1,0 +1,64 @@
+{
+  "cache_key": {
+    "asset_sha256": "5323eb9286a0ab649c8d3d11720c318541ad16b6c48bbf77cf75e57dad464807",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "2edcaf483b5e8efa6e8ea171727cd322b695c997fe4393334549f599ae329ca6"
+  },
+  "cached_at": "2026-12-13T13:31:06.693710+00:00",
+  "result": {
+    "asset_id": "ad_86:pet-accessory-first-order-4829636330599991.jpg",
+    "ad_id": "ad_86",
+    "asset_type": "image",
+    "main_subject": "A red plastic waist twisting exercise disc with foot-shaped textured patterns and magnetic points.",
+    "brand_visible": false,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The red exercise disc",
+      "secondary_element": null,
+      "tertiary_element": null
+    },
+    "message_clarity": 0.2,
+    "campaign_alignment": 0.1,
+    "visual_quality": 0.8,
+    "strengths": [
+      "Clear, high-resolution product image",
+      "Neutral background allows for easy isolation"
+    ],
+    "weaknesses": [
+      "No branding or logo present",
+      "No text, headline, or call to action",
+      "Lacks context or value proposition for the user",
+      "Does not align with the campaign objective of driving first app orders"
+    ],
+    "observations": [
+      "The image is a standard e-commerce product shot",
+      "There is no text or marketing copy visible in the image",
+      "The product is a fitness accessory, which contradicts the 'pet-accessory' file path name"
+    ],
+    "uncertainties": [
+      "The purpose of this image as an advertisement is unclear due to the lack of branding and messaging"
+    ],
+    "confidence": 1.0,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": null,
+    "offer_visibility": null,
+    "distractions": [
+      "None, the image is a clean product shot"
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+    "asset_sha256": "5323eb9286a0ab649c8d3d11720c318541ad16b6c48bbf77cf75e57dad464807",
+    "prompt_hash": "2edcaf483b5e8efa6e8ea171727cd322b695c997fe4393334549f599ae329ca6",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 396,
+    "audience_relevance": null
+  }
+}

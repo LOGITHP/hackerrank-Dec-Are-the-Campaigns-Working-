@@ -1,0 +1,67 @@
+{
+  "cache_key": {
+    "asset_sha256": "5f5dc21e8c6925dad8cd04a84ce4e2d41fc129476507396210f61b27bc8a14ae",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "f7b985bed4607cad5821a644c1664fb8bb25456b0fb129eaa3469f644d3d65ce"
+  },
+  "cached_at": "2026-12-13T13:57:14.309005+00:00",
+  "result": {
+    "asset_id": "ad_76:kangoo-electric-test-drive-958576530566999.jpg",
+    "ad_id": "ad_76",
+    "asset_type": "image",
+    "main_subject": "White Renault Kangoo E-Tech Electric van",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "RENAULT KANGOO E-TECH ELECTRIC",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Renault Kangoo E-Tech Electric van",
+      "secondary_element": "Headline text",
+      "tertiary_element": "Renault logo"
+    },
+    "message_clarity": 0.6,
+    "campaign_alignment": 0.4,
+    "visual_quality": 0.9,
+    "strengths": [
+      "High-quality product photography",
+      "Clean and minimalist aesthetic",
+      "Strong brand recognition through logo and text"
+    ],
+    "weaknesses": [
+      "Lack of a clear call-to-action (CTA)",
+      "No information regarding test drives or dealer locations",
+      "Fails to address the specific campaign objective of driving test drive bookings"
+    ],
+    "observations": [
+      "The image features the vehicle in an outdoor setting",
+      "The Renault logo is prominently displayed in the lower right",
+      "The text is clearly legible against the sky background"
+    ],
+    "uncertainties": [
+      "The specific trim level of the vehicle is not explicitly stated in the text"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "RENAULT KANGOO",
+      "E-TECH ELECTRIC"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Lower right corner",
+    "offer_visibility": "None",
+    "distractions": [
+      "None"
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+    "asset_sha256": "5f5dc21e8c6925dad8cd04a84ce4e2d41fc129476507396210f61b27bc8a14ae",
+    "prompt_hash": "f7b985bed4607cad5821a644c1664fb8bb25456b0fb129eaa3469f644d3d65ce",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

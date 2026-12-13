@@ -1,0 +1,63 @@
+{
+  "cache_key": {
+    "asset_sha256": "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "b79225a2c0b75e36d84942447af579f27cd5950fc2745f3ea46d392406caaf9e"
+  },
+  "cached_at": "2026-12-13T13:58:58.612343+00:00",
+  "result": {
+    "asset_id": "ad_85:apparel-first-order-2747340085716616.jpg",
+    "ad_id": "ad_85",
+    "asset_type": "image",
+    "main_subject": "A male model wearing a black Nike polo shirt against a plain light grey background.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Male model wearing the black polo shirt",
+      "secondary_element": "Nike logo on the chest",
+      "tertiary_element": null
+    },
+    "message_clarity": 0.2,
+    "campaign_alignment": 0.1,
+    "visual_quality": 0.9,
+    "strengths": [
+      "High-quality, professional studio photography",
+      "Clear product visibility"
+    ],
+    "weaknesses": [
+      "No call to action",
+      "No promotional text or offer details",
+      "Lacks context for a first-order acquisition campaign"
+    ],
+    "observations": [
+      "The image is a standard product catalog shot",
+      "Nike logo is clearly visible on the left chest of the shirt",
+      "No text overlays or branding related to Flipkart are present"
+    ],
+    "uncertainties": [
+      "None"
+    ],
+    "confidence": 1.0,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Left chest of the polo shirt",
+    "offer_visibility": null,
+    "distractions": [
+      "None"
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+    "asset_sha256": "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46",
+    "prompt_hash": "b79225a2c0b75e36d84942447af579f27cd5950fc2745f3ea46d392406caaf9e",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

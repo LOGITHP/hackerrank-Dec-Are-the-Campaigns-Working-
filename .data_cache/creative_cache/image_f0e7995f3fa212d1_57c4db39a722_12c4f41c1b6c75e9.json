@@ -1,0 +1,69 @@
+{
+  "cache_key": {
+    "asset_sha256": "f0e7995f3fa212d1dbe2885fc8222d190445a6b52516460651399e0acfb32705",
+    "model_id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "prompt_hash": "12c4f41c1b6c75e9d16bcf0c87f0f5074480b19e3a6889be3cf27c71da9bf983"
+  },
+  "cached_at": "2026-12-13T11:16:19.502508+00:00",
+  "result": {
+    "asset_id": "ad_39:android-trade-in-1059952120380116.jpg",
+    "ad_id": "ad_39",
+    "asset_type": "image",
+    "main_subject": "Two black iPhone devices shown side by side, left device displaying rear camera system and Apple logo, right device displaying front screen with dynamic island cutout",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "iPhone devices",
+      "secondary_element": "Rear camera array on left device",
+      "tertiary_element": "Front display on right device"
+    },
+    "message_clarity": 0.2,
+    "campaign_alignment": 0.3,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clean product photography",
+      "Clear visibility of device design and camera system",
+      "Dual-angle presentation showing both back and front of iPhone",
+      "Minimalist white background focuses attention on product"
+    ],
+    "weaknesses": [
+      "No visible headline or ad copy",
+      "No call-to-action present",
+      "No trade-in offer messaging visible",
+      "No pricing or promotional text",
+      "No market-specific creative elements for California or New York"
+    ],
+    "observations": [
+      "Image contains two black iPhone models against a white background",
+      "Left device shows triple-lens camera system, flash, LiDAR scanner, and Apple logo",
+      "Right device shows front screen with pill-shaped dynamic island at top center",
+      "No text overlays detected in the image",
+      "OCR status confirms no text detected"
+    ],
+    "uncertainties": [
+      "Specific iPhone model generation cannot be confirmed from visual alone",
+      "Whether additional text or creative elements exist outside the visible frame",
+      "How this asset connects to trade-in messaging without visible copy"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Center of rear panel on left iPhone device",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "asset_path": "media/apple/android-trade-in-1059952120380116.jpg",
+    "asset_sha256": "f0e7995f3fa212d1dbe2885fc8222d190445a6b52516460651399e0acfb32705",
+    "prompt_hash": "12c4f41c1b6c75e9d16bcf0c87f0f5074480b19e3a6889be3cf27c71da9bf983",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

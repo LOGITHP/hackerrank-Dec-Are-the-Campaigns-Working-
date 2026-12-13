@@ -1,0 +1,69 @@
+{
+  "cache_key": {
+    "asset_sha256": "a2df500572ea8c0ce9c336acfbc6d9ef93f4d2ad3a80897f7fb1cb822d1217c3",
+    "model_id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "prompt_hash": "d5edb094a1e616f0b9480c066168ec70e3086325a2416b76f51c06855dde07e0"
+  },
+  "cached_at": "2026-12-13T10:59:19.942824+00:00",
+  "result": {
+    "asset_id": "ad_11:airpods-max-sound-waves-3648227128660176.jpg",
+    "ad_id": "ad_11",
+    "asset_type": "image",
+    "main_subject": "AirPods Max headphones",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "Apple AirPods Max 2",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "AirPods Max headphones (centered multi-color concentric arrangement)",
+      "secondary_element": "Apple AirPods Max 2 text with logo (top center)",
+      "tertiary_element": null
+    },
+    "message_clarity": 0.95,
+    "campaign_alignment": 0.2,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clean minimalist product-focused composition",
+      "Multiple color variants displayed simultaneously",
+      "High contrast against white background",
+      "Clear brand and product identification"
+    ],
+    "weaknesses": [
+      "No visible call-to-action",
+      "No Target retail branding despite campaign context",
+      "No holiday, pickup, or promotional messaging visible",
+      "No pricing or offer information"
+    ],
+    "observations": [
+      "Centered product shot of AirPods Max headphones in beige, orange, gray, blue, and purple variants",
+      "Apple logo and 'AirPods Max 2' text positioned at top center",
+      "Plain white/light gray background",
+      "No buttons, links, or interactive elements visible"
+    ],
+    "uncertainties": [
+      "Whether this is a static image or part of a dynamic ad unit",
+      "If Target branding appears in other assets or frames",
+      "Whether '2' refers to product generation or campaign identifier"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "AirPods Max 2"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top center",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "asset_path": "media/target/airpods-max-sound-waves-3648227128660176.jpg",
+    "asset_sha256": "a2df500572ea8c0ce9c336acfbc6d9ef93f4d2ad3a80897f7fb1cb822d1217c3",
+    "prompt_hash": "d5edb094a1e616f0b9480c066168ec70e3086325a2416b76f51c06855dde07e0",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

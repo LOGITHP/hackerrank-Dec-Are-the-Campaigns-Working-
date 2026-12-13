@@ -1,0 +1,72 @@
+{
+  "cache_key": {
+    "asset_sha256": "f8e86ffa7faf2ddccf268ec497521a7b6d40e9245ce1b2f4d88befaac126c79d",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "28954ec2dfc6810f8215349b61baeef448b3bfee995f4a9d26adc3a277a8d7a7"
+  },
+  "cached_at": "2026-12-13T12:02:46.233583+00:00",
+  "result": {
+    "asset_id": "ad_54:ai-cost-ownership-2699190287187759.jpg",
+    "ad_id": "ad_54",
+    "asset_type": "image",
+    "main_subject": "AI cost and spend management dashboard interface mockup",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "AI costs. Clearer ownership.",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline text ('AI costs. Clearer ownership.')",
+      "secondary_element": "Main dashboard card showing '$884K spent this week'",
+      "tertiary_element": "Floating metric cards ('Opus 4.6' and '984M')"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.85,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clean, professional design with a modern aesthetic",
+      "Clear value proposition addressing AI cost tracking and ownership",
+      "Effective use of UI mockups to demonstrate product functionality"
+    ],
+    "weaknesses": [
+      "No explicit call to action (CTA) present in the creative"
+    ],
+    "observations": [
+      "Brand logo 'ramp' is placed in the top left corner",
+      "Dashboard interface displays metrics like total weekly spend, model breakdown (Claude Opus 4.6), and total tokens consumed"
+    ],
+    "uncertainties": [
+      "Exact product feature name other than token spend management context from campaign notes"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "ramp",
+      "Al costs.",
+      "Clearer ownership.",
+      "See spend by team, project or key where available",
+      "AI",
+      "Opus 4.6",
+      "$884K spent this week",
+      "Highest spend",
+      "Claude Opus 4.6",
+      "$598,400",
+      "984M",
+      "Total tokens consumed"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top left corner",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+    "asset_sha256": "f8e86ffa7faf2ddccf268ec497521a7b6d40e9245ce1b2f4d88befaac126c79d",
+    "prompt_hash": "28954ec2dfc6810f8215349b61baeef448b3bfee995f4a9d26adc3a277a8d7a7",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

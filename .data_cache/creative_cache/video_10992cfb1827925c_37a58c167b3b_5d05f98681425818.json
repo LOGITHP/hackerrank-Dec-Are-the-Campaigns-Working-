@@ -1,0 +1,125 @@
+{
+  "cache_key": {
+    "asset_sha256": "10992cfb1827925cf34289d6e01a79e6822657451ac396ec366e75e441a21367",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "5d05f986814258180b9cba7c25ff001a362bf1501df4c1f0029a776fa3f614eb"
+  },
+  "cached_at": "2026-12-13T11:49:49.482933+00:00",
+  "result": {
+    "asset_id": "ad_136:demo-first-review-1533986461599660.mp4",
+    "ad_id": "ad_136",
+    "asset_type": "video",
+    "duration_seconds": 26.36,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 3.754,
+        "scene": "Opening Hook",
+        "visual_description": "A man in a dark sweater is seated at a wooden desk with a laptop in front of him, gesturing while talking.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 3.754,
+        "end_seconds": 6.632,
+        "scene": "Discussion Continued",
+        "visual_description": "Medium close-up of the man talking and expressing a point.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 6.632,
+        "end_seconds": 13.138,
+        "scene": "Presentation / Mid-point",
+        "visual_description": "Close-up shot showing facial expressions as the man continues speaking.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 13.138,
+        "end_seconds": 15.766,
+        "scene": "Desk Angle",
+        "visual_description": "Slight angle change showing the man seated with the laptop on the desk.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 15.766,
+        "end_seconds": 19.77,
+        "scene": "Talking Head Close-up",
+        "visual_description": "Close-up of the man's face while speaking.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 19.77,
+        "end_seconds": 23.398,
+        "scene": "Dialogue Close-up",
+        "visual_description": "Closer shot focusing on the man's expressions during conversation.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 23.398,
+        "end_seconds": 26.318,
+        "scene": "Logo Transition",
+        "visual_description": "Transition to a white background showing the Cursor geometric logo icon.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 26.318,
+        "end_seconds": 26.36,
+        "scene": "Closing Frame",
+        "visual_description": "Final brand slate showing the geometric cube logo alongside the word 'CURSOR'.",
+        "text_overlay": "CURSOR",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.5,
+    "message_clarity": 0.5,
+    "product_visibility": 0.3,
+    "cta_visibility": 0.0,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.4,
+    "creative_strengths": [
+      "Clean studio setup",
+      "Clear brand end slate"
+    ],
+    "creative_weaknesses": [
+      "Audio transcript unavailable",
+      "Lack of explicit call to action",
+      "Product demonstration is minimal"
+    ],
+    "confidence": 0.8,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "\u25c6",
+      "CURSOR"
+    ],
+    "uncertainties": [
+      "Audio is unavailable, making the exact spoken messaging unverified.",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/cursor/demo-first-review-1533986461599660.mp4",
+    "asset_sha256": "10992cfb1827925cf34289d6e01a79e6822657451ac396ec366e75e441a21367",
+    "prompt_hash": "5d05f986814258180b9cba7c25ff001a362bf1501df4c1f0029a776fa3f614eb",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      3.754,
+      6.632,
+      13.138,
+      15.766,
+      19.77,
+      23.398,
+      26.318
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "A man gesturing dynamically behind a laptop at a desk.",
+    "closing_frame_summary": "The Cursor brand logo and wordmark on a plain white background."
+  }
+}

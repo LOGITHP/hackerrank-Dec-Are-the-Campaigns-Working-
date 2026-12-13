@@ -1,0 +1,68 @@
+{
+  "cache_key": {
+    "asset_sha256": "f0e7995f3fa212d1dbe2885fc8222d190445a6b52516460651399e0acfb32705",
+    "model_id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "prompt_hash": "52665e9de9c354f84f0b4b5b7b4fac3a6e6764d81c17cf1780183a5da1dc6015"
+  },
+  "cached_at": "2026-12-13T11:15:54.543273+00:00",
+  "result": {
+    "asset_id": "ad_37:android-trade-in-1059952120380116.jpg",
+    "ad_id": "ad_37",
+    "asset_type": "image",
+    "main_subject": "Two black iPhones displayed side by side, one showing rear camera system and one showing front display",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "iPhone rear with triple camera system and Apple logo",
+      "secondary_element": "iPhone front with screen and Dynamic Island cutout",
+      "tertiary_element": null
+    },
+    "message_clarity": 0.2,
+    "campaign_alignment": 0.1,
+    "visual_quality": 0.95,
+    "strengths": [
+      "High-quality product photography",
+      "Clear visibility of device design and camera system",
+      "Clean white background",
+      "Professional lighting"
+    ],
+    "weaknesses": [
+      "No headline or body copy visible",
+      "No call-to-action present",
+      "No trade-in offer messaging",
+      "No pricing or eligibility information"
+    ],
+    "observations": [
+      "Image contains two black iPhone devices",
+      "Left device shows rear panel with Apple logo and camera array",
+      "Right device shows front screen with pill-shaped cutout at top",
+      "No text detected in image",
+      "White background"
+    ],
+    "uncertainties": [
+      "Exact iPhone model names not visible from image alone",
+      "Whether additional text exists outside the visible frame",
+      "Specific campaign messaging not evident from visual alone"
+    ],
+    "confidence": 0.9,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Center of left device rear panel",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "asset_path": "media/apple/android-trade-in-1059952120380116.jpg",
+    "asset_sha256": "f0e7995f3fa212d1dbe2885fc8222d190445a6b52516460651399e0acfb32705",
+    "prompt_hash": "52665e9de9c354f84f0b4b5b7b4fac3a6e6764d81c17cf1780183a5da1dc6015",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

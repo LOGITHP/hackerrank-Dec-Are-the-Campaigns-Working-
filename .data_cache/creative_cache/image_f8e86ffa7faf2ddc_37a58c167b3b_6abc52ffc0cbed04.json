@@ -1,0 +1,74 @@
+{
+  "cache_key": {
+    "asset_sha256": "f8e86ffa7faf2ddccf268ec497521a7b6d40e9245ce1b2f4d88befaac126c79d",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "6abc52ffc0cbed04d9fc4c035b5bc725b9a5b2e0a0fcb69cab4684f130a2e0fc"
+  },
+  "cached_at": "2026-12-13T14:09:35.446834+00:00",
+  "result": {
+    "asset_id": "ad_161:ai-cost-ownership-2699190287187759.jpg",
+    "ad_id": "ad_161",
+    "asset_type": "image",
+    "main_subject": "A digital dashboard interface displaying AI-related spending metrics.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "AI costs. Clearer ownership.",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline text",
+      "secondary_element": "Dashboard UI showing $884K spend",
+      "tertiary_element": "Ramp logo"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.8,
+    "visual_quality": 0.95,
+    "strengths": [
+      "Clean, minimalist design",
+      "Clear value proposition",
+      "High readability of data points"
+    ],
+    "weaknesses": [
+      "Lack of a clear call-to-action (CTA)",
+      "No direct link to the demo sign-up mentioned in the campaign context"
+    ],
+    "observations": [
+      "The ad focuses on the utility of tracking AI spend",
+      "The visual uses a soft, blurred background to emphasize the data cards",
+      "The specific mention of 'Claude Opus 4.6' provides concrete context for the AI spend"
+    ],
+    "uncertainties": [
+      "The visual cue that must survive a refresh is likely the specific data visualization of the spend breakdown, but it is not explicitly labeled as a persistent UI element"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "ramp",
+      "Al costs.",
+      "Clearer ownership.",
+      "See spend by team, project or key where available",
+      "AI",
+      "Opus 4.6",
+      "$884K spent this week",
+      "Highest spend",
+      "Claude Opus 4.6",
+      "$598,400",
+      "984M",
+      "Total tokens consumed"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top left",
+    "offer_visibility": "Not explicitly stated as an offer, but implies a solution for spend management",
+    "distractions": [],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+    "asset_sha256": "f8e86ffa7faf2ddccf268ec497521a7b6d40e9245ce1b2f4d88befaac126c79d",
+    "prompt_hash": "6abc52ffc0cbed04d9fc4c035b5bc725b9a5b2e0a0fcb69cab4684f130a2e0fc",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

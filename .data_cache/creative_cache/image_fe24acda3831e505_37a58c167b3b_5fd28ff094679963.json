@@ -1,0 +1,66 @@
+{
+  "cache_key": {
+    "asset_sha256": "fe24acda3831e505153c723d89e9e56fa6adddc9e090254ba65a2d2d8404466b",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "5fd28ff0946799635795377a4c1db4bb021af5b0b399b652de15da85dd669772"
+  },
+  "cached_at": "2026-12-13T12:03:16.773917+00:00",
+  "result": {
+    "asset_id": "ad_75:discover-kangoo-28046608111677272.jpg",
+    "ad_id": "ad_75",
+    "asset_type": "image",
+    "main_subject": "A white Renault Kangoo Van positioned on a grey gradient studio background",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "RENAULT KANGOO VAN",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Renault Kangoo Van",
+      "secondary_element": "RENAULT KANGOO VAN text overlay in top-left",
+      "tertiary_element": "Renault diamond logo in bottom-right"
+    },
+    "message_clarity": 0.8,
+    "campaign_alignment": 0.6,
+    "visual_quality": 0.85,
+    "strengths": [
+      "Clean and minimalist studio lighting that highlights the vehicle's design",
+      "Clear brand and product name typography",
+      "Professional automotive presentation"
+    ],
+    "weaknesses": [
+      "Lacks a clear call-to-action (CTA)",
+      "No specific offer or incentive visible",
+      "Does not highlight the E-Tech electric variant features clearly"
+    ],
+    "observations": [
+      "The van is white with black bumper accents",
+      "The Renault diamond logo is prominently displayed both on the grille and as a large graphic in the lower right",
+      "The background transitions from a lighter top to a darker bottom grey"
+    ],
+    "uncertainties": [
+      "Whether this specific trim shown is the exact E-Tech electric variant intended for the campaign"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "RENAULT",
+      "KANGOO VAN",
+      "KANGOO ANN"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Center of the vehicle grille and large outline logo in the lower right corner",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+    "asset_sha256": "fe24acda3831e505153c723d89e9e56fa6adddc9e090254ba65a2d2d8404466b",
+    "prompt_hash": "5fd28ff0946799635795377a4c1db4bb021af5b0b399b652de15da85dd669772",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "cache_key": {
+    "asset_sha256": "662b7620fa7162aa9448c4ef9bd165ee6b99edd7f7bae5715f85ce963925a6dc",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "82ddd6f7df087a3f92d9b8fb9300eebe40808a8cc7a0cbe81ac8326386fbd503"
+  },
+  "cached_at": "2026-12-13T13:31:39.442077+00:00",
+  "result": {
+    "asset_id": "ad_24:api-platform-guide-908447204974668.jpg",
+    "ad_id": "ad_24",
+    "asset_type": "image",
+    "main_subject": "A guide/e-book titled 'API Platform Engineering: From API Sprawl to Governed by Default'",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "A faster way to tame API sprawl.",
+    "cta": {
+      "text": "Read the guide",
+      "visible": true,
+      "placement": "Lower left quadrant"
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline text",
+      "secondary_element": "Product image (guide cover)",
+      "tertiary_element": "CTA button"
+    },
+    "message_clarity": 1.0,
+    "campaign_alignment": 0.9,
+    "visual_quality": 0.95,
+    "strengths": [
+      "Clean, professional design",
+      "Clear value proposition",
+      "Strong visual representation of the downloadable asset",
+      "High contrast between text and background"
+    ],
+    "weaknesses": [
+      "Minimal visual excitement or motion"
+    ],
+    "observations": [
+      "The ad clearly promotes a specific downloadable guide",
+      "The Postman logo is present at the top left and on the guide cover",
+      "The color palette is consistent with the brand identity"
+    ],
+    "uncertainties": [],
+    "confidence": 1.0,
+    "ocr_text": [
+      "POSTMAN",
+      "A faster way to tame API sprawl.",
+      "Platform engineering tips for a growing API footprint.",
+      "API Platform Engineering:",
+      "From API Sprawl to Governed by Default",
+      "000",
+      "00o",
+      "Read the guide"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top left corner and on the cover of the guide",
+    "offer_visibility": "High, the CTA is prominent and the guide is the central visual focus",
+    "distractions": [],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/postman/api-platform-guide-908447204974668.jpg",
+    "asset_sha256": "662b7620fa7162aa9448c4ef9bd165ee6b99edd7f7bae5715f85ce963925a6dc",
+    "prompt_hash": "82ddd6f7df087a3f92d9b8fb9300eebe40808a8cc7a0cbe81ac8326386fbd503",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "cache_key": {
+    "asset_sha256": "5f5dc21e8c6925dad8cd04a84ce4e2d41fc129476507396210f61b27bc8a14ae",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "c3161903f809118aa9fb5f3cfb1f7f4ae9eddc8b37841fd064f7b4eb07807df3"
+  },
+  "cached_at": "2026-12-13T13:41:27.310316+00:00",
+  "result": {
+    "asset_id": "ad_76:kangoo-electric-test-drive-958576530566999.jpg",
+    "ad_id": "ad_76",
+    "asset_type": "image",
+    "main_subject": "White Renault Kangoo E-Tech Electric van",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "RENAULT KANGOO E-TECH ELECTRIC",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Renault Kangoo E-Tech Electric van",
+      "secondary_element": "Headline text",
+      "tertiary_element": "Renault logo"
+    },
+    "message_clarity": 0.4,
+    "campaign_alignment": 0.3,
+    "visual_quality": 0.9,
+    "strengths": [
+      "High-quality product photography",
+      "Clean and professional aesthetic",
+      "Clear brand identification"
+    ],
+    "weaknesses": [
+      "Complete lack of a call-to-action (CTA)",
+      "No information regarding test drives or dealer locations",
+      "Fails to communicate the value proposition for small-fleet buyers"
+    ],
+    "observations": [
+      "The image is purely brand-focused with no conversion-oriented elements",
+      "The Renault logo is prominently placed in the lower right quadrant",
+      "The background is a simple urban setting"
+    ],
+    "uncertainties": [
+      "None"
+    ],
+    "confidence": 1.0,
+    "ocr_text": [
+      "RENAULT KANGOO",
+      "E-TECH ELECTRIC"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Lower right",
+    "offer_visibility": "None",
+    "distractions": [
+      "None"
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+    "asset_sha256": "5f5dc21e8c6925dad8cd04a84ce4e2d41fc129476507396210f61b27bc8a14ae",
+    "prompt_hash": "c3161903f809118aa9fb5f3cfb1f7f4ae9eddc8b37841fd064f7b4eb07807df3",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

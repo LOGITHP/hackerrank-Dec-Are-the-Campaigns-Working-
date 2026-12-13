@@ -1,0 +1,115 @@
+{
+  "cache_key": {
+    "asset_sha256": "a450e4b6986e41abbc189f42bc1f6349a63299963027c97182cbab11582fe971",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "27cd0ecbb8433a79f89f7f2936151caaff8960d36b48caa77b59f5ae9885756c"
+  },
+  "cached_at": "2026-12-13T12:05:33.978861+00:00",
+  "result": {
+    "asset_id": "ad_135:review-agent-work-faster-1594766782215046.mp4",
+    "ad_id": "ad_135",
+    "asset_type": "video",
+    "duration_seconds": 27.861,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 7.0,
+        "scene": "Opening scene featuring a person sitting at a desk indoors.",
+        "visual_description": "A man in a green sweater is sitting at a wooden table talking or reacting in an office setting with wall art and a blackboard.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 7.0,
+        "end_seconds": 13.8,
+        "scene": "Dialogue continuation with a different speaker.",
+        "visual_description": "A man in a dark sweater speaks directly to the camera.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 13.8,
+        "end_seconds": 17.0,
+        "scene": "Man working at laptop.",
+        "visual_description": "The man in the dark sweater sits behind an Apple laptop on a wooden table.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 17.0,
+        "end_seconds": 20.3,
+        "scene": "Close-up dialogue scene.",
+        "visual_description": "Close-up shot of the man talking and gesturing.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 20.3,
+        "end_seconds": 21.5,
+        "scene": "Medium shot with laptop.",
+        "visual_description": "The man looks to the side while sitting in front of his laptop.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 21.5,
+        "end_seconds": 24.9,
+        "scene": "Brand logo reveal transition.",
+        "visual_description": "A minimal white screen displaying a black 3D cube logo.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 24.9,
+        "end_seconds": 27.8,
+        "scene": "Closing brand screen.",
+        "visual_description": "White screen showing the 3D cube logo alongside the brand name CURSOR.",
+        "text_overlay": "CURSOR",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.4,
+    "message_clarity": 0.5,
+    "product_visibility": 0.3,
+    "cta_visibility": 0.2,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.5,
+    "creative_strengths": [
+      "Clean and minimalist branding at the end",
+      "Professional video quality and lighting"
+    ],
+    "creative_weaknesses": [
+      "Lack of spoken transcript or audio makes the core message unclear",
+      "No explicit call to action or website link provided"
+    ],
+    "confidence": 0.8,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "CURSOR"
+    ],
+    "uncertainties": [
+      "Audio transcript is unavailable, making it difficult to fully assess message clarity and spoken narrative.",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "asset_sha256": "a450e4b6986e41abbc189f42bc1f6349a63299963027c97182cbab11582fe971",
+    "prompt_hash": "27cd0ecbb8433a79f89f7f2936151caaff8960d36b48caa77b59f5ae9885756c",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      7.007,
+      13.889,
+      17.017,
+      20.395,
+      21.522,
+      24.9,
+      27.819
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "A person reacting or speaking in an indoor office setting.",
+    "closing_frame_summary": "White screen displaying the CURSOR logo and brand name."
+  }
+}

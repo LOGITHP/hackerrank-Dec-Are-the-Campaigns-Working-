@@ -1,0 +1,67 @@
+{
+  "cache_key": {
+    "asset_sha256": "6caf158879b1636c06a7a09665b487bc46880665ec43348208c4edf8c6ed411b",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "5c6f525f18b3ac2f56d1d382073d047fafd877ca5547fc3211a3c30c68c6a137"
+  },
+  "cached_at": "2026-12-13T13:29:15.867670+00:00",
+  "result": {
+    "asset_id": "ad_47:ai-factory-roi-1124811817134233.jpg",
+    "ad_id": "ad_47",
+    "asset_type": "image",
+    "main_subject": "A perspective view of a modern data center server room with rows of server racks.",
+    "brand_visible": false,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The rows of server racks on the left side of the frame.",
+      "secondary_element": "The illuminated corridor leading into the depth of the server room.",
+      "tertiary_element": "The white grid flooring."
+    },
+    "message_clarity": 0.2,
+    "campaign_alignment": 0.3,
+    "visual_quality": 0.9,
+    "strengths": [
+      "High-quality, professional photography.",
+      "Strong sense of depth and perspective.",
+      "Clean, industrial aesthetic suitable for B2B tech."
+    ],
+    "weaknesses": [
+      "No text, headline, or call-to-action present.",
+      "Lack of brand identification.",
+      "No clear value proposition or connection to an 'AI factory guide'.",
+      "The image is generic and does not distinguish the brand from competitors."
+    ],
+    "observations": [
+      "The image depicts server infrastructure.",
+      "There is no visible branding or logo.",
+      "The image is entirely devoid of text overlays.",
+      "The lighting is bright and clinical."
+    ],
+    "uncertainties": [
+      "It is uncertain if the server hardware belongs to a specific brand as no logos are visible.",
+      "The relevance to the 'AI factory guide' campaign is not visually supported."
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": null,
+    "offer_visibility": null,
+    "distractions": [
+      "The lack of any contextual information or branding makes the image feel like a generic stock photo."
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+    "asset_sha256": "6caf158879b1636c06a7a09665b487bc46880665ec43348208c4edf8c6ed411b",
+    "prompt_hash": "5c6f525f18b3ac2f56d1d382073d047fafd877ca5547fc3211a3c30c68c6a137",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

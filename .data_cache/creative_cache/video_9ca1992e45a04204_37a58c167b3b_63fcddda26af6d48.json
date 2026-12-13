@@ -1,0 +1,124 @@
+{
+  "cache_key": {
+    "asset_sha256": "9ca1992e45a042047f27da99b46e4973bcd38536222882194b446ad2dce296df",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "63fcddda26af6d4841b7a33cc83b6bf897826b831b3d61f89aa3970c4e0df65c"
+  },
+  "cached_at": "2026-12-13T13:46:40.955851+00:00",
+  "result": {
+    "asset_id": "ad_177:share-a-payment-link-1683921193299585.mp4",
+    "ad_id": "ad_177",
+    "asset_type": "video",
+    "duration_seconds": 46.296,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 11.5,
+        "scene": "Talking head introduction",
+        "visual_description": "A man wearing a cap and glasses speaks directly to the camera, explaining a process.",
+        "text_overlay": "I WAS",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 11.5,
+        "end_seconds": 17.3,
+        "scene": "Screen recording of Stripe dashboard",
+        "visual_description": "The screen shows the Stripe 'Add a product' interface with fields for name, description, and pricing.",
+        "text_overlay": "THE CLIENT",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 17.3,
+        "end_seconds": 23.0,
+        "scene": "Screen recording of payment link",
+        "visual_description": "A 'Book a Consultation' payment link is displayed with a price of A$299.",
+        "text_overlay": "Helping Businesses Leverage AI & Automation to Scale Winning Ad Campaigns",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 23.0,
+        "end_seconds": 26.0,
+        "scene": "Screen recording of payment methods",
+        "visual_description": "A checkout page showing various payment options including Card, Direct Debit, WeChat, and Alipay.",
+        "text_overlay": "PREFER",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 26.0,
+        "end_seconds": 33.0,
+        "scene": "Screen recording of dashboard analytics",
+        "visual_description": "The Stripe dashboard overview page showing financial metrics and charts.",
+        "text_overlay": "DASHBOARD",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 33.0,
+        "end_seconds": 35.0,
+        "scene": "Talking head continuation",
+        "visual_description": "The man continues speaking to the camera.",
+        "text_overlay": "FROM",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 35.0,
+        "end_seconds": 46.3,
+        "scene": "Talking head and closing",
+        "visual_description": "The man finishes his explanation, followed by the Stripe logo on a white background.",
+        "text_overlay": "RECEIVING",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.7,
+    "message_clarity": 0.8,
+    "product_visibility": 0.9,
+    "cta_visibility": 0.4,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.9,
+    "creative_strengths": [
+      "Clear demonstration of the product interface",
+      "Direct, conversational tone from the presenter",
+      "Logical flow from problem to solution"
+    ],
+    "creative_weaknesses": [
+      "Lack of a clear, explicit call to action",
+      "Text overlays are somewhat disconnected from the spoken narrative",
+      "No audio transcript provided to confirm messaging impact"
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "WAS",
+      "Today",
+      "6418:00",
+      "Your everview",
+      "AGA05.00",
+      "#14479:30",
+      "DASHBOARD",
+      "stripe"
+    ],
+    "uncertainties": [
+      "Audio content is unavailable, making it difficult to assess the full impact of the spoken message",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+    "asset_sha256": "9ca1992e45a042047f27da99b46e4973bcd38536222882194b446ad2dce296df",
+    "prompt_hash": "63fcddda26af6d4841b7a33cc83b6bf897826b831b3d61f89aa3970c4e0df65c",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      11.512,
+      17.267,
+      23.023,
+      26.026,
+      33.033,
+      35.035,
+      46.255
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "The presenter starts with a direct, personal address to the viewer, establishing a 'how-to' context immediately.",
+    "closing_frame_summary": "The video concludes with the Stripe logo on a plain white background."
+  }
+}

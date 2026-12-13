@@ -1,0 +1,109 @@
+{
+  "cache_key": {
+    "asset_sha256": "12af1ba85ebe371b4356165a317805f5e7af113a23e1a01d10037cc26efc2a16",
+    "model_id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "prompt_hash": "1b35d4b9f9fe08703ca387eaee25523300dee07ed45c86797db8614dc78ef5a3"
+  },
+  "cached_at": "2026-12-13T11:03:41.968685+00:00",
+  "result": {
+    "asset_id": "ad_22:secret-santa-jeff-15s-1869056634436699.mp4",
+    "ad_id": "ad_22",
+    "asset_type": "video",
+    "duration_seconds": 15.0,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 2.16,
+        "scene": "Opening Title Card",
+        "visual_description": "A purple background featuring a window frame. At the top, a sign reads 'Cadbury Secret Santa Postal Service' with a Santa Claus illustration. In the center of the window, a large 'Cadbury Secret Santa' logo is displayed.",
+        "text_overlay": "Postal Service",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 2.16,
+        "end_seconds": 6.4,
+        "scene": "Postal Worker Introduction",
+        "visual_description": "A male postal worker in a grey vest and purple shirt stands behind the counter. He holds a purple sign that reads 'Send a free gift secretly'. Christmas lights and a tree are visible in the background.",
+        "text_overlay": "Send a free gift secretly",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 6.4,
+        "end_seconds": 8.56,
+        "scene": "Transition",
+        "visual_description": "The postal worker turns to his right and walks away from the counter, exiting the immediate foreground.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 8.56,
+        "end_seconds": 12.88,
+        "scene": "Call to Action",
+        "visual_description": "The postal worker turns back to face the camera, now holding a different purple sign that reads 'Look out for posters where you live'.",
+        "text_overlay": "Look out for posters where you live",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 12.88,
+        "end_seconds": 15.0,
+        "scene": "Closing",
+        "visual_description": "The worker waves goodbye with his right hand. The scene then cuts back to the purple background with the central 'Cadbury Secret Santa' logo.",
+        "text_overlay": "Cadbury Secret Santa",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.6,
+    "message_clarity": 0.9,
+    "product_visibility": 0.2,
+    "cta_visibility": 0.9,
+    "cta_timestamp_seconds": 8.56,
+    "campaign_alignment": 0.9,
+    "creative_strengths": [
+      "Clear on-screen text instructions",
+      "Strong brand color consistency (purple)",
+      "Friendly presenter delivering the message"
+    ],
+    "creative_weaknesses": [
+      "No physical chocolate product is shown",
+      "Relies entirely on text overlays for core messaging"
+    ],
+    "confidence": 0.95,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "Cecnat neeaee",
+      "Postal Service",
+      "Cecnata deeeee",
+      "I",
+      "Gecnata eeee",
+      "Look out for",
+      "posters where",
+      "you live",
+      "Gecnata deea",
+      "Genve a eeee"
+    ],
+    "uncertainties": [
+      "Audio transcript is unavailable, so spoken messaging cannot be verified",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "asset_path": "media/cadbury/secret-santa-jeff-15s-1869056634436699.mp4",
+    "asset_sha256": "12af1ba85ebe371b4356165a317805f5e7af113a23e1a01d10037cc26efc2a16",
+    "prompt_hash": "1b35d4b9f9fe08703ca387eaee25523300dee07ed45c86797db8614dc78ef5a3",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      2.16,
+      4.32,
+      6.4,
+      8.56,
+      10.72,
+      12.88,
+      14.96
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "Cadbury Secret Santa Postal Service title card",
+    "closing_frame_summary": "Purple background with the Cadbury Secret Santa logo centered in the window frame."
+  }
+}

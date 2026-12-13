@@ -1,0 +1,117 @@
+{
+  "cache_key": {
+    "asset_sha256": "a450e4b6986e41abbc189f42bc1f6349a63299963027c97182cbab11582fe971",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "3f51da65a0e746b3a67fa4b9e4ed5f8a7a052134171d4b162296f53a8b4827ea"
+  },
+  "cached_at": "2026-12-13T13:27:36.962169+00:00",
+  "result": {
+    "asset_id": "ad_206:review-agent-work-faster-1594766782215046.mp4",
+    "ad_id": "ad_206",
+    "asset_type": "video",
+    "duration_seconds": 27.861,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 7.0,
+        "scene": "Opening scene featuring a man sitting at a desk with an office or room setting in the background.",
+        "visual_description": "A man wearing a green sweater is seated at a wooden desk speaking to the camera.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 7.0,
+        "end_seconds": 13.8,
+        "scene": "Continuation of dialogue with a change in person speaking or appearance.",
+        "visual_description": "A man with dark curly hair wearing a dark sweater speaks directly to the camera.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 13.8,
+        "end_seconds": 17.0,
+        "scene": "Man interacting with a laptop on the desk.",
+        "visual_description": "The man sits in front of a laptop computer with an Apple logo visible.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 17.0,
+        "end_seconds": 20.3,
+        "scene": "Close-up dialogue shot.",
+        "visual_description": "Close-up of the man speaking with expressive hand gestures.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 20.3,
+        "end_seconds": 21.5,
+        "scene": "Mid shot transitioning away from the desk.",
+        "visual_description": "The man turns his head towards the side near the laptop setup.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 21.5,
+        "end_seconds": 24.9,
+        "scene": "Transition to brand logo animation.",
+        "visual_description": "A minimalist black cube logo appears centered on a plain light background.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 24.9,
+        "end_seconds": 27.8,
+        "scene": "Closing brand frame.",
+        "visual_description": "The brand name 'CURSOR' appears next to the cube logo on a white background.",
+        "text_overlay": "CURSOR",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.5,
+    "message_clarity": 0.6,
+    "product_visibility": 0.7,
+    "cta_visibility": 0.2,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.7,
+    "creative_strengths": [
+      "Clean visual presentation",
+      "Clear brand transition at the end",
+      "Professional office/desk setting establishing context"
+    ],
+    "creative_weaknesses": [
+      "Audio transcript is unavailable",
+      "Lack of explicit call-to-action text overlay",
+      "Pacing relies heavily on talking-head segments"
+    ],
+    "confidence": 0.85,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "CURSOR"
+    ],
+    "uncertainties": [
+      "Spoken audio transcript is completely missing, making exact messaging interpretation reliant solely on visual cues.",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "asset_sha256": "a450e4b6986e41abbc189f42bc1f6349a63299963027c97182cbab11582fe971",
+    "prompt_hash": "3f51da65a0e746b3a67fa4b9e4ed5f8a7a052134171d4b162296f53a8b4827ea",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      7.007,
+      13.889,
+      17.017,
+      20.395,
+      21.522,
+      24.9,
+      27.819
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "A person speaking directly to the camera in a professional setting.",
+    "closing_frame_summary": "The Cursor brand logo and wordmark displayed centrally on a clean light background."
+  }
+}

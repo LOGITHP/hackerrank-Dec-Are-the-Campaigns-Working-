@@ -1,0 +1,100 @@
+{
+  "cache_key": {
+    "asset_sha256": "e47e8774b9d1cbdabbbac1aae158265b39e4bcfcf1b9834c13ca4d5617160b8f",
+    "model_id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "prompt_hash": "668c82ad700f1face8d45a0994fa2aafea1d8a0c74f65c926b6b64ba8ad09ec0"
+  },
+  "cached_at": "2026-12-13T11:02:30.578137+00:00",
+  "result": {
+    "asset_id": "ad_18:secret-santa-jeff-6s-1654608049659933.mp4",
+    "ad_id": "ad_18",
+    "asset_type": "video",
+    "duration_seconds": 6.04,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 0.9,
+        "scene": "Opening Title Card",
+        "visual_description": "A purple storefront window display with string lights. A sign at the top reads 'Cadbury Secret Santa Postal Service' with a Santa illustration. Inside the window, the text 'Cadbury Secret Santa' is written in white script.",
+        "text_overlay": "Cadbury Secret Santa Postal Service",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 0.9,
+        "end_seconds": 1.7,
+        "scene": "Postal Worker Appears",
+        "visual_description": "A male postal worker in a grey vest and purple shirt appears inside the window, raising a small purple card in his right hand.",
+        "text_overlay": "Cadbury Secret Santa Postal Service",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 1.7,
+        "end_seconds": 4.3,
+        "scene": "Call to Action Display",
+        "visual_description": "The postal worker holds up a large purple sign with white text reading 'Send a free gift secretly'. He stands in front of shelves filled with purple packages.",
+        "text_overlay": "Send a free gift secretly",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 4.3,
+        "end_seconds": 6.0,
+        "scene": "Closing Title Card",
+        "visual_description": "The postal worker disappears, returning to the static purple window display with the 'Cadbury Secret Santa' script logo.",
+        "text_overlay": "Cadbury Secret Santa",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.85,
+    "message_clarity": 0.9,
+    "product_visibility": 0.2,
+    "cta_visibility": 0.8,
+    "cta_timestamp_seconds": 1.7,
+    "campaign_alignment": 0.9,
+    "creative_strengths": [
+      "Strong brand consistency with purple color palette",
+      "Clear textual call to action",
+      "Festive and thematic imagery"
+    ],
+    "creative_weaknesses": [
+      "No physical chocolate product is shown",
+      "Short duration limits narrative depth"
+    ],
+    "confidence": 0.95,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "Ceciattaeeaee",
+      "Postal Service",
+      "Gecveta aaaee",
+      "I",
+      "Geevata veea",
+      "Send a free",
+      "gift secretly",
+      "Gecvata eeea",
+      "Secveta reee"
+    ],
+    "uncertainties": [
+      "Audio transcript is unavailable, so spoken messaging cannot be verified",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "asset_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+    "asset_sha256": "e47e8774b9d1cbdabbbac1aae158265b39e4bcfcf1b9834c13ca4d5617160b8f",
+    "prompt_hash": "668c82ad700f1face8d45a0994fa2aafea1d8a0c74f65c926b6b64ba8ad09ec0",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      0.88,
+      1.72,
+      2.6,
+      3.44,
+      4.32,
+      5.16,
+      6.0
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "Cadbury Secret Santa Postal Service sign",
+    "closing_frame_summary": "Purple window display with Cadbury Secret Santa logo"
+  }
+}

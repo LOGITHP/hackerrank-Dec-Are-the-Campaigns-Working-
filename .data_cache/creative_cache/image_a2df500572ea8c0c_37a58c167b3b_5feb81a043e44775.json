@@ -1,0 +1,63 @@
+{
+  "cache_key": {
+    "asset_sha256": "a2df500572ea8c0ce9c336acfbc6d9ef93f4d2ad3a80897f7fb1cb822d1217c3",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "5feb81a043e4477581fda824d71d6460944c9cba05a8fd0daaa7c7e2d614d285"
+  },
+  "cached_at": "2026-12-13T14:31:59.923792+00:00",
+  "result": {
+    "asset_id": "ad_11:airpods-max-sound-waves-3648227128660176.jpg",
+    "ad_id": "ad_11",
+    "asset_type": "image",
+    "main_subject": "Apple AirPods Max 2 headphones displayed in a nested, concentric arrangement of multiple colors.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "AirPods Max 2",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Nested AirPods Max 2 headphones",
+      "secondary_element": "Apple logo and text",
+      "tertiary_element": null
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.8,
+    "visual_quality": 1.0,
+    "strengths": [
+      "Clean, minimalist aesthetic",
+      "Strong product focus",
+      "Effective use of color variety to showcase product range"
+    ],
+    "weaknesses": [
+      "Lack of a clear call-to-action",
+      "No pricing or promotional information"
+    ],
+    "observations": [
+      "The image features five pairs of headphones nested inside each other.",
+      "The Apple logo is clearly visible above the text.",
+      "The background is a solid, neutral light gray."
+    ],
+    "uncertainties": [
+      "None"
+    ],
+    "confidence": 1.0,
+    "ocr_text": [
+      "AirPods Max 2"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top center, above the headline text.",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/target/airpods-max-sound-waves-3648227128660176.jpg",
+    "asset_sha256": "a2df500572ea8c0ce9c336acfbc6d9ef93f4d2ad3a80897f7fb1cb822d1217c3",
+    "prompt_hash": "5feb81a043e4477581fda824d71d6460944c9cba05a8fd0daaa7c7e2d614d285",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

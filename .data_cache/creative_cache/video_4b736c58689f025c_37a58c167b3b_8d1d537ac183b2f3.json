@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "asset_sha256": "4b736c58689f025cc7bbd5288845167dfdccc734f601bd87d1fef7f49fd187a6",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "8d1d537ac183b2f3692a25ee39804138220237d0d9280890cb16052562f4d5fd"
+  },
+  "cached_at": "2026-12-13T11:37:50.988607+00:00",
+  "result": {
+    "asset_id": "ad_121:soundgear-sisters-getaway-1148597707925628.mp4",
+    "ad_id": "ad_121",
+    "asset_type": "video",
+    "duration_seconds": 43.067,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 10.7,
+        "scene": "airport hallway",
+        "visual_description": "A woman walks through a modern airport terminal pulling luggage while filming a selfie video.",
+        "text_overlay": "SSSU",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 10.7,
+        "end_seconds": 13.3,
+        "scene": "outdoor street",
+        "visual_description": "Two women running outdoors on a sunny street, one wearing audio accessories.",
+        "text_overlay": "and do a 5K",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 13.3,
+        "end_seconds": 21.5,
+        "scene": "concert event",
+        "visual_description": "Green-lit night scene at an event or concert with people dancing and moving.",
+        "text_overlay": "And she was like",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 21.5,
+        "end_seconds": 25.2,
+        "scene": "display screen",
+        "visual_description": "A tablet or screen displaying a photo of two women with fireworks in the background and a JBL logo in the corner.",
+        "text_overlay": "which was so",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 25.2,
+        "end_seconds": 32.2,
+        "scene": "outdoor festival",
+        "visual_description": "A woman dancing outdoors at night near stage lights and crowds.",
+        "text_overlay": "like we both needed",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 32.2,
+        "end_seconds": 39.7,
+        "scene": "street walk",
+        "visual_description": "A woman walking outdoors wearing open-ear headphones.",
+        "text_overlay": "to talk and",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 39.7,
+        "end_seconds": 43.0,
+        "scene": "airport greeting",
+        "visual_description": "Two women hugging inside an airport terminal near retail shops.",
+        "text_overlay": "I have a yes sister",
+        "brand_visible": false
+      }
+    ],
+    "hook_strength": 0.7,
+    "message_clarity": 0.6,
+    "product_visibility": 0.4,
+    "cta_visibility": 0.0,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.5,
+    "creative_strengths": [
+      "Authentic UGC style travel and lifestyle footage",
+      "Fast-paced and engaging visual transitions"
+    ],
+    "creative_weaknesses": [
+      "Lack of clear call to action",
+      "Product visibility is extremely brief and subtle"
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "SSSU",
+      "like we both needed",
+      "ITOP",
+      "I",
+      "have a yes sister"
+    ],
+    "uncertainties": [
+      "Exact product model in use is difficult to verify from brief frames besides branded logo screen.",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+    "asset_sha256": "4b736c58689f025cc7bbd5288845167dfdccc734f601bd87d1fef7f49fd187a6",
+    "prompt_hash": "8d1d537ac183b2f3692a25ee39804138220237d0d9280890cb16052562f4d5fd",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      10.733,
+      13.3,
+      21.467,
+      25.2,
+      32.2,
+      39.667,
+      43.033
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "A woman walking purposefully through a brightly lit airport terminal with luggage.",
+    "closing_frame_summary": "Two women embracing in an airport terminal hallway with text overlay 'I have a yes sister'."
+  }
+}

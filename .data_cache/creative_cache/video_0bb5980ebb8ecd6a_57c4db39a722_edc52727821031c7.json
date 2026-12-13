@@ -1,0 +1,130 @@
+{
+  "cache_key": {
+    "asset_sha256": "0bb5980ebb8ecd6ab90d6a18b0fa9778d97421cef638836192f6cf65fda084e6",
+    "model_id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "prompt_hash": "edc52727821031c7072279cd26e6c953e1141f15e7208c1f034ea61f03353a27"
+  },
+  "cached_at": "2026-12-13T11:11:29.426663+00:00",
+  "result": {
+    "asset_id": "ad_32:stack-leatherette-camera-control-1737526587462512.mp4",
+    "ad_id": "ad_32",
+    "asset_type": "video",
+    "duration_seconds": 49.633,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 5.6,
+        "scene": "Opening black screen",
+        "visual_description": "A completely black screen with no visible content or objects.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 5.6,
+        "end_seconds": 12.533,
+        "scene": "Maroon case close-up",
+        "visual_description": "Extreme close-up of a maroon leatherette phone case focusing on the triple camera lens cutout and texture.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 12.533,
+        "end_seconds": 24.8,
+        "scene": "Side profile comparison",
+        "visual_description": "Two phone cases standing vertically side-by-side, one beige and one dark blue/grey, showing side buttons and ports.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 24.8,
+        "end_seconds": 33.867,
+        "scene": "Black case back view",
+        "visual_description": "Full rear view of a black phone case with a camera bump and a small 'DX' logo at the bottom right corner.",
+        "text_overlay": "DX",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 33.867,
+        "end_seconds": 37.333,
+        "scene": "MagSafe ring detail",
+        "visual_description": "Close-up of a blue circular magnetic ring attached to the back of a black case, with partial text 'bjects' visible vertically on the side edge.",
+        "text_overlay": "bjects",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 37.333,
+        "end_seconds": 45.333,
+        "scene": "Strap attachment",
+        "visual_description": "Close-up of a blue strap attachment point featuring the 'DX' logo and a grey braided cord hanging down.",
+        "text_overlay": "DX",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 45.333,
+        "end_seconds": 49.6,
+        "scene": "Color variety display",
+        "visual_description": "Top-down view of multiple phone cases in various colors (black, maroon, beige, blue) arranged in a circle with logos visible.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 49.6,
+        "end_seconds": 49.633,
+        "scene": "Brand logo outro",
+        "visual_description": "A black 'DX' logo centered on a light grey background.",
+        "text_overlay": "DX",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.3,
+    "message_clarity": 0.4,
+    "product_visibility": 0.9,
+    "cta_visibility": 0.1,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.1,
+    "creative_strengths": [
+      "High-quality macro product shots",
+      "Clear display of color variations",
+      "Feature highlights (MagSafe, strap)",
+      "Clean minimalist aesthetic"
+    ],
+    "creative_weaknesses": [
+      "Starts with a black screen for several seconds",
+      "No explicit call-to-action text or button visible",
+      "Lack of audio transcript limits message understanding",
+      "Campaign context provided does not match video content"
+    ],
+    "confidence": 0.8,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "jjctt",
+      "DX"
+    ],
+    "uncertainties": [
+      "Audio content is unavailable",
+      "Specific product model compatibility is not stated",
+      "Pricing or purchase link is not visible",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "asset_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+    "asset_sha256": "0bb5980ebb8ecd6ab90d6a18b0fa9778d97421cef638836192f6cf65fda084e6",
+    "prompt_hash": "edc52727821031c7072279cd26e6c953e1141f15e7208c1f034ea61f03353a27",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      5.6,
+      12.533,
+      24.8,
+      33.867,
+      37.333,
+      45.333,
+      49.6
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "Black screen transitioning to a close-up of a maroon phone case camera cutout.",
+    "closing_frame_summary": "A black 'DX' logo on a light grey background."
+  }
+}

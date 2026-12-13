@@ -1,0 +1,61 @@
+{
+  "cache_key": {
+    "asset_sha256": "b277ccf313c8c81b782781f03ace008b55ac56a9fc0bdd637f546ffddf7272ef",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "eb08d4a3a94eaa2df9b652afacd7097fe8b8b6629d640c7a7a67cadc085d52cb"
+  },
+  "cached_at": "2026-12-13T11:35:48.059061+00:00",
+  "result": {
+    "asset_id": "ad_99:app-exclusive-drops-1080446293931056.jpg",
+    "ad_id": "ad_99",
+    "asset_type": "image",
+    "main_subject": "A young woman wearing a PUMA jacket holding a smartphone in a studio setting with purple lighting.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The woman holding a smartphone",
+      "secondary_element": "PUMA brand logo on clothing and top right",
+      "tertiary_element": "Studio background with purple lighting"
+    },
+    "message_clarity": 0.5,
+    "campaign_alignment": 0.7,
+    "visual_quality": 0.8,
+    "strengths": [
+      "Clean, modern aesthetic with strong brand colors",
+      "Clear visibility of the PUMA logo and apparel",
+      "Integration of a smartphone suggests app-based interaction"
+    ],
+    "weaknesses": [
+      "No headline or explicit call-to-action text visible",
+      "Message relies entirely on visual context"
+    ],
+    "observations": [
+      "The person is leaning on a white block while looking at a smartphone",
+      "Purple and white lighting dominates the scene",
+      "Small PUMA jumping cat logo is visible on the upper left chest of the jacket and top right corner"
+    ],
+    "uncertainties": [
+      "Exact campaign message is not explicitly stated through text"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Top right corner and on the jacket chest",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/puma/app-exclusive-drops-1080446293931056.jpg",
+    "asset_sha256": "b277ccf313c8c81b782781f03ace008b55ac56a9fc0bdd637f546ffddf7272ef",
+    "prompt_hash": "eb08d4a3a94eaa2df9b652afacd7097fe8b8b6629d640c7a7a67cadc085d52cb",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

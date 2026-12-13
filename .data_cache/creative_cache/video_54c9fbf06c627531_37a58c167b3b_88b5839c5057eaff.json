@@ -1,0 +1,120 @@
+{
+  "cache_key": {
+    "asset_sha256": "54c9fbf06c627531fa7a4b52a754c8ad416efc8b4ed2190eb8fdc20a3f2db9da",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "88b5839c5057eaff9a1536ed4da8281831c5e13aad8a97793e5e908d12fee25f"
+  },
+  "cached_at": "2026-12-13T13:54:05.635792+00:00",
+  "result": {
+    "asset_id": "ad_45:fold8-quick-share-2640137879781161.mp4",
+    "ad_id": "ad_45",
+    "asset_type": "video",
+    "duration_seconds": 15.015,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 3.003,
+        "scene": "Opening interaction",
+        "visual_description": "A woman and a man are sitting on a blue couch, interacting with a Samsung Fold8 device.",
+        "text_overlay": "SAMSUNG presents",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 3.003,
+        "end_seconds": 3.754,
+        "scene": "Close-up of woman",
+        "visual_description": "Close-up shot of the woman looking at the device.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 3.754,
+        "end_seconds": 7.174,
+        "scene": "Close-up of man",
+        "visual_description": "Close-up shot of the man looking at the device.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 7.174,
+        "end_seconds": 7.841,
+        "scene": "Device interaction",
+        "visual_description": "Close-up of the Fold8 device being held open, showing the screen.",
+        "text_overlay": "12:45",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 7.841,
+        "end_seconds": 10.677,
+        "scene": "Quick Share demonstration",
+        "visual_description": "Close-up of hands using the Quick Share feature on the unfolded device.",
+        "text_overlay": "Quick Share",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 10.677,
+        "end_seconds": 11.345,
+        "scene": "Reaction shot",
+        "visual_description": "Close-up of the man reacting to the device.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 11.345,
+        "end_seconds": 14.973,
+        "scene": "Closing",
+        "visual_description": "Black screen with the Samsung logo.",
+        "text_overlay": "SAMSUNG",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.6,
+    "message_clarity": 0.8,
+    "product_visibility": 0.9,
+    "cta_visibility": 0.0,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.7,
+    "creative_strengths": [
+      "Clear product demonstration of the Quick Share feature.",
+      "High-quality visual production.",
+      "Effective use of close-ups to highlight device functionality."
+    ],
+    "creative_weaknesses": [
+      "Lack of a clear call-to-action (CTA).",
+      "No audio transcript available to assess verbal messaging.",
+      "The narrative context is somewhat vague without audio."
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "SAMSUNG",
+      "presents",
+      "12:45"
+    ],
+    "uncertainties": [
+      "The absence of audio makes it difficult to confirm the full narrative intent or if a verbal CTA was present.",
+      "The exact nature of the relationship between the characters and the device usage is inferred visually.",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+    "asset_sha256": "54c9fbf06c627531fa7a4b52a754c8ad416efc8b4ed2190eb8fdc20a3f2db9da",
+    "prompt_hash": "88b5839c5057eaff9a1536ed4da8281831c5e13aad8a97793e5e908d12fee25f",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      3.003,
+      3.754,
+      7.174,
+      7.841,
+      10.677,
+      11.345,
+      14.973
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "The video opens with a lifestyle shot of two people on a couch, immediately introducing the Samsung Fold8 device.",
+    "closing_frame_summary": "The video ends with a simple, branded black screen featuring the Samsung logo."
+  }
+}

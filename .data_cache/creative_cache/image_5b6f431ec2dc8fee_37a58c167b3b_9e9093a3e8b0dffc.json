@@ -1,0 +1,62 @@
+{
+  "cache_key": {
+    "asset_sha256": "5b6f431ec2dc8feee49f76090b09d0d652b156dadb906102678a76a5aebbaf4b",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "9e9093a3e8b0dffca79534052d6a58c8dab1e799d4c480a07167f2e8a6cfa2d4"
+  },
+  "cached_at": "2026-12-13T11:47:05.509449+00:00",
+  "result": {
+    "asset_id": "ad_93:air-monarch-work-3422506447952881.jpg",
+    "ad_id": "ad_93",
+    "asset_type": "image",
+    "main_subject": "A black Nike athletic shoe (Air Monarch IV) isolated on a white background",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Black Nike sneaker",
+      "secondary_element": null,
+      "tertiary_element": null
+    },
+    "message_clarity": 0.7,
+    "campaign_alignment": 0.8,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clean product isolation against a plain white background",
+      "High clarity and sharp focus on the footwear details",
+      "Clear visibility of the brand logo and product design"
+    ],
+    "weaknesses": [
+      "Lack of headline, promotional text, or call to action",
+      "No contextual lifestyle or usage imagery"
+    ],
+    "observations": [
+      "The image features a single black Nike shoe positioned sideways",
+      "The background is solid white with a subtle drop shadow under the sole",
+      "No text overlays or secondary graphics are present"
+    ],
+    "uncertainties": [
+      "Exact model name cannot be definitively read from the image alone without prior context",
+      "Intended specific campaign messaging or offer is entirely absent visually"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Side of the shoe (Nike swoosh)",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+    "asset_sha256": "5b6f431ec2dc8feee49f76090b09d0d652b156dadb906102678a76a5aebbaf4b",
+    "prompt_hash": "9e9093a3e8b0dffca79534052d6a58c8dab1e799d4c480a07167f2e8a6cfa2d4",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

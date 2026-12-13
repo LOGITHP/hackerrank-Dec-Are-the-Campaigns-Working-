@@ -1,0 +1,117 @@
+{
+  "cache_key": {
+    "asset_sha256": "4d89c7306b0ab1fcb8847b9d7f18fb6b16f530e39adfe587e215def6095a5378",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "ffa65af755792a5d04d10de7060f2e31999c33f9a70df3f8722626b599c45142"
+  },
+  "cached_at": "2026-12-13T13:27:03.345127+00:00",
+  "result": {
+    "asset_id": "ad_204:get-paid-without-code-956203527035969.mp4",
+    "ad_id": "ad_204",
+    "asset_type": "video",
+    "duration_seconds": 25.9,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 6.4,
+        "scene": "Opening purple background transition",
+        "visual_description": "Solid purple screen transitioning to a light purple UI interface with partial text on the left.",
+        "text_overlay": "La with",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 6.4,
+        "end_seconds": 7.467,
+        "scene": "App navigation menu",
+        "visual_description": "Light interface showing a navigation bar with icons including a plus button being clicked by a cursor.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 7.467,
+        "end_seconds": 12.933,
+        "scene": "Product creation form",
+        "visual_description": "A payment page creation modal showing product selection, with 'Lora.app $15.00 USD' selected.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 12.933,
+        "end_seconds": 15.6,
+        "scene": "Chat bubble interaction",
+        "visual_description": "A light purple screen displaying a minimalist chat bubble outline.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 15.6,
+        "end_seconds": 18.133,
+        "scene": "Payment notifications stack",
+        "visual_description": "Stacked pop-up notification cards appearing against a purple background, reading 'Payment Received!'.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 18.133,
+        "end_seconds": 19.467,
+        "scene": "Wallet notifications stack",
+        "visual_description": "Multiple wallet-style payment notification cards stacked vertically on a purple background.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 19.467,
+        "end_seconds": 25.9,
+        "scene": "Closing brand screen",
+        "visual_description": "Solid purple background featuring the Stripe logo centered with call-to-action text underneath.",
+        "text_overlay": "stripe Get started today",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.5,
+    "message_clarity": 0.8,
+    "product_visibility": 0.7,
+    "cta_visibility": 0.9,
+    "cta_timestamp_seconds": 19.467,
+    "campaign_alignment": 0.85,
+    "creative_strengths": [
+      "Clean and modern UI demonstration showing ease of product setup",
+      "Clear visual progression from product creation to receiving payments",
+      "Strong closing branding with clear call to action"
+    ],
+    "creative_weaknesses": [
+      "Audio transcript is unavailable, relying entirely on visual storytelling",
+      "Opening hook is abrupt with minimal context"
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "stripe",
+      "Get started today"
+    ],
+    "uncertainties": [
+      "Audio messaging and voiceover content could not be verified due to unavailable transcript",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/stripe/get-paid-without-code-956203527035969.mp4",
+    "asset_sha256": "4d89c7306b0ab1fcb8847b9d7f18fb6b16f530e39adfe587e215def6095a5378",
+    "prompt_hash": "ffa65af755792a5d04d10de7060f2e31999c33f9a70df3f8722626b599c45142",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      6.4,
+      7.467,
+      12.933,
+      15.6,
+      18.133,
+      19.467,
+      25.867
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "Solid purple transition into a simplified interface setup screen",
+    "closing_frame_summary": "Stripe logo centered on a solid purple background with 'Get started today' text overlay"
+  }
+}

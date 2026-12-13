@@ -1,0 +1,10 @@
+{
+  "total_calls": 0,
+  "total_prompt_tokens": 0,
+  "total_completion_tokens": 0,
+  "total_cached_input_tokens": 0,
+  "total_reasoning_tokens": 0,
+  "total_tokens": 0,
+  "total_estimated_cost_usd": "0.000000",
+  "request_count": 1
+}

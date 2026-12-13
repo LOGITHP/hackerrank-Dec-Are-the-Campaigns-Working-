@@ -1,0 +1,120 @@
+{
+  "cache_key": {
+    "asset_sha256": "4b736c58689f025cc7bbd5288845167dfdccc734f601bd87d1fef7f49fd187a6",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "80204a6ac6f338d07ab45d83e3714e971040ddceaac68ec2cd545df33e920664"
+  },
+  "cached_at": "2026-12-13T11:51:58.890232+00:00",
+  "result": {
+    "asset_id": "ad_181:soundgear-sisters-getaway-1148597707925628.mp4",
+    "ad_id": "ad_181",
+    "asset_type": "video",
+    "duration_seconds": 43.067,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 10.7,
+        "scene": "Airport terminal travel setup",
+        "visual_description": "A woman holding luggage in a modern airport terminal, walking and vlogging.",
+        "text_overlay": "My fiance picked",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 10.7,
+        "end_seconds": 13.3,
+        "scene": "Airport reunion",
+        "visual_description": "Two women hugging in an airport corridor.",
+        "text_overlay": "I have a yes sister",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 13.3,
+        "end_seconds": 21.5,
+        "scene": "Outdoor running / 5K",
+        "visual_description": "Two women running outdoors on a street, wearing athletic gear.",
+        "text_overlay": "and do a 5K",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 21.5,
+        "end_seconds": 25.2,
+        "scene": "Concert/festival venue",
+        "visual_description": "Green-tinted lighting at a live concert event.",
+        "text_overlay": "And she was like",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 25.2,
+        "end_seconds": 32.2,
+        "scene": "Outdoor evening festival",
+        "visual_description": "A woman dancing outdoors near a stage at night under string lights.",
+        "text_overlay": "like we both needed",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 32.2,
+        "end_seconds": 39.7,
+        "scene": "Photo review interface",
+        "visual_description": "A digital tablet displaying a photo of two women with fireworks in the background and a JBL logo in the corner.",
+        "text_overlay": "which was so",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 39.7,
+        "end_seconds": 43.067,
+        "scene": "Outdoor street workout",
+        "visual_description": "Close-up profile of a woman running outdoors wearing open-ear audio devices.",
+        "text_overlay": null,
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.7,
+    "message_clarity": 0.6,
+    "product_visibility": 0.5,
+    "cta_visibility": 0.0,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.65,
+    "creative_strengths": [
+      "High-energy UGC style vlog format that feels authentic",
+      "Engaging lifestyle narrative showing real-world product use cases (running, traveling, concerts)"
+    ],
+    "creative_weaknesses": [
+      "Product is only subtly visible in select frames",
+      "Lack of direct spoken call to action or clear promotional offer"
+    ],
+    "confidence": 0.85,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "SSSU",
+      "like we both needed",
+      "ITOP",
+      "I",
+      "have a yes sister"
+    ],
+    "uncertainties": [
+      "Exact product model name cannot be definitively verified from visual frames alone without campaign notes",
+      "Audio transcript was unavailable directly, relying strictly on OCR text",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+    "asset_sha256": "4b736c58689f025cc7bbd5288845167dfdccc734f601bd87d1fef7f49fd187a6",
+    "prompt_hash": "80204a6ac6f338d07ab45d83e3714e971040ddceaac68ec2cd545df33e920664",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      10.733,
+      13.3,
+      21.467,
+      25.2,
+      32.2,
+      39.667,
+      43.033
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "A dynamic shot of a traveler walking through a brightly lit airport terminal with luggage.",
+    "closing_frame_summary": "A woman running outdoors wearing open-ear headphones during daytime."
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "cache_key": {
+    "asset_sha256": "9c4da10e0beca1b0b9a2e599e97571a2522e463030147905b445d904bdb1e0ec",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "42ee62f9cd6653dcba42c8974f52337ad11c1e931c6ebb47000ffae3779b24e9"
+  },
+  "cached_at": "2026-12-13T13:37:39.613592+00:00",
+  "result": {
+    "asset_id": "ad_72:parbhani-parlour-1705825387657865.jpg",
+    "ad_id": "ad_72",
+    "asset_type": "image",
+    "main_subject": "An Amul parlour storefront with two employees inside.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "ALL OF AMUL. ALL IN ONE PLACE.",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline text",
+      "secondary_element": "Amul parlour storefront image",
+      "tertiary_element": "Location address"
+    },
+    "message_clarity": 0.95,
+    "campaign_alignment": 0.8,
+    "visual_quality": 0.85,
+    "strengths": [
+      "Clear branding and messaging",
+      "Specific location information provided",
+      "Consistent brand color palette"
+    ],
+    "weaknesses": [
+      "Lack of a clear call-to-action",
+      "No incentive or offer to drive immediate store visits"
+    ],
+    "observations": [
+      "The image uses a stylized graphic of an Amul parlour",
+      "The Amul mascot is visible on the storefront signage",
+      "The address is clearly stated at the bottom"
+    ],
+    "uncertainties": [
+      "None"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "ALL OF AMUL.",
+      "ALL IN ONE PLACE.",
+      "Amul",
+      "Amull",
+      "Milk",
+      "AMUL PARLOUR NOW OPEN AT",
+      "VIDYA NAGAR, NANDKHEDA ROAD, PARBHANI, MAHARASHTRA -431001"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top center on the storefront signage",
+    "offer_visibility": "None",
+    "distractions": [
+      "None"
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/amul/parbhani-parlour-1705825387657865.jpg",
+    "asset_sha256": "9c4da10e0beca1b0b9a2e599e97571a2522e463030147905b445d904bdb1e0ec",
+    "prompt_hash": "42ee62f9cd6653dcba42c8974f52337ad11c1e931c6ebb47000ffae3779b24e9",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

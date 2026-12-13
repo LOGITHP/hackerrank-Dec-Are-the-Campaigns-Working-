@@ -1,0 +1,65 @@
+{
+  "cache_key": {
+    "asset_sha256": "5f5dc21e8c6925dad8cd04a84ce4e2d41fc129476507396210f61b27bc8a14ae",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "120a54d89fe3ed115c194517b837257ff33365da2504120f6858117e3a7f42cb"
+  },
+  "cached_at": "2026-12-13T11:50:21.454888+00:00",
+  "result": {
+    "asset_id": "ad_76:kangoo-electric-test-drive-958576530566999.jpg",
+    "ad_id": "ad_76",
+    "asset_type": "image",
+    "main_subject": "Renault Kangoo E-Tech Electric van parked outdoors",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "RENAULT KANGOO E-TECH ELECTRIC",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "White Renault Kangoo van",
+      "secondary_element": "Renault diamond logo",
+      "tertiary_element": "Headline text"
+    },
+    "message_clarity": 0.6,
+    "campaign_alignment": 0.4,
+    "visual_quality": 0.8,
+    "strengths": [
+      "Clean product presentation",
+      "Clear brand and model identification"
+    ],
+    "weaknesses": [
+      "No call-to-action (CTA) present",
+      "No mention or visibility of test drive offer"
+    ],
+    "observations": [
+      "The image shows a white electric van parked between buildings",
+      "Brand logo is prominently displayed in the lower right",
+      "Headline text is placed in the upper left"
+    ],
+    "uncertainties": [
+      "Exact trim level of the vehicle from this angle"
+    ],
+    "confidence": 0.9,
+    "ocr_text": [
+      "RENAULT KANGOO",
+      "E-TECH ELECTRIC"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Lower right",
+    "offer_visibility": null,
+    "distractions": [
+      "None significant"
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+    "asset_sha256": "5f5dc21e8c6925dad8cd04a84ce4e2d41fc129476507396210f61b27bc8a14ae",
+    "prompt_hash": "120a54d89fe3ed115c194517b837257ff33365da2504120f6858117e3a7f42cb",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

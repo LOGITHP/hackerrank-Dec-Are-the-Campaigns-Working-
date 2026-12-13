@@ -1,0 +1,64 @@
+{
+  "cache_key": {
+    "asset_sha256": "6caf158879b1636c06a7a09665b487bc46880665ec43348208c4edf8c6ed411b",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "40214f9d73d9fab3ea6662cd6899ce2c7fb94a453c0c927f41d5dbf37a2b540c"
+  },
+  "cached_at": "2026-12-13T13:30:00.998779+00:00",
+  "result": {
+    "asset_id": "ad_47:ai-factory-roi-1124811817134233.jpg",
+    "ad_id": "ad_47",
+    "asset_type": "image",
+    "main_subject": "A modern server room or data center corridor with rows of server racks",
+    "brand_visible": false,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Server racks lining the left side of the corridor",
+      "secondary_element": "Raised floor grid perspective",
+      "tertiary_element": "Overhead lighting and background hallway"
+    },
+    "message_clarity": 0.3,
+    "campaign_alignment": 0.5,
+    "visual_quality": 0.85,
+    "strengths": [
+      "High-quality, professional photography of a data center environment",
+      "Strong sense of depth and perspective drawing the viewer into the aisle"
+    ],
+    "weaknesses": [
+      "Lacks any text, headline, or call-to-action",
+      "No visible branding or product identification",
+      "Does not clearly communicate a specific offer like an AI factory guide"
+    ],
+    "observations": [
+      "The image shows rows of server hardware infrastructure",
+      "No text or logos are detectable via OCR",
+      "The environment suggests high-performance computing or enterprise data infrastructure"
+    ],
+    "uncertainties": [
+      "Exact brand of the server hardware is not explicitly readable",
+      "Connection to the specific campaign objective (AI factory guide downloads) is not visually supported without external context"
+    ],
+    "confidence": 0.9,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": null,
+    "offer_visibility": null,
+    "distractions": [
+      "None significant, clean composition focused on the server racks"
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+    "asset_sha256": "6caf158879b1636c06a7a09665b487bc46880665ec43348208c4edf8c6ed411b",
+    "prompt_hash": "40214f9d73d9fab3ea6662cd6899ce2c7fb94a453c0c927f41d5dbf37a2b540c",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

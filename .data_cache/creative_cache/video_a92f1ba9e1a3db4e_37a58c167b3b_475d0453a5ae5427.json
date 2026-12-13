@@ -1,0 +1,145 @@
+{
+  "cache_key": {
+    "asset_sha256": "a92f1ba9e1a3db4ebc15e0053fc2cae7af5c3bc5e84a3b3cedd7a7efaa7ef669",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "475d0453a5ae5427767c31bd425d307f631b4b0d6a74642e654ded3173346224"
+  },
+  "cached_at": "2026-12-13T11:36:54.095146+00:00",
+  "result": {
+    "asset_id": "ad_113:tools-that-fit-15s-2671352843267916.mp4",
+    "ad_id": "ad_113",
+    "asset_type": "video",
+    "duration_seconds": 15.0,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 3.0,
+        "scene": "Opening chat mockup",
+        "visual_description": "A group chat interface showing disorganized scheduling messages among crew members.",
+        "text_overlay": "Still",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 3.0,
+        "end_seconds": 5.933,
+        "scene": "Problem statement",
+        "visual_description": "Text overlay asking a question about sorting shifts in group chats with a prompt box appearing.",
+        "text_overlay": "Still sorting shifts in the group chat?",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 5.933,
+        "end_seconds": 9.0,
+        "scene": "App interface reveal",
+        "visual_description": "Transition to a clean scheduling dashboard titled 'Damson & Rye Shifts' showing team availability and time-off requests.",
+        "text_overlay": "This week",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 9.0,
+        "end_seconds": 11.8,
+        "scene": "Schedule interaction",
+        "visual_description": "A cursor interacts with the scheduling app, approving time off and managing shifts smoothly.",
+        "text_overlay": "Approved",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 11.8,
+        "end_seconds": 14.967,
+        "scene": "Closing CTA",
+        "visual_description": "Fade to black with branding text and logo for Lovable.",
+        "text_overlay": "Build what you need with Lovable",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.85,
+    "message_clarity": 0.95,
+    "product_visibility": 0.9,
+    "cta_visibility": 0.9,
+    "cta_timestamp_seconds": 11.8,
+    "campaign_alignment": 0.85,
+    "creative_strengths": [
+      "Clear identification of a relatable everyday problem (group chat scheduling chaos)",
+      "Smooth and intuitive UI demonstration of the solution",
+      "Strong brand call-to-action at the end"
+    ],
+    "creative_weaknesses": [
+      "Audio transcript unavailable, relying entirely on visual text and UI elements",
+      "Rapid text transitions require quick reading"
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "Still",
+      "Damson & Rye crew -10",
+      "Maya",
+      "Anyone take my Thu close?",
+      "Sam",
+      "Running 10 late",
+      "Priya",
+      "Off Fri-Mon?",
+      "D",
+      "Damson & Rye",
+      "Shifts",
+      "AEER",
+      "Shared with 10",
+      "This week",
+      "Thu, Nov 12 to Sun, Nov 15",
+      "Crew",
+      "Thu 12 6",
+      "Today",
+      "Fri 13",
+      "Sat 14",
+      "Sun 15",
+      "Maya Chen Shift lead",
+      "6a-1p Open",
+      "10a-4p Mid",
+      "Leo Ramos Barista",
+      "3-10p Close",
+      "Sam Whitfield",
+      "Barista",
+      "9a-3p Mid",
+      "7a-2p Open",
+      "Priya Nair Fromt of house",
+      "60-1p Open",
+      "Off Leave",
+      "2 of 2 in",
+      "Time off",
+      "All caught up",
+      "6dl-8p",
+      "Priya Nair",
+      "In 5:58a",
+      "4",
+      "9a-3p",
+      "In 9:10a",
+      "Approved",
+      "Build what",
+      "you need with",
+      "Lovable"
+    ],
+    "uncertainties": [
+      "Exact audio voiceover content is unknown due to missing audio transcript",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "asset_sha256": "a92f1ba9e1a3db4ebc15e0053fc2cae7af5c3bc5e84a3b3cedd7a7efaa7ef669",
+    "prompt_hash": "475d0453a5ae5427767c31bd425d307f631b4b0d6a74642e654ded3173346224",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      3.0,
+      5.933,
+      6.533,
+      9.0,
+      11.8,
+      12.4,
+      14.967
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "Still sorting shifts in the group chat?",
+    "closing_frame_summary": "Dark background displaying the Lovable logo and text 'Build what you need with Lovable'."
+  }
+}

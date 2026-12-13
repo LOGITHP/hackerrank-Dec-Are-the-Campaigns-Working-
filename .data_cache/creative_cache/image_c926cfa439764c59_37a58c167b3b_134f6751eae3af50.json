@@ -1,0 +1,65 @@
+{
+  "cache_key": {
+    "asset_sha256": "c926cfa439764c5913253a374d8002cf8c819f0d08738139107c6aabb9858c55",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "134f6751eae3af50ef945fbc987355f8141a43d9906e145c08f8a125b607fc29"
+  },
+  "cached_at": "2026-12-13T13:45:51.759590+00:00",
+  "result": {
+    "asset_id": "ad_97:app-early-access-1829335934289583.jpg",
+    "ad_id": "ad_97",
+    "asset_type": "image",
+    "main_subject": "Two models posing in a retro-styled room wearing Puma apparel and footwear.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The male model sitting on a speaker",
+      "secondary_element": "The female model standing behind",
+      "tertiary_element": "Puma logo in the top left corner"
+    },
+    "message_clarity": 0.4,
+    "campaign_alignment": 0.3,
+    "visual_quality": 0.9,
+    "strengths": [
+      "High-quality photography",
+      "Strong brand identity through logo placement",
+      "Cohesive retro aesthetic"
+    ],
+    "weaknesses": [
+      "No call to action",
+      "No text or messaging to explain the 'early access' or app download objective",
+      "Lack of clear value proposition"
+    ],
+    "observations": [
+      "The Puma logo is clearly visible in the top left corner.",
+      "The models are wearing branded Puma clothing and sneakers.",
+      "The setting is a stylized, vintage-inspired room.",
+      "There is no text overlay or button present in the image."
+    ],
+    "uncertainties": [
+      "The image does not contain any information regarding the app or early access, making it difficult to align with the specific campaign objective of driving app orders."
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Top left corner",
+    "offer_visibility": null,
+    "distractions": [
+      "The busy background with posters and props might draw attention away from the apparel."
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/puma/app-early-access-1829335934289583.jpg",
+    "asset_sha256": "c926cfa439764c5913253a374d8002cf8c819f0d08738139107c6aabb9858c55",
+    "prompt_hash": "134f6751eae3af50ef945fbc987355f8141a43d9906e145c08f8a125b607fc29",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 314,
+    "audience_relevance": null
+  }
+}

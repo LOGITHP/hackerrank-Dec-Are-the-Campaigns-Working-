@@ -1,0 +1,67 @@
+{
+  "cache_key": {
+    "asset_sha256": "884ef45ff76ae0fbcfbc14214a35d04346f57c4d3525d8c43cc3f8cf1177f47f",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "403625bb2a06ced2f0beffa2f9e9861ecca2939e52937c9e3b867dfafc21f35b"
+  },
+  "cached_at": "2026-12-13T13:24:41.314225+00:00",
+  "result": {
+    "asset_id": "ad_33:stack-leatherette-fit-and-finish-2566306807184176-06.jpg",
+    "ad_id": "ad_33",
+    "asset_type": "image",
+    "main_subject": "A person wearing a blazer and trousers, holding a smartphone with a black case.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Smartphone with case",
+      "secondary_element": "Person's hand and blazer sleeve",
+      "tertiary_element": "Person's boots"
+    },
+    "message_clarity": 0.4,
+    "campaign_alignment": 0.3,
+    "visual_quality": 0.9,
+    "strengths": [
+      "High-quality, professional photography",
+      "Clean, minimalist aesthetic",
+      "Clear focus on the product"
+    ],
+    "weaknesses": [
+      "Lack of text or call-to-action",
+      "No clear communication of product compatibility or brand identity",
+      "Does not address the campaign objective of encouraging users to check phone models"
+    ],
+    "observations": [
+      "The image features a small logo on the phone case, likely 'DO' for DailyObjects.",
+      "The person is dressed in formal attire, suggesting a premium or lifestyle positioning.",
+      "The image is purely visual with no marketing copy or instructional text."
+    ],
+    "uncertainties": [
+      "The logo on the phone case is very small and partially obscured, making brand identification difficult.",
+      "The text '20e' identified in OCR is not visible in the image, suggesting it may be metadata or an artifact."
+    ],
+    "confidence": 0.9,
+    "ocr_text": [
+      "20e"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Small logo on the back of the phone case.",
+    "offer_visibility": null,
+    "distractions": [
+      "None, the composition is very clean."
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg",
+    "asset_sha256": "884ef45ff76ae0fbcfbc14214a35d04346f57c4d3525d8c43cc3f8cf1177f47f",
+    "prompt_hash": "403625bb2a06ced2f0beffa2f9e9861ecca2939e52937c9e3b867dfafc21f35b",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

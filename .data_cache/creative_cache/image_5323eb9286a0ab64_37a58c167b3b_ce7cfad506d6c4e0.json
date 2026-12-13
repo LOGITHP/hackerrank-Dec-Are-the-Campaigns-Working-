@@ -1,0 +1,62 @@
+{
+  "cache_key": {
+    "asset_sha256": "5323eb9286a0ab649c8d3d11720c318541ad16b6c48bbf77cf75e57dad464807",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "ce7cfad506d6c4e0dfe747b0186da43460603c7e4617cbac5de6553d512fab76"
+  },
+  "cached_at": "2026-12-13T14:08:18.315007+00:00",
+  "result": {
+    "asset_id": "ad_86:pet-accessory-first-order-4829636330599991.jpg",
+    "ad_id": "ad_86",
+    "asset_type": "image",
+    "main_subject": "A red plastic waist twisting exercise disc with foot placement markers and magnetic nodes.",
+    "brand_visible": false,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The red waist twisting disc",
+      "secondary_element": null,
+      "tertiary_element": null
+    },
+    "message_clarity": 0.0,
+    "campaign_alignment": 0.0,
+    "visual_quality": 0.8,
+    "strengths": [
+      "Clear, high-quality product photography",
+      "Neutral background allows for easy isolation"
+    ],
+    "weaknesses": [
+      "No branding or logo present",
+      "No call to action or promotional text",
+      "Lacks context for a campaign or offer"
+    ],
+    "observations": [
+      "The image is a simple product shot on a white background",
+      "There is no text or branding visible in the image"
+    ],
+    "uncertainties": [
+      "The image does not contain any information related to the Flipkart campaign or the Telugu language context mentioned in the metadata"
+    ],
+    "confidence": 1.0,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": null,
+    "offer_visibility": null,
+    "distractions": [
+      "None"
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+    "asset_sha256": "5323eb9286a0ab649c8d3d11720c318541ad16b6c48bbf77cf75e57dad464807",
+    "prompt_hash": "ce7cfad506d6c4e0dfe747b0186da43460603c7e4617cbac5de6553d512fab76",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 396,
+    "audience_relevance": null
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "cache_key": {
+    "asset_sha256": "a925d723be15e7bac58cd50eb04752cc723566b143d35be4b5ef65165f2a620d",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "5d413bf5339a0106328b5a52b0c868cc62dedbe7ae34d602d2065600e505be9f"
+  },
+  "cached_at": "2026-12-13T11:27:00.950433+00:00",
+  "result": {
+    "asset_id": "ad_03:wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg",
+    "ad_id": "ad_03",
+    "asset_type": "image",
+    "main_subject": "A woman gesturing toward a tipping white dresser with open drawers to demonstrate safety hazards.",
+    "brand_visible": false,
+    "product_visible": true,
+    "headline": "Anchoring furniture keeps homes safer",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The tipping white dresser and woman gesturing",
+      "secondary_element": "The text overlay at the top left",
+      "tertiary_element": "Decorations on top of the dresser"
+    },
+    "message_clarity": 0.95,
+    "campaign_alignment": 0.85,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clear, highly relatable demonstration of a safety hazard",
+      "High contrast headline that is easy to read",
+      "Strong visual storytelling regarding furniture anchoring"
+    ],
+    "weaknesses": [
+      "No visible brand logo or clear brand identifier in the image",
+      "Lack of explicit call to action"
+    ],
+    "observations": [
+      "A woman stands next to a white chest of drawers that is tilting forward due to open drawers",
+      "Text overlay reads 'Anchoring furniture keeps homes safer'",
+      "Objects on the dresser include a lamp, picture frame, and stuffed animal"
+    ],
+    "uncertainties": [
+      "Exact brand is not explicitly shown in the visual elements, though context suggests IKEA"
+    ],
+    "confidence": 0.9,
+    "ocr_text": [
+      "Anchoring furniture",
+      "keeps homes safer"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": null,
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg",
+    "asset_sha256": "a925d723be15e7bac58cd50eb04752cc723566b143d35be4b5ef65165f2a620d",
+    "prompt_hash": "5d413bf5339a0106328b5a52b0c868cc62dedbe7ae34d602d2065600e505be9f",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

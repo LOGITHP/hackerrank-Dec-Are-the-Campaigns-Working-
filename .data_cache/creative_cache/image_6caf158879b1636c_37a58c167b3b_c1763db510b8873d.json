@@ -1,0 +1,63 @@
+{
+  "cache_key": {
+    "asset_sha256": "6caf158879b1636c06a7a09665b487bc46880665ec43348208c4edf8c6ed411b",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "c1763db510b8873da316d6dcddbe71e1fb8c1e800b5fa84148e835b7005dd463"
+  },
+  "cached_at": "2026-12-13T11:32:21.749237+00:00",
+  "result": {
+    "asset_id": "ad_48:ai-factory-roi-1124811817134233.jpg",
+    "ad_id": "ad_48",
+    "asset_type": "image",
+    "main_subject": "A modern data center interior with rows of server racks and raised flooring.",
+    "brand_visible": false,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Rows of server racks lining the left side",
+      "secondary_element": "White raised floor receding into the background",
+      "tertiary_element": "Overhead lighting fixtures"
+    },
+    "message_clarity": 0.4,
+    "campaign_alignment": 0.5,
+    "visual_quality": 0.85,
+    "strengths": [
+      "Clean, professional, and high-quality photography of enterprise infrastructure.",
+      "Strong depth perception leading the viewer's eye down the data center aisle."
+    ],
+    "weaknesses": [
+      "No visible branding or logo.",
+      "No headline, text overlays, or clear call to action.",
+      "Lacks specific contextual elements directly tying the image to the advertised product or campaign."
+    ],
+    "observations": [
+      "The image shows a standard enterprise server room or AI factory infrastructure environment.",
+      "No text is detected in the image.",
+      "Lighting is bright and industrial."
+    ],
+    "uncertainties": [
+      "Exact brand or server hardware specifications cannot be definitively read from the visual elements alone."
+    ],
+    "confidence": 0.9,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": null,
+    "offer_visibility": null,
+    "distractions": [
+      "None significant, composition is clean and focused on the infrastructure."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+    "asset_sha256": "6caf158879b1636c06a7a09665b487bc46880665ec43348208c4edf8c6ed411b",
+    "prompt_hash": "c1763db510b8873da316d6dcddbe71e1fb8c1e800b5fa84148e835b7005dd463",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

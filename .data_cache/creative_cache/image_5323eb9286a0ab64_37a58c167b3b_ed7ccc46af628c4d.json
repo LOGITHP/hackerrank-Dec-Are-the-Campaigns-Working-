@@ -1,0 +1,65 @@
+{
+  "cache_key": {
+    "asset_sha256": "5323eb9286a0ab649c8d3d11720c318541ad16b6c48bbf77cf75e57dad464807",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "ed7ccc46af628c4ddaf8822be506cada633eab019ce14b2796a22c4e9113d7b0"
+  },
+  "cached_at": "2026-12-13T13:37:46.039690+00:00",
+  "result": {
+    "asset_id": "ad_90:pet-accessory-first-order-4829636330599991.jpg",
+    "ad_id": "ad_90",
+    "asset_type": "image",
+    "main_subject": "A red plastic waist twisting exercise disc with foot placement markers and magnetic nodes.",
+    "brand_visible": false,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Red waist twisting disc",
+      "secondary_element": null,
+      "tertiary_element": null
+    },
+    "message_clarity": 0.0,
+    "campaign_alignment": 0.0,
+    "visual_quality": 0.8,
+    "strengths": [
+      "Clear, high-resolution product shot",
+      "Neutral white background allows for easy compositing"
+    ],
+    "weaknesses": [
+      "No branding or logo",
+      "No call to action",
+      "No promotional text or offer details",
+      "Lacks context for a 'first order' campaign"
+    ],
+    "observations": [
+      "The image is a raw product asset without any marketing overlays",
+      "The product is a fitness accessory commonly used for waist slimming or balance exercises",
+      "No text is present in the image"
+    ],
+    "uncertainties": [
+      "Cannot confirm if this asset is intended for a specific brand or retailer without additional metadata",
+      "Unclear how this relates to the 'pet-accessory' file path provided in the context"
+    ],
+    "confidence": 1.0,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": null,
+    "offer_visibility": null,
+    "distractions": [
+      "None, as it is a clean product cutout"
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+    "asset_sha256": "5323eb9286a0ab649c8d3d11720c318541ad16b6c48bbf77cf75e57dad464807",
+    "prompt_hash": "ed7ccc46af628c4ddaf8822be506cada633eab019ce14b2796a22c4e9113d7b0",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 396,
+    "audience_relevance": null
+  }
+}

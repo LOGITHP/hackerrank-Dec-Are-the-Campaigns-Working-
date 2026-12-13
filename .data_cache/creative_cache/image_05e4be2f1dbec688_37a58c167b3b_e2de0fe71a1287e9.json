@@ -1,0 +1,63 @@
+{
+  "cache_key": {
+    "asset_sha256": "05e4be2f1dbec68878f5411224639ada6a65303067f853fdf3c183b93ec07953",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "e2de0fe71a1287e99a75711c6ce9bb072f757760fc16cae522cefcd41e14da99"
+  },
+  "cached_at": "2026-12-13T11:29:29.115885+00:00",
+  "result": {
+    "asset_id": "ad_33:stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+    "ad_id": "ad_33",
+    "asset_type": "image",
+    "main_subject": "A person holding a red leatherette phone case",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Red phone case",
+      "secondary_element": "Person holding the phone case",
+      "tertiary_element": "Black blazer and outfit"
+    },
+    "message_clarity": 0.6,
+    "campaign_alignment": 0.5,
+    "visual_quality": 0.85,
+    "strengths": [
+      "Clean, professional lifestyle composition",
+      "Clear product visibility and color finish",
+      "High photographic quality"
+    ],
+    "weaknesses": [
+      "No headline or clear marketing message present",
+      "No call-to-action text visible"
+    ],
+    "observations": [
+      "The person is wearing a black blazer and holding a maroon/red phone case",
+      "Small text/logo 'DX' is visible on the phone case",
+      "No other text or promotional elements are present in the frame"
+    ],
+    "uncertainties": [
+      "Exact brand identity beyond the 'DX' marking is uncertain from the image alone"
+    ],
+    "confidence": 0.9,
+    "ocr_text": [
+      "DX"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "On the back of the phone case (bottom left area)",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+    "asset_sha256": "05e4be2f1dbec68878f5411224639ada6a65303067f853fdf3c183b93ec07953",
+    "prompt_hash": "e2de0fe71a1287e99a75711c6ce9bb072f757760fc16cae522cefcd41e14da99",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

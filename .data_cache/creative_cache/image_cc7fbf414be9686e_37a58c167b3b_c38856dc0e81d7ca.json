@@ -1,0 +1,61 @@
+{
+  "cache_key": {
+    "asset_sha256": "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "c38856dc0e81d7cabcbd97006689980e7f841d372b7bb9cf09cec2b16d182efc"
+  },
+  "cached_at": "2026-12-13T11:35:10.025461+00:00",
+  "result": {
+    "asset_id": "ad_85:apparel-first-order-2747340085716616.jpg",
+    "ad_id": "ad_85",
+    "asset_type": "image",
+    "main_subject": "A male model wearing a black Nike polo shirt",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Model wearing the polo shirt",
+      "secondary_element": "Nike logo on the shirt",
+      "tertiary_element": null
+    },
+    "message_clarity": 0.5,
+    "campaign_alignment": 0.4,
+    "visual_quality": 0.8,
+    "strengths": [
+      "Clean product display",
+      "High contrast against white background"
+    ],
+    "weaknesses": [
+      "Lacks textual headline",
+      "No call to action",
+      "No specific offer or campaign messaging visible"
+    ],
+    "observations": [
+      "Model is wearing a black polo shirt with a visible white Nike swoosh logo on the left chest",
+      "Plain white background",
+      "No promotional text or overlay elements present in the image"
+    ],
+    "uncertainties": [
+      "Specific promotional campaign details are not visible on the creative asset"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Left chest of the polo shirt",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+    "asset_sha256": "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46",
+    "prompt_hash": "c38856dc0e81d7cabcbd97006689980e7f841d372b7bb9cf09cec2b16d182efc",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

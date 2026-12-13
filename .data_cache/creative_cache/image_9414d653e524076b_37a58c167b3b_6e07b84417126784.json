@@ -1,0 +1,71 @@
+{
+  "cache_key": {
+    "asset_sha256": "9414d653e524076b956c1c3d8d7ae76eb603e9555f6ec33fefab3b640895a415",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "6e07b84417126784d4151cdae81b02bbe76b260eb94c187b9e7db8a692a28aaa"
+  },
+  "cached_at": "2026-12-13T14:32:47.134218+00:00",
+  "result": {
+    "asset_id": "ad_33:stack-leatherette-fit-and-finish-2566306807184176-05.jpg",
+    "ad_id": "ad_33",
+    "asset_type": "image",
+    "main_subject": "An exploded-view diagram showing the material layers of a phone case control button.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "Always In Control",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Exploded-view material layers of the phone case component",
+      "secondary_element": "Headline and subheadline text at the top left",
+      "tertiary_element": "Brand logo in the top right corner"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.6,
+    "visual_quality": 0.95,
+    "strengths": [
+      "Clean, minimalist layout with clear component labeling",
+      "Effective use of an exploded-view diagram to explain product build quality",
+      "High legibility of typography against a neutral background"
+    ],
+    "weaknesses": [
+      "Lacks a clear call-to-action (CTA)",
+      "Does not show the full product contextually"
+    ],
+    "observations": [
+      "Text overlays point to specific layers: Matte Glass, Metal Frame, Silicone, Printed Circuit Board, and Silicone Coating.",
+      "Brand logo 'DX' is placed in the top right corner.",
+      "Subheadline reads 'Intuitive Camera Control For Effortless Interaction.'"
+    ],
+    "uncertainties": [
+      "Exact phone case model name is not explicitly mentioned in the text."
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "Always In Control",
+      "DX",
+      "Intuitive Camera Control For Effortless Interaction.",
+      "100",
+      "Matte Glass",
+      "Metal Frame",
+      "Silicone",
+      "Printed Circuit Board",
+      "Silicone Coating"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top right",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg",
+    "asset_sha256": "9414d653e524076b956c1c3d8d7ae76eb603e9555f6ec33fefab3b640895a415",
+    "prompt_hash": "6e07b84417126784d4151cdae81b02bbe76b260eb94c187b9e7db8a692a28aaa",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

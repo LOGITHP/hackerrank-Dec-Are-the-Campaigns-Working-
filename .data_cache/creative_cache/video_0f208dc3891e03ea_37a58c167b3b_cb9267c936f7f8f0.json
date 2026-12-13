@@ -1,0 +1,93 @@
+{
+  "cache_key": {
+    "asset_sha256": "0f208dc3891e03ea92f3716ff3e1435044383fc7f8a93c04929cf004a8ba8824",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "cb9267c936f7f8f0a93275357e4cec66cdefb04c1eff6f16c32c49253b627336"
+  },
+  "cached_at": "2026-12-13T11:46:46.549439+00:00",
+  "result": {
+    "asset_id": "ad_23:secret-santa-shushing-santa-10s-4489686971290814.mp4",
+    "ad_id": "ad_23",
+    "asset_type": "video",
+    "duration_seconds": 10.0,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 1.44,
+        "scene": "Opening purple background with Cadbury Secret Santa branding and small white dots simulating snow.",
+        "visual_description": "A purple textured vertical screen with white dots resembling snowflakes, displaying the Cadbury Secret Santa logo at the bottom center and search instructions.",
+        "text_overlay": "Search Cadbury Secret Santa",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 1.44,
+        "end_seconds": 5.72,
+        "scene": "Santa peeking in from the right side of the screen.",
+        "visual_description": "An animated Santa face slides in from the right edge, accompanied by text at the top reading 'Send a free gift secretly to someone special.'",
+        "text_overlay": "Send a free gift secretly to someone special. Search Cadbury Secret Santa",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 5.72,
+        "end_seconds": 10.0,
+        "scene": "Santa moves to the center and gestures a 'shh' motion.",
+        "visual_description": "Santa positions himself in the upper-middle section of the screen, holding a finger to his lips in a shushing gesture, reinforcing the 'secret' theme.",
+        "text_overlay": "Send a free gift secretly to someone special. Search Cadbury Secret Santa",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.7,
+    "message_clarity": 0.9,
+    "product_visibility": 0.4,
+    "cta_visibility": 0.9,
+    "cta_timestamp_seconds": 0.0,
+    "campaign_alignment": 0.85,
+    "creative_strengths": [
+      "Clean, vibrant brand-aligned purple background with festive snow styling",
+      "Clear call-to-action instructing users to search for Cadbury Secret Santa",
+      "Engaging animated character movement that grabs attention quickly"
+    ],
+    "creative_weaknesses": [
+      "Actual chocolate product or gift bar is not visibly shown in the frames",
+      "Fine print terms and conditions text is very small and difficult to read"
+    ],
+    "confidence": 0.95,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "Geortta\u00aeeere",
+      "Search Cadbury Secret Santa",
+      "1K 18++ Ends 20/12/2026. Dallyreeeemptioo cap applless  can  R  odde  Mx bbbr pppmbbl",
+      "1",
+      "Send a free gift",
+      "secretly to",
+      "someone special.",
+      "Georeta\u00aeearee",
+      "1K 18++ Ends 20/12/2026, Dally redemptioo cappapplless Scan  RR codeMMMxx bbarpppbbbbl",
+      "1K 18++ Ends 20/72/2026, Dally eedemption cap applless Scan  RR oodeMMax  bbarpppbbbbl"
+    ],
+    "uncertainties": [
+      "Audio transcript was unavailable, so any spoken audio cues could not be evaluated.",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+    "asset_sha256": "0f208dc3891e03ea92f3716ff3e1435044383fc7f8a93c04929cf004a8ba8824",
+    "prompt_hash": "cb9267c936f7f8f0a93275357e4cec66cdefb04c1eff6f16c32c49253b627336",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      1.44,
+      2.84,
+      4.28,
+      5.72,
+      7.16,
+      8.56,
+      9.96
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "A vibrant purple branded background with falling snow graphics introduces the Cadbury Secret Santa search prompt.",
+    "closing_frame_summary": "Santa centered with a shushing finger over his lips, accompanied by the clear campaign message and search CTA."
+  }
+}

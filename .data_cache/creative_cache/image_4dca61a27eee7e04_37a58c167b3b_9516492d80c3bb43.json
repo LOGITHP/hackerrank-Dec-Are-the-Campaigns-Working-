@@ -1,0 +1,65 @@
+{
+  "cache_key": {
+    "asset_sha256": "4dca61a27eee7e046b4b507105a08c7e6799be52fab2d8199526250cea228891",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "9516492d80c3bb4381b176c68e182b5ea67adca029d171583b7502a59b1fa704"
+  },
+  "cached_at": "2026-12-13T13:29:08.298976+00:00",
+  "result": {
+    "asset_id": "ad_46:ai-factory-build-1713723466935127.jpg",
+    "ad_id": "ad_46",
+    "asset_type": "image",
+    "main_subject": "A woman interacting with a server rack in a data center environment.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The woman's hands and the server rack panel",
+      "secondary_element": "The woman's profile",
+      "tertiary_element": "The background server racks"
+    },
+    "message_clarity": 0.4,
+    "campaign_alignment": 0.5,
+    "visual_quality": 0.9,
+    "strengths": [
+      "High-quality, professional photography",
+      "Clear depiction of technical infrastructure",
+      "Human element adds relatability to a technical subject"
+    ],
+    "weaknesses": [
+      "No text or call-to-action present",
+      "Lack of clear value proposition or messaging",
+      "Brand logo is subtle and partially obscured"
+    ],
+    "observations": [
+      "The NVIDIA logo is visible on the vertical trim of the server rack",
+      "The subject is wearing professional attire",
+      "The setting is a modern, industrial data center"
+    ],
+    "uncertainties": [
+      "The specific purpose of the interaction with the server rack is not explicitly defined",
+      "The intended audience is not clearly signaled through visual cues"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Vertical trim on the server rack chassis",
+    "offer_visibility": null,
+    "distractions": [
+      "None"
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+    "asset_sha256": "4dca61a27eee7e046b4b507105a08c7e6799be52fab2d8199526250cea228891",
+    "prompt_hash": "9516492d80c3bb4381b176c68e182b5ea67adca029d171583b7502a59b1fa704",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

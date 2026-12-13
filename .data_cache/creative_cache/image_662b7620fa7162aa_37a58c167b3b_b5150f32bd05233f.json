@@ -1,0 +1,70 @@
+{
+  "cache_key": {
+    "asset_sha256": "662b7620fa7162aa9448c4ef9bd165ee6b99edd7f7bae5715f85ce963925a6dc",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "b5150f32bd05233fec556a6afd36361f87b6abe63f39f8b849c6f10907bc0f6e"
+  },
+  "cached_at": "2026-12-13T12:11:16.843228+00:00",
+  "result": {
+    "asset_id": "ad_24:api-platform-guide-908447204974668.jpg",
+    "ad_id": "ad_24",
+    "asset_type": "image",
+    "main_subject": "A digital guide or whitepaper titled 'API Platform Engineering: From API Sprawl to Governed by Default'",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "A faster way to tame API sprawl.",
+    "cta": {
+      "text": "Read the guide",
+      "visible": true,
+      "placement": "Lower left, below the sub-headline"
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline text",
+      "secondary_element": "Product image (the guide cover)",
+      "tertiary_element": "CTA button"
+    },
+    "message_clarity": 0.95,
+    "campaign_alignment": 0.9,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clean, professional design",
+      "Clear value proposition",
+      "Strong brand identity",
+      "Direct and actionable CTA"
+    ],
+    "weaknesses": [
+      "Minimal visual storytelling beyond the book cover"
+    ],
+    "observations": [
+      "The ad uses a consistent color palette matching the brand logo",
+      "The product is clearly depicted as a downloadable asset",
+      "The text is highly legible against the light background"
+    ],
+    "uncertainties": [
+      "None"
+    ],
+    "confidence": 1.0,
+    "ocr_text": [
+      "POSTMAN",
+      "A faster way to tame API sprawl.",
+      "Platform engineering tips for a growing API footprint.",
+      "API Platform Engineering:",
+      "From API Sprawl to Governed by Default",
+      "000",
+      "00o",
+      "Read the guide"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top left corner",
+    "offer_visibility": "High, clearly presented as a guide to be read",
+    "distractions": [],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/postman/api-platform-guide-908447204974668.jpg",
+    "asset_sha256": "662b7620fa7162aa9448c4ef9bd165ee6b99edd7f7bae5715f85ce963925a6dc",
+    "prompt_hash": "b5150f32bd05233fec556a6afd36361f87b6abe63f39f8b849c6f10907bc0f6e",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

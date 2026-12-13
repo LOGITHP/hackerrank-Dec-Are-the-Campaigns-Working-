@@ -1,0 +1,62 @@
+{
+  "cache_key": {
+    "asset_sha256": "5323eb9286a0ab649c8d3d11720c318541ad16b6c48bbf77cf75e57dad464807",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "2545b21a6a26a6e50f64ae9d4c779cf0cc05e7b1a8226eed7f9527fba04311ae"
+  },
+  "cached_at": "2026-12-13T13:25:39.183825+00:00",
+  "result": {
+    "asset_id": "ad_86:pet-accessory-first-order-4829636330599991.jpg",
+    "ad_id": "ad_86",
+    "asset_type": "image",
+    "main_subject": "A red plastic waist-twisting exercise disc with foot-shaped textured patterns and magnetic nodes.",
+    "brand_visible": false,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The red waist-twisting exercise disc",
+      "secondary_element": null,
+      "tertiary_element": null
+    },
+    "message_clarity": 0.0,
+    "campaign_alignment": 0.1,
+    "visual_quality": 0.8,
+    "strengths": [
+      "Clear, high-quality product image",
+      "Neutral background allows for easy isolation"
+    ],
+    "weaknesses": [
+      "No branding or logo present",
+      "No text, headline, or call-to-action",
+      "Does not communicate any value proposition or campaign message",
+      "Fails to address the campaign objective of driving first app orders"
+    ],
+    "observations": [
+      "The image is a standard product catalog shot",
+      "There is no indication of the retailer (Flipkart) or the specific offer mentioned in the context",
+      "The image lacks any context regarding PIN-code eligibility or app-specific incentives"
+    ],
+    "uncertainties": [
+      "It is unclear if this image is intended to be used as a standalone ad or if it is missing overlays"
+    ],
+    "confidence": 1.0,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": null,
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+    "asset_sha256": "5323eb9286a0ab649c8d3d11720c318541ad16b6c48bbf77cf75e57dad464807",
+    "prompt_hash": "2545b21a6a26a6e50f64ae9d4c779cf0cc05e7b1a8226eed7f9527fba04311ae",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 396,
+    "audience_relevance": null
+  }
+}

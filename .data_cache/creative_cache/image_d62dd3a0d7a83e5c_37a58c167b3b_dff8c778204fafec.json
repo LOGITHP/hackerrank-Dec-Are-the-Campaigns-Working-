@@ -1,0 +1,72 @@
+{
+  "cache_key": {
+    "asset_sha256": "d62dd3a0d7a83e5c4386a8aa57b28d848fc784f9b945acee81fc02c7a673e5db",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "dff8c778204fafec2bc786c31b398066aed4c8eeb7f551324e1992a13d7f71f5"
+  },
+  "cached_at": "2026-12-13T13:39:23.411057+00:00",
+  "result": {
+    "asset_id": "ad_106:tiramisu-teas-2-1891550318706123-03.jpg",
+    "ad_id": "ad_106",
+    "asset_type": "image",
+    "main_subject": "A CHAGEE branded cup of Tiramisu Da Hong Pao milk tea presented in a polaroid-style frame.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "tiramisu Da Hong Pao milk tea",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The CHAGEE cup in the center",
+      "secondary_element": "The product name text at the bottom",
+      "tertiary_element": "The brand logo at the top"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.7,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clean, minimalist aesthetic",
+      "Clear product identification",
+      "Effective use of handwritten-style annotations to highlight ingredients"
+    ],
+    "weaknesses": [
+      "Lack of a clear call-to-action",
+      "No information on how to purchase or where to find the product"
+    ],
+    "observations": [
+      "The image uses a layered polaroid effect to frame the product",
+      "Handwritten annotations point to 'tiramisu Base' and 'Da Hong Pao tea'",
+      "The brand logo is centered at the top",
+      "The background is a neutral, textured off-white"
+    ],
+    "uncertainties": [
+      "The exact spelling of the first word in the bottom text is slightly ambiguous due to the font style (appears to be 'tiramisu' but stylized)"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "CHAGEE",
+      ",",
+      "-",
+      "I",
+      "tiramiou Base",
+      "V",
+      "Da Hony Paotte",
+      "tearamion Da Hong Pao",
+      "milk tea"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top center",
+    "offer_visibility": "None",
+    "distractions": [],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/chagee/tiramisu-teas-2-1891550318706123-03.jpg",
+    "asset_sha256": "d62dd3a0d7a83e5c4386a8aa57b28d848fc784f9b945acee81fc02c7a673e5db",
+    "prompt_hash": "dff8c778204fafec2bc786c31b398066aed4c8eeb7f551324e1992a13d7f71f5",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

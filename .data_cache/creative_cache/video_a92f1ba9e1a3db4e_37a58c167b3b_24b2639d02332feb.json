@@ -1,0 +1,137 @@
+{
+  "cache_key": {
+    "asset_sha256": "a92f1ba9e1a3db4ebc15e0053fc2cae7af5c3bc5e84a3b3cedd7a7efaa7ef669",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "24b2639d02332feb04cf4706852c02e7247caeb43b168f0fa01cbd85078f6b9c"
+  },
+  "cached_at": "2026-12-13T12:14:09.394297+00:00",
+  "result": {
+    "asset_id": "ad_113:tools-that-fit-15s-2671352843267916.mp4",
+    "ad_id": "ad_113",
+    "asset_type": "video",
+    "duration_seconds": 15.0,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 3.0,
+        "scene": "Opening",
+        "visual_description": "A simulated group chat interface showing chaotic shift scheduling messages between team members.",
+        "text_overlay": "Still sorting shifts in the group chat?",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 3.0,
+        "end_seconds": 5.933,
+        "scene": "Product Introduction",
+        "visual_description": "A transition to a clean, organized digital shift scheduling dashboard for 'Damson & Rye'.",
+        "text_overlay": "Create a shared shift schedule with",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 5.933,
+        "end_seconds": 12.4,
+        "scene": "Product Demonstration",
+        "visual_description": "The dashboard displays weekly shifts, employee status, and time-off requests being managed.",
+        "text_overlay": "One schedule the whole team can see",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 12.4,
+        "end_seconds": 15.0,
+        "scene": "Closing",
+        "visual_description": "Final screen with the brand logo and call to action.",
+        "text_overlay": "Build what you need with Lovable",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.8,
+    "message_clarity": 0.9,
+    "product_visibility": 1.0,
+    "cta_visibility": 1.0,
+    "cta_timestamp_seconds": 12.4,
+    "campaign_alignment": 0.9,
+    "creative_strengths": [
+      "Clear problem-solution narrative",
+      "High-quality UI mockups",
+      "Concise messaging",
+      "Effective use of relatable pain points"
+    ],
+    "creative_weaknesses": [
+      "Lack of human element/voiceover",
+      "Fast-paced UI transitions may be hard to read on small screens"
+    ],
+    "confidence": 1.0,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "Still",
+      "Damson & Rye crew -10",
+      "Maya",
+      "Anyone take my Thu close?",
+      "Sam",
+      "Running 10 late",
+      "Priya",
+      "Off Fri-Mon?",
+      "D",
+      "Damson & Rye",
+      "Shifts",
+      "AEER",
+      "Shared with 10",
+      "This week",
+      "Thu, Nov 12 to Sun, Nov 15",
+      "Crew",
+      "Thu 12 6",
+      "Today",
+      "Fri 13",
+      "Sat 14",
+      "Sun 15",
+      "Maya Chen Shift lead",
+      "6a-1p Open",
+      "10a-4p Mid",
+      "Leo Ramos Barista",
+      "3-10p Close",
+      "Sam Whitfield",
+      "Barista",
+      "9a-3p Mid",
+      "7a-2p Open",
+      "Priya Nair Fromt of house",
+      "60-1p Open",
+      "Off Leave",
+      "2 of 2 in",
+      "Time off",
+      "All caught up",
+      "6dl-8p",
+      "Priya Nair",
+      "In 5:58a",
+      "4",
+      "9a-3p",
+      "In 9:10a",
+      "Approved",
+      "Build what",
+      "you need with",
+      "Lovable"
+    ],
+    "uncertainties": [
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "asset_sha256": "a92f1ba9e1a3db4ebc15e0053fc2cae7af5c3bc5e84a3b3cedd7a7efaa7ef669",
+    "prompt_hash": "24b2639d02332feb04cf4706852c02e7247caeb43b168f0fa01cbd85078f6b9c",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      3.0,
+      5.933,
+      6.533,
+      9.0,
+      11.8,
+      12.4,
+      14.967
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "Still sorting shifts in the group chat?",
+    "closing_frame_summary": "Brand logo and final call to action: 'Build what you need with Lovable'."
+  }
+}

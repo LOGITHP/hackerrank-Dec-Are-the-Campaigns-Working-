@@ -1,0 +1,75 @@
+{
+  "cache_key": {
+    "asset_sha256": "84641d7970479c13e695d05abef4b0bb6d8c64a00998f6b15059df7952253009",
+    "model_id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "prompt_hash": "e2de0fe71a1287e99a75711c6ce9bb072f757760fc16cae522cefcd41e14da99"
+  },
+  "cached_at": "2026-12-13T11:08:45.689195+00:00",
+  "result": {
+    "asset_id": "ad_33:stack-leatherette-fit-and-finish-2566306807184176-01.jpg",
+    "ad_id": "ad_33",
+    "asset_type": "image",
+    "main_subject": "Fanned-out smartphone cases in multiple colors",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "Stack Leatherette",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Fanned-out smartphone cases",
+      "secondary_element": "Headline 'Stack Leatherette'",
+      "tertiary_element": "Subheadline 'A Finer Way To Stack' and DD brand logo"
+    },
+    "message_clarity": 0.85,
+    "campaign_alignment": 0.5,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clean white background",
+      "Multiple color variants displayed",
+      "Clear brand logo placement",
+      "Professional product photography",
+      "Readable headline and subheadline"
+    ],
+    "weaknesses": [
+      "No visible call-to-action",
+      "No pricing or offer details",
+      "Cases overlap and partially obscure each other",
+      "Small subheadline text relative to product imagery"
+    ],
+    "observations": [
+      "DD logo appears in top right corner and embossed on bottom of cases",
+      "Text 'Stack Leatherette' and 'A Finer Way To Stack' appears in top left",
+      "Six phone cases visible in colors including blue, red, beige, black, and dark gray",
+      "Cases feature triple camera cutouts consistent with iPhone Pro models"
+    ],
+    "uncertainties": [
+      "Exact phone model compatibility not stated in visible text",
+      "Whether cases support MagSafe or similar features not visible",
+      "Specific leatherette texture quality cannot be confirmed from image alone"
+    ],
+    "confidence": 0.92,
+    "ocr_text": [
+      "Stack Leatherette",
+      "DD",
+      "A Finer Way To Stack",
+      "D"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top right corner and embossed on bottom edge of cases",
+    "offer_visibility": null,
+    "distractions": [
+      "Overlapping cases partially obscure individual product details"
+    ],
+    "model_used": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "asset_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg",
+    "asset_sha256": "84641d7970479c13e695d05abef4b0bb6d8c64a00998f6b15059df7952253009",
+    "prompt_hash": "e2de0fe71a1287e99a75711c6ce9bb072f757760fc16cae522cefcd41e14da99",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

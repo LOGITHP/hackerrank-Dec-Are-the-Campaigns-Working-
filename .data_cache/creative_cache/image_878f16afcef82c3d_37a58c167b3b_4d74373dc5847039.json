@@ -1,0 +1,65 @@
+{
+  "cache_key": {
+    "asset_sha256": "878f16afcef82c3dd2fd85f6b7746b0a410f691d714c8952da2b36ae4c7458c2",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "4d74373dc5847039519ba2f10e64554e3b37bcc43320f5fb5c168954f7388bab"
+  },
+  "cached_at": "2026-12-13T11:27:16.418674+00:00",
+  "result": {
+    "asset_id": "ad_07:airpods-max-product-still-1136690552479592.jpg",
+    "ad_id": "ad_07",
+    "asset_type": "image",
+    "main_subject": "Two white wireless earbuds against a plain white background",
+    "brand_visible": false,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Right earbud in foreground",
+      "secondary_element": "Second earbud beside it",
+      "tertiary_element": null
+    },
+    "message_clarity": 0.5,
+    "campaign_alignment": 0.6,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clean, minimalist product photography",
+      "High contrast and sharp focus on the product"
+    ],
+    "weaknesses": [
+      "No brand logo visible",
+      "No headline, text, or call to action",
+      "Lacks context or messaging"
+    ],
+    "observations": [
+      "The image displays two white wireless earbuds on a clean white background",
+      "The letter 'R' is visible on the stem of the right earbud",
+      "There is minimal OCR text detected (colon and 'R')"
+    ],
+    "uncertainties": [
+      "Exact model of the earbuds cannot be verified solely from the image without context",
+      "Brand is implied by design style but not explicitly shown via logo"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      ":",
+      "R"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": null,
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/target/airpods-max-product-still-1136690552479592.jpg",
+    "asset_sha256": "878f16afcef82c3dd2fd85f6b7746b0a410f691d714c8952da2b36ae4c7458c2",
+    "prompt_hash": "4d74373dc5847039519ba2f10e64554e3b37bcc43320f5fb5c168954f7388bab",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "cache_key": {
+    "asset_sha256": "4d89c7306b0ab1fcb8847b9d7f18fb6b16f530e39adfe587e215def6095a5378",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "8395c29be69198fe626370045b6dbad33422557c82d91bb504e230ceb66eab06"
+  },
+  "cached_at": "2026-12-13T11:49:25.692333+00:00",
+  "result": {
+    "asset_id": "ad_108:get-paid-without-code-956203527035969.mp4",
+    "ad_id": "ad_108",
+    "asset_type": "video",
+    "duration_seconds": 25.9,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 6.4,
+        "scene": "Opening hook",
+        "visual_description": "Solid purple background transitioning to a split interface showing text setup.",
+        "text_overlay": "La...",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 6.4,
+        "end_seconds": 12.933,
+        "scene": "Dashboard interaction",
+        "visual_description": "Mouse cursor clicks on UI elements including a plus button and navigation icons.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 12.933,
+        "end_seconds": 18.133,
+        "scene": "Product setup",
+        "visual_description": "Payment page form showing product creation for Lora.app priced at $15.00 USD.",
+        "text_overlay": "Payment page, Product, Lora.app $15.00 USD",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 18.133,
+        "end_seconds": 25.9,
+        "scene": "Notifications and CTA",
+        "visual_description": "Pop-up notifications showing 'Payment Received!' followed by the Stripe logo screen.",
+        "text_overlay": "Payment Received!, stripe, Get started today",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.5,
+    "message_clarity": 0.8,
+    "product_visibility": 0.7,
+    "cta_visibility": 0.9,
+    "cta_timestamp_seconds": 25.867,
+    "campaign_alignment": 0.6,
+    "creative_strengths": [
+      "Clean UI animations",
+      "Clear demonstration of product setup workflow",
+      "Strong closing brand presence"
+    ],
+    "creative_weaknesses": [
+      "Lacks audio transcript or voiceover context",
+      "Opening hook is minimal"
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "stripe",
+      "Get started today"
+    ],
+    "uncertainties": [
+      "Audio transcript was unavailable for review",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/stripe/get-paid-without-code-956203527035969.mp4",
+    "asset_sha256": "4d89c7306b0ab1fcb8847b9d7f18fb6b16f530e39adfe587e215def6095a5378",
+    "prompt_hash": "8395c29be69198fe626370045b6dbad33422557c82d91bb504e230ceb66eab06",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      6.4,
+      7.467,
+      12.933,
+      15.6,
+      18.133,
+      19.467,
+      25.867
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "Solid purple background transitioning into a UI screen setup.",
+    "closing_frame_summary": "Stripe logo centered on a solid purple background with text overlay 'Get started today'."
+  }
+}

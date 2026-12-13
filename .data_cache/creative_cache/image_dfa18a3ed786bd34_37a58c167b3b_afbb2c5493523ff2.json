@@ -1,0 +1,60 @@
+{
+  "cache_key": {
+    "asset_sha256": "dfa18a3ed786bd348178ee9d297675d1d49fd56f2c39fdc5e79dc8c2d9e87291",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "afbb2c5493523ff2b5cc6a09f3d5ab30681d72224778e4ea1f2dedf9f3d5c817"
+  },
+  "cached_at": "2026-12-13T11:45:18.322080+00:00",
+  "result": {
+    "asset_id": "ad_38:iphone-trade-in-1446205074020714.jpg",
+    "ad_id": "ad_38",
+    "asset_type": "image",
+    "main_subject": "Two white smartphones displayed side-by-side, showing the back and front views",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Back of the white smartphone showing the camera module and Apple logo",
+      "secondary_element": "Front of the smartphone showing the screen and dynamic island",
+      "tertiary_element": null
+    },
+    "message_clarity": 0.4,
+    "campaign_alignment": 0.3,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clean, minimalist product photography",
+      "High clarity and professional rendering of the device"
+    ],
+    "weaknesses": [
+      "No headline, text, or call-to-action visible",
+      "Does not communicate trade-in or any specific offer"
+    ],
+    "observations": [
+      "The image shows two views of the same white phone model against a plain white background",
+      "The Apple logo is clearly visible centered on the back of the device"
+    ],
+    "uncertainties": [
+      "Exact model name cannot be definitively verified purely from visual without external context",
+      "No visible indicators linking this creative to trade-in estimates"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Center of the back panel",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/apple/iphone-trade-in-1446205074020714.jpg",
+    "asset_sha256": "dfa18a3ed786bd348178ee9d297675d1d49fd56f2c39fdc5e79dc8c2d9e87291",
+    "prompt_hash": "afbb2c5493523ff2b5cc6a09f3d5ab30681d72224778e4ea1f2dedf9f3d5c817",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "cache_key": {
+    "asset_sha256": "f0e7995f3fa212d1dbe2885fc8222d190445a6b52516460651399e0acfb32705",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "9dc6fad3888cbb21f0a494cd8b9655231766607d93bd12b398b693a4205c4a6b"
+  },
+  "cached_at": "2026-12-13T13:58:30.131456+00:00",
+  "result": {
+    "asset_id": "ad_37:android-trade-in-1059952120380116.jpg",
+    "ad_id": "ad_37",
+    "asset_type": "image",
+    "main_subject": "Two black smartphones, one showing the rear camera array and Apple logo, the other showing the front display with a pill-shaped cutout.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Rear view of the smartphone",
+      "secondary_element": "Front view of the smartphone",
+      "tertiary_element": null
+    },
+    "message_clarity": 0.2,
+    "campaign_alignment": 0.1,
+    "visual_quality": 0.95,
+    "strengths": [
+      "High-quality product photography",
+      "Clean, minimalist aesthetic"
+    ],
+    "weaknesses": [
+      "No text or call-to-action",
+      "No information regarding trade-in offers or campaign objectives",
+      "Lacks context for the user"
+    ],
+    "observations": [
+      "The Apple logo is visible on the rear of the device.",
+      "The image is purely a product shot with no marketing copy.",
+      "The background is plain white."
+    ],
+    "uncertainties": [
+      "The specific model of the phone is not explicitly labeled.",
+      "The purpose of the image in relation to a trade-in campaign is not supported by any visible text."
+    ],
+    "confidence": 1.0,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Center of the rear phone casing",
+    "offer_visibility": "None",
+    "distractions": [],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/apple/android-trade-in-1059952120380116.jpg",
+    "asset_sha256": "f0e7995f3fa212d1dbe2885fc8222d190445a6b52516460651399e0acfb32705",
+    "prompt_hash": "9dc6fad3888cbb21f0a494cd8b9655231766607d93bd12b398b693a4205c4a6b",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

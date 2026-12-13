@@ -1,0 +1,125 @@
+{
+  "cache_key": {
+    "asset_sha256": "ec83bda8a98502fabaaee871c05d1130a55c3dd1cadb47668f8a8b4f521ff1b3",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "d4b3d28c3198593931e77e0b4e1bb9c4ba77118d46935719dff5c92e8ef13fbe"
+  },
+  "cached_at": "2026-12-13T13:51:14.892400+00:00",
+  "result": {
+    "asset_id": "ad_50:calico-critters-cozy-cottage-1540755104503237.mp4",
+    "ad_id": "ad_50",
+    "asset_type": "video",
+    "duration_seconds": 15.015,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 1.668,
+        "scene": "Product showcase",
+        "visual_description": "A wide shot of the Calico Critters Red Roof Cozy Cottage with several animal figures arranged in front of it in a grassy setting.",
+        "text_overlay": "Calico Critters",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 1.668,
+        "end_seconds": 3.737,
+        "scene": "Children playing",
+        "visual_description": "A young girl and a young boy sitting at a table, looking excitedly at the cottage toy.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 3.737,
+        "end_seconds": 5.138,
+        "scene": "Interaction",
+        "visual_description": "The boy opens the front door of the cottage while a character is inside.",
+        "text_overlay": "Actual product may differ in design and specifications",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 5.138,
+        "end_seconds": 7.474,
+        "scene": "Product showcase",
+        "visual_description": "A close-up of the cottage exterior with a character standing in front of the door.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 7.474,
+        "end_seconds": 10.21,
+        "scene": "Interior view",
+        "visual_description": "Split screen showing the character entering the house and then sitting on a sofa inside.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 10.21,
+        "end_seconds": 11.278,
+        "scene": "Child reaction",
+        "visual_description": "The girl smiles and holds a small animal figure to her cheek.",
+        "text_overlay": "Actual product may differ in design and specifications",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 11.278,
+        "end_seconds": 14.982,
+        "scene": "Closing product shot",
+        "visual_description": "The product packaging is shown next to the open cottage interior, displaying the furniture and layout.",
+        "text_overlay": "Calico Critters, Red Roof Cozy Cottage Starter Home, Premier chalet douillet au toit rouge, WARNING",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.6,
+    "message_clarity": 0.9,
+    "product_visibility": 1.0,
+    "cta_visibility": 0.0,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.5,
+    "creative_strengths": [
+      "Clear product demonstration",
+      "High-quality visual presentation of the toy",
+      "Effective use of children to show playability"
+    ],
+    "creative_weaknesses": [
+      "No clear call to action",
+      "Lack of audio/voiceover makes it less engaging",
+      "No information on where to purchase"
+    ],
+    "confidence": 1.0,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "Calico Critters",
+      "\uc2a4",
+      "\u00ae",
+      "Red Roof Cozy Cottage Starter Home",
+      "Premier chalet douillet au toit rouge",
+      "4",
+      "Colico Critters",
+      "AVEETESSEEMENE:",
+      "A",
+      "WARNING:"
+    ],
+    "uncertainties": [
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+    "asset_sha256": "ec83bda8a98502fabaaee871c05d1130a55c3dd1cadb47668f8a8b4f521ff1b3",
+    "prompt_hash": "d4b3d28c3198593931e77e0b4e1bb9c4ba77118d46935719dff5c92e8ef13fbe",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      1.668,
+      3.737,
+      5.138,
+      7.474,
+      10.21,
+      11.278,
+      14.982
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "The video opens with a high-quality, bright shot of the full playset, immediately establishing the product.",
+    "closing_frame_summary": "The final frame displays the product in its packaging alongside the open playset, providing a clear view of the contents and branding."
+  }
+}

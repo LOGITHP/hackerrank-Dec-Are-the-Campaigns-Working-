@@ -1,0 +1,63 @@
+{
+  "cache_key": {
+    "asset_sha256": "a2df500572ea8c0ce9c336acfbc6d9ef93f4d2ad3a80897f7fb1cb822d1217c3",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "d45d81c32f13c5bc7a639f4f9c6d98b8726d018e05800e5883ea469ce52922e9"
+  },
+  "cached_at": "2026-12-13T13:59:37.730315+00:00",
+  "result": {
+    "asset_id": "ad_11:airpods-max-sound-waves-3648227128660176.jpg",
+    "ad_id": "ad_11",
+    "asset_type": "image",
+    "main_subject": "A series of AirPods Max headphones nested inside one another in a rainbow-like arc formation.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "AirPods Max 2",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Nested AirPods Max headphones",
+      "secondary_element": "Apple logo and text",
+      "tertiary_element": null
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.7,
+    "visual_quality": 1.0,
+    "strengths": [
+      "Clean, minimalist aesthetic consistent with Apple branding",
+      "Strong visual representation of product variety/color options",
+      "High-quality product rendering"
+    ],
+    "weaknesses": [
+      "Lack of a clear call-to-action",
+      "No information regarding pricing, availability, or features"
+    ],
+    "observations": [
+      "The image features the Apple logo followed by the text 'AirPods Max 2'",
+      "The headphones are arranged in a symmetrical, nested pattern",
+      "The background is a solid, neutral light gray"
+    ],
+    "uncertainties": [
+      "The specific marketing intent beyond brand awareness is unclear due to the lack of copy or CTA"
+    ],
+    "confidence": 1.0,
+    "ocr_text": [
+      "AirPods Max 2"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top center, above the text",
+    "offer_visibility": "None",
+    "distractions": [],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/target/airpods-max-sound-waves-3648227128660176.jpg",
+    "asset_sha256": "a2df500572ea8c0ce9c336acfbc6d9ef93f4d2ad3a80897f7fb1cb822d1217c3",
+    "prompt_hash": "d45d81c32f13c5bc7a639f4f9c6d98b8726d018e05800e5883ea469ce52922e9",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

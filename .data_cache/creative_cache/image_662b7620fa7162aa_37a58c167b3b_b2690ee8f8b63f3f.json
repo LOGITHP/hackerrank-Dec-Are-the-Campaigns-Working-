@@ -1,0 +1,68 @@
+{
+  "cache_key": {
+    "asset_sha256": "662b7620fa7162aa9448c4ef9bd165ee6b99edd7f7bae5715f85ce963925a6dc",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "b2690ee8f8b63f3ff957a8a982295540024f05f79c4173c94abee5bddce91060"
+  },
+  "cached_at": "2026-12-13T12:15:01.037258+00:00",
+  "result": {
+    "asset_id": "ad_24:api-platform-guide-908447204974668.jpg",
+    "ad_id": "ad_24",
+    "asset_type": "image",
+    "main_subject": "A digital guide titled 'API Platform Engineering: From API Sprawl to Governed by Default'",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "A faster way to tame API sprawl.",
+    "cta": {
+      "text": "Read the guide",
+      "visible": true,
+      "placement": "Bottom left, below the sub-headline"
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline text",
+      "secondary_element": "Visual representation of the guide",
+      "tertiary_element": "CTA button"
+    },
+    "message_clarity": 0.95,
+    "campaign_alignment": 0.9,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clear value proposition",
+      "Strong alignment between headline and target audience",
+      "Professional and clean design",
+      "Direct CTA"
+    ],
+    "weaknesses": [
+      "Minimal visual engagement beyond the static guide cover"
+    ],
+    "observations": [
+      "The ad uses a consistent color palette matching the brand identity",
+      "The guide cover is clearly legible and provides context for the download",
+      "The layout is balanced and easy to scan"
+    ],
+    "uncertainties": [],
+    "confidence": 1.0,
+    "ocr_text": [
+      "POSTMAN",
+      "A faster way to tame API sprawl.",
+      "Platform engineering tips for a growing API footprint.",
+      "API Platform Engineering:",
+      "From API Sprawl to Governed by Default",
+      "000",
+      "00o",
+      "Read the guide"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top left corner",
+    "offer_visibility": "High, clearly presented as a downloadable guide",
+    "distractions": [],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/postman/api-platform-guide-908447204974668.jpg",
+    "asset_sha256": "662b7620fa7162aa9448c4ef9bd165ee6b99edd7f7bae5715f85ce963925a6dc",
+    "prompt_hash": "b2690ee8f8b63f3ff957a8a982295540024f05f79c4173c94abee5bddce91060",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

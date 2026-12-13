@@ -1,0 +1,128 @@
+{
+  "cache_key": {
+    "asset_sha256": "7b7320fd2f14dcc723438f5b8254759cc2cc4be4d7c6f519fd823e148af2f990",
+    "model_id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "prompt_hash": "dd562ff92ef6e9a72029c381ef05a3be4a6818f4a67ccc325499c9ec04ecc7da"
+  },
+  "cached_at": "2026-12-13T11:18:18.386372+00:00",
+  "result": {
+    "asset_id": "ad_41:fold8-keep-group-chats-1127073049896464.mp4",
+    "ad_id": "ad_41",
+    "asset_type": "video",
+    "duration_seconds": 15.015,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 3.754,
+        "scene": "Intro",
+        "visual_description": "A woman sits in a chair gesturing with her hands while speaking intensely.",
+        "text_overlay": "SAMSUNG presents",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 3.754,
+        "end_seconds": 6.757,
+        "scene": "Conversation",
+        "visual_description": "Close-up of the same woman continuing to speak and gesture during a discussion.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 6.757,
+        "end_seconds": 7.508,
+        "scene": "Reaction",
+        "visual_description": "A man in a grey jacket sits on a blue sofa looking concerned or serious.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 7.508,
+        "end_seconds": 9.843,
+        "scene": "Dialogue",
+        "visual_description": "The man in the grey jacket gestures with his hand while speaking to someone off-camera.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 9.843,
+        "end_seconds": 11.261,
+        "scene": "Phone usage",
+        "visual_description": "A man with blonde hair holds a smartphone and looks at the screen.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 11.261,
+        "end_seconds": 12.262,
+        "scene": "Sharing",
+        "visual_description": "Two men sit on a sofa; one shows a folded phone to the other.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 12.262,
+        "end_seconds": 14.973,
+        "scene": "Product Reveal",
+        "visual_description": "Two Galaxy Z Fold8 phones stand on a wooden surface, one black and one white.",
+        "text_overlay": "The all-new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 14.973,
+        "end_seconds": 15.015,
+        "scene": "Outro",
+        "visual_description": "A black screen displays the white SAMSUNG logo in the center.",
+        "text_overlay": "SAMSUNG",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.6,
+    "message_clarity": 0.7,
+    "product_visibility": 0.3,
+    "cta_visibility": 0.1,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.9,
+    "creative_strengths": [
+      "Clear product shot at the end",
+      "Strong brand bookends with logo",
+      "Narrative setup with actors"
+    ],
+    "creative_weaknesses": [
+      "No explicit call to action",
+      "Product is hidden for the majority of the ad duration",
+      "Audio transcript unavailable to verify spoken messaging"
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "SAMSUNG",
+      "presents",
+      "in"
+    ],
+    "uncertainties": [
+      "Spoken transcript is unavailable",
+      "Small disclaimer text at the bottom of frames 3-6 is difficult to read fully",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "asset_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+    "asset_sha256": "7b7320fd2f14dcc723438f5b8254759cc2cc4be4d7c6f519fd823e148af2f990",
+    "prompt_hash": "dd562ff92ef6e9a72029c381ef05a3be4a6818f4a67ccc325499c9ec04ecc7da",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      3.754,
+      6.757,
+      7.508,
+      9.843,
+      11.261,
+      12.262,
+      14.973
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "SAMSUNG presents overlaid on a woman speaking intensely.",
+    "closing_frame_summary": "Black background with the white SAMSUNG logo centered."
+  }
+}

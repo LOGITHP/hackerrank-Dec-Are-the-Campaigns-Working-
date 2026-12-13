@@ -1,0 +1,65 @@
+{
+  "cache_key": {
+    "asset_sha256": "4dca61a27eee7e046b4b507105a08c7e6799be52fab2d8199526250cea228891",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "5f4a9557fec74d6de74bb43c36733fd5b5db8f84dec67db1db95fdc8b4c634b2"
+  },
+  "cached_at": "2026-12-13T13:31:54.330105+00:00",
+  "result": {
+    "asset_id": "ad_157:ai-factory-build-1713723466935127.jpg",
+    "ad_id": "ad_157",
+    "asset_type": "image",
+    "main_subject": "A woman interacting with a server rack unit featuring NVIDIA branding.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The woman's hands and the server unit she is touching",
+      "secondary_element": "The woman's profile",
+      "tertiary_element": "The server rack background"
+    },
+    "message_clarity": 0.4,
+    "campaign_alignment": 0.5,
+    "visual_quality": 0.9,
+    "strengths": [
+      "High-quality photography",
+      "Clear brand association through logo placement on hardware",
+      "Professional and modern aesthetic"
+    ],
+    "weaknesses": [
+      "Lack of text or call-to-action makes the purpose of the ad unclear",
+      "No clear value proposition or messaging regarding the 'AI factory guide'",
+      "The image alone does not communicate the specific campaign objective"
+    ],
+    "observations": [
+      "The NVIDIA logo is visible on the vertical trim of the server hardware",
+      "The subject is positioned to the left, looking toward the server rack",
+      "The image is devoid of any marketing copy or overlay text"
+    ],
+    "uncertainties": [
+      "It is unclear how this specific visual relates to a 'guide download' without accompanying text",
+      "The specific model of the hardware is not identifiable"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "On the vertical metal trim of the server hardware",
+    "offer_visibility": null,
+    "distractions": [
+      "None"
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+    "asset_sha256": "4dca61a27eee7e046b4b507105a08c7e6799be52fab2d8199526250cea228891",
+    "prompt_hash": "5f4a9557fec74d6de74bb43c36733fd5b5db8f84dec67db1db95fdc8b4c634b2",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

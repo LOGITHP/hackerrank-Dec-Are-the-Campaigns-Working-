@@ -1,0 +1,62 @@
+{
+  "cache_key": {
+    "asset_sha256": "4dca61a27eee7e046b4b507105a08c7e6799be52fab2d8199526250cea228891",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "3da92db448f96cba3b745a4c584ec29deb02a2a1c9b0a4e8718007ecf9e45073"
+  },
+  "cached_at": "2026-12-13T11:47:35.202633+00:00",
+  "result": {
+    "asset_id": "ad_46:ai-factory-build-1713723466935127.jpg",
+    "ad_id": "ad_46",
+    "asset_type": "image",
+    "main_subject": "A woman interacting with a server rack containing NVIDIA hardware",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Woman opening a server unit",
+      "secondary_element": "NVIDIA branded server hardware",
+      "tertiary_element": "Background server racks"
+    },
+    "message_clarity": 0.5,
+    "campaign_alignment": 0.6,
+    "visual_quality": 0.85,
+    "strengths": [
+      "High-quality professional photography",
+      "Clear brand visibility via the NVIDIA logo on the hardware",
+      "Strong contextual relevance to data centers and AI infrastructure"
+    ],
+    "weaknesses": [
+      "No text, headline, or call-to-action visible to support guide downloads or specific campaign offers",
+      "Ambiguous specific product model visibility"
+    ],
+    "observations": [
+      "A woman with braided hair is shown placing or opening a textured gold-colored server unit within a rack",
+      "The NVIDIA logo is vertically oriented on the bezel of the server hardware",
+      "No graphic overlays, text, or buttons are present in the image"
+    ],
+    "uncertainties": [
+      "Exact model of the NVIDIA hardware cannot be confirmed visually beyond branding",
+      "Specific campaign offer or download link is entirely absent"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Vertical on the bezel of the server chassis",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+    "asset_sha256": "4dca61a27eee7e046b4b507105a08c7e6799be52fab2d8199526250cea228891",
+    "prompt_hash": "3da92db448f96cba3b745a4c584ec29deb02a2a1c9b0a4e8718007ecf9e45073",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

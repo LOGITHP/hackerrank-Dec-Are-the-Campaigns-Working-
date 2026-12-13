@@ -1,0 +1,62 @@
+{
+  "cache_key": {
+    "asset_sha256": "a2df500572ea8c0ce9c336acfbc6d9ef93f4d2ad3a80897f7fb1cb822d1217c3",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "d5edb094a1e616f0b9480c066168ec70e3086325a2416b76f51c06855dde07e0"
+  },
+  "cached_at": "2026-12-13T11:27:22.736323+00:00",
+  "result": {
+    "asset_id": "ad_11:airpods-max-sound-waves-3648227128660176.jpg",
+    "ad_id": "ad_11",
+    "asset_type": "image",
+    "main_subject": "AirPods Max 2 headphones nested in multiple colors creating a wave-like or rainbow effect",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "AirPods Max 2",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Nested multi-colored AirPods Max 2 headphones",
+      "secondary_element": "Apple logo and text 'AirPods Max 2' at the top",
+      "tertiary_element": null
+    },
+    "message_clarity": 0.95,
+    "campaign_alignment": 0.9,
+    "visual_quality": 0.95,
+    "strengths": [
+      "Clean, minimalist aesthetic characteristic of Apple branding",
+      "Clever product nesting to display multiple color options simultaneously",
+      "High product visibility and strong brand association"
+    ],
+    "weaknesses": [
+      "No call to action or purchase information provided",
+      "No pricing or availability details"
+    ],
+    "observations": [
+      "The headphones are arranged concentrically to resemble sound waves or color bands",
+      "The Apple logo is placed directly to the left of the text headline at the top center"
+    ],
+    "uncertainties": [
+      "Exact color accuracy depending on display settings"
+    ],
+    "confidence": 0.98,
+    "ocr_text": [
+      "AirPods Max 2"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top center, next to the headline text",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/target/airpods-max-sound-waves-3648227128660176.jpg",
+    "asset_sha256": "a2df500572ea8c0ce9c336acfbc6d9ef93f4d2ad3a80897f7fb1cb822d1217c3",
+    "prompt_hash": "d5edb094a1e616f0b9480c066168ec70e3086325a2416b76f51c06855dde07e0",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

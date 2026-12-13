@@ -1,0 +1,61 @@
+{
+  "cache_key": {
+    "asset_sha256": "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "e89486b70bdc3b03effcdae1e9ac94daffe1303af4d39846cdbe4b785762b5d7"
+  },
+  "cached_at": "2026-12-13T11:35:15.947438+00:00",
+  "result": {
+    "asset_id": "ad_89:apparel-first-order-2747340085716616.jpg",
+    "ad_id": "ad_89",
+    "asset_type": "image",
+    "main_subject": "A male model wearing a black polo shirt",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Model's face and upper body",
+      "secondary_element": "Black polo shirt",
+      "tertiary_element": "Nike brand logo"
+    },
+    "message_clarity": 0.4,
+    "campaign_alignment": 0.5,
+    "visual_quality": 0.85,
+    "strengths": [
+      "Clean product display",
+      "Clear view of the apparel item and fit",
+      "Professional studio lighting"
+    ],
+    "weaknesses": [
+      "No text or call to action",
+      "Lacks explicit promotional or contextual messaging"
+    ],
+    "observations": [
+      "The model is wearing a plain black polo shirt with a visible white Nike swoosh logo on the left chest.",
+      "The background is a neutral light grey.",
+      "No text overlays, prices, or CTAs are present."
+    ],
+    "uncertainties": [
+      "Exact product model name or collection is not explicitly shown in the image"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Left chest of the polo shirt",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+    "asset_sha256": "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46",
+    "prompt_hash": "e89486b70bdc3b03effcdae1e9ac94daffe1303af4d39846cdbe4b785762b5d7",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

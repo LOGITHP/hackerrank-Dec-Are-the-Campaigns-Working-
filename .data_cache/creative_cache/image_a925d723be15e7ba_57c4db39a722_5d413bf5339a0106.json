@@ -1,0 +1,73 @@
+{
+  "cache_key": {
+    "asset_sha256": "a925d723be15e7bac58cd50eb04752cc723566b143d35be4b5ef65165f2a620d",
+    "model_id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "prompt_hash": "5d413bf5339a0106328b5a52b0c868cc62dedbe7ae34d602d2065600e505be9f"
+  },
+  "cached_at": "2026-12-13T10:57:04.112627+00:00",
+  "result": {
+    "asset_id": "ad_03:wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg",
+    "ad_id": "ad_03",
+    "asset_type": "image",
+    "main_subject": "Woman standing beside a white dresser with open drawers, pointing at the furniture",
+    "brand_visible": false,
+    "product_visible": true,
+    "headline": "Anchoring furniture keeps homes safer",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Text overlay: 'Anchoring furniture keeps homes safer'",
+      "secondary_element": "Woman and white dresser",
+      "tertiary_element": "Items on top of dresser (lamp, stuffed animal, picture frame)"
+    },
+    "message_clarity": 0.95,
+    "campaign_alignment": 0.7,
+    "visual_quality": 0.85,
+    "strengths": [
+      "Clear safety messaging",
+      "Product shown in use with open drawers",
+      "Relatable model gesturing toward furniture",
+      "Clean neutral background",
+      "Legible headline text"
+    ],
+    "weaknesses": [
+      "No visible brand logo",
+      "No call-to-action visible",
+      "No specific offer or wall-anchoring kit details shown",
+      "No urgency or incentive elements"
+    ],
+    "observations": [
+      "White chest of drawers with four open drawers containing clothing and miscellaneous items",
+      "Woman wearing red cardigan, blue floral top, and maroon pants pointing at the dresser",
+      "Lamp, stuffed animal, green object, and framed photo on top of dresser",
+      "White text overlay in upper left quadrant",
+      "Plain light gray studio background"
+    ],
+    "uncertainties": [
+      "Whether this is officially an IKEA asset without visible branding",
+      "Specific campaign offer or promotion details not visible in image"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "Anchoring furniture",
+      "keeps homes safer"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": null,
+    "offer_visibility": null,
+    "distractions": [
+      "Open drawers with assorted items may compete for attention with safety message"
+    ],
+    "model_used": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "asset_path": "media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg",
+    "asset_sha256": "a925d723be15e7bac58cd50eb04752cc723566b143d35be4b5ef65165f2a620d",
+    "prompt_hash": "5d413bf5339a0106328b5a52b0c868cc62dedbe7ae34d602d2065600e505be9f",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

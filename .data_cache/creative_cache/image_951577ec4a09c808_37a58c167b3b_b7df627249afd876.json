@@ -1,0 +1,72 @@
+{
+  "cache_key": {
+    "asset_sha256": "951577ec4a09c80896815c7ecc31426eec6dad24ec2edc789a2f4c88dbdb4578",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "b7df627249afd876f8694fbf35b0f6768ea08ffe1842403127e2ef49371dff2c"
+  },
+  "cached_at": "2026-12-13T13:39:12.606900+00:00",
+  "result": {
+    "asset_id": "ad_102:tiramisu-teas-1-1714832280077078-01.jpg",
+    "ad_id": "ad_102",
+    "asset_type": "image",
+    "main_subject": "CHAGEE Tiramisu Da Hong Pao Milk Tea",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "tearamisu Da Hong Pao Milk tea with Cap",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Product image of the milk tea in a polaroid frame",
+      "secondary_element": "Headline text at the bottom",
+      "tertiary_element": "Brand logo at the top"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.7,
+    "visual_quality": 0.95,
+    "strengths": [
+      "Clean, minimalist aesthetic",
+      "Clear product labeling with descriptive callouts",
+      "High-quality product photography"
+    ],
+    "weaknesses": [
+      "No clear call-to-action (CTA)",
+      "Typo in the headline ('tearamisu' instead of 'tiramisu')"
+    ],
+    "observations": [
+      "The ad uses a polaroid-style layout to highlight product ingredients",
+      "The brand logo is centered at the top",
+      "Handwritten-style annotations point to specific product features"
+    ],
+    "uncertainties": [
+      "The specific campaign objective is not directly supported by a CTA or conversion path in the visual"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "CHAGEE",
+      "layered, creamy",
+      "indulyent",
+      "Lilky cap & colod dusting",
+      "Da Hongg Pootea",
+      "tiramiau Base",
+      "tearamiou Da HHng Pao",
+      "milk tea with Cap"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top center",
+    "offer_visibility": "None",
+    "distractions": [
+      "None"
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+    "asset_sha256": "951577ec4a09c80896815c7ecc31426eec6dad24ec2edc789a2f4c88dbdb4578",
+    "prompt_hash": "b7df627249afd876f8694fbf35b0f6768ea08ffe1842403127e2ef49371dff2c",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

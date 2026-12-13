@@ -1,0 +1,65 @@
+{
+  "cache_key": {
+    "asset_sha256": "6caf158879b1636c06a7a09665b487bc46880665ec43348208c4edf8c6ed411b",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "0cb5d193ab31b5cf707ff7ce88a1be74837843a95651cf9073ffbd65f36d0de4"
+  },
+  "cached_at": "2026-12-13T13:27:36.600186+00:00",
+  "result": {
+    "asset_id": "ad_47:ai-factory-roi-1124811817134233.jpg",
+    "ad_id": "ad_47",
+    "asset_type": "image",
+    "main_subject": "A row of server racks in a data center environment.",
+    "brand_visible": false,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The foreground server racks with gold-toned panels.",
+      "secondary_element": "The perspective view of the data center aisle.",
+      "tertiary_element": "The overhead lighting and floor grid."
+    },
+    "message_clarity": 0.2,
+    "campaign_alignment": 0.3,
+    "visual_quality": 0.9,
+    "strengths": [
+      "High-quality, professional photography.",
+      "Strong sense of depth and perspective.",
+      "Clean, modern aesthetic suitable for enterprise technology."
+    ],
+    "weaknesses": [
+      "Lack of any text, headline, or call-to-action.",
+      "No brand identification or logo visible.",
+      "Does not explicitly communicate the 'AI factory' concept or guide download offer."
+    ],
+    "observations": [
+      "The image is purely visual with no text overlays.",
+      "The server hardware is the central focus.",
+      "The environment is sterile and industrial."
+    ],
+    "uncertainties": [
+      "Whether the hardware shown is specific to the 'AI factory' product mentioned in the context.",
+      "The intended audience's ability to identify the brand without visual cues."
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": null,
+    "offer_visibility": null,
+    "distractions": [
+      "None, the composition is very clean."
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+    "asset_sha256": "6caf158879b1636c06a7a09665b487bc46880665ec43348208c4edf8c6ed411b",
+    "prompt_hash": "0cb5d193ab31b5cf707ff7ce88a1be74837843a95651cf9073ffbd65f36d0de4",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

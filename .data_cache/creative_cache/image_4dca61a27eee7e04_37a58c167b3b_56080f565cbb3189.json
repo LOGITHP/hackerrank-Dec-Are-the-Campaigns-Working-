@@ -1,0 +1,65 @@
+{
+  "cache_key": {
+    "asset_sha256": "4dca61a27eee7e046b4b507105a08c7e6799be52fab2d8199526250cea228891",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "56080f565cbb31890bb0fce196f04687d62fb8aceb906f72e88f689427d4b2cf"
+  },
+  "cached_at": "2026-12-13T13:31:58.926623+00:00",
+  "result": {
+    "asset_id": "ad_46:ai-factory-build-1713723466935127.jpg",
+    "ad_id": "ad_46",
+    "asset_type": "image",
+    "main_subject": "A woman interacting with a server rack unit featuring NVIDIA branding.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The woman's hands and the server unit she is touching.",
+      "secondary_element": "The woman's profile and hair.",
+      "tertiary_element": "The background server rack infrastructure."
+    },
+    "message_clarity": 0.4,
+    "campaign_alignment": 0.5,
+    "visual_quality": 0.9,
+    "strengths": [
+      "High-quality, professional photography.",
+      "Clear brand association with NVIDIA hardware.",
+      "Human element adds a sense of scale and technical operation."
+    ],
+    "weaknesses": [
+      "No text or call-to-action present to guide the user toward the 'AI factory guide' download.",
+      "The image lacks context regarding the specific campaign objective (downloading a guide).",
+      "The message is purely visual and relies on brand recognition rather than direct communication."
+    ],
+    "observations": [
+      "The NVIDIA logo is visible on the vertical trim of the server hardware.",
+      "The woman is wearing a black long-sleeved shirt and has long, reddish-brown braided hair.",
+      "The setting appears to be a data center or server room.",
+      "No text overlays or buttons are present in the image."
+    ],
+    "uncertainties": [
+      "It is unclear how this specific image is intended to drive downloads of an AI factory guide without supporting copy."
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "On the vertical metal trim of the server hardware.",
+    "offer_visibility": "None",
+    "distractions": [
+      "None, the composition is clean and focused."
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+    "asset_sha256": "4dca61a27eee7e046b4b507105a08c7e6799be52fab2d8199526250cea228891",
+    "prompt_hash": "56080f565cbb31890bb0fce196f04687d62fb8aceb906f72e88f689427d4b2cf",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

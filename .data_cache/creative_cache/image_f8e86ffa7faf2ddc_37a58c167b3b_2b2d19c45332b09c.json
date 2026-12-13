@@ -1,0 +1,73 @@
+{
+  "cache_key": {
+    "asset_sha256": "f8e86ffa7faf2ddccf268ec497521a7b6d40e9245ce1b2f4d88befaac126c79d",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "2b2d19c45332b09c2a95792cb08d575495ad10b4baec2df12cabb624b467ec0d"
+  },
+  "cached_at": "2026-12-13T11:57:44.745918+00:00",
+  "result": {
+    "asset_id": "ad_54:ai-cost-ownership-2699190287187759.jpg",
+    "ad_id": "ad_54",
+    "asset_type": "image",
+    "main_subject": "AI cost and spend management dashboard interface mockup",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "AI costs. Clearer ownership.",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline text 'AI costs. Clearer ownership.'",
+      "secondary_element": "Dashboard interface mockup showing token spend details",
+      "tertiary_element": "Brand logo 'ramp'"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.85,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clean and modern design layout",
+      "Clear value proposition addressing AI cost ownership",
+      "Effective use of UI mockups to demonstrate product functionality"
+    ],
+    "weaknesses": [
+      "Lack of an explicit call-to-action (CTA)",
+      "Subtle background gradient could potentially reduce contrast on certain screens"
+    ],
+    "observations": [
+      "The brand logo 'ramp' is placed in the top left corner.",
+      "The UI mockup displays metrics such as '$884K spent this week', 'Claude Opus 4.6', and '984M Total tokens consumed'."
+    ],
+    "uncertainties": [
+      "Exact interactive elements within the UI mockup are not functional as it is a static image"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "ramp",
+      "Al costs.",
+      "Clearer ownership.",
+      "See spend by team, project or key where available",
+      "AI",
+      "Opus 4.6",
+      "$884K spent this week",
+      "Highest spend",
+      "Claude Opus 4.6",
+      "$598,400",
+      "984M",
+      "Total tokens consumed"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top left corner",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+    "asset_sha256": "f8e86ffa7faf2ddccf268ec497521a7b6d40e9245ce1b2f4d88befaac126c79d",
+    "prompt_hash": "2b2d19c45332b09c2a95792cb08d575495ad10b4baec2df12cabb624b467ec0d",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

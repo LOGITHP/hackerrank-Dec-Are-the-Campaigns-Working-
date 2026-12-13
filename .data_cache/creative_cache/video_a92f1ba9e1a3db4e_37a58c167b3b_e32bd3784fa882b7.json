@@ -1,0 +1,144 @@
+{
+  "cache_key": {
+    "asset_sha256": "a92f1ba9e1a3db4ebc15e0053fc2cae7af5c3bc5e84a3b3cedd7a7efaa7ef669",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "e32bd3784fa882b756534aca9cc40a218d403de10acd1f27a279b4b5684b8589"
+  },
+  "cached_at": "2026-12-13T13:27:50.737857+00:00",
+  "result": {
+    "asset_id": "ad_113:tools-that-fit-15s-2671352843267916.mp4",
+    "ad_id": "ad_113",
+    "asset_type": "video",
+    "duration_seconds": 15.0,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 3.0,
+        "scene": "Problem identification",
+        "visual_description": "A simulated group chat interface showing chaotic shift coordination messages.",
+        "text_overlay": "Still sorting shifts in the group chat?",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 3.0,
+        "end_seconds": 5.933,
+        "scene": "Product introduction",
+        "visual_description": "A clean, organized digital shift scheduling dashboard for 'Damson & Rye'.",
+        "text_overlay": "Damson & Rye crew, This week, Thu Nov 12 to Sun Nov 15",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 5.933,
+        "end_seconds": 9.0,
+        "scene": "Feature demonstration",
+        "visual_description": "Close-up of the dashboard showing shift assignments and time-off requests being managed.",
+        "text_overlay": "One schedule the whole team can see",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 9.0,
+        "end_seconds": 12.4,
+        "scene": "Feature demonstration",
+        "visual_description": "The dashboard interface showing an approved time-off request.",
+        "text_overlay": "Time off, All caught up, Approved",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 12.4,
+        "end_seconds": 15.0,
+        "scene": "Closing/CTA",
+        "visual_description": "Black background with the brand logo and final call to action.",
+        "text_overlay": "Build what you need with Lovable",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.8,
+    "message_clarity": 0.9,
+    "product_visibility": 0.9,
+    "cta_visibility": 1.0,
+    "cta_timestamp_seconds": 12.4,
+    "campaign_alignment": 0.8,
+    "creative_strengths": [
+      "Clear problem-solution narrative",
+      "High visual contrast between the 'chaotic' chat and 'organized' app",
+      "Concise messaging"
+    ],
+    "creative_weaknesses": [
+      "Lack of human element or voiceover",
+      "The UI-heavy visuals may feel impersonal to some viewers"
+    ],
+    "confidence": 1.0,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "Still",
+      "Damson & Rye crew -10",
+      "Maya",
+      "Anyone take my Thu close?",
+      "Sam",
+      "Running 10 late",
+      "Priya",
+      "Off Fri-Mon?",
+      "D",
+      "Damson & Rye",
+      "Shifts",
+      "AEER",
+      "Shared with 10",
+      "This week",
+      "Thu, Nov 12 to Sun, Nov 15",
+      "Crew",
+      "Thu 12 6",
+      "Today",
+      "Fri 13",
+      "Sat 14",
+      "Sun 15",
+      "Maya Chen Shift lead",
+      "6a-1p Open",
+      "10a-4p Mid",
+      "Leo Ramos Barista",
+      "3-10p Close",
+      "Sam Whitfield",
+      "Barista",
+      "9a-3p Mid",
+      "7a-2p Open",
+      "Priya Nair Fromt of house",
+      "60-1p Open",
+      "Off Leave",
+      "2 of 2 in",
+      "Time off",
+      "All caught up",
+      "6dl-8p",
+      "Priya Nair",
+      "In 5:58a",
+      "4",
+      "9a-3p",
+      "In 9:10a",
+      "Approved",
+      "Build what",
+      "you need with",
+      "Lovable"
+    ],
+    "uncertainties": [
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "asset_sha256": "a92f1ba9e1a3db4ebc15e0053fc2cae7af5c3bc5e84a3b3cedd7a7efaa7ef669",
+    "prompt_hash": "e32bd3784fa882b756534aca9cc40a218d403de10acd1f27a279b4b5684b8589",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      3.0,
+      5.933,
+      6.533,
+      9.0,
+      11.8,
+      12.4,
+      14.967
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "Directly addresses a common pain point (chaotic group chat scheduling) with a rhetorical question.",
+    "closing_frame_summary": "Brand logo and final CTA: 'Build what you need with Lovable'."
+  }
+}

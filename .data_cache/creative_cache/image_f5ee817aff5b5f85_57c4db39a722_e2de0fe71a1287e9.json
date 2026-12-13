@@ -1,0 +1,74 @@
+{
+  "cache_key": {
+    "asset_sha256": "f5ee817aff5b5f85ed1ec9e50216cd99e9d1e5ef70a92f80224cd283325d1f22",
+    "model_id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "prompt_hash": "e2de0fe71a1287e99a75711c6ce9bb072f757760fc16cae522cefcd41e14da99"
+  },
+  "cached_at": "2026-12-13T11:09:31.180257+00:00",
+  "result": {
+    "asset_id": "ad_33:stack-leatherette-fit-and-finish-2566306807184176-04.jpg",
+    "ad_id": "ad_33",
+    "asset_type": "image",
+    "main_subject": "Smartphone with tan leatherette case showing triple camera module with raised bezels",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "Elevated Protection",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Smartphone camera module in leatherette case",
+      "secondary_element": "Elevated Protection headline",
+      "tertiary_element": "Raised Camera Bezel For Everyday Protection. subtext"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.6,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clean minimalist composition",
+      "Clear product close-up highlighting raised camera bezel",
+      "Legible headline and subheadline",
+      "High contrast text on white background"
+    ],
+    "weaknesses": [
+      "No call-to-action button or text",
+      "No offer, price, or purchase information visible",
+      "Brand logo (DX) may not be immediately associated with Stack Leatherette without context",
+      "No website URL or shopping link"
+    ],
+    "observations": [
+      "Image shows a smartphone with a tan/beige textured case",
+      "Three camera lenses are visible with silver/metallic raised bezels around them",
+      "Text 'Elevated Protection' appears in top left",
+      "Subtext reads 'Raised Camera Bezel For Everyday Protection.'",
+      "DX logo appears in top right corner",
+      "Background is plain white/light gray",
+      "No CTA or promotional offer is visible in the frame"
+    ],
+    "uncertainties": [
+      "Whether 'DX' logo represents Stack Leatherette or another brand",
+      "Exact product name or model compatibility is not stated",
+      "No pricing or availability information is shown"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "Elevated Protection",
+      "DX",
+      "Raised Camera Bezel For Everyday Protection."
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top right corner",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "asset_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg",
+    "asset_sha256": "f5ee817aff5b5f85ed1ec9e50216cd99e9d1e5ef70a92f80224cd283325d1f22",
+    "prompt_hash": "e2de0fe71a1287e99a75711c6ce9bb072f757760fc16cae522cefcd41e14da99",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

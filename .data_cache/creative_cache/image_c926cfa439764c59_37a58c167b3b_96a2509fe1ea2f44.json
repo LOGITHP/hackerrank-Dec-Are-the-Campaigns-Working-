@@ -1,0 +1,64 @@
+{
+  "cache_key": {
+    "asset_sha256": "c926cfa439764c5913253a374d8002cf8c819f0d08738139107c6aabb9858c55",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "96a2509fe1ea2f4434d2b4edb56e3ff1e87b641baea3275fc23e860fa3183bb7"
+  },
+  "cached_at": "2026-12-13T11:35:41.277846+00:00",
+  "result": {
+    "asset_id": "ad_97:app-early-access-1829335934289583.jpg",
+    "ad_id": "ad_97",
+    "asset_type": "image",
+    "main_subject": "Two models posing in a retro-styled indoor setting wearing Puma apparel and sneakers",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The male model sitting in the foreground wearing a patterned tracksuit and red sneakers",
+      "secondary_element": "The female model standing in the background wearing a patterned skirt and top",
+      "tertiary_element": "The large white Puma logo in the top left corner"
+    },
+    "message_clarity": 0.5,
+    "campaign_alignment": 0.6,
+    "visual_quality": 0.85,
+    "strengths": [
+      "Strong lifestyle branding with clear Puma logo placement",
+      "Cohesive retro aesthetic and color palette",
+      "Clear product visibility on the models"
+    ],
+    "weaknesses": [
+      "Absence of text, headlines, or call-to-action elements",
+      "Unclear specific app-install or campaign objective connection without external context"
+    ],
+    "observations": [
+      "White Puma jumping cat logo is prominently displayed in the upper left corner",
+      "Models are styled in coordinated retro apparel including Puma sneakers",
+      "Background features vintage props like a boombox, fan, and artwork"
+    ],
+    "uncertainties": [
+      "Exact app-download mechanism or link is entirely missing from the creative",
+      "Specific product collection name is not explicitly visible in text"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Top left corner",
+    "offer_visibility": null,
+    "distractions": [
+      "Busy background elements such as wall posters and furniture slightly draw attention away from the central models"
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/puma/app-early-access-1829335934289583.jpg",
+    "asset_sha256": "c926cfa439764c5913253a374d8002cf8c819f0d08738139107c6aabb9858c55",
+    "prompt_hash": "96a2509fe1ea2f4434d2b4edb56e3ff1e87b641baea3275fc23e860fa3183bb7",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 314,
+    "audience_relevance": null
+  }
+}

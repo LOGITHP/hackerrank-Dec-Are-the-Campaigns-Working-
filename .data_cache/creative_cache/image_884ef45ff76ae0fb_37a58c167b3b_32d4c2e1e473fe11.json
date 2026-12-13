@@ -1,0 +1,66 @@
+{
+  "cache_key": {
+    "asset_sha256": "884ef45ff76ae0fbcfbc14214a35d04346f57c4d3525d8c43cc3f8cf1177f47f",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "32d4c2e1e473fe116f256a90f1a3ea44393997835e9b23281cad254d636f8d1a"
+  },
+  "cached_at": "2026-12-13T13:24:08.575713+00:00",
+  "result": {
+    "asset_id": "ad_33:stack-leatherette-fit-and-finish-2566306807184176-06.jpg",
+    "ad_id": "ad_33",
+    "asset_type": "image",
+    "main_subject": "A person sitting while holding a black phone case with a distinct camera cutout design, wearing a blazer, trousers, and boots.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The phone case held in the person's hand",
+      "secondary_element": "The person's outfit including blazer and boots",
+      "tertiary_element": "Plain background"
+    },
+    "message_clarity": 0.5,
+    "campaign_alignment": 0.4,
+    "visual_quality": 0.85,
+    "strengths": [
+      "Clean, professional lifestyle aesthetic",
+      "Clear product visibility showing the phone case in use",
+      "High-contrast color palette"
+    ],
+    "weaknesses": [
+      "No headline, clear value proposition, or call-to-action text",
+      "Lacks explicit information about the product name or features beyond what is visible"
+    ],
+    "observations": [
+      "A small brand monogram 'DO.' is visible on the upper corner of the phone case",
+      "The image focuses on lifestyle and product integration rather than direct response elements",
+      "Only minimal text '20e' was detected via OCR, though it is not prominently displayed as marketing text"
+    ],
+    "uncertainties": [
+      "Exact brand identity beyond the small monogram",
+      "Specific material details not strictly verifiable from the visual alone"
+    ],
+    "confidence": 0.9,
+    "ocr_text": [
+      "20e"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Small monogram 'DO.' on the phone case surface",
+    "offer_visibility": null,
+    "distractions": [
+      "None significant, composition is clean and focused"
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg",
+    "asset_sha256": "884ef45ff76ae0fbcfbc14214a35d04346f57c4d3525d8c43cc3f8cf1177f47f",
+    "prompt_hash": "32d4c2e1e473fe116f256a90f1a3ea44393997835e9b23281cad254d636f8d1a",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

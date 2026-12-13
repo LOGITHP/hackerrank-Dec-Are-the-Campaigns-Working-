@@ -1,0 +1,63 @@
+{
+  "cache_key": {
+    "asset_sha256": "6caf158879b1636c06a7a09665b487bc46880665ec43348208c4edf8c6ed411b",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "a10d0c1d1d1968189bdd3ee43aa0b308804d77f1cef0c16f31f2d6b466e7dc3d"
+  },
+  "cached_at": "2026-12-13T12:14:59.600375+00:00",
+  "result": {
+    "asset_id": "ad_47:ai-factory-roi-1124811817134233.jpg",
+    "ad_id": "ad_47",
+    "asset_type": "image",
+    "main_subject": "Modern server room or AI factory data center interior with rows of server racks",
+    "brand_visible": false,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Rows of server racks lining the corridor",
+      "secondary_element": "Raised floor grid system",
+      "tertiary_element": "Overhead lighting strips"
+    },
+    "message_clarity": 0.4,
+    "campaign_alignment": 0.5,
+    "visual_quality": 0.85,
+    "strengths": [
+      "High visual quality and clean perspective",
+      "Professionally lit data center environment"
+    ],
+    "weaknesses": [
+      "No visible branding or logo",
+      "Lack of headline, text, or call to action",
+      "Does not explicitly show the sizing guide audience as queried in the context"
+    ],
+    "observations": [
+      "The image shows an indoor corridor of a server facility with hardware racks on the left and a reflective floor on the right.",
+      "No explicit text or branding is present in the visual asset."
+    ],
+    "uncertainties": [
+      "Exact hardware manufacturer or brand identity",
+      "Whether the specific AI factory guide is represented accurately by the hardware shown"
+    ],
+    "confidence": 0.9,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": null,
+    "offer_visibility": null,
+    "distractions": [
+      "Reflections in the background glass doors"
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+    "asset_sha256": "6caf158879b1636c06a7a09665b487bc46880665ec43348208c4edf8c6ed411b",
+    "prompt_hash": "a10d0c1d1d1968189bdd3ee43aa0b308804d77f1cef0c16f31f2d6b466e7dc3d",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

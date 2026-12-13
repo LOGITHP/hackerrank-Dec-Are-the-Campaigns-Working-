@@ -1,0 +1,65 @@
+{
+  "cache_key": {
+    "asset_sha256": "05e4be2f1dbec68878f5411224639ada6a65303067f853fdf3c183b93ec07953",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "403625bb2a06ced2f0beffa2f9e9861ecca2939e52937c9e3b867dfafc21f35b"
+  },
+  "cached_at": "2026-12-13T13:24:32.557494+00:00",
+  "result": {
+    "asset_id": "ad_33:stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+    "ad_id": "ad_33",
+    "asset_type": "image",
+    "main_subject": "A person holding a maroon-colored smartphone case.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Maroon smartphone case",
+      "secondary_element": "Person's hands and torso",
+      "tertiary_element": "Brand logo on the case"
+    },
+    "message_clarity": 0.4,
+    "campaign_alignment": 0.3,
+    "visual_quality": 0.9,
+    "strengths": [
+      "High-quality, professional photography",
+      "Clean, minimalist aesthetic",
+      "Clear focus on the product texture and color"
+    ],
+    "weaknesses": [
+      "Lack of call-to-action",
+      "No information regarding phone model compatibility",
+      "No brand messaging or value proposition"
+    ],
+    "observations": [
+      "The logo 'DX' is visible on the bottom corner of the phone case.",
+      "The person is wearing professional attire (blazer).",
+      "The image focuses on the aesthetic appeal of the product rather than functional details."
+    ],
+    "uncertainties": [
+      "The specific phone model is not explicitly stated.",
+      "The brand identity is limited to a small logo mark."
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "DX"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Bottom corner of the phone case",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+    "asset_sha256": "05e4be2f1dbec68878f5411224639ada6a65303067f853fdf3c183b93ec07953",
+    "prompt_hash": "403625bb2a06ced2f0beffa2f9e9861ecca2939e52937c9e3b867dfafc21f35b",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

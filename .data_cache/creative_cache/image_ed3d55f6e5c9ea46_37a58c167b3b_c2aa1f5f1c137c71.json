@@ -1,0 +1,65 @@
+{
+  "cache_key": {
+    "asset_sha256": "ed3d55f6e5c9ea4656bbd0a4962a2d7398817a4ec9e5b9f5407b3eb97405ef52",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "c2aa1f5f1c137c71a1ae0ad9fd91069d395cd1a57f53a0b1325e95d6e21a8c42"
+  },
+  "cached_at": "2026-12-13T13:45:10.516962+00:00",
+  "result": {
+    "asset_id": "ad_33:stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+    "ad_id": "ad_33",
+    "asset_type": "image",
+    "main_subject": "Three smartphone cases in different colors (blue, black, and red) arranged on a red circular table.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Three smartphone cases",
+      "secondary_element": "Red circular table",
+      "tertiary_element": "Minimalist background"
+    },
+    "message_clarity": 0.8,
+    "campaign_alignment": 0.6,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clean, minimalist aesthetic",
+      "High-quality product photography",
+      "Clear visibility of product design and color variations"
+    ],
+    "weaknesses": [
+      "Lack of call-to-action",
+      "No brand messaging or value proposition",
+      "No text to guide the user or explain the product benefits"
+    ],
+    "observations": [
+      "The brand logo 'DA' is embossed on the bottom right of each phone case.",
+      "The image focuses entirely on product display without marketing copy.",
+      "The color palette is highly coordinated between the table and the red phone case."
+    ],
+    "uncertainties": [
+      "The specific brand name is not explicitly stated, only a logo mark 'DA' is visible.",
+      "The exact material texture is difficult to confirm without tactile context, though the prompt mentions 'leatherette'."
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Embossed on the bottom right corner of each phone case.",
+    "offer_visibility": null,
+    "distractions": [
+      "None; the composition is very clean and focused."
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+    "asset_sha256": "ed3d55f6e5c9ea4656bbd0a4962a2d7398817a4ec9e5b9f5407b3eb97405ef52",
+    "prompt_hash": "c2aa1f5f1c137c71a1ae0ad9fd91069d395cd1a57f53a0b1325e95d6e21a8c42",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

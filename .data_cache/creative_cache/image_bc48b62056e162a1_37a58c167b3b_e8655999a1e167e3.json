@@ -1,0 +1,73 @@
+{
+  "cache_key": {
+    "asset_sha256": "bc48b62056e162a1f0544210309bbb1f4ee10de0aa98268d96493ab2a8e10dac",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "e8655999a1e167e377d5be073bd1fcd958187c1a3c223de9e4a37fd12338ed36"
+  },
+  "cached_at": "2026-12-13T11:36:01.099338+00:00",
+  "result": {
+    "asset_id": "ad_103:tiramisu-teas-1-1714832280077078-02.jpg",
+    "ad_id": "ad_103",
+    "asset_type": "image",
+    "main_subject": "Chagee Tiramisu Matcha Latte drinks breakdown in a polaroid-style frame",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "tea'ramisu Matcha Latte",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The two Tiramisu Matcha Latte drinks in the polaroid frame",
+      "secondary_element": "Drink names and descriptions above and below the frame",
+      "tertiary_element": "CHAGEE logo at the top"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.7,
+    "visual_quality": 0.85,
+    "strengths": [
+      "Clear breakdown of drink components using numbered labels",
+      "Clean and aesthetically pleasing polaroid presentation",
+      "High product visibility with appealing textures"
+    ],
+    "weaknesses": [
+      "Lack of a clear Call to Action (CTA)",
+      "Handwritten font can occasionally be slightly difficult to read quickly"
+    ],
+    "observations": [
+      "The image displays two variations of the Chagee Tiramisu Matcha Latte with ingredient callouts.",
+      "Logo is placed prominently at the top center.",
+      "Background is a neutral light textured paper."
+    ],
+    "uncertainties": [
+      "Exact promotional pricing or store availability details are not present in the creative."
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "CHAGEE",
+      "1",
+      "Otairamiou matcha Satte",
+      "(earthy, creamy. smooth)",
+      "tiraniou base",
+      "2",
+      "matcha tea base",
+      "dilky cap",
+      "\u00a9tearamioa matcha fatte",
+      "with Cap",
+      "(layered. creamy, indulgent)"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top center",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+    "asset_sha256": "bc48b62056e162a1f0544210309bbb1f4ee10de0aa98268d96493ab2a8e10dac",
+    "prompt_hash": "e8655999a1e167e377d5be073bd1fcd958187c1a3c223de9e4a37fd12338ed36",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

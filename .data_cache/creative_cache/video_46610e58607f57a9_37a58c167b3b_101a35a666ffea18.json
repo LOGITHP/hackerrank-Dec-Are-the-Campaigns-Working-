@@ -1,0 +1,114 @@
+{
+  "cache_key": {
+    "asset_sha256": "46610e58607f57a96862153b7f4da939d22b9127288c64ecdc7800546e414e4d",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "101a35a666ffea18ea3f4efc56545f8afa44072298b0331703651886ee596a41"
+  },
+  "cached_at": "2026-12-13T11:49:39.478433+00:00",
+  "result": {
+    "asset_id": "ad_67:festive-plans-1-1141689365129194.mp4",
+    "ad_id": "ad_67",
+    "asset_type": "video",
+    "duration_seconds": 6.0,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 1.48,
+        "scene": "Opening party scene with animated characters and dancing reindeer",
+        "visual_description": "Animated characters and reindeer dancing under holiday lights with musical notes floating around",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 1.48,
+        "end_seconds": 2.8,
+        "scene": "Continued dancing and celebration",
+        "visual_description": "Characters and reindeer continuing to dance joyfully with festive decorations in the background",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 2.8,
+        "end_seconds": 3.68,
+        "scene": "Transition to close-up of a reindeer dancing",
+        "visual_description": "Reindeer wearing a red scarf turning around while dancing",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 3.68,
+        "end_seconds": 4.64,
+        "scene": "Reindeer holding a Red Bull can",
+        "visual_description": "Reindeer holding up a Red Bull can with brand logo visible",
+        "text_overlay": "Red Bu",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 4.64,
+        "end_seconds": 5.96,
+        "scene": "Closing product shot of Red Bull cans in a pink sleigh",
+        "visual_description": "Two Red Bull cans (Red Bull Zero and The Pink Edition Forest Fruits Sugarfree) sitting inside a small pink festive sleigh",
+        "text_overlay": "Red Bull gives you wiiings.",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.7,
+    "message_clarity": 0.85,
+    "product_visibility": 0.9,
+    "cta_visibility": 0.2,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.5,
+    "creative_strengths": [
+      "Engaging holiday animation style",
+      "Clear branding and product showcase at the end",
+      "Upbeat festive theme relevant to seasonal campaigns"
+    ],
+    "creative_weaknesses": [
+      "Lacks a direct and explicit call to action (CTA)",
+      "Audio transcript unavailable in the dataset to verify spoken messaging"
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "5",
+      "Red Bu",
+      "you",
+      "ZIRO CALORIES",
+      "RedBu",
+      "THE",
+      "PINK",
+      "ZER",
+      "R",
+      "RedBBll",
+      "EDITION",
+      "SUGARFSEE",
+      "Forist Fruits",
+      "ENERGY",
+      "Red Bull gives you wiiings."
+    ],
+    "uncertainties": [
+      "Audio transcript is unavailable, so spoken tagline or audio cues could not be verified",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+    "asset_sha256": "46610e58607f57a96862153b7f4da939d22b9127288c64ecdc7800546e414e4d",
+    "prompt_hash": "101a35a666ffea18ea3f4efc56545f8afa44072298b0331703651886ee596a41",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      1.48,
+      2.8,
+      3.04,
+      3.68,
+      4.4,
+      4.64,
+      5.96
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "Festive animated characters and dancing reindeer celebrating under holiday string lights",
+    "closing_frame_summary": "Two Red Bull cans in a pink sleigh accompanied by the brand tagline 'Red Bull gives you wiiings.'"
+  }
+}

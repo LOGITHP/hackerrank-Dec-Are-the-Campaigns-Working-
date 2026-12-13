@@ -1,0 +1,74 @@
+{
+  "cache_key": {
+    "asset_sha256": "c98aa2ebd9fec44106ddb0b71b151e803eb2f856af7aac38ce7a1b1c6343baea",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "e6be60381234f887de33bc51ae7b997dcfcb2a3222488cfe5500909a3307bc46"
+  },
+  "cached_at": "2026-12-13T13:59:11.225673+00:00",
+  "result": {
+    "asset_id": "ad_151:bring-your-phone-still-1448495016928983.jpg",
+    "ad_id": "ad_151",
+    "asset_type": "image",
+    "main_subject": "Four hands holding different colored smartphones",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "AT&T unlimited starting at $25 mo per line for 4 lines",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Price point '$25 mo'",
+      "secondary_element": "Headline text",
+      "tertiary_element": "Hands holding smartphones"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.8,
+    "visual_quality": 0.9,
+    "strengths": [
+      "High contrast between text and background",
+      "Clear value proposition",
+      "Vibrant, eye-catching imagery"
+    ],
+    "weaknesses": [
+      "Missing explicit call-to-action button or text",
+      "Small disclaimer text may be difficult to read on mobile devices"
+    ],
+    "observations": [
+      "The ad features four distinct smartphone colors (white, lime green, teal, orange)",
+      "The AT&T logo is prominently placed at the top center",
+      "The offer is specific to a four-line plan"
+    ],
+    "uncertainties": [
+      "None"
+    ],
+    "confidence": 1.0,
+    "ocr_text": [
+      "AT&T",
+      "Learn how to get",
+      "AT&T unlimited",
+      "starting at",
+      "$25 mo",
+      "per line",
+      "for",
+      "lines",
+      "AT&T may temporarily slow data speeds th the network is busy.",
+      "Taxes &fees extra. Terms &restts appply"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top center",
+    "offer_visibility": "High, central text focus",
+    "distractions": [
+      "None"
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+    "asset_sha256": "c98aa2ebd9fec44106ddb0b71b151e803eb2f856af7aac38ce7a1b1c6343baea",
+    "prompt_hash": "e6be60381234f887de33bc51ae7b997dcfcb2a3222488cfe5500909a3307bc46",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "cache_key": {
+    "asset_sha256": "0d227245fcc86225e28241b211894a9f5a5676819dad57b005e7756cc2893983",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "d21f7f23c9953c54d97c3075f0a291baf96940087f656231db6ca173655cdd2f"
+  },
+  "cached_at": "2026-12-13T12:00:18.781632+00:00",
+  "result": {
+    "asset_id": "ad_33:stack-leatherette-fit-and-finish-2566306807184176-02.jpg",
+    "ad_id": "ad_33",
+    "asset_type": "image",
+    "main_subject": "A blue leatherette phone case on a smartphone",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "Simply Timeless",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Smartphone case product close-up",
+      "secondary_element": "Headline text 'Simply Timeless'",
+      "tertiary_element": "Brand logo 'DX'"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.8,
+    "visual_quality": 0.95,
+    "strengths": [
+      "Clean, minimalist composition",
+      "High product visibility and premium look",
+      "Clear and concise headline reinforcing product quality"
+    ],
+    "weaknesses": [
+      "No call-to-action (CTA) present",
+      "No pricing or direct offer details"
+    ],
+    "observations": [
+      "The image features a dark blue leatherette phone case displayed against a neutral background.",
+      "Brand logo 'DX' is placed in the top right corner.",
+      "Headline and sub-headline are positioned cleanly in the top left corner."
+    ],
+    "uncertainties": [
+      "Exact device model compatibility is not explicitly mentioned in the text"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "Simply Timeless",
+      "DX",
+      "A Refined Silhouette of Rich Leatherette."
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top right",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg",
+    "asset_sha256": "0d227245fcc86225e28241b211894a9f5a5676819dad57b005e7756cc2893983",
+    "prompt_hash": "d21f7f23c9953c54d97c3075f0a291baf96940087f656231db6ca173655cdd2f",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

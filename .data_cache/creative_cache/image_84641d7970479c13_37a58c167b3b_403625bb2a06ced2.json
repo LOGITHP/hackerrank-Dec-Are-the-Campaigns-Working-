@@ -1,0 +1,66 @@
+{
+  "cache_key": {
+    "asset_sha256": "84641d7970479c13e695d05abef4b0bb6d8c64a00998f6b15059df7952253009",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "403625bb2a06ced2f0beffa2f9e9861ecca2939e52937c9e3b867dfafc21f35b"
+  },
+  "cached_at": "2026-12-13T13:24:27.521009+00:00",
+  "result": {
+    "asset_id": "ad_33:stack-leatherette-fit-and-finish-2566306807184176-01.jpg",
+    "ad_id": "ad_33",
+    "asset_type": "image",
+    "main_subject": "Multiple Stack Leatherette phone cases in various colors arranged diagonally",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "Stack Leatherette - A Finer Way To Stack",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Colorful Stack Leatherette phone cases",
+      "secondary_element": "Headline text in top left corner",
+      "tertiary_element": "Brand logo in top right corner"
+    },
+    "message_clarity": 0.8,
+    "campaign_alignment": 0.6,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clean, minimalist layout",
+      "High product visibility showing color variations clearly",
+      "Professional lighting and product presentation"
+    ],
+    "weaknesses": [
+      "No call to action present",
+      "Does not explicitly prompt users to check phone model compatibility"
+    ],
+    "observations": [
+      "Displays multiple leatherette phone cases diagonally from top right to bottom left",
+      "Includes brand logo at the top right",
+      "Text overlay present at the top left"
+    ],
+    "uncertainties": [
+      "Specific material texture details beyond visual leatherette appearance"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "Stack Leatherette",
+      "DD",
+      "A Finer Way To Stack",
+      "D"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top right",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg",
+    "asset_sha256": "84641d7970479c13e695d05abef4b0bb6d8c64a00998f6b15059df7952253009",
+    "prompt_hash": "403625bb2a06ced2f0beffa2f9e9861ecca2939e52937c9e3b867dfafc21f35b",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

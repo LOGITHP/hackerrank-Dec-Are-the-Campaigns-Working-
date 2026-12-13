@@ -1,0 +1,67 @@
+{
+  "cache_key": {
+    "asset_sha256": "92e01a8abb7320e4d6b83290a9a3ab34dc833a8659e0e5aa9bd7739dde492268",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "397ee744c93f9ab8a11d11d6ff4c503bbe8a625e234ada17babdca8b87b2f6f1"
+  },
+  "cached_at": "2026-12-13T12:12:09.060410+00:00",
+  "result": {
+    "asset_id": "ad_132:views-without-conversions-1132163459198338.jpg",
+    "ad_id": "ad_132",
+    "asset_type": "image",
+    "main_subject": "A woman in an office setting looking up skeptically at smoke rising from a coffee setup with the text 'Cut the bull$pend.'",
+    "brand_visible": true,
+    "product_visible": false,
+    "headline": "Cut the bull$pend.",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline text 'Cut the bull$pend.'",
+      "secondary_element": "Woman's face and expression",
+      "tertiary_element": "LinkedIn logo"
+    },
+    "message_clarity": 0.85,
+    "campaign_alignment": 0.7,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Bold and catchy headline",
+      "Clear brand presence with the LinkedIn logo",
+      "Strong emotional engagement through the subject's facial expression"
+    ],
+    "weaknesses": [
+      "Lack of explicit call to action",
+      "Product or service offering is not visually demonstrated"
+    ],
+    "observations": [
+      "The woman is wearing a dark red sweater",
+      "A coffee cup and a wooden tray with a glass flask and smoke are on the counter",
+      "The LinkedIn logo appears in white text and icon near the bottom left"
+    ],
+    "uncertainties": [
+      "Exact nature of the service being advertised beyond the general brand messaging"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "Cut the",
+      "bullspend.",
+      "Linked in"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Bottom left, below the headline",
+    "offer_visibility": null,
+    "distractions": [
+      "Rising smoke slightly obscures the background and parts of the hand"
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+    "asset_sha256": "92e01a8abb7320e4d6b83290a9a3ab34dc833a8659e0e5aa9bd7739dde492268",
+    "prompt_hash": "397ee744c93f9ab8a11d11d6ff4c503bbe8a625e234ada17babdca8b87b2f6f1",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

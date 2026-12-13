@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "asset_sha256": "869e6a69e8571ad6eb748102ef91bf9dced9531971b6b808edfc743379d7406a",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "89d955f2ae5661d8ce3bdd1aba9c93fbb27550c636fd211852526c732d9e2a01"
+  },
+  "cached_at": "2026-12-13T11:27:59.961845+00:00",
+  "result": {
+    "asset_id": "ad_16:payment-and-rewards-1154833236943632.mp4",
+    "ad_id": "ad_16",
+    "asset_type": "video",
+    "duration_seconds": 10.0,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 2.0,
+        "scene": "App review order screen showing items, location, and pickup time.",
+        "visual_description": "A smartphone interface displaying a Starbucks order review screen with items like Iced Gingerbread Chai Latte and Iced Caff\u00e9 Latte.",
+        "text_overlay": "STARBUCKS REWARDS\nReview order (2)",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 2.0,
+        "end_seconds": 3.067,
+        "scene": "App order screen with headline overlay.",
+        "visual_description": "Same smartphone app interface with text overlay added above the phone.",
+        "text_overlay": "Order in the app & pay your way",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 3.067,
+        "end_seconds": 6.0,
+        "scene": "Transition to seasonal drinks lineup.",
+        "visual_description": "Transition scene revealing various holiday-themed Starbucks cups and whipped cream drinks behind a fading app overlay.",
+        "text_overlay": "Pay with cash,",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 6.0,
+        "end_seconds": 6.4,
+        "scene": "Full display of holiday beverages.",
+        "visual_description": "Three Starbucks drinks displayed against a neutral background with decorative star graphics.",
+        "text_overlay": "Pay with cash, card or the app",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 6.4,
+        "end_seconds": 8.0,
+        "scene": "Display of beverages and a snowman cookie on a silver tray.",
+        "visual_description": "Camera shifts view slightly to showcase iced drinks alongside a decorated snowman cookie on a tray.",
+        "text_overlay": "Whatever you use, earn Rewards",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 8.0,
+        "end_seconds": 10.0,
+        "scene": "Closing frame with rewards reminder and legal text.",
+        "visual_description": "Static shot featuring the drinks, tray, and fine print terms for Starbucks Rewards program membership.",
+        "text_overlay": "Whatever you use, earn Rewards\nMust be a Starbucks Rewards member to earn benefits.",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.7,
+    "message_clarity": 0.9,
+    "product_visibility": 0.95,
+    "cta_visibility": 0.4,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.8,
+    "creative_strengths": [
+      "Clean visual presentation highlighting app features and flexible payment methods",
+      "Appealing seasonal product shots featuring holiday cups and treats",
+      "Clear messaging regarding earning rewards regardless of payment type"
+    ],
+    "creative_weaknesses": [
+      "Lack of explicit spoken call to action or direct download button prompt",
+      "Fast initial text transition makes the app interface brief before shifting to product shots"
+    ],
+    "confidence": 0.95,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "STARBUCKS REWARDS",
+      "[HAPPY MUSIC]",
+      "485*",
+      "Review order (2)",
+      "Label",
+      "Circle C Ecarpment",
+      "1.5 mi",
+      "In store",
+      "5-8 mins",
+      "or reschedule",
+      "Iced Gingerbread Chai Latte",
+      "Grande 16 fl oz",
+      "$5.45",
+      "310 calories",
+      "200* item",
+      "Iced Caff\u00e9 Latte",
+      "$5.25",
+      "350 calories",
+      "STARBUCKS' REWARDS",
+      "Pay with cash,",
+      "card or the app",
+      "Whatever you use,",
+      "earn Rewards",
+      "Must be a Starbucks Rewards member to earn benefits. At participating stores.",
+      "Restrictions apply. See Starbucks.com/rewards/terms for program details."
+    ],
+    "uncertainties": [
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+    "asset_sha256": "869e6a69e8571ad6eb748102ef91bf9dced9531971b6b808edfc743379d7406a",
+    "prompt_hash": "89d955f2ae5661d8ce3bdd1aba9c93fbb27550c636fd211852526c732d9e2a01",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      2.0,
+      3.067,
+      4.0,
+      6.0,
+      6.4,
+      8.0,
+      9.967
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "Review order screen displaying Starbucks app convenience and rewards status.",
+    "closing_frame_summary": "Closing shot showing holiday iced drinks and a snowman cookie with text emphasizing earning Starbucks Rewards regardless of payment method."
+  }
+}

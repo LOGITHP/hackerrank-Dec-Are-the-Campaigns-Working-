@@ -1,0 +1,120 @@
+{
+  "cache_key": {
+    "asset_sha256": "7b7320fd2f14dcc723438f5b8254759cc2cc4be4d7c6f519fd823e148af2f990",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "445ebd22baf57d4c34b083804b03bab8d3fdeb7a067662babf9c7cc331d527d1"
+  },
+  "cached_at": "2026-12-13T13:47:43.451400+00:00",
+  "result": {
+    "asset_id": "ad_41:fold8-keep-group-chats-1127073049896464.mp4",
+    "ad_id": "ad_41",
+    "asset_type": "video",
+    "duration_seconds": 15.015,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 3.754,
+        "scene": "Introduction",
+        "visual_description": "A woman sitting in a chair talking to someone off-camera.",
+        "text_overlay": "SAMSUNG presents",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 3.754,
+        "end_seconds": 6.757,
+        "scene": "Dialogue",
+        "visual_description": "A man sitting on a couch talking to someone off-camera.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 6.757,
+        "end_seconds": 7.508,
+        "scene": "Dialogue",
+        "visual_description": "A man sitting on a couch talking to someone off-camera.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 7.508,
+        "end_seconds": 9.843,
+        "scene": "Product Interaction",
+        "visual_description": "A man holding a smartphone.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 9.843,
+        "end_seconds": 11.261,
+        "scene": "Interaction",
+        "visual_description": "Two men sitting on a couch, one handing a phone to the other.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 11.261,
+        "end_seconds": 12.262,
+        "scene": "Product Reveal",
+        "visual_description": "Two Samsung Galaxy Z Fold8 phones on a table.",
+        "text_overlay": "The all-new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 12.262,
+        "end_seconds": 15.015,
+        "scene": "Closing",
+        "visual_description": "Samsung logo on a black background.",
+        "text_overlay": "SAMSUNG",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.4,
+    "message_clarity": 0.7,
+    "product_visibility": 0.8,
+    "cta_visibility": 0.0,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.6,
+    "creative_strengths": [
+      "Clear product branding",
+      "Direct focus on the device",
+      "Professional production quality"
+    ],
+    "creative_weaknesses": [
+      "No clear call to action",
+      "Lack of audio transcript makes the narrative difficult to follow",
+      "Pacing is somewhat slow"
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "SAMSUNG",
+      "presents",
+      "in"
+    ],
+    "uncertainties": [
+      "The specific spoken message is unknown due to missing audio transcript",
+      "The exact nature of the interaction between characters is inferred from visuals only",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+    "asset_sha256": "7b7320fd2f14dcc723438f5b8254759cc2cc4be4d7c6f519fd823e148af2f990",
+    "prompt_hash": "445ebd22baf57d4c34b083804b03bab8d3fdeb7a067662babf9c7cc331d527d1",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      3.754,
+      6.757,
+      7.508,
+      9.843,
+      11.261,
+      12.262,
+      14.973
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "A woman speaking directly to the camera, establishing a conversational tone.",
+    "closing_frame_summary": "The Samsung logo appears on a black background, serving as a simple brand sign-off."
+  }
+}

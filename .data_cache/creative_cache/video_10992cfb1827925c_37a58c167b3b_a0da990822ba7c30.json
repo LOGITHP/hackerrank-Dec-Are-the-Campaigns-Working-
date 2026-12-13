@@ -1,0 +1,126 @@
+{
+  "cache_key": {
+    "asset_sha256": "10992cfb1827925cf34289d6e01a79e6822657451ac396ec366e75e441a21367",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "a0da990822ba7c305976ed308734689e86381a95631316de522bf863701ac8dd"
+  },
+  "cached_at": "2026-12-13T11:56:42.293629+00:00",
+  "result": {
+    "asset_id": "ad_137:demo-first-review-1533986461599660.mp4",
+    "ad_id": "ad_137",
+    "asset_type": "video",
+    "duration_seconds": 26.36,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 3.754,
+        "scene": "Introduction",
+        "visual_description": "A man in a black sweater sitting at a wooden desk with a laptop open in front of him, speaking to the camera in a home office setting.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 3.754,
+        "end_seconds": 6.632,
+        "scene": "Dialogue continuation",
+        "visual_description": "Medium close-up of the man speaking directly to the audience.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 6.632,
+        "end_seconds": 13.138,
+        "scene": "Explanation",
+        "visual_description": "Slightly closer view of the man continuing his explanation with hand gestures.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 13.138,
+        "end_seconds": 15.766,
+        "scene": "Desk view update",
+        "visual_description": "Wider shot showing the man behind the laptop, reacting or talking.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 15.766,
+        "end_seconds": 19.77,
+        "scene": "Close-up reaction",
+        "visual_description": "Close-up of the man's face as he talks.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 19.77,
+        "end_seconds": 23.398,
+        "scene": "Dialogue scene",
+        "visual_description": "Close-up of the man speaking with neutral background.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 23.398,
+        "end_seconds": 26.318,
+        "scene": "Transition to brand graphic",
+        "visual_description": "Transition to a white screen featuring a black geometric cube icon.",
+        "text_overlay": "\u25c6",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 26.318,
+        "end_seconds": 26.36,
+        "scene": "Closing brand frame",
+        "visual_description": "White screen showing the geometric cube icon alongside the word CURSOR.",
+        "text_overlay": "CURSOR",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.4,
+    "message_clarity": 0.5,
+    "product_visibility": 0.3,
+    "cta_visibility": 0.2,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.6,
+    "creative_strengths": [
+      "Clean, professional aesthetic",
+      "Clear final branding card"
+    ],
+    "creative_weaknesses": [
+      "Audio transcript is unavailable",
+      "Lacks explicit call to action",
+      "Product interface is not clearly shown during the demo"
+    ],
+    "confidence": 0.85,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "\u25c6",
+      "CURSOR"
+    ],
+    "uncertainties": [
+      "Spoken transcript is unavailable, making the exact narrative and spoken messaging unverified.",
+      "Exact timing of the CTA is uncertain as no verbal or visual call to action besides the brand name is present.",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/cursor/demo-first-review-1533986461599660.mp4",
+    "asset_sha256": "10992cfb1827925cf34289d6e01a79e6822657451ac396ec366e75e441a21367",
+    "prompt_hash": "a0da990822ba7c305976ed308734689e86381a95631316de522bf863701ac8dd",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      3.754,
+      6.632,
+      13.138,
+      15.766,
+      19.77,
+      23.398,
+      26.318
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "A man speaking directly to the camera behind a laptop in a home office setting.",
+    "closing_frame_summary": "A minimalist white screen featuring the black geometric cube logo and the brand name 'CURSOR'."
+  }
+}

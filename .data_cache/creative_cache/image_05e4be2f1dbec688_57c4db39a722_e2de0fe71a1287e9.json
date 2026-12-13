@@ -1,0 +1,73 @@
+{
+  "cache_key": {
+    "asset_sha256": "05e4be2f1dbec68878f5411224639ada6a65303067f853fdf3c183b93ec07953",
+    "model_id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "prompt_hash": "e2de0fe71a1287e99a75711c6ce9bb072f757760fc16cae522cefcd41e14da99"
+  },
+  "cached_at": "2026-12-13T11:09:15.737634+00:00",
+  "result": {
+    "asset_id": "ad_33:stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+    "ad_id": "ad_33",
+    "asset_type": "image",
+    "main_subject": "Person holding a smartphone with a maroon leatherette case",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Person holding smartphone case",
+      "secondary_element": "Maroon leatherette phone case",
+      "tertiary_element": "Smartphone camera module"
+    },
+    "message_clarity": 0.4,
+    "campaign_alignment": 0.5,
+    "visual_quality": 0.85,
+    "strengths": [
+      "Clean lifestyle composition",
+      "Product clearly visible",
+      "Professional lighting",
+      "Target audience styling"
+    ],
+    "weaknesses": [
+      "No headline text overlay",
+      "No call-to-action visible",
+      "Brand logo very small",
+      "No offer or pricing information"
+    ],
+    "observations": [
+      "Person wearing black blazer holding iPhone with maroon case",
+      "Small 'DX' logo visible on case bottom",
+      "Case has circular cutouts near bottom edge",
+      "Neutral gray background",
+      "Wristwatch visible on left wrist"
+    ],
+    "uncertainties": [
+      "Exact brand name beyond 'DX' logo",
+      "Specific phone model",
+      "Whether additional text exists outside the visible frame"
+    ],
+    "confidence": 0.9,
+    "ocr_text": [
+      "DX"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Bottom left corner of phone case back",
+    "offer_visibility": null,
+    "distractions": [
+      "Person's attire occupies significant frame space",
+      "Face partially cropped"
+    ],
+    "model_used": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "asset_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+    "asset_sha256": "05e4be2f1dbec68878f5411224639ada6a65303067f853fdf3c183b93ec07953",
+    "prompt_hash": "e2de0fe71a1287e99a75711c6ce9bb072f757760fc16cae522cefcd41e14da99",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

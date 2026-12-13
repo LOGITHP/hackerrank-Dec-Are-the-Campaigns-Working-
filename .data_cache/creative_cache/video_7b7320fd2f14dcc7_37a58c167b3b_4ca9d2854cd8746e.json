@@ -1,0 +1,110 @@
+{
+  "cache_key": {
+    "asset_sha256": "7b7320fd2f14dcc723438f5b8254759cc2cc4be4d7c6f519fd823e148af2f990",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "4ca9d2854cd8746e044354f9c5663978389fb75ba0c1c2838c13eab2bd7adc28"
+  },
+  "cached_at": "2026-12-13T12:10:27.703693+00:00",
+  "result": {
+    "asset_id": "ad_41:fold8-keep-group-chats-1127073049896464.mp4",
+    "ad_id": "ad_41",
+    "asset_type": "video",
+    "duration_seconds": 15.015,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 3.754,
+        "scene": "Introduction / Group therapy setting",
+        "visual_description": "A woman speaking in a group setting with 'SAMSUNG presents' text overlay.",
+        "text_overlay": "SAMSUNG presents",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 3.754,
+        "end_seconds": 6.757,
+        "scene": "Group discussion continues",
+        "visual_description": "A man talking in a group therapy setting while holding a smartphone.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 6.757,
+        "end_seconds": 7.508,
+        "scene": "Participant speaking",
+        "visual_description": "Another male participant speaking in the group circle.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 7.508,
+        "end_seconds": 9.843,
+        "scene": "Interacting with devices",
+        "visual_description": "Participants interacting and sharing Samsung devices on a couch.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 9.843,
+        "end_seconds": 11.261,
+        "scene": "Product showcase",
+        "visual_description": "Close-up of the all-new Galaxy Z Fold8 Ultra and Fold8 devices displayed on a table.",
+        "text_overlay": "The all-new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 11.261,
+        "end_seconds": 15.015,
+        "scene": "Ending branding",
+        "visual_description": "Black screen with the SAMSUNG logo centered.",
+        "text_overlay": "SAMSUNG",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.7,
+    "message_clarity": 0.85,
+    "product_visibility": 0.8,
+    "cta_visibility": 0.2,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.9,
+    "creative_strengths": [
+      "Relatable and humorous framing of group chat frustrations",
+      "Clear product placement and feature highlighting (RCS Messaging)",
+      "Clean and recognizable branding throughout"
+    ],
+    "creative_weaknesses": [
+      "Lack of explicit spoken transcript makes dialogue dependent on visual context",
+      "Absence of a clear Call to Action (CTA) at the end"
+    ],
+    "confidence": 0.95,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "SAMSUNG",
+      "presents",
+      "in"
+    ],
+    "uncertainties": [
+      "Exact dialogue wording is unavailable due to missing audio transcript",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+    "asset_sha256": "7b7320fd2f14dcc723438f5b8254759cc2cc4be4d7c6f519fd823e148af2f990",
+    "prompt_hash": "4ca9d2854cd8746e044354f9c5663978389fb75ba0c1c2838c13eab2bd7adc28",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      3.754,
+      6.757,
+      7.508,
+      9.843,
+      11.261,
+      12.262,
+      14.973
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "A woman speaking in a therapy-style support group setting, immediately introducing the Samsung brand.",
+    "closing_frame_summary": "A minimalist black screen displaying the white Samsung logo."
+  }
+}

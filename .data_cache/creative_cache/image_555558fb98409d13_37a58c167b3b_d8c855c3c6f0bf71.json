@@ -1,0 +1,65 @@
+{
+  "cache_key": {
+    "asset_sha256": "555558fb98409d134305b82e0a97e9c6b32d1a08da4d2c454493972ef3d4e929",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "d8c855c3c6f0bf711f2e6be0fa7e3c0a14525cace883ab1ab9fa871f7ba2434d"
+  },
+  "cached_at": "2026-12-13T13:28:12.418453+00:00",
+  "result": {
+    "asset_id": "ad_212:wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+    "ad_id": "ad_212",
+    "asset_type": "image",
+    "main_subject": "A woman standing next to a white chest of drawers with multiple drawers open, gesturing with her hand.",
+    "brand_visible": false,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The woman",
+      "secondary_element": "The white chest of drawers",
+      "tertiary_element": "The open drawers and items inside"
+    },
+    "message_clarity": 0.4,
+    "campaign_alignment": 0.5,
+    "visual_quality": 0.8,
+    "strengths": [
+      "Clear, high-quality photography",
+      "Subject is engaging directly with the product"
+    ],
+    "weaknesses": [
+      "No brand identification",
+      "No call to action",
+      "No text to explain the safety message (wall-anchoring)",
+      "The gesture is ambiguous without supporting copy"
+    ],
+    "observations": [
+      "The image shows a piece of furniture that appears unstable due to the open drawers",
+      "The woman is gesturing, possibly indicating a warning or instruction",
+      "There is no text or logo present in the image"
+    ],
+    "uncertainties": [
+      "The specific intent of the woman's gesture is unclear without context",
+      "The brand identity is not visible"
+    ],
+    "confidence": 0.9,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": null,
+    "offer_visibility": null,
+    "distractions": [
+      "The clutter inside the open drawers"
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+    "asset_sha256": "555558fb98409d134305b82e0a97e9c6b32d1a08da4d2c454493972ef3d4e929",
+    "prompt_hash": "d8c855c3c6f0bf711f2e6be0fa7e3c0a14525cace883ab1ab9fa871f7ba2434d",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

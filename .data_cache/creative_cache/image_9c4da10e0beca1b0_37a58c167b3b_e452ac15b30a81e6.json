@@ -1,0 +1,71 @@
+{
+  "cache_key": {
+    "asset_sha256": "9c4da10e0beca1b0b9a2e599e97571a2522e463030147905b445d904bdb1e0ec",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "e452ac15b30a81e666fc93749a212fa4963f80a0f6c441b86bb58a93771a46da"
+  },
+  "cached_at": "2026-12-13T11:55:30.605061+00:00",
+  "result": {
+    "asset_id": "ad_72:parbhani-parlour-1705825387657865.jpg",
+    "ad_id": "ad_72",
+    "asset_type": "image",
+    "main_subject": "Amul Parlour grand opening announcement illustration",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "ALL OF AMUL. ALL IN ONE PLACE.",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline text and illustration of the Amul parlour storefront",
+      "secondary_element": "Location address and map pin icon",
+      "tertiary_element": "Amul branding and mascots"
+    },
+    "message_clarity": 0.95,
+    "campaign_alignment": 0.7,
+    "visual_quality": 0.85,
+    "strengths": [
+      "Clear location details for in-store visits",
+      "Strong brand recognition with iconic logo and mascot",
+      "Clean and readable text layout"
+    ],
+    "weaknesses": [
+      "No direct call to action or incentive for immediate visit",
+      "Lack of receipt-verified purchase mechanics mentioned"
+    ],
+    "observations": [
+      "The ad shows an illustration of an Amul parlour storefront with staff inside",
+      "Specific address is clearly stated: VIDYA NAGAR, NANDKHEDA ROAD, PARBHANI, MAHARASHTRA -431001",
+      "Amul milk and other products are visible inside the store shelves"
+    ],
+    "uncertainties": [
+      "Exact interior layout of the physical store compared to the illustration"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "ALL OF AMUL.",
+      "ALL IN ONE PLACE.",
+      "Amul",
+      "Amull",
+      "Milk",
+      "AMUL PARLOUR NOW OPEN AT",
+      "VIDYA NAGAR, NANDKHEDA ROAD, PARBHANI, MAHARASHTRA -431001"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Center top of the parlour storefront and on store signage",
+    "offer_visibility": null,
+    "distractions": [
+      "Decorative red dots pattern at the bottom border"
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/amul/parbhani-parlour-1705825387657865.jpg",
+    "asset_sha256": "9c4da10e0beca1b0b9a2e599e97571a2522e463030147905b445d904bdb1e0ec",
+    "prompt_hash": "e452ac15b30a81e666fc93749a212fa4963f80a0f6c441b86bb58a93771a46da",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

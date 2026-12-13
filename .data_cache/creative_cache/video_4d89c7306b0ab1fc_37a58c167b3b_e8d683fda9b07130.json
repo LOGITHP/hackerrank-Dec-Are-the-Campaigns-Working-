@@ -1,0 +1,118 @@
+{
+  "cache_key": {
+    "asset_sha256": "4d89c7306b0ab1fcb8847b9d7f18fb6b16f530e39adfe587e215def6095a5378",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "e8d683fda9b07130359806e6a6e0f875d1a396b854aa6f10d279c4ec5ede2012"
+  },
+  "cached_at": "2026-12-13T13:26:06.486025+00:00",
+  "result": {
+    "asset_id": "ad_108:get-paid-without-code-956203527035969.mp4",
+    "ad_id": "ad_108",
+    "asset_type": "video",
+    "duration_seconds": 25.9,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 6.4,
+        "scene": "Opening",
+        "visual_description": "Solid purple background with text appearing on the left side.",
+        "text_overlay": "Launch with Stripe",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 6.4,
+        "end_seconds": 7.467,
+        "scene": "Dashboard Interface",
+        "visual_description": "A clean UI showing navigation icons including a plus sign button.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 7.467,
+        "end_seconds": 12.933,
+        "scene": "Product Setup",
+        "visual_description": "A modal window for creating a new product, showing 'Lora.app' at '$15.00 USD'.",
+        "text_overlay": "Product, Choose existing or add new, Add new product, Lora.app, $15.00 USD",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 12.933,
+        "end_seconds": 15.6,
+        "scene": "Empty State",
+        "visual_description": "A minimalist screen with a single empty speech bubble icon.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 15.6,
+        "end_seconds": 18.133,
+        "scene": "Notifications",
+        "visual_description": "A series of stacked notification cards appearing on a purple background.",
+        "text_overlay": "Payment Received!",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 18.133,
+        "end_seconds": 19.467,
+        "scene": "Notifications Detail",
+        "visual_description": "Close-up of notification cards showing 'Payment Received!' with timestamps.",
+        "text_overlay": "Payment Received!",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 19.467,
+        "end_seconds": 25.9,
+        "scene": "Closing",
+        "visual_description": "Stripe logo centered on a purple background.",
+        "text_overlay": "stripe, Get started today",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.6,
+    "message_clarity": 0.8,
+    "product_visibility": 0.9,
+    "cta_visibility": 1.0,
+    "cta_timestamp_seconds": 19.467,
+    "campaign_alignment": 0.7,
+    "creative_strengths": [
+      "Clean, minimalist UI design",
+      "Clear visual demonstration of the product setup process",
+      "Strong brand identity through color usage"
+    ],
+    "creative_weaknesses": [
+      "Lack of audio/voiceover limits engagement",
+      "Pacing is somewhat static",
+      "No explicit explanation of the 'test mode' feature mentioned in the context"
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "stripe",
+      "Get started today"
+    ],
+    "uncertainties": [
+      "The video does not explicitly show 'test mode' functionality, making it difficult to confirm if it addresses the specific campaign question regarding test-mode checkouts.",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/stripe/get-paid-without-code-956203527035969.mp4",
+    "asset_sha256": "4d89c7306b0ab1fcb8847b9d7f18fb6b16f530e39adfe587e215def6095a5378",
+    "prompt_hash": "e8d683fda9b07130359806e6a6e0f875d1a396b854aa6f10d279c4ec5ede2012",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      6.4,
+      7.467,
+      12.933,
+      15.6,
+      18.133,
+      19.467,
+      25.867
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "The text 'Launch with Stripe' on a bold purple background.",
+    "closing_frame_summary": "Stripe logo with the CTA 'Get started today'."
+  }
+}

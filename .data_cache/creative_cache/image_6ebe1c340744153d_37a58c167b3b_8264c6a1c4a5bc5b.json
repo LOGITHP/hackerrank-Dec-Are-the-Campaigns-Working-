@@ -1,0 +1,70 @@
+{
+  "cache_key": {
+    "asset_sha256": "6ebe1c340744153d76f7b3c8d9a82fbbe4f24ec6645b6c19e44430104c2c7a24",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "8264c6a1c4a5bc5b2d2d5100567f998da9ea5c627b52dfad783e454dfd561bbe"
+  },
+  "cached_at": "2026-12-13T11:59:35.491180+00:00",
+  "result": {
+    "asset_id": "ad_25:api-platform-finserv-guide-4126846444292440.jpg",
+    "ad_id": "ad_25",
+    "asset_type": "image",
+    "main_subject": "An advertisement for a guide titled Platform Engineering for Financial Services: From API Sprawl to Governed by Default",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "A faster way to tame API sprawl.",
+    "cta": {
+      "text": "Read the guide",
+      "visible": true,
+      "placement": "Bottom left area, inside an orange rectangular button"
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline: A faster way to tame API sprawl.",
+      "secondary_element": "The guide cover graphic on the right side",
+      "tertiary_element": "CTA button 'Read the guide' on the bottom left"
+    },
+    "message_clarity": 0.95,
+    "campaign_alignment": 0.9,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clean and professional layout with clear visual hierarchy",
+      "Strong brand visibility with logo clearly placed at the top left and on the guide cover",
+      "Action-oriented CTA button stands out cleanly against the light background"
+    ],
+    "weaknesses": [
+      "Sub-headline text is relatively small compared to the main headline"
+    ],
+    "observations": [
+      "The background features a subtle gradient transitioning from white to orange/peach",
+      "The guide cover graphic includes financial and platform engineering icons such as a bank, server-like nodes, and currency symbols",
+      "Text typography is clean sans-serif ensuring high legibility"
+    ],
+    "uncertainties": [
+      "Exact format of the final downloadable file beyond it being represented as a physical-style guide cover"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "POSTMAN",
+      "A faster way to tame API sprawl.",
+      "Platform engineering tips for a growing API footprint.",
+      "Platform Engineering for",
+      "Financial Services:",
+      "From API Sprawl to",
+      "Governed by Default",
+      "00o",
+      "Read the guide"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top left corner, containing an icon and the word 'POSTMAN'",
+    "offer_visibility": "High, clearly offers a guide focused on platform engineering for financial services",
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+    "asset_sha256": "6ebe1c340744153d76f7b3c8d9a82fbbe4f24ec6645b6c19e44430104c2c7a24",
+    "prompt_hash": "8264c6a1c4a5bc5b2d2d5100567f998da9ea5c627b52dfad783e454dfd561bbe",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "cache_key": {
+    "asset_sha256": "fe24acda3831e505153c723d89e9e56fa6adddc9e090254ba65a2d2d8404466b",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "fc1833b700bd03ef8d0e5426d4ef72652302c2e79db6b0741f436c13a965ab0e"
+  },
+  "cached_at": "2026-12-13T11:34:28.420935+00:00",
+  "result": {
+    "asset_id": "ad_79:discover-kangoo-28046608111677272.jpg",
+    "ad_id": "ad_79",
+    "asset_type": "image",
+    "main_subject": "A white Renault Kangoo Van",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "RENAULT KANGOO VAN",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "White Renault Kangoo Van",
+      "secondary_element": "Renault diamond logo graphic",
+      "tertiary_element": "RENAULT KANGOO VAN text"
+    },
+    "message_clarity": 0.8,
+    "campaign_alignment": 0.6,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clean, professional studio lighting and minimalist background",
+      "Clear product and brand presentation",
+      "High visual quality and contrast"
+    ],
+    "weaknesses": [
+      "No explicit call to action",
+      "No specific dealer offer or test drive incentive visible"
+    ],
+    "observations": [
+      "The vehicle is positioned at a three-quarter angle",
+      "A large white Renault diamond logo is placed at the bottom right",
+      "Text overlays are clean and positioned in the top left"
+    ],
+    "uncertainties": [
+      "Whether this specific trim level shown is the E-Tech electric version or standard internal combustion engine model from visual cues alone"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "RENAULT",
+      "KANGOO VAN",
+      "KANGOO ANN"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Bottom right and on the vehicle grille",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+    "asset_sha256": "fe24acda3831e505153c723d89e9e56fa6adddc9e090254ba65a2d2d8404466b",
+    "prompt_hash": "fc1833b700bd03ef8d0e5426d4ef72652302c2e79db6b0741f436c13a965ab0e",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

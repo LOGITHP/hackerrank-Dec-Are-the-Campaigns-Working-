@@ -1,0 +1,118 @@
+{
+  "cache_key": {
+    "asset_sha256": "091501a2a5173d7235facd65a23b7415700d96cecfc9ac07d485c5f61906bca5",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "b9acc27408cecbd8f6fe3f43017319f874fbbcdee71e04fb3a65cb6c241e5580"
+  },
+  "cached_at": "2026-12-13T12:10:15.426156+00:00",
+  "result": {
+    "asset_id": "ad_118:soundgear-sisters-training-1022795287549995.mp4",
+    "ad_id": "ad_118",
+    "asset_type": "video",
+    "duration_seconds": 53.933,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 13.6,
+        "scene": "Introduction / Running outside",
+        "visual_description": "A woman wearing running gear and a hydration vest walks/runs down a suburban street while talking to the camera.",
+        "text_overlay": "Signed up for a 5K with my runner sister... accidentally joined training camp",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 13.6,
+        "end_seconds": 15.733,
+        "scene": "Indoor preparation",
+        "visual_description": "The woman adjusts her hydration vest and gear indoors near a doorway.",
+        "text_overlay": "...her two seconds later",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 15.733,
+        "end_seconds": 26.933,
+        "scene": "Sister introduction",
+        "visual_description": "Her sister appears in a black long-sleeve athletic outfit inside a room with a wooden headboard.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 26.933,
+        "end_seconds": 36.0,
+        "scene": "Outdoor training continuation",
+        "visual_description": "The woman runs outdoors, breathing heavily and looking tired.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 36.0,
+        "end_seconds": 40.533,
+        "scene": "Dog walking POV",
+        "visual_description": "POV shot walking a small pug on a leash down a sidewalk.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 40.533,
+        "end_seconds": 44.8,
+        "scene": "Event / Gathering area",
+        "visual_description": "The sister talks to the camera outdoors near tents and event signage.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 44.8,
+        "end_seconds": 53.9,
+        "scene": "Brand display / JBL booth",
+        "visual_description": "Close-up of a JBL branded display kiosk showcasing audio products and headphones on shelves under a red tent.",
+        "text_overlay": null,
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.7,
+    "message_clarity": 0.6,
+    "product_visibility": 0.4,
+    "cta_visibility": 0.0,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.5,
+    "creative_strengths": [
+      "Relatable and humorous narrative hook about accidental intense training",
+      "Dynamic UGC-style POV footage that feels authentic"
+    ],
+    "creative_weaknesses": [
+      "Product is only visible very briefly at the end of the video",
+      "No clear call-to-action or spoken audio transcript available in the source"
+    ],
+    "confidence": 0.85,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "Signed up for a 5K with my",
+      "runner sister... accidentally",
+      "ooned training camp"
+    ],
+    "uncertainties": [
+      "Audio transcript was unavailable, relying entirely on visual and OCR elements.",
+      "Exact timing of the final brand display cut is inferred from keyframe timeline.",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+    "asset_sha256": "091501a2a5173d7235facd65a23b7415700d96cecfc9ac07d485c5f61906bca5",
+    "prompt_hash": "b9acc27408cecbd8f6fe3f43017319f874fbbcdee71e04fb3a65cb6c241e5580",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      13.6,
+      15.733,
+      26.933,
+      36.0,
+      40.533,
+      44.8,
+      53.9
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "Signed up for a 5K with my runner sister... accidentally joined training camp",
+    "closing_frame_summary": "A JBL promotional kiosk displaying headphones and audio products under a red tent."
+  }
+}

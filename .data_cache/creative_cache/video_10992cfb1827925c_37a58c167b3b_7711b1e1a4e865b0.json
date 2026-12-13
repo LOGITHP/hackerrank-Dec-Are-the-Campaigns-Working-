@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "asset_sha256": "10992cfb1827925cf34289d6e01a79e6822657451ac396ec366e75e441a21367",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "7711b1e1a4e865b0112fba80dc1e74fbf8cf2e3e62c10da66d5eb257d7c0bda4"
+  },
+  "cached_at": "2026-12-13T13:43:05.719645+00:00",
+  "result": {
+    "asset_id": "ad_136:demo-first-review-1533986461599660.mp4",
+    "ad_id": "ad_136",
+    "asset_type": "video",
+    "duration_seconds": 26.36,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 3.754,
+        "scene": "Introduction",
+        "visual_description": "A man sitting at a desk with a laptop, looking at the screen and gesturing with his hands as if explaining something.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 3.754,
+        "end_seconds": 6.632,
+        "scene": "Close-up",
+        "visual_description": "Close-up of the man speaking directly to the camera.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 6.632,
+        "end_seconds": 13.138,
+        "scene": "Close-up",
+        "visual_description": "Close-up of the man speaking directly to the camera.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 13.138,
+        "end_seconds": 15.766,
+        "scene": "Mid-shot",
+        "visual_description": "The man at his desk, looking at his laptop and gesturing.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 15.766,
+        "end_seconds": 19.77,
+        "scene": "Close-up",
+        "visual_description": "Close-up of the man speaking directly to the camera.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 19.77,
+        "end_seconds": 23.398,
+        "scene": "Close-up",
+        "visual_description": "Close-up of the man speaking directly to the camera.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 23.398,
+        "end_seconds": 26.318,
+        "scene": "Logo reveal",
+        "visual_description": "A white background with a black cube logo appearing, followed by the text 'CURSOR'.",
+        "text_overlay": "CURSOR",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.4,
+    "message_clarity": 0.3,
+    "product_visibility": 0.2,
+    "cta_visibility": 0.0,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.5,
+    "creative_strengths": [
+      "Clean, professional aesthetic",
+      "Clear, high-quality video production",
+      "Direct address to camera builds personal connection"
+    ],
+    "creative_weaknesses": [
+      "No audio transcript available to evaluate messaging",
+      "Lack of clear product demonstration or UI walkthrough",
+      "No explicit call to action",
+      "Brand is only visible in the final seconds"
+    ],
+    "confidence": 0.8,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "\u25c6",
+      "CURSOR"
+    ],
+    "uncertainties": [
+      "The absence of audio makes it impossible to evaluate the actual message or the effectiveness of the pitch.",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/cursor/demo-first-review-1533986461599660.mp4",
+    "asset_sha256": "10992cfb1827925cf34289d6e01a79e6822657451ac396ec366e75e441a21367",
+    "prompt_hash": "7711b1e1a4e865b0112fba80dc1e74fbf8cf2e3e62c10da66d5eb257d7c0bda4",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      3.754,
+      6.632,
+      13.138,
+      15.766,
+      19.77,
+      23.398,
+      26.318
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "The video opens with a man actively engaged with his laptop, suggesting a tutorial or testimonial style.",
+    "closing_frame_summary": "The video ends with the Cursor brand logo and name on a plain white background."
+  }
+}

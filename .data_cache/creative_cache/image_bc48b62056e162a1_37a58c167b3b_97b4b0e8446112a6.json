@@ -1,0 +1,79 @@
+{
+  "cache_key": {
+    "asset_sha256": "bc48b62056e162a1f0544210309bbb1f4ee10de0aa98268d96493ab2a8e10dac",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "97b4b0e8446112a645c006d48bce965b7192e52d6366993390521afb1c5316df"
+  },
+  "cached_at": "2026-12-13T13:36:36.191987+00:00",
+  "result": {
+    "asset_id": "ad_101:tiramisu-teas-1-1714832280077078-02.jpg",
+    "ad_id": "ad_101",
+    "asset_type": "image",
+    "main_subject": "Two CHAGEE Tiramisu Matcha Latte drink variations presented in a polaroid-style frame with descriptive labels.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "tearamisu Matcha Latte",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The two product cups inside the polaroid frame",
+      "secondary_element": "CHAGEE logo at the top",
+      "tertiary_element": "Descriptive text labels and numbering"
+    },
+    "message_clarity": 0.85,
+    "campaign_alignment": 0.6,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clean, minimalist aesthetic",
+      "Clear product differentiation between the two options",
+      "High-quality product photography",
+      "Effective use of annotations to explain ingredients"
+    ],
+    "weaknesses": [
+      "Lack of a clear call-to-action (CTA)",
+      "No information on how to order or where to purchase",
+      "The text is somewhat small and stylized, which may impact readability on mobile devices"
+    ],
+    "observations": [
+      "The ad uses a numbered system to distinguish between the standard latte and the version with a cap.",
+      "The brand logo is prominently placed at the top center.",
+      "The background is a neutral, textured off-white, keeping focus on the products.",
+      "The product cups themselves feature the CHAGEE logo."
+    ],
+    "uncertainties": [
+      "The exact spelling of the product name in the OCR text is inconsistent ('tearamisu' vs 'tiramisu'), which may be a stylistic choice or a transcription error.",
+      "The campaign objective mentions a 'pickup' focus, but there is no visible instruction or link to facilitate a pickup order."
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "CHAGEE",
+      "1",
+      "Otairamiou matcha Satte",
+      "(earthy, creamy. smooth)",
+      "tiraniou base",
+      "2",
+      "matcha tea base",
+      "dilky cap",
+      "\u00a9tearamioa matcha fatte",
+      "with Cap",
+      "(layered. creamy, indulgent)"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top center",
+    "offer_visibility": "None",
+    "distractions": [
+      "None"
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+    "asset_sha256": "bc48b62056e162a1f0544210309bbb1f4ee10de0aa98268d96493ab2a8e10dac",
+    "prompt_hash": "97b4b0e8446112a645c006d48bce965b7192e52d6366993390521afb1c5316df",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "cache_key": {
+    "asset_sha256": "a92f1ba9e1a3db4ebc15e0053fc2cae7af5c3bc5e84a3b3cedd7a7efaa7ef669",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "f5f1b2712068a6fb05e60d8f7760102e223a1b76e66253df4712d2c39733c8f1"
+  },
+  "cached_at": "2026-12-13T11:36:59.149395+00:00",
+  "result": {
+    "asset_id": "ad_114:tools-that-fit-15s-2671352843267916.mp4",
+    "ad_id": "ad_114",
+    "asset_type": "video",
+    "duration_seconds": 15.0,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 3.0,
+        "scene": "Opening Hook",
+        "visual_description": "A group chat notification interface showing messages about shift coverage ('Anyone take my Thu close?', 'Running 10 late', 'Off Fri-Mon?').",
+        "text_overlay": "Still\nDamson & Rye crew \u00b7 10\nAnyone take my Thu close?\nRunning 10 late\nOff Fri-Mon?",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 3.0,
+        "end_seconds": 5.933,
+        "scene": "Problem Setup",
+        "visual_description": "Dark background with text overlay addressing group chat scheduling pain points, transitioning into an input box interface.",
+        "text_overlay": "Still sorting shifts in the group chat?",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 5.933,
+        "end_seconds": 9.0,
+        "scene": "Product Introduction",
+        "visual_description": "UI dashboard for 'Damson & Rye Shifts' showing a weekly calendar view with employee schedules and check-in status.",
+        "text_overlay": "This week\nDamson & Rye Shifts\nMaya Chen\nLeo Ramos\nSam Whitfield\nPriya Nair\nToday\nTime off",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 9.0,
+        "end_seconds": 12.4,
+        "scene": "Product Demonstration",
+        "visual_description": "Interactive mouse cursor clicking and approving time off and updating shift schedules within the app interface.",
+        "text_overlay": "This week\nTime off\nApproved",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 12.4,
+        "end_seconds": 14.967,
+        "scene": "Call to Action / Closing",
+        "visual_description": "Transition to a black screen displaying the final brand logo and call to action text.",
+        "text_overlay": "Build what you need with\nLovable",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.85,
+    "message_clarity": 0.9,
+    "product_visibility": 0.85,
+    "cta_visibility": 0.9,
+    "cta_timestamp_seconds": 12.4,
+    "campaign_alignment": 0.85,
+    "creative_strengths": [
+      "Relatable pain point opening hook targeting group chat chaos",
+      "Clean UI demonstration showing clear product utility",
+      "Fast-paced and easy to follow narrative structure"
+    ],
+    "creative_weaknesses": [
+      "Spoken transcript is unavailable, relying entirely on text overlays",
+      "Product branding appears late in the video"
+    ],
+    "confidence": 0.95,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "Still",
+      "Damson & Rye crew -10",
+      "Maya",
+      "Anyone take my Thu close?",
+      "Sam",
+      "Running 10 late",
+      "Priya",
+      "Off Fri-Mon?",
+      "D",
+      "Damson & Rye",
+      "Shifts",
+      "AEER",
+      "Shared with 10",
+      "This week",
+      "Thu, Nov 12 to Sun, Nov 15",
+      "Crew",
+      "Thu 12 6",
+      "Today",
+      "Fri 13",
+      "Sat 14",
+      "Sun 15",
+      "Maya Chen Shift lead",
+      "6a-1p Open",
+      "10a-4p Mid",
+      "Leo Ramos Barista",
+      "3-10p Close",
+      "Sam Whitfield",
+      "Barista",
+      "9a-3p Mid",
+      "7a-2p Open",
+      "Priya Nair Fromt of house",
+      "60-1p Open",
+      "Off Leave",
+      "2 of 2 in",
+      "Time off",
+      "All caught up",
+      "6dl-8p",
+      "Priya Nair",
+      "In 5:58a",
+      "4",
+      "9a-3p",
+      "In 9:10a",
+      "Approved",
+      "Build what",
+      "you need with",
+      "Lovable"
+    ],
+    "uncertainties": [
+      "Audio track and voiceover content could not be directly verified due to unavailable transcript status",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "asset_sha256": "a92f1ba9e1a3db4ebc15e0053fc2cae7af5c3bc5e84a3b3cedd7a7efaa7ef669",
+    "prompt_hash": "f5f1b2712068a6fb05e60d8f7760102e223a1b76e66253df4712d2c39733c8f1",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      3.0,
+      5.933,
+      6.533,
+      9.0,
+      11.8,
+      12.4,
+      14.967
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "Still sorting shifts in the group chat?",
+    "closing_frame_summary": "Black background displaying the text 'Build what you need with' above the colorful Lovable heart logo and brand name."
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "cache_key": {
+    "asset_sha256": "f5ee817aff5b5f85ed1ec9e50216cd99e9d1e5ef70a92f80224cd283325d1f22",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "6e07b84417126784d4151cdae81b02bbe76b260eb94c187b9e7db8a692a28aaa"
+  },
+  "cached_at": "2026-12-13T14:32:44.591868+00:00",
+  "result": {
+    "asset_id": "ad_33:stack-leatherette-fit-and-finish-2566306807184176-04.jpg",
+    "ad_id": "ad_33",
+    "asset_type": "image",
+    "main_subject": "Close-up of a smartphone camera module encased in a light brown leatherette phone case highlighting the raised camera bezel",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "Elevated Protection",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Smartphone camera lenses and raised leatherette case bezel",
+      "secondary_element": "Headline and subheadline text at the top left",
+      "tertiary_element": "Brand logo at the top right"
+    },
+    "message_clarity": 0.95,
+    "campaign_alignment": 0.7,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clean minimalist layout",
+      "Clear product focus on the protective camera bezel",
+      "High-resolution macro photography"
+    ],
+    "weaknesses": [
+      "Lack of explicit CTA",
+      "No direct pricing or purchase link visible"
+    ],
+    "observations": [
+      "The image focuses heavily on the texture and fit of the Stack Leatherette case around the camera cutouts.",
+      "Text overlays explain the key feature clearly."
+    ],
+    "uncertainties": [
+      "Exact brand name associated with the 'DO' monogram logo without external context"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "Elevated Protection",
+      "DX",
+      "Raised Camera Bezel For Everyday Protection."
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top right",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg",
+    "asset_sha256": "f5ee817aff5b5f85ed1ec9e50216cd99e9d1e5ef70a92f80224cd283325d1f22",
+    "prompt_hash": "6e07b84417126784d4151cdae81b02bbe76b260eb94c187b9e7db8a692a28aaa",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

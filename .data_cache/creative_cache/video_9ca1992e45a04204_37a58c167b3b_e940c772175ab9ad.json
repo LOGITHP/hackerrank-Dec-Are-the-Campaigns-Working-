@@ -1,0 +1,123 @@
+{
+  "cache_key": {
+    "asset_sha256": "9ca1992e45a042047f27da99b46e4973bcd38536222882194b446ad2dce296df",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "e940c772175ab9adfc5b91c1ea9228538ed82973587b9585595fd2c100d5f8ba"
+  },
+  "cached_at": "2026-12-13T11:49:21.282106+00:00",
+  "result": {
+    "asset_id": "ad_107:share-a-payment-link-1683921193299585.mp4",
+    "ad_id": "ad_107",
+    "asset_type": "video",
+    "duration_seconds": 46.296,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 11.512,
+        "scene": "A speaker talking directly to the camera with screen recordings of the product interface displayed above.",
+        "visual_description": "Host wearing a cap and glasses talking while setting up a product on a dashboard interface.",
+        "text_overlay": "I WAS",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 11.512,
+        "end_seconds": 17.267,
+        "scene": "Speaker continues talking with website preview screens displayed above.",
+        "visual_description": "Host talking to the camera with website preview demonstrating payment integration and product creation.",
+        "text_overlay": "THE CLIENT",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 17.267,
+        "end_seconds": 23.023,
+        "scene": "Full screen screen-share showing a checkout page with various payment methods.",
+        "visual_description": "Close-up of checkout options including WeChat Pay and Alipay.",
+        "text_overlay": "PREFER",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 23.023,
+        "end_seconds": 26.026,
+        "scene": "Split screen with dashboard analytics overview on top and host talking below.",
+        "visual_description": "Dashboard analytics showing revenue and transactions alongside the host talking.",
+        "text_overlay": "DASHBOARD",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 26.026,
+        "end_seconds": 33.033,
+        "scene": "Speaker talking to camera explaining business concepts.",
+        "visual_description": "Host talking directly to the camera in front of a shelf with books.",
+        "text_overlay": "FROM",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 33.033,
+        "end_seconds": 35.035,
+        "scene": "Speaker talking to camera continuing the narrative.",
+        "visual_description": "Host talking directly to the camera.",
+        "text_overlay": "RECEIVING",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 35.035,
+        "end_seconds": 46.255,
+        "scene": "Closing brand card.",
+        "visual_description": "Plain white screen displaying the Stripe logo in purple lowercase text.",
+        "text_overlay": "stripe",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.7,
+    "message_clarity": 0.8,
+    "product_visibility": 0.9,
+    "cta_visibility": 0.4,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.8,
+    "creative_strengths": [
+      "Clear screen recordings showing real-world product usage and dashboard functionality",
+      "Engaging creator-led presentation style with dynamic captions"
+    ],
+    "creative_weaknesses": [
+      "Audio transcript was unavailable for precise messaging analysis",
+      "Call-to-action is not explicitly highlighted or verbally confirmed in the provided segments"
+    ],
+    "confidence": 0.85,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "WAS",
+      "Today",
+      "6418:00",
+      "Your everview",
+      "AGA05.00",
+      "#14479:30",
+      "DASHBOARD",
+      "stripe"
+    ],
+    "uncertainties": [
+      "Exact spoken audio transcript is missing from metadata sources",
+      "Exact timestamp for call-to-action cannot be verified without audio playback",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+    "asset_sha256": "9ca1992e45a042047f27da99b46e4973bcd38536222882194b446ad2dce296df",
+    "prompt_hash": "e940c772175ab9adfc5b91c1ea9228538ed82973587b9585595fd2c100d5f8ba",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      11.512,
+      17.267,
+      23.023,
+      26.026,
+      33.033,
+      35.035,
+      46.255
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "Host addresses the viewer directly with a personal statement (\"I was...\") paired with a dashboard product setup screen.",
+    "closing_frame_summary": "The video ends with a clean white screen featuring the purple Stripe logo."
+  }
+}

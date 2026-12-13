@@ -1,0 +1,68 @@
+{
+  "cache_key": {
+    "asset_sha256": "a2487de8a1e335f3be547e45f1481804f8bc7f77a7b70be5c4aa6a3ab4f9a376",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "ffa8bb3cd102166470dd8aa5ab790fe8a0c918aa08c19ad90f0c2d06af08e4e4"
+  },
+  "cached_at": "2026-12-13T13:43:29.872870+00:00",
+  "result": {
+    "asset_id": "ad_131:designed-to-work-1117316390974202.jpg",
+    "ad_id": "ad_131",
+    "asset_type": "image",
+    "main_subject": "A man sitting in a modern, uniquely shaped green chair while using a laptop.",
+    "brand_visible": true,
+    "product_visible": false,
+    "headline": "Cut the bull$pend.",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline text",
+      "secondary_element": "Man in the chair",
+      "tertiary_element": "LinkedIn logo"
+    },
+    "message_clarity": 0.8,
+    "campaign_alignment": 0.4,
+    "visual_quality": 0.9,
+    "strengths": [
+      "High-quality photography",
+      "Bold, attention-grabbing headline",
+      "Strong visual contrast between text and background"
+    ],
+    "weaknesses": [
+      "No clear call to action",
+      "Vague value proposition regarding the specific campaign objective",
+      "Lack of product context"
+    ],
+    "observations": [
+      "The headline uses a stylized dollar sign in 'bull$pend' to imply financial efficiency.",
+      "The man's posture suggests a relaxed or informal work environment.",
+      "The LinkedIn logo is clearly visible at the bottom left."
+    ],
+    "uncertainties": [
+      "The connection between the 'bull$pend' message and the specific sandbox campaign objective is not explicitly clear."
+    ],
+    "confidence": 0.9,
+    "ocr_text": [
+      "Cut the",
+      "bullspend.",
+      "Linked in"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Bottom left",
+    "offer_visibility": null,
+    "distractions": [
+      "The unusual shape of the chair might draw focus away from the text for some viewers."
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+    "asset_sha256": "a2487de8a1e335f3be547e45f1481804f8bc7f77a7b70be5c4aa6a3ab4f9a376",
+    "prompt_hash": "ffa8bb3cd102166470dd8aa5ab790fe8a0c918aa08c19ad90f0c2d06af08e4e4",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

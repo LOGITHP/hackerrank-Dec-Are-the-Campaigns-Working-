@@ -1,0 +1,100 @@
+{
+  "cache_key": {
+    "asset_sha256": "e47e8774b9d1cbdabbbac1aae158265b39e4bcfcf1b9834c13ca4d5617160b8f",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "cd8f0d5f21aef11a0fb138a7eca44a21a70b0da89d9c7447215299d5dd76a51d"
+  },
+  "cached_at": "2026-12-13T12:14:59.541724+00:00",
+  "result": {
+    "asset_id": "ad_21:secret-santa-jeff-6s-1654608049659933.mp4",
+    "ad_id": "ad_21",
+    "asset_type": "video",
+    "duration_seconds": 6.04,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 0.88,
+        "scene": "Opening storefront",
+        "visual_description": "A purple Cadbury Secret Santa Postal Service booth with closed shutter and holiday lights.",
+        "text_overlay": "Cadbury Secret Santa Postal Service",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 0.88,
+        "end_seconds": 1.72,
+        "scene": "Postal worker appears",
+        "visual_description": "A postal worker opens the booth window, holding up a package or sign.",
+        "text_overlay": "Send a free gift secretly",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 1.72,
+        "end_seconds": 5.16,
+        "scene": "Core message delivery",
+        "visual_description": "The postal worker holds a purple sign promoting free secret gifting inside the postal booth setup.",
+        "text_overlay": "Send a free gift secretly",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 5.16,
+        "end_seconds": 6.04,
+        "scene": "Closing branding",
+        "visual_description": "The booth window rolls closed, leaving the purple Cadbury Secret Santa branding visible.",
+        "text_overlay": "Cadbury Secret Santa",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.7,
+    "message_clarity": 0.9,
+    "product_visibility": 0.4,
+    "cta_visibility": 0.8,
+    "cta_timestamp_seconds": 0.88,
+    "campaign_alignment": 0.85,
+    "creative_strengths": [
+      "Clear, concise messaging regarding free secret gifting",
+      "Strong, recognizable branding in Cadbury purple and holiday theme",
+      "Pacing fits short 6-second format well"
+    ],
+    "creative_weaknesses": [
+      "Actual chocolate product is not prominently shown",
+      "Audio transcript unavailable in metadata, relying entirely on visual text"
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "Ceciattaeeaee",
+      "Postal Service",
+      "Gecveta aaaee",
+      "I",
+      "Geevata veea",
+      "Send a free",
+      "gift secretly",
+      "Gecvata eeea",
+      "Secveta reee"
+    ],
+    "uncertainties": [
+      "Audio track contents and exact spoken call-to-action wording are unknown due to unavailable transcript",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+    "asset_sha256": "e47e8774b9d1cbdabbbac1aae158265b39e4bcfcf1b9834c13ca4d5617160b8f",
+    "prompt_hash": "cd8f0d5f21aef11a0fb138a7eca44a21a70b0da89d9c7447215299d5dd76a51d",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      0.88,
+      1.72,
+      2.6,
+      3.44,
+      4.32,
+      5.16,
+      6.0
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "A purple postal service booth window opens revealing a postal worker presenting a promotion.",
+    "closing_frame_summary": "The postal service booth window closes, showing the Cadbury Secret Santa logo and legal terms at the bottom."
+  }
+}

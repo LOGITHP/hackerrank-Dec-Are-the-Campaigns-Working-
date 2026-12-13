@@ -1,0 +1,65 @@
+{
+  "cache_key": {
+    "asset_sha256": "884ef45ff76ae0fbcfbc14214a35d04346f57c4d3525d8c43cc3f8cf1177f47f",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "6e811fd450ff22f7c9f39bcd1ac5d7be08f95d6688c372913625c4ad2d48cf6a"
+  },
+  "cached_at": "2026-12-13T11:51:07.068053+00:00",
+  "result": {
+    "asset_id": "ad_153:stack-leatherette-fit-and-finish-2566306807184176-06.jpg",
+    "ad_id": "ad_153",
+    "asset_type": "image",
+    "main_subject": "A person holding a smartphone with a black leatherette case while sitting.",
+    "brand_visible": false,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The smartphone and case held in the hand",
+      "secondary_element": "The person's hand and clothing (blazer and trousers)",
+      "tertiary_element": "The boots"
+    },
+    "message_clarity": 0.4,
+    "campaign_alignment": 0.5,
+    "visual_quality": 0.8,
+    "strengths": [
+      "Clean, professional studio lighting and aesthetic",
+      "Lifestyle context showing the product in use with formal wear"
+    ],
+    "weaknesses": [
+      "Lack of clear branding or logo visibility",
+      "No headline, call-to-action, or value proposition present",
+      "Product details are partially obscured due to angle"
+    ],
+    "observations": [
+      "The person is wearing a blazer, dark trousers, and black boots, holding a phone with a black case featuring a distinctive camera cutout area.",
+      "OCR detected '20e' though its context in the visual is uncertain."
+    ],
+    "uncertainties": [
+      "Exact brand identity is not explicitly visible on the phone case or clothing.",
+      "The relevance of the OCR text '20e' is unclear from the image alone."
+    ],
+    "confidence": 0.9,
+    "ocr_text": [
+      "20e"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": null,
+    "offer_visibility": null,
+    "distractions": [
+      "Crop cuts off the person's head and upper torso"
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg",
+    "asset_sha256": "884ef45ff76ae0fbcfbc14214a35d04346f57c4d3525d8c43cc3f8cf1177f47f",
+    "prompt_hash": "6e811fd450ff22f7c9f39bcd1ac5d7be08f95d6688c372913625c4ad2d48cf6a",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

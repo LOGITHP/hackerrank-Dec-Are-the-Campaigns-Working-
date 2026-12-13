@@ -1,0 +1,63 @@
+{
+  "cache_key": {
+    "asset_sha256": "05e4be2f1dbec68878f5411224639ada6a65303067f853fdf3c183b93ec07953",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "6e811fd450ff22f7c9f39bcd1ac5d7be08f95d6688c372913625c4ad2d48cf6a"
+  },
+  "cached_at": "2026-12-13T11:50:59.669255+00:00",
+  "result": {
+    "asset_id": "ad_153:stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+    "ad_id": "ad_153",
+    "asset_type": "image",
+    "main_subject": "A woman holding a maroon leatherette phone case in a professional setting",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Maroon phone case",
+      "secondary_element": "Woman's hands and upper body",
+      "tertiary_element": "Dark blazer and attire"
+    },
+    "message_clarity": 0.7,
+    "campaign_alignment": 0.8,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clean, professional lifestyle aesthetic",
+      "Product color and texture are clearly visible",
+      "Good lighting and focus on the product"
+    ],
+    "weaknesses": [
+      "No headline, copy, or explicit CTA text present in the image",
+      "Brand logo is very small and subtle"
+    ],
+    "observations": [
+      "The person in the ad is holding the phone case prominently",
+      "Text 'DX' visible as a small logo element on the phone case",
+      "Professional wardrobe context suggests lifestyle or business appeal"
+    ],
+    "uncertainties": [
+      "Exact brand name cannot be fully discerned from just the 'DX' monogram without prior context"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "DX"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Bottom corner of the phone case",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+    "asset_sha256": "05e4be2f1dbec68878f5411224639ada6a65303067f853fdf3c183b93ec07953",
+    "prompt_hash": "6e811fd450ff22f7c9f39bcd1ac5d7be08f95d6688c372913625c4ad2d48cf6a",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

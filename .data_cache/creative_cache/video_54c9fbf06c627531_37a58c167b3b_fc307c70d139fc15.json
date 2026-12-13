@@ -1,0 +1,95 @@
+{
+  "cache_key": {
+    "asset_sha256": "54c9fbf06c627531fa7a4b52a754c8ad416efc8b4ed2190eb8fdc20a3f2db9da",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "fc307c70d139fc1573facf94514cde9d62ccd921ef7a385e1a837ba6fc8ebf6c"
+  },
+  "cached_at": "2026-12-13T13:24:20.911863+00:00",
+  "result": {
+    "asset_id": "ad_42:fold8-quick-share-2640137879781161.mp4",
+    "ad_id": "ad_42",
+    "asset_type": "video",
+    "duration_seconds": 15.015,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 3.003,
+        "scene": "Opening",
+        "visual_description": "A woman and a man are sitting on a blue couch in a living room setting. The woman is holding a folded Samsung smartphone.",
+        "text_overlay": "SAMSUNG presents",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 3.003,
+        "end_seconds": 7.174,
+        "scene": "Product Demonstration",
+        "visual_description": "Close-up of the woman's hands holding the unfolded Samsung Galaxy Fold device, showing the screen interface.",
+        "text_overlay": "12:45",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 7.174,
+        "end_seconds": 11.345,
+        "scene": "Feature Highlight",
+        "visual_description": "Close-up of the device screen showing a photo of the two people, with a 'Quick Share' interface overlay.",
+        "text_overlay": "Quick Share",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 11.345,
+        "end_seconds": 15.015,
+        "scene": "Closing",
+        "visual_description": "The man is shown shirtless, looking towards the woman, followed by a final black screen with the Samsung logo.",
+        "text_overlay": "SAMSUNG",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.6,
+    "message_clarity": 0.8,
+    "product_visibility": 0.9,
+    "cta_visibility": 0.0,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.5,
+    "creative_strengths": [
+      "Clear product focus",
+      "Demonstrates specific feature (Quick Share)",
+      "High production quality"
+    ],
+    "creative_weaknesses": [
+      "Lack of explicit call to action",
+      "No clear connection to the 'switcher' campaign objective",
+      "Absence of audio transcript makes it difficult to assess full messaging impact"
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "SAMSUNG",
+      "presents",
+      "12:45"
+    ],
+    "uncertainties": [
+      "Audio content is missing, which may contain the primary CTA or campaign-specific messaging.",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+    "asset_sha256": "54c9fbf06c627531fa7a4b52a754c8ad416efc8b4ed2190eb8fdc20a3f2db9da",
+    "prompt_hash": "fc307c70d139fc1573facf94514cde9d62ccd921ef7a385e1a837ba6fc8ebf6c",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      3.003,
+      3.754,
+      7.174,
+      7.841,
+      10.677,
+      11.345,
+      14.973
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "The video opens with a lifestyle shot of two people on a couch, immediately introducing the Samsung device.",
+    "closing_frame_summary": "The video ends with a simple Samsung logo on a black background."
+  }
+}

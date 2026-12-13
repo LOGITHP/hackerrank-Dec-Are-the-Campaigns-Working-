@@ -1,0 +1,103 @@
+{
+  "cache_key": {
+    "asset_sha256": "08d02f11cb52ac9dce6da9fce9ba23812b932fb6633b96cbd634d91009188d23",
+    "model_id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "prompt_hash": "08391bfeb73bcc63da862f3c5c029af65dc620a66dd58e2c03953b92948ff2f4"
+  },
+  "cached_at": "2026-12-13T11:00:07.901316+00:00",
+  "result": {
+    "asset_id": "ad_13:scheduled-pickup-1094349916323568.mp4",
+    "ad_id": "ad_13",
+    "asset_type": "video",
+    "duration_seconds": 10.0,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 2.033,
+        "scene": "Opening shot",
+        "visual_description": "A woman with reddish hair smiles broadly while holding up a green Starbucks iced drink towards the camera.",
+        "text_overlay": "STARBUCKS' REWARDS [FUNKY MUSIC]",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 2.033,
+        "end_seconds": 4.033,
+        "scene": "Outdoor lifestyle shot",
+        "visual_description": "A person in a denim jacket holds a smartphone in one hand and car keys in the other, standing outdoors.",
+        "text_overlay": "STARBUCKS' REWARDS [FUNKY MUSIC] Order ahead in the app",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 4.033,
+        "end_seconds": 7.367,
+        "scene": "Product close-up with UI overlay",
+        "visual_description": "Extreme close-up of coffee foam and espresso swirls. Text overlays simulate an app interface for scheduling pickup.",
+        "text_overlay": "STARBUCKS' REWARDS [FUNKY MUSIC] Pick the time that works for you Pickup time 3-6 mins or schedule ASAP in 3-6 mins",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 7.367,
+        "end_seconds": 10.0,
+        "scene": "Final call to action",
+        "visual_description": "Continued close-up of coffee foam with large white text overlay encouraging app download.",
+        "text_overlay": "STARBUCKS' REWARDS [FUNKY MUSIC] Download the app and join At participating stores. Restrictions apply. See Starbucks.com/rewards/terms for details.",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.75,
+    "message_clarity": 0.9,
+    "product_visibility": 0.85,
+    "cta_visibility": 0.95,
+    "cta_timestamp_seconds": 7.767,
+    "campaign_alignment": 0.85,
+    "creative_strengths": [
+      "Clear visual demonstration of the app scheduling feature",
+      "Strong brand presence throughout",
+      "High-quality product close-ups"
+    ],
+    "creative_weaknesses": [
+      "Reliance on text overlays without audio context",
+      "Limited variation in the final static shot"
+    ],
+    "confidence": 0.95,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "STARBUCKS' REWARDS",
+      "[FUNKY MUSIC]",
+      "Pick the time that",
+      "works for you",
+      "Pickup time",
+      "3-6 mins",
+      "or schedule",
+      "ASAP in 3-6 mins",
+      "Download",
+      "the app",
+      "and join",
+      "At participating stores.Ressrictions applyy See Starbucks.com/rewards/terms for detailss"
+    ],
+    "uncertainties": [
+      "Audio transcript unavailable",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "asset_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "asset_sha256": "08d02f11cb52ac9dce6da9fce9ba23812b932fb6633b96cbd634d91009188d23",
+    "prompt_hash": "08391bfeb73bcc63da862f3c5c029af65dc620a66dd58e2c03953b92948ff2f4",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      2.033,
+      2.5,
+      4.033,
+      5.0,
+      7.367,
+      7.767,
+      9.967
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "A woman smiles while holding up a green Starbucks beverage.",
+    "closing_frame_summary": "Close-up of coffee foam with the text 'Download the app and join' and legal disclaimer."
+  }
+}

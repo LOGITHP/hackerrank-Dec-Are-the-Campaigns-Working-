@@ -1,0 +1,62 @@
+{
+  "cache_key": {
+    "asset_sha256": "555558fb98409d134305b82e0a97e9c6b32d1a08da4d2c454493972ef3d4e929",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "efa88e1992b2ddc7f93c0d7b4e3c30af1c9e954c32abfea2a1ef0bbe4896b783"
+  },
+  "cached_at": "2026-12-13T12:11:05.247416+00:00",
+  "result": {
+    "asset_id": "ad_212:wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+    "ad_id": "ad_212",
+    "asset_type": "image",
+    "main_subject": "A woman standing next to a tipping white dresser with open drawers and items spilling out",
+    "brand_visible": false,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The tipping white dresser with open drawers",
+      "secondary_element": "The woman pointing at the dresser",
+      "tertiary_element": "Objects on and inside the dresser (lamp, stuffed animal, picture frame)"
+    },
+    "message_clarity": 0.8,
+    "campaign_alignment": 0.85,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clear visual demonstration of a safety hazard (tipping furniture)",
+      "Strong focal point with the woman gesturing towards the unstable dresser"
+    ],
+    "weaknesses": [
+      "Lack of brand logo or identifying markers visible in the frame",
+      "No text or headline to explicitly state the safety message or call to action"
+    ],
+    "observations": [
+      "A woman in a red cardigan and patterned shirt stands beside a white chest of drawers that is tilting forward dangerously.",
+      "All four drawers are open, filled with items, and the top-heavy appearance clearly illustrates a furniture tip-over risk.",
+      "There is no visible text, branding, or logo present in the image."
+    ],
+    "uncertainties": [
+      "Exact brand identification is absent visually, though context implies IKEA wall-anchoring campaign."
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": null,
+    "offer_visibility": null,
+    "distractions": [
+      "None significant; the composition focuses tightly on the subject and the hazard"
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+    "asset_sha256": "555558fb98409d134305b82e0a97e9c6b32d1a08da4d2c454493972ef3d4e929",
+    "prompt_hash": "efa88e1992b2ddc7f93c0d7b4e3c30af1c9e954c32abfea2a1ef0bbe4896b783",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

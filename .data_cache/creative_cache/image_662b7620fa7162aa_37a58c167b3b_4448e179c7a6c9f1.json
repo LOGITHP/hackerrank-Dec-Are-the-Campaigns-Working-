@@ -1,0 +1,68 @@
+{
+  "cache_key": {
+    "asset_sha256": "662b7620fa7162aa9448c4ef9bd165ee6b99edd7f7bae5715f85ce963925a6dc",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "4448e179c7a6c9f120716eff3e79c19208bdac0c49c2a46f23cfbcdee9b2c62b"
+  },
+  "cached_at": "2026-12-13T13:33:43.202051+00:00",
+  "result": {
+    "asset_id": "ad_24:api-platform-guide-908447204974668.jpg",
+    "ad_id": "ad_24",
+    "asset_type": "image",
+    "main_subject": "A digital guide or whitepaper titled 'API Platform Engineering: From API Sprawl to Governed by Default'.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "A faster way to tame API sprawl.",
+    "cta": {
+      "text": "Read the guide",
+      "visible": true,
+      "placement": "Lower left, below the sub-headline."
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline text",
+      "secondary_element": "Product image (guide cover)",
+      "tertiary_element": "CTA button"
+    },
+    "message_clarity": 1.0,
+    "campaign_alignment": 0.9,
+    "visual_quality": 0.95,
+    "strengths": [
+      "Clean, professional design",
+      "Clear value proposition",
+      "Strong visual hierarchy",
+      "Consistent brand identity"
+    ],
+    "weaknesses": [
+      "Minimal descriptive text beyond the title"
+    ],
+    "observations": [
+      "The Postman logo appears twice: once at the top left and once on the guide cover.",
+      "The color palette is consistent with the brand's orange and white theme.",
+      "The guide cover features illustrative icons representing API governance."
+    ],
+    "uncertainties": [],
+    "confidence": 1.0,
+    "ocr_text": [
+      "POSTMAN",
+      "A faster way to tame API sprawl.",
+      "Platform engineering tips for a growing API footprint.",
+      "API Platform Engineering:",
+      "From API Sprawl to Governed by Default",
+      "000",
+      "00o",
+      "Read the guide"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top left corner and on the cover of the featured guide.",
+    "offer_visibility": "High; the CTA button is prominent and clearly labeled.",
+    "distractions": [],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/postman/api-platform-guide-908447204974668.jpg",
+    "asset_sha256": "662b7620fa7162aa9448c4ef9bd165ee6b99edd7f7bae5715f85ce963925a6dc",
+    "prompt_hash": "4448e179c7a6c9f120716eff3e79c19208bdac0c49c2a46f23cfbcdee9b2c62b",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

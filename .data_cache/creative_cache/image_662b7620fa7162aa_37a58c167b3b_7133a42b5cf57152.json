@@ -1,0 +1,70 @@
+{
+  "cache_key": {
+    "asset_sha256": "662b7620fa7162aa9448c4ef9bd165ee6b99edd7f7bae5715f85ce963925a6dc",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "7133a42b5cf571525b12777069b8c4d1e10b4171b1abe037dc44b1eea59dfcf1"
+  },
+  "cached_at": "2026-12-13T13:26:33.977267+00:00",
+  "result": {
+    "asset_id": "ad_24:api-platform-guide-908447204974668.jpg",
+    "ad_id": "ad_24",
+    "asset_type": "image",
+    "main_subject": "A digital guide or whitepaper titled 'API Platform Engineering: From API Sprawl to Governed by Default'",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "A faster way to tame API sprawl.",
+    "cta": {
+      "text": "Read the guide",
+      "visible": true,
+      "placement": "Lower left, below the sub-headline"
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline text",
+      "secondary_element": "Product image (the guide cover)",
+      "tertiary_element": "CTA button"
+    },
+    "message_clarity": 0.95,
+    "campaign_alignment": 0.9,
+    "visual_quality": 0.95,
+    "strengths": [
+      "Clean, professional design",
+      "Clear value proposition",
+      "Strong visual hierarchy",
+      "Consistent brand identity"
+    ],
+    "weaknesses": [
+      "Limited context on the specific benefits of the guide beyond the title"
+    ],
+    "observations": [
+      "The guide cover art includes icons related to finance (bank building, dollar sign), which aligns with the draft creative question regarding finance-specific examples.",
+      "The Postman logo is present in both the top-left corner and on the cover of the guide.",
+      "The background uses a subtle gradient that draws focus toward the center-right."
+    ],
+    "uncertainties": [
+      "None"
+    ],
+    "confidence": 1.0,
+    "ocr_text": [
+      "POSTMAN",
+      "A faster way to tame API sprawl.",
+      "Platform engineering tips for a growing API footprint.",
+      "API Platform Engineering:",
+      "From API Sprawl to Governed by Default",
+      "000",
+      "00o",
+      "Read the guide"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top left corner and on the product cover",
+    "offer_visibility": "High, clearly presented as a downloadable guide",
+    "distractions": [],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/postman/api-platform-guide-908447204974668.jpg",
+    "asset_sha256": "662b7620fa7162aa9448c4ef9bd165ee6b99edd7f7bae5715f85ce963925a6dc",
+    "prompt_hash": "7133a42b5cf571525b12777069b8c4d1e10b4171b1abe037dc44b1eea59dfcf1",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

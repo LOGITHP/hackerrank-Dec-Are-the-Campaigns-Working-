@@ -1,0 +1,62 @@
+{
+  "cache_key": {
+    "asset_sha256": "555558fb98409d134305b82e0a97e9c6b32d1a08da4d2c454493972ef3d4e929",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "adab0cadc3b0c75d2a5ef019f4f83255eeb28af21b340a6e3e5dc6602efcb022"
+  },
+  "cached_at": "2026-12-13T12:09:29.851435+00:00",
+  "result": {
+    "asset_id": "ad_05:wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+    "ad_id": "ad_05",
+    "asset_type": "image",
+    "main_subject": "A woman standing next to a tipping white chest of drawers with open drawers.",
+    "brand_visible": false,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The tipping chest of drawers with open drawers and items spilling out",
+      "secondary_element": "The woman gesturing towards the furniture",
+      "tertiary_element": "Objects on top of the dresser (lamp, vase, stuffed animal)"
+    },
+    "message_clarity": 0.8,
+    "campaign_alignment": 0.85,
+    "visual_quality": 0.8,
+    "strengths": [
+      "Strong visual metaphor for furniture tipping hazard",
+      "Clear focal point on the unstable dresser",
+      "Human element creates urgency and direct address"
+    ],
+    "weaknesses": [
+      "No brand logo visible",
+      "No text or call-to-action present to explain how to get a kit"
+    ],
+    "observations": [
+      "The dresser is angled forward as if falling over",
+      "Drawers are pulled out and weighted with items",
+      "The woman is raising a finger in a warning gesture"
+    ],
+    "uncertainties": [
+      "Brand identity cannot be verified from the visual content alone",
+      "Specific campaign call-to-action is missing from the frame"
+    ],
+    "confidence": 0.9,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": null,
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+    "asset_sha256": "555558fb98409d134305b82e0a97e9c6b32d1a08da4d2c454493972ef3d4e929",
+    "prompt_hash": "adab0cadc3b0c75d2a5ef019f4f83255eeb28af21b340a6e3e5dc6602efcb022",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

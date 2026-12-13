@@ -1,0 +1,64 @@
+{
+  "cache_key": {
+    "asset_sha256": "4dca61a27eee7e046b4b507105a08c7e6799be52fab2d8199526250cea228891",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "55d597cb67ae96bdb4ec96de9c95a2f5c6b41306897e9ad141255a9758489585"
+  },
+  "cached_at": "2026-12-13T13:29:58.670136+00:00",
+  "result": {
+    "asset_id": "ad_46:ai-factory-build-1713723466935127.jpg",
+    "ad_id": "ad_46",
+    "asset_type": "image",
+    "main_subject": "A woman interacting with a server rack featuring the NVIDIA logo",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The woman interacting with the hardware unit",
+      "secondary_element": "The server hardware and NVIDIA logo",
+      "tertiary_element": "Background server racks"
+    },
+    "message_clarity": 0.5,
+    "campaign_alignment": 0.6,
+    "visual_quality": 0.85,
+    "strengths": [
+      "High-quality professional photography",
+      "Clear brand visibility via the NVIDIA logo on the hardware",
+      "Relevant imagery for enterprise AI infrastructure and data centers"
+    ],
+    "weaknesses": [
+      "No headline, text overlays, or call to action present in the creative",
+      "Lacks explicit connection to downloadable guides or specific campaign offers"
+    ],
+    "observations": [
+      "A woman with long reddish-brown braided hair is shown opening or adjusting a specialized server unit.",
+      "The vertical NVIDIA logo is visible on the edge of the hardware module.",
+      "The background shows stacked server infrastructure."
+    ],
+    "uncertainties": [
+      "Exact product model is not explicitly named beyond the brand logo",
+      "No text or call to action exists to confirm the specific download offer from campaign context"
+    ],
+    "confidence": 0.9,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Vertical on the edge of the server hardware module",
+    "offer_visibility": null,
+    "distractions": [
+      "None significant; composition is clean and focused"
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+    "asset_sha256": "4dca61a27eee7e046b4b507105a08c7e6799be52fab2d8199526250cea228891",
+    "prompt_hash": "55d597cb67ae96bdb4ec96de9c95a2f5c6b41306897e9ad141255a9758489585",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

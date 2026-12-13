@@ -1,0 +1,61 @@
+{
+  "cache_key": {
+    "asset_sha256": "f0e7995f3fa212d1dbe2885fc8222d190445a6b52516460651399e0acfb32705",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "76c284f7f71cf28edbd661b649d7491eed2add84179d522887963c05fa82bee8"
+  },
+  "cached_at": "2026-12-13T13:38:58.536300+00:00",
+  "result": {
+    "asset_id": "ad_37:android-trade-in-1059952120380116.jpg",
+    "ad_id": "ad_37",
+    "asset_type": "image",
+    "main_subject": "Two black smartphones, one showing the back with camera array and Apple logo, the other showing the front screen.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The two smartphones",
+      "secondary_element": "Apple logo on the back of the phone",
+      "tertiary_element": null
+    },
+    "message_clarity": 0.2,
+    "campaign_alignment": 0.1,
+    "visual_quality": 0.95,
+    "strengths": [
+      "High-quality product photography",
+      "Clean, minimalist aesthetic"
+    ],
+    "weaknesses": [
+      "No text or call to action",
+      "Lack of context regarding trade-in offer",
+      "No value proposition communicated"
+    ],
+    "observations": [
+      "The image contains only the product and no marketing copy.",
+      "The Apple logo is clearly visible on the back of the device.",
+      "The background is plain white."
+    ],
+    "uncertainties": [
+      "The specific model of the iPhone is not explicitly labeled, though it appears to be a recent Pro model."
+    ],
+    "confidence": 1.0,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Center of the back of the left smartphone",
+    "offer_visibility": "None",
+    "distractions": [],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/apple/android-trade-in-1059952120380116.jpg",
+    "asset_sha256": "f0e7995f3fa212d1dbe2885fc8222d190445a6b52516460651399e0acfb32705",
+    "prompt_hash": "76c284f7f71cf28edbd661b649d7491eed2add84179d522887963c05fa82bee8",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

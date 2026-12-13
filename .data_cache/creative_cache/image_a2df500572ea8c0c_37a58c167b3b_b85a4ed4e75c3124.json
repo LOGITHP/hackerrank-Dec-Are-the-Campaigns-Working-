@@ -1,0 +1,62 @@
+{
+  "cache_key": {
+    "asset_sha256": "a2df500572ea8c0ce9c336acfbc6d9ef93f4d2ad3a80897f7fb1cb822d1217c3",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "b85a4ed4e75c3124d4578b45f9c5908beda38cf1788cec94b2b788ea5332a1b8"
+  },
+  "cached_at": "2026-12-13T11:46:14.581345+00:00",
+  "result": {
+    "asset_id": "ad_11:airpods-max-sound-waves-3648227128660176.jpg",
+    "ad_id": "ad_11",
+    "asset_type": "image",
+    "main_subject": "Multiple colored AirPods Max headphones nested together against a white background",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "AirPods Max 2",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Nested colored AirPods Max headphones",
+      "secondary_element": "Apple logo and 'AirPods Max 2' text",
+      "tertiary_element": null
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.4,
+    "visual_quality": 0.95,
+    "strengths": [
+      "Clean, minimalist Apple design aesthetic",
+      "Clear product presentation showing multiple color options in a creative nested formation",
+      "High visual contrast and focus"
+    ],
+    "weaknesses": [
+      "Lacks a call-to-action (CTA)",
+      "Does not feature Apple Watch close-up as mentioned in campaign placement requirements"
+    ],
+    "observations": [
+      "Apple logo is present above the text headline at the top center",
+      "Headphones are arranged symmetrically creating a rainbow-like wave effect"
+    ],
+    "uncertainties": [
+      "Whether this specific asset meets the placement requirement for Apple Watch close-up"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "AirPods Max 2"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top center, next to the headline text",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/target/airpods-max-sound-waves-3648227128660176.jpg",
+    "asset_sha256": "a2df500572ea8c0ce9c336acfbc6d9ef93f4d2ad3a80897f7fb1cb822d1217c3",
+    "prompt_hash": "b85a4ed4e75c3124d4578b45f9c5908beda38cf1788cec94b2b788ea5332a1b8",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

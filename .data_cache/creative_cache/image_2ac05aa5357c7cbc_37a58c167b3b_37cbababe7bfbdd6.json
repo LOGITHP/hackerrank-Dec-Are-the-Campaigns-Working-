@@ -1,0 +1,81 @@
+{
+  "cache_key": {
+    "asset_sha256": "2ac05aa5357c7cbc24c51e39e489ca95f87fa4299b39242773f5fce6fa94cf84",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "37cbababe7bfbdd6ee3cc8dda81ad1dbc25a4579298a88398de9c97f7008dbbf"
+  },
+  "cached_at": "2026-12-13T13:56:05.566537+00:00",
+  "result": {
+    "asset_id": "ad_71:nashik-scooping-parlour-1931441694681199.jpg",
+    "ad_id": "ad_71",
+    "asset_type": "image",
+    "main_subject": "Amul Ice-cream Parlour storefront interior",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU.",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Storefront image",
+      "secondary_element": "Headline text",
+      "tertiary_element": "Address text"
+    },
+    "message_clarity": 0.8,
+    "campaign_alignment": 0.2,
+    "visual_quality": 0.8,
+    "strengths": [
+      "Clear branding",
+      "High-quality interior photography",
+      "Clean layout"
+    ],
+    "weaknesses": [
+      "Address mismatch with campaign context",
+      "Lack of clear call to action",
+      "Text-heavy bottom section"
+    ],
+    "observations": [
+      "The address displayed is 'WALUJ MAHANAGAR SAMBHAJINAGAR', which contradicts the campaign requirement for a 'Panchvati, Nashik' location.",
+      "The Amul logo is prominently displayed at the top left and on the storefront signage.",
+      "The image shows a modern, clean ice cream parlour interior."
+    ],
+    "uncertainties": [
+      "None"
+    ],
+    "confidence": 1.0,
+    "ocr_text": [
+      "Amul",
+      "Read Mill. Head Iew Creass",
+      "Amul H\u092e",
+      "Ice-cream",
+      "Pariour",
+      "of",
+      "The",
+      "Tuste",
+      "lec-cregnt",
+      "Real Milk",
+      "Heal",
+      "YOUR FAVOURITE",
+      "FLAVOURS,",
+      "NOW CLOSER TO YOU.",
+      "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO",
+      "WALUJ MAHANAGAR SAMBHAJINAGAR,MAHARASHTRA -31136"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top left and storefront signage",
+    "offer_visibility": "None",
+    "distractions": [
+      "Small text size for the address"
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+    "asset_sha256": "2ac05aa5357c7cbc24c51e39e489ca95f87fa4299b39242773f5fce6fa94cf84",
+    "prompt_hash": "37cbababe7bfbdd6ee3cc8dda81ad1dbc25a4579298a88398de9c97f7008dbbf",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

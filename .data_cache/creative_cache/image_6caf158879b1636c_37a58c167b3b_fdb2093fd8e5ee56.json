@@ -1,0 +1,65 @@
+{
+  "cache_key": {
+    "asset_sha256": "6caf158879b1636c06a7a09665b487bc46880665ec43348208c4edf8c6ed411b",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "fdb2093fd8e5ee56f52d244d7eefa826726c38da80454357639ffd1f8f6da4f6"
+  },
+  "cached_at": "2026-12-13T13:32:02.112119+00:00",
+  "result": {
+    "asset_id": "ad_47:ai-factory-roi-1124811817134233.jpg",
+    "ad_id": "ad_47",
+    "asset_type": "image",
+    "main_subject": "A row of server racks in a data center environment.",
+    "brand_visible": false,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The foreground server racks with gold-toned panels.",
+      "secondary_element": "The perspective-driven aisle leading into the data center.",
+      "tertiary_element": "The overhead lighting and grid flooring."
+    },
+    "message_clarity": 0.3,
+    "campaign_alignment": 0.4,
+    "visual_quality": 0.9,
+    "strengths": [
+      "High-quality, professional photography.",
+      "Strong sense of depth and perspective.",
+      "Clean, modern aesthetic suitable for enterprise technology."
+    ],
+    "weaknesses": [
+      "Lack of any text, headline, or call-to-action.",
+      "No visible branding or logo to associate with NVIDIA.",
+      "The image is generic and does not explicitly communicate the 'AI factory' concept without supporting copy."
+    ],
+    "observations": [
+      "The image depicts high-density computing infrastructure.",
+      "There is no text detected in the image.",
+      "The lighting is clinical and industrial."
+    ],
+    "uncertainties": [
+      "It is unclear if the gold-toned panels are specific NVIDIA hardware or generic server components.",
+      "The purpose of the image is ambiguous without accompanying ad copy."
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": null,
+    "offer_visibility": null,
+    "distractions": [
+      "None; the composition is very focused."
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+    "asset_sha256": "6caf158879b1636c06a7a09665b487bc46880665ec43348208c4edf8c6ed411b",
+    "prompt_hash": "fdb2093fd8e5ee56f52d244d7eefa826726c38da80454357639ffd1f8f6da4f6",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

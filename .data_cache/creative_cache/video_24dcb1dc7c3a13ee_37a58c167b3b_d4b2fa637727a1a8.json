@@ -1,0 +1,116 @@
+{
+  "cache_key": {
+    "asset_sha256": "24dcb1dc7c3a13ee9bc232efc0e5181a6590c9436124182ac2cc628a6a5a3317",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "d4b2fa637727a1a8e5a01654acd52579e15e55e29e8c26772f378d00e5c8f651"
+  },
+  "cached_at": "2026-12-13T11:51:27.503830+00:00",
+  "result": {
+    "asset_id": "ad_51:calico-critters-country-home-1589523562945412.mp4",
+    "ad_id": "ad_51",
+    "asset_type": "video",
+    "duration_seconds": 30.0,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 7.52,
+        "scene": "Introduction / Opening Hook",
+        "visual_description": "Close-up shot of the Calico Critters Red Roof Country Home playset on a table with festive red borders and snowflakes.",
+        "text_overlay": "Calico Critters",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 7.52,
+        "end_seconds": 12.48,
+        "scene": "Child interaction with playset",
+        "visual_description": "A young girl is seen playing with the open dollhouse, arranging the furniture and figures inside.",
+        "text_overlay": "Each set sold separately.",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 12.48,
+        "end_seconds": 15.04,
+        "scene": "Critters in snow setting",
+        "visual_description": "Small animal figurines holding wrapped gifts outdoors against a snowy backdrop.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 15.04,
+        "end_seconds": 21.44,
+        "scene": "Indoor critter scene",
+        "visual_description": "Figurines gathered around a miniature Christmas tree and piano inside the house.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 21.44,
+        "end_seconds": 25.92,
+        "scene": "Full playset overview",
+        "visual_description": "Wide shot of the fully assembled and populated dollhouse at night with snow on the roof.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 25.92,
+        "end_seconds": 30.0,
+        "scene": "Product packaging & closing",
+        "visual_description": "Display of the official product box showing the Red Roof Country Home Gift Set with branding and logos.",
+        "text_overlay": "Red Roof Country Home Gift Set~Secret Attic Playroom~",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.7,
+    "message_clarity": 0.9,
+    "product_visibility": 1.0,
+    "cta_visibility": 0.0,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.6,
+    "creative_strengths": [
+      "High product visibility throughout the video",
+      "Engaging holiday/festive theme with snow and decorations",
+      "Clear demonstration of how the toy is played with"
+    ],
+    "creative_weaknesses": [
+      "Lack of explicit spoken transcript or audio cues in the provided data",
+      "No direct call-to-action (CTA) or purchasing instruction"
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "Calico Critters\u00ae",
+      "R",
+      "\u00ae",
+      "Red Roof Country Home Gift Set~Seeret Attie Plagroom-",
+      "Ensemble eadeau Maison de campagne au toit rouge",
+      "~Salle de jeux secr\u00e8te du grenier~",
+      "Sylvosion Fomilies",
+      "Rod Roct Country Home",
+      "EPOCH"
+    ],
+    "uncertainties": [
+      "Audio transcript was unavailable, relying entirely on visual and OCR elements",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+    "asset_sha256": "24dcb1dc7c3a13ee9bc232efc0e5181a6590c9436124182ac2cc628a6a5a3317",
+    "prompt_hash": "d4b2fa637727a1a8e5a01654acd52579e15e55e29e8c26772f378d00e5c8f651",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      7.52,
+      12.48,
+      15.04,
+      21.44,
+      22.72,
+      25.92,
+      29.96
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "Festive opening shot highlighting the Calico Critters Red Roof Country Home playset with holiday branding.",
+    "closing_frame_summary": "The video ends with a clear display of the product box and full set title: Red Roof Country Home Gift Set - Secret Attic Playroom."
+  }
+}

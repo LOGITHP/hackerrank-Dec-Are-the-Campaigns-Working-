@@ -1,0 +1,65 @@
+{
+  "cache_key": {
+    "asset_sha256": "7999716b2a3f99e5164a14b123ecd51f92bcbd6ee43fb1a3d0a50b5bf7928cb3",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "d21f7f23c9953c54d97c3075f0a291baf96940087f656231db6ca173655cdd2f"
+  },
+  "cached_at": "2026-12-13T12:01:06.625587+00:00",
+  "result": {
+    "asset_id": "ad_33:stack-leatherette-fit-and-finish-2566306807184176-07.jpg",
+    "ad_id": "ad_33",
+    "asset_type": "image",
+    "main_subject": "Stack leatherette phone cases and accessories displayed in various configurations and colors",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "Do More With Stack",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The hanging phone case with a green lanyard",
+      "secondary_element": "The lineup of assorted colored phone cases and accessories on the surface",
+      "tertiary_element": "The headline and subheadline text on the top left"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.8,
+    "visual_quality": 0.95,
+    "strengths": [
+      "Clean, minimalist product photography",
+      "Clear display of product modularity and color options",
+      "Strong brand presence with logo placement"
+    ],
+    "weaknesses": [
+      "Lacks a direct call to action",
+      "No pricing or direct offer visible"
+    ],
+    "observations": [
+      "Multiple phone cases in different colors (beige, dark blue, red, black) are shown",
+      "Accessories like a green strap, stands, and cardholders are integrated into the product display",
+      "Brand logo 'DX' is placed in the top right corner"
+    ],
+    "uncertainties": [
+      "Specific device compatibility models cannot be verified purely from the visual"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "Do More With Stack",
+      "DX",
+      "Mix. Match. Make It Yours!"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top right",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg",
+    "asset_sha256": "7999716b2a3f99e5164a14b123ecd51f92bcbd6ee43fb1a3d0a50b5bf7928cb3",
+    "prompt_hash": "d21f7f23c9953c54d97c3075f0a291baf96940087f656231db6ca173655cdd2f",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

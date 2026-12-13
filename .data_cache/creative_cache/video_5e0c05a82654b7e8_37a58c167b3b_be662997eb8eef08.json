@@ -1,0 +1,134 @@
+{
+  "cache_key": {
+    "asset_sha256": "5e0c05a82654b7e849ee608daa722e14d84a08e5d118cfaf3e4f3580008ce6d0",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "be662997eb8eef08a2c3d9740215465674d21470ebce0a686045c94efc80a963"
+  },
+  "cached_at": "2026-12-13T13:48:41.936869+00:00",
+  "result": {
+    "asset_id": "ad_187:automate-release-notes-1123269653856922.mp4",
+    "ad_id": "ad_187",
+    "asset_type": "video",
+    "duration_seconds": 11.967,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 2.0,
+        "scene": "Dashboard Overview",
+        "visual_description": "The GitHub Copilot App interface is shown, displaying an 'Automations' dashboard with various options like 'Issue triage' and 'Changelog draft'.",
+        "text_overlay": "GITHUB COPILOT APP, Put repetitive work on auto-repeat.",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 2.0,
+        "end_seconds": 4.0,
+        "scene": "Creating Automation",
+        "visual_description": "A cursor clicks the 'New automation' button, opening a configuration modal.",
+        "text_overlay": "New automation, Name, Changelog Draft, Trigger, Time of day, Day of week",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 4.0,
+        "end_seconds": 8.0,
+        "scene": "Configuring Automation",
+        "visual_description": "The user fills in the automation details, setting a weekly trigger for Friday at 10:00 AM and entering a prompt for the AI.",
+        "text_overlay": "Prompt, Summarize key merged PRs this week into a release-note draft, Create",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 8.0,
+        "end_seconds": 11.967,
+        "scene": "Result Display",
+        "visual_description": "The automation executes, generating a structured 'Release notes draft' with highlights and specific PR references.",
+        "text_overlay": "Release notes draft - August 17-21, 2026, Highlights",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.7,
+    "message_clarity": 0.9,
+    "product_visibility": 1.0,
+    "cta_visibility": 0.4,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.8,
+    "creative_strengths": [
+      "Clear, step-by-step demonstration of a specific workflow.",
+      "High-contrast UI makes the product features easy to read.",
+      "Directly addresses a common developer pain point (writing release notes)."
+    ],
+    "creative_weaknesses": [
+      "Lack of a clear, explicit call-to-action (CTA) at the end.",
+      "The video relies entirely on screen recording without voiceover or human element.",
+      "Text density in the final frame is high, potentially difficult to read on mobile."
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "GITHUB COPILOT APP",
+      "Automations",
+      "Customize",
+      "Search",
+      "Set up automations",
+      "Chans",
+      "Start antomating",
+      "octocap",
+      "enci--mttoon",
+      "Changring draft",
+      "Mod Bouse",
+      "required telemetry eveens  nd pprperties.",
+      "Put repetitive work on",
+      "auto-repeat.",
+      "New sutomation",
+      "Name",
+      "Autimations",
+      "Changelog Draft",
+      "Trigger",
+      "Time of day",
+      "Day ooekk",
+      "Weekly",
+      "10:00 AM",
+      "Fiiday",
+      "Oc ectocap",
+      "Prompt",
+      "a",
+      "Cancel",
+      "Creade",
+      "GITHUB COPILoT APP",
+      "Put repetitive work on auto-repeat.",
+      "Autornation",
+      "Changelog draft",
+      "2\" Opnn ss session",
+      "My work",
+      "Release notes draft- August 17-21, 2026",
+      "Autoraatoon",
+      "Customice",
+      "Highlights",
+      "St Windown-thyle patts wock in Do To fill, eeternllllas open connccty            nddddddnn udddeee  l for the ruiviing npp s exxt  elfore inttaliing ###2402222200111MM4 1122777",
+      "#12343",
+      "Mod Botas"
+    ],
+    "uncertainties": [
+      "The transcript was unavailable, so the analysis relies solely on visual OCR and screen content.",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/github/automate-release-notes-1123269653856922.mp4",
+    "asset_sha256": "5e0c05a82654b7e849ee608daa722e14d84a08e5d118cfaf3e4f3580008ce6d0",
+    "prompt_hash": "be662997eb8eef08a2c3d9740215465674d21470ebce0a686045c94efc80a963",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      2.0,
+      3.0,
+      4.0,
+      6.0,
+      7.967,
+      9.967,
+      11.933
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "The text overlay 'Put repetitive work on auto-repeat' serves as a functional hook for developers.",
+    "closing_frame_summary": "The video concludes by showing the successful output of the automation: a completed, formatted release notes draft."
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "cache_key": {
+    "asset_sha256": "7b7320fd2f14dcc723438f5b8254759cc2cc4be4d7c6f519fd823e148af2f990",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "0b82b440486b8a340d591b7f4491b31bb07ce520acde9a5a86f82cb1f7dedf24"
+  },
+  "cached_at": "2026-12-13T13:41:09.912057+00:00",
+  "result": {
+    "asset_id": "ad_41:fold8-keep-group-chats-1127073049896464.mp4",
+    "ad_id": "ad_41",
+    "asset_type": "video",
+    "duration_seconds": 15.015,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 3.754,
+        "scene": "Introduction",
+        "visual_description": "A woman sitting in a chair, speaking to someone off-camera.",
+        "text_overlay": "SAMSUNG presents",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 3.754,
+        "end_seconds": 6.757,
+        "scene": "Dialogue",
+        "visual_description": "A man in a grey shirt speaking, gesturing with his hands.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 6.757,
+        "end_seconds": 7.508,
+        "scene": "Product Showcase",
+        "visual_description": "A man holding a smartphone, looking at the screen.",
+        "text_overlay": "Availability of RCS and features may vary by device model, region and carrier. All members of a group chat must have RCS enabled. High-resolution transfers are limited to files of up to 100MB per transfer. For Android, requires latest version of Google Messages. For iPhone, requires iOS 26.5 or later with supported carrier. Image quality may vary. Within Google Messages, select the HD option in the image preview and choose \"Original quality\" to send higher resolution images.",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 7.508,
+        "end_seconds": 9.843,
+        "scene": "Interaction",
+        "visual_description": "Two men sitting on a couch, one handing the phone to the other.",
+        "text_overlay": "Availability of RCS and features may vary by device model, region and carrier. All members of a group chat must have RCS enabled. High-resolution transfers are limited to files of up to 100MB per transfer. For Android, requires latest version of Google Messages. For iPhone, requires iOS 26.5 or later with supported carrier. Image quality may vary. Within Google Messages, select the HD option in the image preview and choose \"Original quality\" to send higher resolution images.",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 9.843,
+        "end_seconds": 12.262,
+        "scene": "Product Reveal",
+        "visual_description": "Two Samsung Galaxy Z Fold8 phones standing on a wooden surface.",
+        "text_overlay": "The all-new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 12.262,
+        "end_seconds": 15.015,
+        "scene": "Closing",
+        "visual_description": "Black screen with the Samsung logo.",
+        "text_overlay": "SAMSUNG",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.4,
+    "message_clarity": 0.7,
+    "product_visibility": 0.8,
+    "cta_visibility": 0.0,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.6,
+    "creative_strengths": [
+      "Clear product identification",
+      "Professional production quality",
+      "Direct mention of key feature (RCS Messaging)"
+    ],
+    "creative_weaknesses": [
+      "Lack of a clear call-to-action",
+      "Excessive legal disclaimer text overlay",
+      "Slow pacing in the opening dialogue"
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "SAMSUNG",
+      "presents",
+      "in"
+    ],
+    "uncertainties": [
+      "The audio transcript is unavailable, making it difficult to confirm the exact context of the conversation.",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+    "asset_sha256": "7b7320fd2f14dcc723438f5b8254759cc2cc4be4d7c6f519fd823e148af2f990",
+    "prompt_hash": "0b82b440486b8a340d591b7f4491b31bb07ce520acde9a5a86f82cb1f7dedf24",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      3.754,
+      6.757,
+      7.508,
+      9.843,
+      11.261,
+      12.262,
+      14.973
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "A woman speaking directly to the camera, introducing the brand.",
+    "closing_frame_summary": "The Samsung logo on a black background."
+  }
+}

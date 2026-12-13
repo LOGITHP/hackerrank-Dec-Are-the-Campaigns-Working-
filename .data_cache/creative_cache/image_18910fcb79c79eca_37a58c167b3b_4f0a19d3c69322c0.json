@@ -1,0 +1,66 @@
+{
+  "cache_key": {
+    "asset_sha256": "18910fcb79c79eca313bab5e580bede1938df2591dd472538624b541a3bcfc86",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "4f0a19d3c69322c09e089a041374864f8b4b3e8bef38cd3d0dd3f7a9742040ff"
+  },
+  "cached_at": "2026-12-13T12:09:27.790306+00:00",
+  "result": {
+    "asset_id": "ad_01:free-kit-family-context-1336231831609815.jpg",
+    "ad_id": "ad_01",
+    "asset_type": "image",
+    "main_subject": "An adult holding a power drill with a child playing with blocks in the background",
+    "brand_visible": false,
+    "product_visible": false,
+    "headline": "Anchoring furniture keeps homes safer",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Text overlay",
+      "secondary_element": "Adult holding a drill",
+      "tertiary_element": "Child playing with blocks"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.8,
+    "visual_quality": 0.85,
+    "strengths": [
+      "Clear and concise headline",
+      "Relatable imagery supporting home safety theme"
+    ],
+    "weaknesses": [
+      "Lack of visible brand logo",
+      "No explicit call to action or product offer visibility"
+    ],
+    "observations": [
+      "The image shows a woman holding a drill with arms crossed",
+      "A child is playing with colorful blocks on the floor near a white drawer unit",
+      "The text overlay is positioned at the top left"
+    ],
+    "uncertainties": [
+      "Brand identity is not explicitly visible in the frame",
+      "Exact details of the wall-anchoring kit are not shown"
+    ],
+    "confidence": 0.9,
+    "ocr_text": [
+      "Anchoring furniture",
+      "keeps homes safer"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": null,
+    "offer_visibility": null,
+    "distractions": [
+      "None significant"
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+    "asset_sha256": "18910fcb79c79eca313bab5e580bede1938df2591dd472538624b541a3bcfc86",
+    "prompt_hash": "4f0a19d3c69322c09e089a041374864f8b4b3e8bef38cd3d0dd3f7a9742040ff",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

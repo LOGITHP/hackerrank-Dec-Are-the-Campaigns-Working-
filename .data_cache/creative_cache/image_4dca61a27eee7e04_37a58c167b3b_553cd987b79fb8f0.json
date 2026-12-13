@@ -1,0 +1,62 @@
+{
+  "cache_key": {
+    "asset_sha256": "4dca61a27eee7e046b4b507105a08c7e6799be52fab2d8199526250cea228891",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "553cd987b79fb8f04ae4ec7156a7610617591cdfdb2499c83aaf4bfbacc760b2"
+  },
+  "cached_at": "2026-12-13T12:13:27.678285+00:00",
+  "result": {
+    "asset_id": "ad_46:ai-factory-build-1713723466935127.jpg",
+    "ad_id": "ad_46",
+    "asset_type": "image",
+    "main_subject": "A woman interacting with a server rack containing hardware components.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The woman opening or adjusting the server unit",
+      "secondary_element": "The server hardware units",
+      "tertiary_element": "The background server racks"
+    },
+    "message_clarity": 0.5,
+    "campaign_alignment": 0.6,
+    "visual_quality": 0.85,
+    "strengths": [
+      "High visual quality and clear focus",
+      "Subtle, natural brand placement on the hardware handle",
+      "Relevant context depicting technical infrastructure"
+    ],
+    "weaknesses": [
+      "No headline, text overlay, or call-to-action visible",
+      "Lack of explicit context about AI factories or guide downloads without accompanying text"
+    ],
+    "observations": [
+      "A woman with reddish-brown braided hair is shown from the side/back",
+      "She is touching the handle of a server component featuring a visible NVIDIA logo",
+      "The environment consists of enterprise-grade server infrastructure"
+    ],
+    "uncertainties": [
+      "Exact product model name cannot be definitively read from the visual alone",
+      "Specific campaign offer details are missing from the image asset"
+    ],
+    "confidence": 0.9,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Vertical on the handle of the server hardware unit",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+    "asset_sha256": "4dca61a27eee7e046b4b507105a08c7e6799be52fab2d8199526250cea228891",
+    "prompt_hash": "553cd987b79fb8f04ae4ec7156a7610617591cdfdb2499c83aaf4bfbacc760b2",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

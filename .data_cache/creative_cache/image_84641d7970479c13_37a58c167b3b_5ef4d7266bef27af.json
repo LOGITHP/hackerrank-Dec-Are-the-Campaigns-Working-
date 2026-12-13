@@ -1,0 +1,66 @@
+{
+  "cache_key": {
+    "asset_sha256": "84641d7970479c13e695d05abef4b0bb6d8c64a00998f6b15059df7952253009",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "5ef4d7266bef27af95b92f7ca3c60b08299f5043be9f8339eb660ec8902f264e"
+  },
+  "cached_at": "2026-12-13T14:12:55.448676+00:00",
+  "result": {
+    "asset_id": "ad_153:stack-leatherette-fit-and-finish-2566306807184176-01.jpg",
+    "ad_id": "ad_153",
+    "asset_type": "image",
+    "main_subject": "A collection of smartphone cases in various colors arranged in a stacked, overlapping pattern.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "Stack Leatherette",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Stacked smartphone cases",
+      "secondary_element": "Headline text",
+      "tertiary_element": "Brand logo"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.7,
+    "visual_quality": 0.95,
+    "strengths": [
+      "Clean, minimalist aesthetic",
+      "High-quality product photography",
+      "Clear product focus"
+    ],
+    "weaknesses": [
+      "Lack of a clear call-to-action",
+      "No information regarding pricing or purchase path"
+    ],
+    "observations": [
+      "The brand logo 'DD' appears in the top right corner and on the bottom of each phone case.",
+      "The text 'A Finer Way To Stack' serves as a sub-headline.",
+      "The image uses a neutral, light-colored background to emphasize the product colors."
+    ],
+    "uncertainties": [
+      "The specific model of the phone cases is not explicitly stated in the text, though they appear to be for a modern smartphone with a triple-camera array."
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "Stack Leatherette",
+      "DD",
+      "A Finer Way To Stack",
+      "D"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top right corner and on the product surface",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg",
+    "asset_sha256": "84641d7970479c13e695d05abef4b0bb6d8c64a00998f6b15059df7952253009",
+    "prompt_hash": "5ef4d7266bef27af95b92f7ca3c60b08299f5043be9f8339eb660ec8902f264e",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "cache_key": {
+    "asset_sha256": "5e0c05a82654b7e849ee608daa722e14d84a08e5d118cfaf3e4f3580008ce6d0",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "db6199dda87333d169c8d32ba566d2b032ab0fe3d55f4400a0138dc09ba9c5c5"
+  },
+  "cached_at": "2026-12-13T13:55:18.819407+00:00",
+  "result": {
+    "asset_id": "ad_203:automate-release-notes-1123269653856922.mp4",
+    "ad_id": "ad_203",
+    "asset_type": "video",
+    "duration_seconds": 11.967,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 2.0,
+        "scene": "Dashboard Overview",
+        "visual_description": "The GitHub Copilot App interface is shown, displaying the 'Automations' tab with a list of existing tasks.",
+        "text_overlay": "GITHUB COPILOT APP, Put repetitive work on auto-repeat.",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 2.0,
+        "end_seconds": 3.0,
+        "scene": "Initiating Automation",
+        "visual_description": "A cursor clicks the 'New automation' button in the top right corner.",
+        "text_overlay": "New automation",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 3.0,
+        "end_seconds": 4.0,
+        "scene": "Configuration Modal",
+        "visual_description": "A modal window appears for configuring a new automation, showing fields for Name, Trigger, and Prompt.",
+        "text_overlay": "New automation, Name, Changelog Draft, Trigger, Weekly, 10:00 AM, Friday",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 4.0,
+        "end_seconds": 6.0,
+        "scene": "Inputting Prompt",
+        "visual_description": "The user types a prompt into the configuration modal to define the automation's task.",
+        "text_overlay": "Prompt, Summarize key merged PRs this week into a release-note draft.",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 6.0,
+        "end_seconds": 8.0,
+        "scene": "Creating Automation",
+        "visual_description": "The cursor clicks the 'Create' button to finalize the automation setup.",
+        "text_overlay": "Create",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 8.0,
+        "end_seconds": 10.0,
+        "scene": "Automation Execution",
+        "visual_description": "The interface shows the automation running, displaying the progress of fetching pull requests.",
+        "text_overlay": "Changelog draft, Fetch this weeks merged pull requests",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 10.0,
+        "end_seconds": 11.9,
+        "scene": "Final Output",
+        "visual_description": "The completed release notes draft is displayed with categorized highlights.",
+        "text_overlay": "Release notes draft - August 17-21, 2026, Highlights",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.7,
+    "message_clarity": 0.9,
+    "product_visibility": 1.0,
+    "cta_visibility": 0.0,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.8,
+    "creative_strengths": [
+      "Clear, step-by-step demonstration of the product workflow.",
+      "High readability of UI elements and text overlays.",
+      "Directly addresses the pain point of repetitive developer tasks."
+    ],
+    "creative_weaknesses": [
+      "Lack of a clear call-to-action (CTA) at the end.",
+      "No audio or voiceover to guide the viewer through the technical process.",
+      "The final frame is dense with text, which may be difficult to read quickly."
+    ],
+    "confidence": 0.95,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "GITHUB COPILOT APP",
+      "Automations",
+      "Customize",
+      "Search",
+      "Set up automations",
+      "Chans",
+      "Start antomating",
+      "octocap",
+      "enci--mttoon",
+      "Changring draft",
+      "Mod Bouse",
+      "required telemetry eveens  nd pprperties.",
+      "Put repetitive work on",
+      "auto-repeat.",
+      "New sutomation",
+      "Name",
+      "Autimations",
+      "Changelog Draft",
+      "Trigger",
+      "Time of day",
+      "Day ooekk",
+      "Weekly",
+      "10:00 AM",
+      "Fiiday",
+      "Oc ectocap",
+      "Prompt",
+      "a",
+      "Cancel",
+      "Creade",
+      "GITHUB COPILoT APP",
+      "Put repetitive work on auto-repeat.",
+      "Autornation",
+      "Changelog draft",
+      "2\" Opnn ss session",
+      "My work",
+      "Release notes draft- August 17-21, 2026",
+      "Autoraatoon",
+      "Customice",
+      "Highlights",
+      "St Windown-thyle patts wock in Do To fill, eeternllllas open connccty            nddddddnn udddeee  l for the ruiviing npp s exxt  elfore inttaliing ###2402222200111MM4 1122777",
+      "#12343",
+      "Mod Botas"
+    ],
+    "uncertainties": [
+      "The specific 'next edit' requested in the campaign context is subjective; I have provided an analysis of the current state to inform that decision.",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/github/automate-release-notes-1123269653856922.mp4",
+    "asset_sha256": "5e0c05a82654b7e849ee608daa722e14d84a08e5d118cfaf3e4f3580008ce6d0",
+    "prompt_hash": "db6199dda87333d169c8d32ba566d2b032ab0fe3d55f4400a0138dc09ba9c5c5",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      2.0,
+      3.0,
+      4.0,
+      6.0,
+      7.967,
+      9.967,
+      11.933
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "The headline 'Put repetitive work on auto-repeat' immediately identifies the value proposition for developers.",
+    "closing_frame_summary": "The video ends on the generated release notes document, showing the successful outcome of the automation."
+  }
+}

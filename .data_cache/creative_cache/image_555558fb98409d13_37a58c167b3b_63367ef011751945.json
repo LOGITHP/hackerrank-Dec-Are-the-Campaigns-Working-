@@ -1,0 +1,65 @@
+{
+  "cache_key": {
+    "asset_sha256": "555558fb98409d134305b82e0a97e9c6b32d1a08da4d2c454493972ef3d4e929",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "63367ef01175194569eed9447931232f85a68863914482058b4abf0e12726482"
+  },
+  "cached_at": "2026-12-13T13:41:13.209447+00:00",
+  "result": {
+    "asset_id": "ad_05:wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+    "ad_id": "ad_05",
+    "asset_type": "image",
+    "main_subject": "A woman standing next to a white chest of drawers that is tilted forward, with drawers open and items inside.",
+    "brand_visible": false,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The tilted chest of drawers",
+      "secondary_element": "The woman gesturing towards the furniture",
+      "tertiary_element": "The items inside the open drawers"
+    },
+    "message_clarity": 0.7,
+    "campaign_alignment": 0.8,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Strong visual metaphor for the danger of unsecured furniture",
+      "Clear focus on the product and the safety issue",
+      "High-quality photography"
+    ],
+    "weaknesses": [
+      "Lack of branding or logo",
+      "No call to action or instructional text",
+      "Ambiguous gesture by the woman"
+    ],
+    "observations": [
+      "The image depicts a furniture tipping hazard scenario",
+      "No text is present in the image",
+      "The woman is looking directly at the camera while gesturing toward the unstable furniture"
+    ],
+    "uncertainties": [
+      "The specific intent of the woman's hand gesture is unclear",
+      "The brand identity is not explicitly stated in the visual"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": null,
+    "offer_visibility": null,
+    "distractions": [
+      "The lamp and decorative items on top of the dresser are slightly cluttered"
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+    "asset_sha256": "555558fb98409d134305b82e0a97e9c6b32d1a08da4d2c454493972ef3d4e929",
+    "prompt_hash": "63367ef01175194569eed9447931232f85a68863914482058b4abf0e12726482",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

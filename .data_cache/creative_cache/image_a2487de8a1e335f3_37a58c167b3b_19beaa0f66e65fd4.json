@@ -1,0 +1,68 @@
+{
+  "cache_key": {
+    "asset_sha256": "a2487de8a1e335f3be547e45f1481804f8bc7f77a7b70be5c4aa6a3ab4f9a376",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "19beaa0f66e65fd4fe970591601c997afbfef9f76e712b813a1a3725c0ad4db9"
+  },
+  "cached_at": "2026-12-13T13:51:47.307900+00:00",
+  "result": {
+    "asset_id": "ad_184:designed-to-work-1117316390974202.jpg",
+    "ad_id": "ad_184",
+    "asset_type": "image",
+    "main_subject": "A man sitting in a modern, uniquely shaped green chair while using a laptop.",
+    "brand_visible": true,
+    "product_visible": false,
+    "headline": "Cut the bull$pend.",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline text",
+      "secondary_element": "Man in the chair",
+      "tertiary_element": "LinkedIn logo"
+    },
+    "message_clarity": 0.8,
+    "campaign_alignment": 0.7,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Bold, provocative headline that uses wordplay to address marketing budget efficiency.",
+      "High-quality photography with a clean, modern aesthetic.",
+      "Strong visual contrast between the text and the background."
+    ],
+    "weaknesses": [
+      "Lack of a clear call-to-action (CTA).",
+      "The message is somewhat abstract and does not explicitly explain how LinkedIn helps 'cut the bullspend'.",
+      "No clear product or service demonstration."
+    ],
+    "observations": [
+      "The word 'bullspend' uses a dollar sign for the 's', reinforcing the financial theme.",
+      "The man's posture is relaxed, suggesting ease of use or efficiency.",
+      "The LinkedIn logo is placed prominently below the headline."
+    ],
+    "uncertainties": [
+      "The specific target audience segment is not explicitly defined by the visual content alone."
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "Cut the",
+      "bullspend.",
+      "Linked in"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Bottom left, below the headline.",
+    "offer_visibility": "None",
+    "distractions": [
+      "None"
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+    "asset_sha256": "a2487de8a1e335f3be547e45f1481804f8bc7f77a7b70be5c4aa6a3ab4f9a376",
+    "prompt_hash": "19beaa0f66e65fd4fe970591601c997afbfef9f76e712b813a1a3725c0ad4db9",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

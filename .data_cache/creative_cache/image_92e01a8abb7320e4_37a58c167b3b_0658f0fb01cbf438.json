@@ -1,0 +1,67 @@
+{
+  "cache_key": {
+    "asset_sha256": "92e01a8abb7320e4d6b83290a9a3ab34dc833a8659e0e5aa9bd7739dde492268",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "0658f0fb01cbf438e9e550c49880cbd29cce7f8d3a3a3cce19c0bcd5b0a56c32"
+  },
+  "cached_at": "2026-12-13T13:51:50.671215+00:00",
+  "result": {
+    "asset_id": "ad_132:views-without-conversions-1132163459198338.jpg",
+    "ad_id": "ad_132",
+    "asset_type": "image",
+    "main_subject": "A woman in an office setting looking upward with a steaming mug and a coffee-related apparatus on the table.",
+    "brand_visible": true,
+    "product_visible": false,
+    "headline": "Cut the bull$pend.",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline text",
+      "secondary_element": "Woman's face",
+      "tertiary_element": "LinkedIn logo"
+    },
+    "message_clarity": 0.8,
+    "campaign_alignment": 0.6,
+    "visual_quality": 0.9,
+    "strengths": [
+      "High-contrast, legible typography",
+      "Strong emotional hook",
+      "Professional and relatable office aesthetic"
+    ],
+    "weaknesses": [
+      "Lack of a clear call to action",
+      "Ambiguous connection between the visual (coffee) and the message (ad spend)"
+    ],
+    "observations": [
+      "The text uses a dollar sign in 'bull$pend' to emphasize financial context.",
+      "The LinkedIn logo is prominently placed below the headline.",
+      "The image features a professional office environment."
+    ],
+    "uncertainties": [
+      "The specific product or service being advertised is not explicitly stated."
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "Cut the",
+      "bullspend.",
+      "Linked in"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Bottom left, below the headline.",
+    "offer_visibility": "None",
+    "distractions": [
+      "The steam rising from the table is visually prominent but its relevance to the message is unclear."
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+    "asset_sha256": "92e01a8abb7320e4d6b83290a9a3ab34dc833a8659e0e5aa9bd7739dde492268",
+    "prompt_hash": "0658f0fb01cbf438e9e550c49880cbd29cce7f8d3a3a3cce19c0bcd5b0a56c32",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

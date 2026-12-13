@@ -1,0 +1,65 @@
+{
+  "cache_key": {
+    "asset_sha256": "6caf158879b1636c06a7a09665b487bc46880665ec43348208c4edf8c6ed411b",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "9feb4330cd7246efbd9b153d052ecf39d2b59cfa29097798709983c1b0fa8844"
+  },
+  "cached_at": "2026-12-13T11:32:19.111333+00:00",
+  "result": {
+    "asset_id": "ad_47:ai-factory-roi-1124811817134233.jpg",
+    "ad_id": "ad_47",
+    "asset_type": "image",
+    "main_subject": "Modern server room or data center aisle with high-density server racks and raised floor panels",
+    "brand_visible": false,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Row of server racks on the left",
+      "secondary_element": "Illuminated corridor floor and ceiling lights",
+      "tertiary_element": "Distant doorway at the end of the aisle"
+    },
+    "message_clarity": 0.4,
+    "campaign_alignment": 0.6,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clean, high-tech industrial aesthetic",
+      "Strong perspective lines leading the viewer's eye down the corridor",
+      "Professional lighting highlighting the server infrastructure"
+    ],
+    "weaknesses": [
+      "No visible branding or logo",
+      "Lack of text, headline, or call-to-action",
+      "Does not explicitly communicate specific campaign offers or guides without external context"
+    ],
+    "observations": [
+      "The image shows a structured server corridor with perforated flooring",
+      "No text or OCR elements are detected in the visual frame",
+      "Specialized gold-toned hardware units are mounted vertically on the rack frames"
+    ],
+    "uncertainties": [
+      "Exact hardware manufacturer cannot be confirmed visually from this angle",
+      "Purpose of the specific campaign or call-to-action is entirely missing from the creative"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": null,
+    "offer_visibility": null,
+    "distractions": [
+      "None significant, composition is clean and focused"
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+    "asset_sha256": "6caf158879b1636c06a7a09665b487bc46880665ec43348208c4edf8c6ed411b",
+    "prompt_hash": "9feb4330cd7246efbd9b153d052ecf39d2b59cfa29097798709983c1b0fa8844",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

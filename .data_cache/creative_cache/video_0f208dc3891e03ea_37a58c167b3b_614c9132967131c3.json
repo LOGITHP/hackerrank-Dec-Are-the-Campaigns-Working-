@@ -1,0 +1,93 @@
+{
+  "cache_key": {
+    "asset_sha256": "0f208dc3891e03ea92f3716ff3e1435044383fc7f8a93c04929cf004a8ba8824",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "614c9132967131c32098199cc5251ad534a63921b710e9c1c55930163f189094"
+  },
+  "cached_at": "2026-12-13T11:47:21.206397+00:00",
+  "result": {
+    "asset_id": "ad_23:secret-santa-shushing-santa-10s-4489686971290814.mp4",
+    "ad_id": "ad_23",
+    "asset_type": "video",
+    "duration_seconds": 10.0,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 1.44,
+        "scene": "Opening brand title screen",
+        "visual_description": "Cadbury purple background with falling white snowflakes and the Cadbury Secret Santa logo at the center.",
+        "text_overlay": "Search Cadbury Secret Santa",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 1.44,
+        "end_seconds": 5.72,
+        "scene": "Santa peeking in",
+        "visual_description": "An animated paper-craft Santa face enters from the right edge, peeking into the frame next to text overlays.",
+        "text_overlay": "Send a free gift secretly to someone special.\nSearch Cadbury Secret Santa",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 5.72,
+        "end_seconds": 10.0,
+        "scene": "Santa shushing gesture",
+        "visual_description": "Santa centers himself in the frame and holds his finger to his mouth in a shushing gesture against the purple snowfall background.",
+        "text_overlay": "Send a free gift secretly to someone special.\nSearch Cadbury Secret Santa\nUK 18+. Ends 20/12/2026. Daily redemption cap applies. Scan QR code. Max 1 bar p/mobile number. Visit - www.cadbury.co.uk/terms-and-conditions for full T&Cs + privacy notice.",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.7,
+    "message_clarity": 0.9,
+    "product_visibility": 0.4,
+    "cta_visibility": 0.9,
+    "cta_timestamp_seconds": 0.0,
+    "campaign_alignment": 0.8,
+    "creative_strengths": [
+      "Clean, festive visual identity using recognizable Cadbury purple and paper-craft animation style",
+      "Clear value proposition ('Send a free gift secretly')",
+      "Prominent search and action instruction"
+    ],
+    "creative_weaknesses": [
+      "Actual Cadbury chocolate product or packaging is not visually shown in the ad",
+      "Small legal terms and conditions text at the bottom is difficult to read quickly"
+    ],
+    "confidence": 0.95,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "Geortta\u00aeeere",
+      "Search Cadbury Secret Santa",
+      "1K 18++ Ends 20/12/2026. Dallyreeeemptioo cap applless  can  R  odde  Mx bbbr pppmbbl",
+      "1",
+      "Send a free gift",
+      "secretly to",
+      "someone special.",
+      "Georeta\u00aeearee",
+      "1K 18++ Ends 20/12/2026, Dally redemptioo cappapplless Scan  RR codeMMMxx bbarpppbbbbl",
+      "1K 18++ Ends 20/72/2026, Dally eedemption cap applless Scan  RR oodeMMax  bbarpppbbbbl"
+    ],
+    "uncertainties": [
+      "Audio transcript is unavailable to verify any spoken VO or sound effects",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+    "asset_sha256": "0f208dc3891e03ea92f3716ff3e1435044383fc7f8a93c04929cf004a8ba8824",
+    "prompt_hash": "614c9132967131c32098199cc5251ad534a63921b710e9c1c55930163f189094",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      1.44,
+      2.84,
+      4.28,
+      5.72,
+      7.16,
+      8.56,
+      9.96
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "A vibrant Cadbury purple background with animated falling snowflakes and brand logo setting a festive tone.",
+    "closing_frame_summary": "Santa shushing at the camera with clear promotional text and search call-to-action against the purple background."
+  }
+}

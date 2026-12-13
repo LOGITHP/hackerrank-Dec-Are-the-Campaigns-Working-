@@ -1,0 +1,85 @@
+{
+  "cache_key": {
+    "asset_sha256": "0f208dc3891e03ea92f3716ff3e1435044383fc7f8a93c04929cf004a8ba8824",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "3267624e431d9859be52fa31f162080e9c9943bacebbad72f34340531aae3ad4"
+  },
+  "cached_at": "2026-12-13T13:48:06.312006+00:00",
+  "result": {
+    "asset_id": "ad_23:secret-santa-shushing-santa-10s-4489686971290814.mp4",
+    "ad_id": "ad_23",
+    "asset_type": "video",
+    "duration_seconds": 10.0,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 1.44,
+        "scene": "Opening",
+        "visual_description": "Purple background with falling snow animation and Cadbury Secret Santa logo.",
+        "text_overlay": "Search Cadbury Secret Santa",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 1.44,
+        "end_seconds": 9.96,
+        "scene": "Main Content",
+        "visual_description": "Animated Santa character appears from the right, puts a finger to his lips in a 'shushing' gesture, and remains on screen.",
+        "text_overlay": "Send a free gift secretly to someone special. Search Cadbury Secret Santa",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.7,
+    "message_clarity": 0.9,
+    "product_visibility": 0.8,
+    "cta_visibility": 1.0,
+    "cta_timestamp_seconds": 0.0,
+    "campaign_alignment": 0.9,
+    "creative_strengths": [
+      "Clear, concise call to action",
+      "Strong brand identity through color palette",
+      "Playful, thematic animation"
+    ],
+    "creative_weaknesses": [
+      "Lack of audio/voiceover limits engagement",
+      "Small text size for legal disclaimers"
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "Geortta\u00aeeere",
+      "Search Cadbury Secret Santa",
+      "1K 18++ Ends 20/12/2026. Dallyreeeemptioo cap applless  can  R  odde  Mx bbbr pppmbbl",
+      "1",
+      "Send a free gift",
+      "secretly to",
+      "someone special.",
+      "Georeta\u00aeearee",
+      "1K 18++ Ends 20/12/2026, Dally redemptioo cappapplless Scan  RR codeMMMxx bbarpppbbbbl",
+      "1K 18++ Ends 20/72/2026, Dally eedemption cap applless Scan  RR oodeMMax  bbarpppbbbbl"
+    ],
+    "uncertainties": [
+      "Audio content is unavailable, which may contain critical campaign messaging",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+    "asset_sha256": "0f208dc3891e03ea92f3716ff3e1435044383fc7f8a93c04929cf004a8ba8824",
+    "prompt_hash": "3267624e431d9859be52fa31f162080e9c9943bacebbad72f34340531aae3ad4",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      1.44,
+      2.84,
+      4.28,
+      5.72,
+      7.16,
+      8.56,
+      9.96
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "The animation of the Cadbury Secret Santa logo on a festive purple background.",
+    "closing_frame_summary": "Static shot of Santa shushing with the CTA 'Search Cadbury Secret Santa' and legal disclaimers."
+  }
+}

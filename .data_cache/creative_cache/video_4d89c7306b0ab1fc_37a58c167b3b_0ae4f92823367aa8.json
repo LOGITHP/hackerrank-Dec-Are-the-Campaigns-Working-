@@ -1,0 +1,110 @@
+{
+  "cache_key": {
+    "asset_sha256": "4d89c7306b0ab1fcb8847b9d7f18fb6b16f530e39adfe587e215def6095a5378",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "0ae4f92823367aa876ece89a72704c457941e05b1be96b52837a54394e1b4a05"
+  },
+  "cached_at": "2026-12-13T13:46:26.338934+00:00",
+  "result": {
+    "asset_id": "ad_108:get-paid-without-code-956203527035969.mp4",
+    "ad_id": "ad_108",
+    "asset_type": "video",
+    "duration_seconds": 25.9,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 6.4,
+        "scene": "Opening",
+        "visual_description": "Solid purple background transitioning to a screen showing a cursor clicking a plus icon in a dashboard interface.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 6.4,
+        "end_seconds": 7.467,
+        "scene": "Product Setup",
+        "visual_description": "A modal window appears for creating a new product, showing 'Lora.app' and '$15.00 USD'.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 7.467,
+        "end_seconds": 12.933,
+        "scene": "Process Demonstration",
+        "visual_description": "A blank speech bubble appears on a light purple background.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 12.933,
+        "end_seconds": 15.6,
+        "scene": "Notification Sequence",
+        "visual_description": "A series of 'Payment Received!' notifications stack on the screen.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 15.6,
+        "end_seconds": 18.133,
+        "scene": "Notification Sequence",
+        "visual_description": "Continued display of 'Payment Received!' notifications.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 18.133,
+        "end_seconds": 25.9,
+        "scene": "Closing",
+        "visual_description": "Solid purple background with the Stripe logo and CTA.",
+        "text_overlay": "stripe, Get started today",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.4,
+    "message_clarity": 0.7,
+    "product_visibility": 0.6,
+    "cta_visibility": 1.0,
+    "cta_timestamp_seconds": 18.133,
+    "campaign_alignment": 0.8,
+    "creative_strengths": [
+      "Clear, minimalist aesthetic",
+      "Direct demonstration of the 'no-code' value proposition",
+      "Effective use of notification pop-ups to signify success"
+    ],
+    "creative_weaknesses": [
+      "Lack of audio/voiceover makes the hook less engaging",
+      "The middle section (speech bubble) is somewhat abstract and lacks context",
+      "Pacing is slightly slow in the middle"
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "stripe",
+      "Get started today"
+    ],
+    "uncertainties": [
+      "The purpose of the empty speech bubble frame is unclear without audio context",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/stripe/get-paid-without-code-956203527035969.mp4",
+    "asset_sha256": "4d89c7306b0ab1fcb8847b9d7f18fb6b16f530e39adfe587e215def6095a5378",
+    "prompt_hash": "0ae4f92823367aa876ece89a72704c457941e05b1be96b52837a54394e1b4a05",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      6.4,
+      7.467,
+      12.933,
+      15.6,
+      18.133,
+      19.467,
+      25.867
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "The video opens with a simple dashboard interaction, focusing on the ease of adding a product.",
+    "closing_frame_summary": "The final frame displays the Stripe logo centered on a purple background with the text 'Get started today'."
+  }
+}

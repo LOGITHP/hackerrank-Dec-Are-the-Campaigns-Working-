@@ -1,0 +1,72 @@
+{
+  "cache_key": {
+    "asset_sha256": "ed212e2f50c41f0e578bb2216f518f11baaf5faa44a54157422d616297410221",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "d2a2ac1b5afaab17c45b64a0d34814e56c75f4e527082bf6ce84052e2abb3af5"
+  },
+  "cached_at": "2026-12-13T13:59:33.856741+00:00",
+  "result": {
+    "asset_id": "ad_09:apple-watch-series-12-1413050974101019.jpg",
+    "ad_id": "ad_09",
+    "asset_type": "image",
+    "main_subject": "Apple Watch Series 12",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "The most accurate heart rate sensing in a wearable.",
+    "cta": {
+      "text": "Visit http://apple.com/HRAccuracy",
+      "visible": true,
+      "placement": "Bottom center"
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline text",
+      "secondary_element": "Apple Watch Series 12 product imagery",
+      "tertiary_element": "Brand logo and product name"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.8,
+    "visual_quality": 0.95,
+    "strengths": [
+      "Clean, minimalist design consistent with brand identity",
+      "Clear value proposition focused on health tracking",
+      "High-quality product rendering"
+    ],
+    "weaknesses": [
+      "Small, dense disclaimer text at the bottom is difficult to read",
+      "Lack of a strong, actionable button-style CTA"
+    ],
+    "observations": [
+      "The ad highlights the heart rate sensor functionality",
+      "The 'New' badge creates a sense of urgency",
+      "The product is shown from two angles to display both the screen and the sensor array"
+    ],
+    "uncertainties": [
+      "The URL in the OCR text contains a typo ('httpo//apple.comHHAAccrracy') which may be a rendering error or actual text error"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "New",
+      "The most accurate heart rate sensing",
+      "in a wearable.",
+      "62",
+      "WATCH SERIES 12",
+      "Appie Watch Series 12 requires iPhone 11 or later with iOS 27 or latec Apple-conducted study  of",
+      "heart rate accuracy  Juy-Aug  200,  uinn wwerrates commeeccallyaaaaaaable    o  uune 2222.",
+      "Visit httpo//apple.comHHAAccrracy"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Center, below the product image",
+    "offer_visibility": "N/A",
+    "distractions": [
+      "Dense legal disclaimer text at the bottom"
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/target/apple-watch-series-12-1413050974101019.jpg",
+    "asset_sha256": "ed212e2f50c41f0e578bb2216f518f11baaf5faa44a54157422d616297410221",
+    "prompt_hash": "d2a2ac1b5afaab17c45b64a0d34814e56c75f4e527082bf6ce84052e2abb3af5",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "cache_key": {
+    "asset_sha256": "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "250302f36ee83234c23c0fa666dafa9a13182f5cc2750fcc1dcf94f31f8ee29d"
+  },
+  "cached_at": "2026-12-13T13:46:22.418748+00:00",
+  "result": {
+    "asset_id": "ad_85:apparel-first-order-2747340085716616.jpg",
+    "ad_id": "ad_85",
+    "asset_type": "image",
+    "main_subject": "A male model wearing a black Nike polo shirt against a plain light grey background.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Male model wearing the black polo shirt",
+      "secondary_element": "Nike logo on the chest",
+      "tertiary_element": null
+    },
+    "message_clarity": 0.2,
+    "campaign_alignment": 0.3,
+    "visual_quality": 0.9,
+    "strengths": [
+      "High-quality, professional product photography",
+      "Clear visibility of the product and brand logo"
+    ],
+    "weaknesses": [
+      "No text, headline, or call-to-action present",
+      "Does not communicate any specific offer or campaign objective",
+      "Lacks context regarding app-first order incentives"
+    ],
+    "observations": [
+      "The image is a standard e-commerce product shot",
+      "The Nike logo is clearly visible on the left chest of the shirt",
+      "The background is neutral and non-distracting"
+    ],
+    "uncertainties": [
+      "The image does not contain any information related to the specific campaign objectives or PIN-code eligibility mentioned in the context"
+    ],
+    "confidence": 1.0,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Left chest area of the polo shirt",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+    "asset_sha256": "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46",
+    "prompt_hash": "250302f36ee83234c23c0fa666dafa9a13182f5cc2750fcc1dcf94f31f8ee29d",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

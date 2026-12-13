@@ -1,0 +1,67 @@
+{
+  "cache_key": {
+    "asset_sha256": "dfa18a3ed786bd348178ee9d297675d1d49fd56f2c39fdc5e79dc8c2d9e87291",
+    "model_id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "prompt_hash": "133ec72f943985899e22a985561257daf81e252bf55c5ed7be1ae835463227b4"
+  },
+  "cached_at": "2026-12-13T11:16:28.440993+00:00",
+  "result": {
+    "asset_id": "ad_40:iphone-trade-in-1446205074020714.jpg",
+    "ad_id": "ad_40",
+    "asset_type": "image",
+    "main_subject": "Two iPhones displayed side by side, one showing the rear with camera system and one showing the front screen",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "iPhone rear with triple camera array and Apple logo",
+      "secondary_element": "iPhone front display with notch",
+      "tertiary_element": null
+    },
+    "message_clarity": 0.0,
+    "campaign_alignment": 0.0,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clean product photography",
+      "Clear device visibility",
+      "Professional studio lighting",
+      "Uncluttered white background"
+    ],
+    "weaknesses": [
+      "No visible headline or copy",
+      "No call-to-action",
+      "No trade-in messaging despite campaign context",
+      "No pricing or offer details"
+    ],
+    "observations": [
+      "Image shows two iPhones against a white background",
+      "Left device shows rear with Apple logo and triple camera system",
+      "Right device shows front screen with notch and abstract wallpaper",
+      "No text overlays detected in the image",
+      "No branding beyond the product logo itself"
+    ],
+    "uncertainties": [
+      "Specific iPhone model generation not identifiable from image alone",
+      "Whether text elements exist outside the visible frame"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Center of left phone back",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "asset_path": "media/apple/iphone-trade-in-1446205074020714.jpg",
+    "asset_sha256": "dfa18a3ed786bd348178ee9d297675d1d49fd56f2c39fdc5e79dc8c2d9e87291",
+    "prompt_hash": "133ec72f943985899e22a985561257daf81e252bf55c5ed7be1ae835463227b4",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

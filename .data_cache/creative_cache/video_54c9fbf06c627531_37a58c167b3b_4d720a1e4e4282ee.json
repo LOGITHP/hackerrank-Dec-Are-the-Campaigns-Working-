@@ -1,0 +1,95 @@
+{
+  "cache_key": {
+    "asset_sha256": "54c9fbf06c627531fa7a4b52a754c8ad416efc8b4ed2190eb8fdc20a3f2db9da",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "4d720a1e4e4282ee36ceaaa6bd1e771b7a07a8c7455ff4b28bedd7f19d744a54"
+  },
+  "cached_at": "2026-12-13T13:32:28.335642+00:00",
+  "result": {
+    "asset_id": "ad_194:fold8-quick-share-2640137879781161.mp4",
+    "ad_id": "ad_194",
+    "asset_type": "video",
+    "duration_seconds": 15.015,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 3.0,
+        "scene": "Introduction",
+        "visual_description": "A woman and a man are sitting on a blue couch in a living room setting.",
+        "text_overlay": "SAMSUNG presents",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 3.0,
+        "end_seconds": 7.1,
+        "scene": "Product Demonstration",
+        "visual_description": "Close-up of the woman holding a Samsung Galaxy Fold8, showing the screen interface.",
+        "text_overlay": "12:45",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 7.1,
+        "end_seconds": 11.3,
+        "scene": "Feature Highlight",
+        "visual_description": "Close-up of the device screen showing the Quick Share interface with a photo of the two people.",
+        "text_overlay": "Quick Share",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 11.3,
+        "end_seconds": 15.0,
+        "scene": "Closing",
+        "visual_description": "The man is shown, followed by a final black screen with the Samsung logo.",
+        "text_overlay": "SAMSUNG",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.6,
+    "message_clarity": 0.9,
+    "product_visibility": 1.0,
+    "cta_visibility": 0.0,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.8,
+    "creative_strengths": [
+      "Clear demonstration of the Quick Share feature",
+      "High-quality product shots",
+      "Concise visual storytelling"
+    ],
+    "creative_weaknesses": [
+      "Lack of a clear call-to-action (CTA)",
+      "No audio transcript provided to evaluate spoken messaging",
+      "Generic lifestyle setting"
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "SAMSUNG",
+      "presents",
+      "12:45"
+    ],
+    "uncertainties": [
+      "Audio content is unavailable, making it impossible to evaluate the effectiveness of the spoken message or voiceover.",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+    "asset_sha256": "54c9fbf06c627531fa7a4b52a754c8ad416efc8b4ed2190eb8fdc20a3f2db9da",
+    "prompt_hash": "4d720a1e4e4282ee36ceaaa6bd1e771b7a07a8c7455ff4b28bedd7f19d744a54",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      3.003,
+      3.754,
+      7.174,
+      7.841,
+      10.677,
+      11.345,
+      14.973
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "The video opens with a lifestyle shot of two people on a couch, establishing a relatable context for the product.",
+    "closing_frame_summary": "The video ends with a simple, branded black screen featuring the Samsung logo."
+  }
+}

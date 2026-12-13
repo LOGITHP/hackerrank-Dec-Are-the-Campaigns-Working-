@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "asset_sha256": "54c9fbf06c627531fa7a4b52a754c8ad416efc8b4ed2190eb8fdc20a3f2db9da",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "81219ecaa09e89cb99592ae0311d5661bbfd29c8710e4cb8b8d3e1a6cfaf7f54"
+  },
+  "cached_at": "2026-12-13T11:31:54.277718+00:00",
+  "result": {
+    "asset_id": "ad_42:fold8-quick-share-2640137879781161.mp4",
+    "ad_id": "ad_42",
+    "asset_type": "video",
+    "duration_seconds": 15.015,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 3.003,
+        "scene": "Opening",
+        "visual_description": "People sitting on a blue sofa in a living room, with text overlay SAMSUNG presents.",
+        "text_overlay": "SAMSUNG presents",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 3.003,
+        "end_seconds": 3.754,
+        "scene": "Character focus",
+        "visual_description": "Close up of a woman with dark curly hair on the couch.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 3.754,
+        "end_seconds": 7.174,
+        "scene": "Conversation",
+        "visual_description": "Cut to different people reacting and talking in the living room.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 7.174,
+        "end_seconds": 7.841,
+        "scene": "Product interaction",
+        "visual_description": "A woman holding and interacting with a folding smartphone (Samsung Fold8) showing the home screen with time 12:45.",
+        "text_overlay": "12:45",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 7.841,
+        "end_seconds": 10.677,
+        "scene": "Feature demonstration",
+        "visual_description": "The folding phone opened up, displaying a photo and the text Quick Share on screen.",
+        "text_overlay": "Quick Share",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 10.677,
+        "end_seconds": 11.345,
+        "scene": "Reaction",
+        "visual_description": "A shirtless man reacting on the sofa.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 11.345,
+        "end_seconds": 15.015,
+        "scene": "Closing",
+        "visual_description": "Black screen with the SAMSUNG logo centered.",
+        "text_overlay": "SAMSUNG",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.6,
+    "message_clarity": 0.7,
+    "product_visibility": 0.8,
+    "cta_visibility": 0.0,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.6,
+    "creative_strengths": [
+      "Clean product demonstration of Quick Share and foldable form factor",
+      "High production quality with realistic lifestyle setting",
+      "Clear branding at both opening and closing"
+    ],
+    "creative_weaknesses": [
+      "No spoken transcript or clear audio context provided",
+      "Lacks an explicit call-to-action (CTA)",
+      "Short runtime makes complex feature communication brief"
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "SAMSUNG",
+      "presents",
+      "12:45"
+    ],
+    "uncertainties": [
+      "Audio transcript is unavailable, making it difficult to evaluate spoken messaging and exact value proposition.",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+    "asset_sha256": "54c9fbf06c627531fa7a4b52a754c8ad416efc8b4ed2190eb8fdc20a3f2db9da",
+    "prompt_hash": "81219ecaa09e89cb99592ae0311d5661bbfd29c8710e4cb8b8d3e1a6cfaf7f54",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      3.003,
+      3.754,
+      7.174,
+      7.841,
+      10.677,
+      11.345,
+      14.973
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "SAMSUNG presents introductory text over a living room scene with people on a sofa.",
+    "closing_frame_summary": "Solid black screen featuring the white SAMSUNG logo."
+  }
+}

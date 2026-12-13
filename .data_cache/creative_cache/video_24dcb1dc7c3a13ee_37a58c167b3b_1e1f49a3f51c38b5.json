@@ -1,0 +1,125 @@
+{
+  "cache_key": {
+    "asset_sha256": "24dcb1dc7c3a13ee9bc232efc0e5181a6590c9436124182ac2cc628a6a5a3317",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "1e1f49a3f51c38b583afca6232ec89b92080e8522a389c636ec084ba127c7eea"
+  },
+  "cached_at": "2026-12-13T13:53:41.709233+00:00",
+  "result": {
+    "asset_id": "ad_51:calico-critters-country-home-1589523562945412.mp4",
+    "ad_id": "ad_51",
+    "asset_type": "video",
+    "duration_seconds": 30.0,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 7.52,
+        "scene": "Product reveal",
+        "visual_description": "A blurred shot of the Calico Critters Red Roof Country Home, transitioning to a clear view of a child playing with the dollhouse.",
+        "text_overlay": "Calico Critters",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 7.52,
+        "end_seconds": 12.48,
+        "scene": "Character interaction",
+        "visual_description": "Close-up of various Calico Critter figures holding small gift boxes in a snowy, festive setting.",
+        "text_overlay": "Each set sold separately.",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 12.48,
+        "end_seconds": 15.04,
+        "scene": "Play scene",
+        "visual_description": "Figures are arranged inside the dollhouse near a miniature Christmas tree and piano.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 15.04,
+        "end_seconds": 21.44,
+        "scene": "Full house display",
+        "visual_description": "Wide shot of the fully furnished Red Roof Country Home with multiple figures inside.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 21.44,
+        "end_seconds": 22.72,
+        "scene": "Child reaction",
+        "visual_description": "A young girl smiling while holding a Calico Critter figure.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 22.72,
+        "end_seconds": 25.92,
+        "scene": "Product packaging",
+        "visual_description": "The product box is displayed against a festive background.",
+        "text_overlay": "Red Roof Country Home Gift Set~Secret Attic Playroom~",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 25.92,
+        "end_seconds": 30.0,
+        "scene": "Closing branding",
+        "visual_description": "Final product shot with branding and logo.",
+        "text_overlay": "EPOCH",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.6,
+    "message_clarity": 0.9,
+    "product_visibility": 1.0,
+    "cta_visibility": 0.0,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.7,
+    "creative_strengths": [
+      "Strong festive theme aligns with gift-giving season",
+      "Clear product demonstration",
+      "High-quality close-ups of figures and accessories"
+    ],
+    "creative_weaknesses": [
+      "No explicit call to action",
+      "Lack of audio makes it difficult to gauge emotional engagement",
+      "No clear path to purchase"
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "Calico Critters\u00ae",
+      "R",
+      "\u00ae",
+      "Red Roof Country Home Gift Set~Seeret Attie Plagroom-",
+      "Ensemble eadeau Maison de campagne au toit rouge",
+      "~Salle de jeux secr\u00e8te du grenier~",
+      "Sylvosion Fomilies",
+      "Rod Roct Country Home",
+      "EPOCH"
+    ],
+    "uncertainties": [
+      "Audio transcript is unavailable, which may impact the overall effectiveness of the messaging",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+    "asset_sha256": "24dcb1dc7c3a13ee9bc232efc0e5181a6590c9436124182ac2cc628a6a5a3317",
+    "prompt_hash": "1e1f49a3f51c38b583afca6232ec89b92080e8522a389c636ec084ba127c7eea",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      7.52,
+      12.48,
+      15.04,
+      21.44,
+      22.72,
+      25.92,
+      29.96
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "The video opens with a soft-focus reveal of the dollhouse, transitioning quickly to a child interacting with the product.",
+    "closing_frame_summary": "The final frame displays the product packaging for the 'Red Roof Country Home Gift Set' with the brand logo and 'EPOCH' branding."
+  }
+}

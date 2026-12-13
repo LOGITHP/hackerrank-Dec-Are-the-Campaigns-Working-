@@ -1,0 +1,65 @@
+{
+  "cache_key": {
+    "asset_sha256": "05e4be2f1dbec68878f5411224639ada6a65303067f853fdf3c183b93ec07953",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "91c26732a2b3042b2f24ef05ca9b60d8066e375fe454d907aa81436716a16de6"
+  },
+  "cached_at": "2026-12-13T13:55:58.473937+00:00",
+  "result": {
+    "asset_id": "ad_33:stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+    "ad_id": "ad_33",
+    "asset_type": "image",
+    "main_subject": "A person holding a maroon-colored smartphone case",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Maroon smartphone case",
+      "secondary_element": "Person's hands and torso",
+      "tertiary_element": "Brand logo on the case"
+    },
+    "message_clarity": 0.4,
+    "campaign_alignment": 0.3,
+    "visual_quality": 0.9,
+    "strengths": [
+      "High-quality, professional photography",
+      "Clean aesthetic",
+      "Clear product focus"
+    ],
+    "weaknesses": [
+      "No call to action",
+      "No headline or text to guide the user",
+      "Does not address the campaign objective of checking phone model compatibility"
+    ],
+    "observations": [
+      "The brand logo 'DX' is visible on the bottom corner of the phone case",
+      "The person is wearing professional attire",
+      "The image is a lifestyle shot focusing on the product's color and finish"
+    ],
+    "uncertainties": [
+      "The specific phone model is not explicitly stated in the image",
+      "The brand identity beyond the 'DX' logo is not explicitly stated"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "DX"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Bottom corner of the phone case",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+    "asset_sha256": "05e4be2f1dbec68878f5411224639ada6a65303067f853fdf3c183b93ec07953",
+    "prompt_hash": "91c26732a2b3042b2f24ef05ca9b60d8066e375fe454d907aa81436716a16de6",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

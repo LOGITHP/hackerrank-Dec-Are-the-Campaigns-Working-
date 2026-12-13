@@ -1,0 +1,64 @@
+{
+  "cache_key": {
+    "asset_sha256": "fe24acda3831e505153c723d89e9e56fa6adddc9e090254ba65a2d2d8404466b",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "5b4ddfbf2fecd998d346df0499623c70f81cc09b644bb8fb395dccb4550d9029"
+  },
+  "cached_at": "2026-12-13T11:40:48.094424+00:00",
+  "result": {
+    "asset_id": "ad_75:discover-kangoo-28046608111677272.jpg",
+    "ad_id": "ad_75",
+    "asset_type": "image",
+    "main_subject": "A white Renault Kangoo Van positioned centrally in a studio setting",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "RENAULT KANGOO VAN",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Renault Kangoo Van",
+      "secondary_element": "RENAULT KANGOO VAN headline text",
+      "tertiary_element": "Renault diamond logo in bottom right"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.8,
+    "visual_quality": 0.85,
+    "strengths": [
+      "Clean and professional studio lighting",
+      "Clear product visibility",
+      "Strong brand presence with multiple logo placements"
+    ],
+    "weaknesses": [
+      "Lack of a clear call to action",
+      "No promotional offer or pricing details visible"
+    ],
+    "observations": [
+      "The vehicle is white with black bumper accents",
+      "Background is a minimalist gradient from white to dark grey"
+    ],
+    "uncertainties": [
+      "Exact trim level cannot be confirmed visually beyond standard features"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "RENAULT",
+      "KANGOO VAN",
+      "KANGOO ANN"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Bottom right corner and on the vehicle's front grille",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+    "asset_sha256": "fe24acda3831e505153c723d89e9e56fa6adddc9e090254ba65a2d2d8404466b",
+    "prompt_hash": "5b4ddfbf2fecd998d346df0499623c70f81cc09b644bb8fb395dccb4550d9029",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

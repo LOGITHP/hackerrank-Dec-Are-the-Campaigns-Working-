@@ -1,0 +1,79 @@
+{
+  "cache_key": {
+    "asset_sha256": "bc48b62056e162a1f0544210309bbb1f4ee10de0aa98268d96493ab2a8e10dac",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "7b82ae17df600764348392713f046363b8ba4db231ed2ab74097c48454f32f39"
+  },
+  "cached_at": "2026-12-13T13:39:20.680577+00:00",
+  "result": {
+    "asset_id": "ad_101:tiramisu-teas-1-1714832280077078-02.jpg",
+    "ad_id": "ad_101",
+    "asset_type": "image",
+    "main_subject": "Two CHAGEE tea beverages presented in a polaroid-style frame with descriptive labels.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The two tea beverages in the central polaroid frame",
+      "secondary_element": "The CHAGEE logo at the top",
+      "tertiary_element": "The descriptive text labels for the drinks"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.6,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clean, minimalist aesthetic",
+      "Clear product differentiation",
+      "High-quality product photography",
+      "Effective use of annotations to explain ingredients"
+    ],
+    "weaknesses": [
+      "Lack of a clear call-to-action",
+      "No promotional offer or incentive visible",
+      "No clear path to purchase or store location information"
+    ],
+    "observations": [
+      "The ad functions as a product menu or educational piece rather than a direct response ad",
+      "The brand logo is prominently placed at the top center",
+      "The text uses a handwritten style font for annotations",
+      "The background is a neutral, textured off-white"
+    ],
+    "uncertainties": [
+      "The specific campaign objective is not supported by any visible text or offer",
+      "The text 'tearamisu' appears to be a stylized brand-specific spelling of 'tiramisu'"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "CHAGEE",
+      "1",
+      "Otairamiou matcha Satte",
+      "(earthy, creamy. smooth)",
+      "tiraniou base",
+      "2",
+      "matcha tea base",
+      "dilky cap",
+      "\u00a9tearamioa matcha fatte",
+      "with Cap",
+      "(layered. creamy, indulgent)"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top center",
+    "offer_visibility": "None",
+    "distractions": [
+      "None"
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+    "asset_sha256": "bc48b62056e162a1f0544210309bbb1f4ee10de0aa98268d96493ab2a8e10dac",
+    "prompt_hash": "7b82ae17df600764348392713f046363b8ba4db231ed2ab74097c48454f32f39",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "cache_key": {
+    "asset_sha256": "c1a24b1e5c84ac351dd72523cd33c556bc1c53755c5777cd244c6b90b0cf2643",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "64e9bf0253b9e133bdaf52d63193bbd3f4bb4714f812654bcea27f97d7c948f7"
+  },
+  "cached_at": "2026-12-13T11:47:03.320627+00:00",
+  "result": {
+    "asset_id": "ad_92:air-monarch-on-and-off-field-1362780035846833.jpg",
+    "ad_id": "ad_92",
+    "asset_type": "image",
+    "main_subject": "A white Nike Air Monarch IV sneaker shown from the side against a plain white background.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The Nike Air Monarch IV sneaker",
+      "secondary_element": "The Nike swoosh logo on the side",
+      "tertiary_element": "The 'AIR' text on the heel"
+    },
+    "message_clarity": 0.8,
+    "campaign_alignment": 0.7,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clean product isolation with a professional studio shot",
+      "Clear brand visibility via the iconic swoosh"
+    ],
+    "weaknesses": [
+      "Lacks a headline, CTA, or any promotional copy",
+      "Very minimal design with no contextual background"
+    ],
+    "observations": [
+      "The shoe is white with navy blue accents.",
+      "The word 'AIR' is visible on the midsole and partial text 'RCH' and 'AIR' on the tongue based on OCR."
+    ],
+    "uncertainties": [
+      "Exact model variant details beyond visual recognition",
+      "Intended landing page or campaign call to action"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "RCH",
+      "AIR"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Nike swoosh prominently placed on the side of the shoe",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+    "asset_sha256": "c1a24b1e5c84ac351dd72523cd33c556bc1c53755c5777cd244c6b90b0cf2643",
+    "prompt_hash": "64e9bf0253b9e133bdaf52d63193bbd3f4bb4714f812654bcea27f97d7c948f7",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

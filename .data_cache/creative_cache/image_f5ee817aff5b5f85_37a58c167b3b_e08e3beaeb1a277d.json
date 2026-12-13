@@ -1,0 +1,66 @@
+{
+  "cache_key": {
+    "asset_sha256": "f5ee817aff5b5f85ed1ec9e50216cd99e9d1e5ef70a92f80224cd283325d1f22",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "e08e3beaeb1a277d35606ce3fd8d61cacdda4b68f56c237785abc65941128e76"
+  },
+  "cached_at": "2026-12-13T12:09:58.727545+00:00",
+  "result": {
+    "asset_id": "ad_153:stack-leatherette-fit-and-finish-2566306807184176-04.jpg",
+    "ad_id": "ad_153",
+    "asset_type": "image",
+    "main_subject": "Close-up of a smartphone camera module protected by a tan leatherette case.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "Elevated Protection",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Smartphone camera module and case bezel",
+      "secondary_element": "Headline text",
+      "tertiary_element": "Brand logo"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.7,
+    "visual_quality": 0.95,
+    "strengths": [
+      "High-quality, clean product photography",
+      "Clear focus on the specific product feature (raised bezel)",
+      "Minimalist aesthetic aligns with premium branding"
+    ],
+    "weaknesses": [
+      "Lack of a clear call-to-action",
+      "Does not showcase color variety as requested in the campaign context",
+      "No context of the full product design"
+    ],
+    "observations": [
+      "The image focuses exclusively on the camera protection feature.",
+      "The brand logo 'DX' is placed in the top right corner.",
+      "The text 'Raised Camera Bezel For Everyday Protection' provides functional context."
+    ],
+    "uncertainties": [
+      "Whether this specific image is sufficient to drive the 'success' metric defined in the campaign context without additional color variety shots."
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "Elevated Protection",
+      "DX",
+      "Raised Camera Bezel For Everyday Protection."
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top right",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg",
+    "asset_sha256": "f5ee817aff5b5f85ed1ec9e50216cd99e9d1e5ef70a92f80224cd283325d1f22",
+    "prompt_hash": "e08e3beaeb1a277d35606ce3fd8d61cacdda4b68f56c237785abc65941128e76",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

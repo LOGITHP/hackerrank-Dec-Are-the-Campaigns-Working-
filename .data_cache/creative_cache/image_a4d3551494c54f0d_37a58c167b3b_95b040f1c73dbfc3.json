@@ -1,0 +1,81 @@
+{
+  "cache_key": {
+    "asset_sha256": "a4d3551494c54f0db28d09441429f55cd8dd47d4da786a878d9c89125c7fbd53",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "95b040f1c73dbfc34673f87cde0c647d065de4f006966b18a4feabf9efceb6b8"
+  },
+  "cached_at": "2026-12-13T14:10:09.300517+00:00",
+  "result": {
+    "asset_id": "ad_55:ai-spend-visibility-29895819873336825.jpg",
+    "ad_id": "ad_55",
+    "asset_type": "image",
+    "main_subject": "A digital dashboard interface showing AI token spend analytics.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "AI spend changed. Know why.",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline text",
+      "secondary_element": "Dashboard UI mockup",
+      "tertiary_element": "Ramp logo"
+    },
+    "message_clarity": 0.95,
+    "campaign_alignment": 0.85,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clean, minimalist design",
+      "Clear value proposition",
+      "High readability of text",
+      "Professional aesthetic"
+    ],
+    "weaknesses": [
+      "Lack of a clear call-to-action button",
+      "No explicit offer or incentive visible"
+    ],
+    "observations": [
+      "The ad focuses on the 'AI token spend' feature of the Ramp platform.",
+      "The UI mockup shows specific metrics like 'Total spend' and 'Price per million tokens'.",
+      "The background is a soft, out-of-focus gradient.",
+      "The logo is placed in the top left corner."
+    ],
+    "uncertainties": [
+      "The specific 'visual cue' required for the demo push is not explicitly labeled as a button or interactive element, though the UI elements are clearly the focus."
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "ramp",
+      "Al spend changed. Know why.",
+      "Trace changes by provider and model.",
+      "Cursor",
+      "$1,090",
+      "Insights",
+      "Al token spend",
+      "2.46B",
+      "Overview",
+      "Briefing",
+      "API keys",
+      "People",
+      "Output tokens",
+      "Total spend",
+      "Price per million tokens",
+      "$106K\u2192",
+      "$9.51\u2192"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top left",
+    "offer_visibility": "None",
+    "distractions": [],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+    "asset_sha256": "a4d3551494c54f0db28d09441429f55cd8dd47d4da786a878d9c89125c7fbd53",
+    "prompt_hash": "95b040f1c73dbfc34673f87cde0c647d065de4f006966b18a4feabf9efceb6b8",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

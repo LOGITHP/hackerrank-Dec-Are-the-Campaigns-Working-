@@ -1,0 +1,65 @@
+{
+  "cache_key": {
+    "asset_sha256": "7999716b2a3f99e5164a14b123ecd51f92bcbd6ee43fb1a3d0a50b5bf7928cb3",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "a8c090b3754cdf25133c976d71ce5257fa76152cdb89ccea33cd293834739439"
+  },
+  "cached_at": "2026-12-13T12:09:51.797765+00:00",
+  "result": {
+    "asset_id": "ad_33:stack-leatherette-fit-and-finish-2566306807184176-07.jpg",
+    "ad_id": "ad_33",
+    "asset_type": "image",
+    "main_subject": "Stack leatherette phone cases and modular accessories in various colors",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "Do More With Stack",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The suspended beige phone case with a green lanyard",
+      "secondary_element": "The lineup of colorful phone cases and accessories on the surface",
+      "tertiary_element": "Headline text in the top left corner"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.7,
+    "visual_quality": 0.95,
+    "strengths": [
+      "Clean, minimalist studio lighting and professional product arrangement",
+      "Clear display of modular customization and color variety",
+      "Strong brand logo placement in the top right"
+    ],
+    "weaknesses": [
+      "Lack of an explicit call-to-action (CTA) text",
+      "Does not explicitly address return-window or retention details required for the specific cost-per-outcome case"
+    ],
+    "observations": [
+      "Multiple phone cases shown in blue, red, beige, and black",
+      "Includes modular accessories like a green strap/lanyard, stands, and cardholders",
+      "OCR text includes 'Do More With Stack', 'DX', and 'Mix. Match. Make It Yours!'"
+    ],
+    "uncertainties": [
+      "Exact leatherette material texture is hard to fully verify visually without close-up inspection"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "Do More With Stack",
+      "DX",
+      "Mix. Match. Make It Yours!"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top right corner",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg",
+    "asset_sha256": "7999716b2a3f99e5164a14b123ecd51f92bcbd6ee43fb1a3d0a50b5bf7928cb3",
+    "prompt_hash": "a8c090b3754cdf25133c976d71ce5257fa76152cdb89ccea33cd293834739439",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

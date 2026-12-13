@@ -1,0 +1,125 @@
+{
+  "cache_key": {
+    "asset_sha256": "9ca1992e45a042047f27da99b46e4973bcd38536222882194b446ad2dce296df",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "77d5b8e7a576a09c47482111854e073d98dc1f5fb6c5f945378ce286b40fbbe9"
+  },
+  "cached_at": "2026-12-13T13:42:49.583548+00:00",
+  "result": {
+    "asset_id": "ad_107:share-a-payment-link-1683921193299585.mp4",
+    "ad_id": "ad_107",
+    "asset_type": "video",
+    "duration_seconds": 46.296,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 11.512,
+        "scene": "Talking head introduction",
+        "visual_description": "A man wearing a cap and glasses speaks directly to the camera.",
+        "text_overlay": "I WAS",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 11.512,
+        "end_seconds": 17.267,
+        "scene": "Product interface demonstration",
+        "visual_description": "Screen recording of a Stripe dashboard showing product creation and payment link setup.",
+        "text_overlay": "THE CLIENT",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 17.267,
+        "end_seconds": 23.023,
+        "scene": "Product interface demonstration",
+        "visual_description": "Screen recording showing a 'Book a Consultation' payment link interface.",
+        "text_overlay": "Helping Businesses Leverage AI & Automation to Scale Winning Ad Campaigns",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 23.023,
+        "end_seconds": 26.026,
+        "scene": "Product interface demonstration",
+        "visual_description": "Screen recording of a payment method selection screen.",
+        "text_overlay": "PREFER",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 26.026,
+        "end_seconds": 33.033,
+        "scene": "Product interface demonstration",
+        "visual_description": "Screen recording of a Stripe dashboard overview.",
+        "text_overlay": "DASHBOARD",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 33.033,
+        "end_seconds": 35.035,
+        "scene": "Talking head",
+        "visual_description": "The man continues speaking to the camera.",
+        "text_overlay": "FROM",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 35.035,
+        "end_seconds": 46.255,
+        "scene": "Talking head and closing",
+        "visual_description": "The man continues speaking, followed by the Stripe logo on a white background.",
+        "text_overlay": "RECEIVING",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.6,
+    "message_clarity": 0.7,
+    "product_visibility": 0.9,
+    "cta_visibility": 0.4,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.8,
+    "creative_strengths": [
+      "Clear demonstration of the product interface",
+      "Direct-to-camera personal connection",
+      "Relevant professional context"
+    ],
+    "creative_weaknesses": [
+      "Lack of clear call to action",
+      "No audio transcript makes the narrative difficult to follow",
+      "Text overlays are fragmented and lack context"
+    ],
+    "confidence": 0.8,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "WAS",
+      "Today",
+      "6418:00",
+      "Your everview",
+      "AGA05.00",
+      "#14479:30",
+      "DASHBOARD",
+      "stripe"
+    ],
+    "uncertainties": [
+      "The lack of audio transcript makes it difficult to confirm the exact narrative flow",
+      "The purpose of the text overlays is unclear without audio",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+    "asset_sha256": "9ca1992e45a042047f27da99b46e4973bcd38536222882194b446ad2dce296df",
+    "prompt_hash": "77d5b8e7a576a09c47482111854e073d98dc1f5fb6c5f945378ce286b40fbbe9",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      11.512,
+      17.267,
+      23.023,
+      26.026,
+      33.033,
+      35.035,
+      46.255
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "A man speaking directly to the camera about a client experience.",
+    "closing_frame_summary": "The Stripe logo appears on a white background."
+  }
+}

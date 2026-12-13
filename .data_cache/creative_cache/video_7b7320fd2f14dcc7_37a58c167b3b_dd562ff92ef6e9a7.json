@@ -1,0 +1,110 @@
+{
+  "cache_key": {
+    "asset_sha256": "7b7320fd2f14dcc723438f5b8254759cc2cc4be4d7c6f519fd823e148af2f990",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "dd562ff92ef6e9a72029c381ef05a3be4a6818f4a67ccc325499c9ec04ecc7da"
+  },
+  "cached_at": "2026-12-13T11:31:47.857799+00:00",
+  "result": {
+    "asset_id": "ad_41:fold8-keep-group-chats-1127073049896464.mp4",
+    "ad_id": "ad_41",
+    "asset_type": "video",
+    "duration_seconds": 15.015,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 3.754,
+        "scene": "Introduction",
+        "visual_description": "A woman speaking in a living room setting with text overlay 'SAMSUNG presents'",
+        "text_overlay": "SAMSUNG presents",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 3.754,
+        "end_seconds": 6.757,
+        "scene": "Dialogue",
+        "visual_description": "A man speaking in a living room setting with fine legal text overlay at the bottom",
+        "text_overlay": "Availability of RCS and features may vary by device model, region and carrier...",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 6.757,
+        "end_seconds": 9.843,
+        "scene": "Product interaction",
+        "visual_description": "A man holding and discussing a Samsung phone device",
+        "text_overlay": "Availability of RCS and features may vary by device model, region and carrier...",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 9.843,
+        "end_seconds": 12.262,
+        "scene": "Product reveal",
+        "visual_description": "Two men on a blue sofa, one handing a white phone to the other",
+        "text_overlay": "Availability of RCS and features may vary by device model, region and carrier...",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 12.262,
+        "end_seconds": 14.973,
+        "scene": "Product showcase",
+        "visual_description": "Close-up of Galaxy Z Fold8 Ultra and Fold8 devices on a wooden table with text overlay",
+        "text_overlay": "The all-new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 14.973,
+        "end_seconds": 15.015,
+        "scene": "Closing",
+        "visual_description": "Samsung logo on a solid black background",
+        "text_overlay": "SAMSUNG",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.7,
+    "message_clarity": 0.85,
+    "product_visibility": 0.9,
+    "cta_visibility": 0.0,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.8,
+    "creative_strengths": [
+      "Clean product display at the end",
+      "Relatable conversational framing",
+      "Clear branding throughout"
+    ],
+    "creative_weaknesses": [
+      "Dense legal disclaimer text is difficult to read",
+      "No explicit call to action or purchase instruction"
+    ],
+    "confidence": 0.95,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "SAMSUNG",
+      "presents",
+      "in"
+    ],
+    "uncertainties": [
+      "Audio transcript was unavailable, relying entirely on visual and OCR data",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+    "asset_sha256": "7b7320fd2f14dcc723438f5b8254759cc2cc4be4d7c6f519fd823e148af2f990",
+    "prompt_hash": "dd562ff92ef6e9a72029c381ef05a3be4a6818f4a67ccc325499c9ec04ecc7da",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      3.754,
+      6.757,
+      7.508,
+      9.843,
+      11.261,
+      12.262,
+      14.973
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "A woman talking directly to the camera in a living room setup under 'Samsung presents'",
+    "closing_frame_summary": "The Samsung logo centered on a solid black background"
+  }
+}

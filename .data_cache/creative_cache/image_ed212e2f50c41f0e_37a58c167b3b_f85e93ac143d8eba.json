@@ -1,0 +1,69 @@
+{
+  "cache_key": {
+    "asset_sha256": "ed212e2f50c41f0e578bb2216f518f11baaf5faa44a54157422d616297410221",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "f85e93ac143d8eba4895cd009e604a925dd3d2cc20f22f97418eaf095e9283cf"
+  },
+  "cached_at": "2026-12-13T11:46:29.883504+00:00",
+  "result": {
+    "asset_id": "ad_09:apple-watch-series-12-1413050974101019.jpg",
+    "ad_id": "ad_09",
+    "asset_type": "image",
+    "main_subject": "Apple Watch Series 12",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "The most accurate heart rate sensing in a wearable.",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline text: The most accurate heart rate sensing in a wearable.",
+      "secondary_element": "Two Apple Watch Series 12 devices showing heart rate UI and green sensor",
+      "tertiary_element": "Apple Watch Series 12 logo and small disclaimer text at the bottom"
+    },
+    "message_clarity": 0.95,
+    "campaign_alignment": 0.85,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clean, minimalist Apple design aesthetic",
+      "Clear value proposition focused on health/heart rate accuracy",
+      "Strong product imagery showing both front display and rear sensor"
+    ],
+    "weaknesses": [
+      "No explicit call to action (CTA) text present"
+    ],
+    "observations": [
+      "Red 'New' tag at the very top",
+      "Two watches displayed at an angle to showcase features",
+      "Legal disclaimer text at the bottom in small font"
+    ],
+    "uncertainties": [
+      "Exact release date or pricing details are not shown"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "New",
+      "The most accurate heart rate sensing",
+      "in a wearable.",
+      "62",
+      "WATCH SERIES 12",
+      "Appie Watch Series 12 requires iPhone 11 or later with iOS 27 or latec Apple-conducted study  of",
+      "heart rate accuracy  Juy-Aug  200,  uinn wwerrates commeeccallyaaaaaaable    o  uune 2222.",
+      "Visit httpo//apple.comHHAAccrracy"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Centered below the product imagery, reading Apple Watch Series 12",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/target/apple-watch-series-12-1413050974101019.jpg",
+    "asset_sha256": "ed212e2f50c41f0e578bb2216f518f11baaf5faa44a54157422d616297410221",
+    "prompt_hash": "f85e93ac143d8eba4895cd009e604a925dd3d2cc20f22f97418eaf095e9283cf",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

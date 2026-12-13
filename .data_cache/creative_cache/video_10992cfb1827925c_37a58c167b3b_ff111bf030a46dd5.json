@@ -1,0 +1,124 @@
+{
+  "cache_key": {
+    "asset_sha256": "10992cfb1827925cf34289d6e01a79e6822657451ac396ec366e75e441a21367",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "ff111bf030a46dd50c4e3fe3b5db805514e92ce35498437d5bd0d0be15565bd2"
+  },
+  "cached_at": "2026-12-13T11:57:08.732003+00:00",
+  "result": {
+    "asset_id": "ad_207:demo-first-review-1533986461599660.mp4",
+    "ad_id": "ad_207",
+    "asset_type": "video",
+    "duration_seconds": 26.36,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 3.754,
+        "scene": "Man speaking in front of a laptop and chalkboard",
+        "visual_description": "A man wearing a dark sweater sits at a wooden table in front of a closed laptop, gesturing and talking directly to the camera in a room with framed pictures and a chalkboard in the background.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 3.754,
+        "end_seconds": 6.632,
+        "scene": "Close-up of the man speaking",
+        "visual_description": "A closer shot focusing on the man's face and upper body as he continues speaking and expressing reactions.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 6.632,
+        "end_seconds": 13.138,
+        "scene": "Medium shot of the man speaking",
+        "visual_description": "The camera angle cuts back slightly, capturing the man maintaining a conversational posture and talking.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 13.138,
+        "end_seconds": 15.766,
+        "scene": "Medium shot with laptop visible",
+        "visual_description": "The man turns slightly while speaking behind the closed laptop computer on the desk.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 15.766,
+        "end_seconds": 19.77,
+        "scene": "Close-up profile shot",
+        "visual_description": "Tight frame on the man as he pauses and talks.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 19.77,
+        "end_seconds": 23.398,
+        "scene": "Close-up frontal shot",
+        "visual_description": "The man continues speaking directly to the viewer in a close-up framing.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 23.398,
+        "end_seconds": 26.318,
+        "scene": "Transition to brand logo",
+        "visual_description": "A white screen featuring a minimalist black 3D geometric cube logo.",
+        "text_overlay": "\u25c6",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 26.318,
+        "end_seconds": 26.36,
+        "scene": "Closing card with brand name",
+        "visual_description": "The minimalist black geometric cube logo alongside the word CURSOR in all-caps on a clean white background.",
+        "text_overlay": "CURSOR",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.4,
+    "message_clarity": 0.5,
+    "product_visibility": 0.3,
+    "cta_visibility": 0.8,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.6,
+    "creative_strengths": [
+      "Clean production quality with professional lighting and audio presentation.",
+      "Clear branding at the closing frames."
+    ],
+    "creative_weaknesses": [
+      "Lacks spoken audio transcript in metadata, making dialogue comprehension entirely dependent on external context.",
+      "The product itself (software/interface) is not visually demonstrated during the main body of the video."
+    ],
+    "confidence": 0.85,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "\u25c6",
+      "CURSOR"
+    ],
+    "uncertainties": [
+      "Spoken transcript is unavailable, limiting the evaluation of exact verbal messaging and argument structure.",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/cursor/demo-first-review-1533986461599660.mp4",
+    "asset_sha256": "10992cfb1827925cf34289d6e01a79e6822657451ac396ec366e75e441a21367",
+    "prompt_hash": "ff111bf030a46dd50c4e3fe3b5db805514e92ce35498437d5bd0d0be15565bd2",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      3.754,
+      6.632,
+      13.138,
+      15.766,
+      19.77,
+      23.398,
+      26.318
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "A man sits at a desk talking directly to the camera with expressive gestures.",
+    "closing_frame_summary": "A minimalist black geometric cube logo accompanied by the brand name 'CURSOR' centered on a plain white background."
+  }
+}

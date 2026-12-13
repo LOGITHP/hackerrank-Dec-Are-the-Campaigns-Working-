@@ -1,0 +1,64 @@
+{
+  "cache_key": {
+    "asset_sha256": "84641d7970479c13e695d05abef4b0bb6d8c64a00998f6b15059df7952253009",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "3e8e8a097b843be2028fe99d4d81b6d35894d3e0f14645215c0af47abd221a63"
+  },
+  "cached_at": "2026-12-13T11:57:51.162362+00:00",
+  "result": {
+    "asset_id": "ad_33:stack-leatherette-fit-and-finish-2566306807184176-01.jpg",
+    "ad_id": "ad_33",
+    "asset_type": "image",
+    "main_subject": "Stack Leatherette phone cases displayed diagonally",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "Stack Leatherette",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Stack Leatherette phone cases",
+      "secondary_element": "Headline and subheadline text",
+      "tertiary_element": "Brand logo"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.85,
+    "visual_quality": 0.95,
+    "strengths": [
+      "Clean minimal background",
+      "Clear product visibility showcasing multiple color variants",
+      "Professional typography and layout"
+    ],
+    "weaknesses": [
+      "No explicit call-to-action text visible"
+    ],
+    "observations": [
+      "Multiple phone cases with different color combinations are arranged diagonally across the frame",
+      "Brand logo appears in the top right corner and subtly debossed on the cases"
+    ],
+    "uncertainties": [
+      "Exact material composition from visual alone"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "Stack Leatherette",
+      "DD",
+      "A Finer Way To Stack",
+      "D"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top right corner",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg",
+    "asset_sha256": "84641d7970479c13e695d05abef4b0bb6d8c64a00998f6b15059df7952253009",
+    "prompt_hash": "3e8e8a097b843be2028fe99d4d81b6d35894d3e0f14645215c0af47abd221a63",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

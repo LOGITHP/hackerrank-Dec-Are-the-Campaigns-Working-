@@ -1,0 +1,121 @@
+{
+  "cache_key": {
+    "asset_sha256": "5e0c05a82654b7e849ee608daa722e14d84a08e5d118cfaf3e4f3580008ce6d0",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "9cda4478be1a5e68c6d687ff8a309598b28a7f69832c303a4c655aa9e214830f"
+  },
+  "cached_at": "2026-12-13T14:05:52.260988+00:00",
+  "result": {
+    "asset_id": "ad_139:automate-release-notes-1123269653856922.mp4",
+    "ad_id": "ad_139",
+    "asset_type": "video",
+    "duration_seconds": 11.967,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 2.0,
+        "scene": "Dashboard overview",
+        "visual_description": "The GitHub Copilot App interface showing the 'Automations' tab with various pre-set options.",
+        "text_overlay": "GITHUB COPILOT APP, Put repetitive work on auto-repeat.",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 2.0,
+        "end_seconds": 4.0,
+        "scene": "Initiating automation",
+        "visual_description": "A cursor clicks the 'New automation' button.",
+        "text_overlay": "New automation",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 4.0,
+        "end_seconds": 8.0,
+        "scene": "Configuration modal",
+        "visual_description": "A modal window appears to configure a new automation named 'Changelog Draft' with trigger settings.",
+        "text_overlay": "Name: Changelog Draft, Trigger: Weekly, Time of day: 10:00 AM, Day of week: Friday, Prompt: Summarize key merged PRs...",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 8.0,
+        "end_seconds": 11.967,
+        "scene": "Result display",
+        "visual_description": "The automation executes, displaying a generated 'Release notes draft' with specific highlights.",
+        "text_overlay": "Release notes draft - August 17-21, 2026, Highlights",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.8,
+    "message_clarity": 0.9,
+    "product_visibility": 1.0,
+    "cta_visibility": 0.0,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.7,
+    "creative_strengths": [
+      "Clear, concise demonstration of product utility.",
+      "High visual clarity of the UI.",
+      "Directly addresses a common developer pain point (repetitive tasks)."
+    ],
+    "creative_weaknesses": [
+      "Lack of a clear call-to-action (CTA).",
+      "No audio narration to guide the viewer.",
+      "The text-heavy nature of the final frame may be difficult to read on mobile devices."
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "GITHUB COPILOT APP",
+      "Automations",
+      "Customize",
+      "Search",
+      "Set up automations",
+      "Chans",
+      "Start antomating",
+      "octocap",
+      "enci--mttoon",
+      "Changring draft",
+      "Mod Bouse",
+      "required telemetry eveens  nd pprperties.",
+      "Put repetitive work on",
+      "auto-repeat.",
+      "New sutomation",
+      "Name",
+      "Autimations",
+      "Changelog Draft",
+      "Trigger",
+      "Time of day",
+      "Day ooekk",
+      "Weekly",
+      "10:00 AM",
+      "Fiiday",
+      "Oc ectocap",
+      "Prompt",
+      "a",
+      "Cancel",
+      "Creade"
+    ],
+    "uncertainties": [
+      "The effectiveness of the ad is limited by the absence of a clear CTA or link to install/try the product.",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/github/automate-release-notes-1123269653856922.mp4",
+    "asset_sha256": "5e0c05a82654b7e849ee608daa722e14d84a08e5d118cfaf3e4f3580008ce6d0",
+    "prompt_hash": "9cda4478be1a5e68c6d687ff8a309598b28a7f69832c303a4c655aa9e214830f",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      2.0,
+      3.0,
+      4.0,
+      6.0,
+      7.967,
+      9.967,
+      11.933
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "The headline 'Put repetitive work on auto-repeat' immediately identifies the value proposition for the target audience.",
+    "closing_frame_summary": "The final frame shows the successful output of the automation (a generated changelog), reinforcing the product's capability."
+  }
+}

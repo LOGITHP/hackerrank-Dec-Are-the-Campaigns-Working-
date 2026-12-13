@@ -1,0 +1,104 @@
+{
+  "cache_key": {
+    "asset_sha256": "7b7320fd2f14dcc723438f5b8254759cc2cc4be4d7c6f519fd823e148af2f990",
+    "model_id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "prompt_hash": "de493ef8673d27e08d536bdbd7acad86a384d50f74570fac28372f05e7549dca"
+  },
+  "cached_at": "2026-12-13T11:19:04.722163+00:00",
+  "result": {
+    "asset_id": "ad_43:fold8-keep-group-chats-1127073049896464.mp4",
+    "ad_id": "ad_43",
+    "asset_type": "video",
+    "duration_seconds": 15.015,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 3.754,
+        "scene": "Opening interview segment",
+        "visual_description": "A woman with long brown hair sits in a white chair, gesturing with her hands while speaking. The background features shelves with books.",
+        "text_overlay": "SAMSUNG presents",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 6.757,
+        "end_seconds": 7.508,
+        "scene": "Male interviewee segment",
+        "visual_description": "A man with slicked-back hair wearing a grey button-down shirt sits on a blue couch, speaking and gesturing with his right hand.",
+        "text_overlay": "Fine print disclaimer text at bottom regarding RCS features availability.",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 9.843,
+        "end_seconds": 11.261,
+        "scene": "Group conversation segment",
+        "visual_description": "A man in a green jacket holds a smartphone while talking to another man in a grey shirt sitting on a blue couch. A second man places a hand on the first man's shoulder.",
+        "text_overlay": "Fine print disclaimer text at bottom regarding RCS features availability.",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 12.262,
+        "end_seconds": 12.262,
+        "scene": "Product showcase",
+        "visual_description": "Two foldable smartphones stand upright on a wooden surface, one black and one white. A third device lies flat in the background.",
+        "text_overlay": "The all-new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 14.973,
+        "end_seconds": 14.973,
+        "scene": "Brand closing card",
+        "visual_description": "A black screen with the white Samsung logo centered.",
+        "text_overlay": "SAMSUNG",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.6,
+    "message_clarity": 0.7,
+    "product_visibility": 0.8,
+    "cta_visibility": 0.2,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.9,
+    "creative_strengths": [
+      "Clear product shot at the end identifying the specific model",
+      "Consistent brand presence in opening and closing frames",
+      "Lifestyle context showing people interacting with devices"
+    ],
+    "creative_weaknesses": [
+      "No explicit call-to-action button or link visible",
+      "Fine print text occupies significant screen space during dialogue scenes",
+      "Middle section lacks clear product focus until the final reveal"
+    ],
+    "confidence": 0.95,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "SAMSUNG",
+      "presents",
+      "in"
+    ],
+    "uncertainties": [
+      "Audio transcript is unavailable, so spoken messaging cannot be verified",
+      "Exact duration of each scene is estimated from keyframes rather than continuous video",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "asset_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+    "asset_sha256": "7b7320fd2f14dcc723438f5b8254759cc2cc4be4d7c6f519fd823e148af2f990",
+    "prompt_hash": "de493ef8673d27e08d536bdbd7acad86a384d50f74570fac28372f05e7549dca",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      3.754,
+      6.757,
+      7.508,
+      9.843,
+      11.261,
+      12.262,
+      14.973
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "SAMSUNG presents over a shot of a woman speaking",
+    "closing_frame_summary": "Black screen with centered white SAMSUNG logo"
+  }
+}

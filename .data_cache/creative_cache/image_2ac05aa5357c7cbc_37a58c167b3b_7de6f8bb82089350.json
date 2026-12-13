@@ -1,0 +1,83 @@
+{
+  "cache_key": {
+    "asset_sha256": "2ac05aa5357c7cbc24c51e39e489ca95f87fa4299b39242773f5fce6fa94cf84",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "7de6f8bb820893505f0ccc770ea4b806caaf195c216b9e996858ce26d3e972cc"
+  },
+  "cached_at": "2026-12-13T13:38:03.847131+00:00",
+  "result": {
+    "asset_id": "ad_167:nashik-scooping-parlour-1931441694681199.jpg",
+    "ad_id": "ad_167",
+    "asset_type": "image",
+    "main_subject": "Amul Ice-cream Parlour storefront",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU.",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Amul Ice-cream Parlour storefront image",
+      "secondary_element": "Headline text",
+      "tertiary_element": "Location address"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.8,
+    "visual_quality": 0.85,
+    "strengths": [
+      "Clear branding",
+      "Professional storefront visualization",
+      "Direct communication of location",
+      "Consistent color palette"
+    ],
+    "weaknesses": [
+      "Lack of a clear call-to-action",
+      "Text-heavy address section",
+      "No specific offer or incentive"
+    ],
+    "observations": [
+      "The image serves as a location announcement for a new parlour",
+      "The Amul logo is prominently displayed at the top left and on the storefront signage",
+      "The address is clearly listed at the bottom",
+      "The design uses circular icons related to ice cream to frame the text"
+    ],
+    "uncertainties": [
+      "The specific 'next slot' or 'receipt pilot' context mentioned in the prompt is not visually represented in the ad creative"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "Amul",
+      "Read Mill. Head Iew Creass",
+      "Amul H\u092e",
+      "Ice-cream",
+      "Pariour",
+      "of",
+      "The",
+      "Tuste",
+      "lec-cregnt",
+      "Real Milk",
+      "Heal",
+      "YOUR FAVOURITE",
+      "FLAVOURS,",
+      "NOW CLOSER TO YOU.",
+      "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO",
+      "WALUJ MAHANAGAR SAMBHAJINAGAR,MAHARASHTRA -31136"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top left and center on storefront signage",
+    "offer_visibility": "None",
+    "distractions": [
+      "None"
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+    "asset_sha256": "2ac05aa5357c7cbc24c51e39e489ca95f87fa4299b39242773f5fce6fa94cf84",
+    "prompt_hash": "7de6f8bb820893505f0ccc770ea4b806caaf195c216b9e996858ce26d3e972cc",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

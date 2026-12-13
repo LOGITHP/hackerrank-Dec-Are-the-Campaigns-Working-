@@ -1,0 +1,63 @@
+{
+  "cache_key": {
+    "asset_sha256": "f0a4bc247d0af219b41aa76311d3e308f0666a8fb0b948a66885bd867a777cd6",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "fd68c374e9fa07a33b41d5be346774415947db79c67fac7809009c84482dc638"
+  },
+  "cached_at": "2026-12-13T11:56:09.297040+00:00",
+  "result": {
+    "asset_id": "ad_123:coastal-sport-open-earbuds-2400310990780695.jpg",
+    "ad_id": "ad_123",
+    "asset_type": "image",
+    "main_subject": "A young man wearing blue Bose Sport Open Earbuds and holding a hooded jacket",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "Flex a cool hue",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The person wearing the blue earbuds",
+      "secondary_element": "Headline text 'Flex a cool hue'",
+      "tertiary_element": "Bose logo and product name 'Sport Open Earbuds'"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.85,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clear product demonstration in use",
+      "Clean and modern split/dual composition showing both context and close-up",
+      "Strong brand visibility"
+    ],
+    "weaknesses": [
+      "No explicit call to action text provided in the ad"
+    ],
+    "observations": [
+      "The image is composed of two panels: an upper wider shot and a lower close-up of the ear",
+      "Text overlays include 'Flex cool hue', 'BOSE', and 'Sport Open Earbuds'"
+    ],
+    "uncertainties": [
+      "Exact color accuracy may vary depending on display"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "Flex cool hue",
+      "BOSE",
+      "Sport Open Earbuds"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Bottom right corner in the upper frame",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+    "asset_sha256": "f0a4bc247d0af219b41aa76311d3e308f0666a8fb0b948a66885bd867a777cd6",
+    "prompt_hash": "fd68c374e9fa07a33b41d5be346774415947db79c67fac7809009c84482dc638",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

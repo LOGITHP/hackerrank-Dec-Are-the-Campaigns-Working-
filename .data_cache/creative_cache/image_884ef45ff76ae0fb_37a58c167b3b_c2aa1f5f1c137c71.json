@@ -1,0 +1,65 @@
+{
+  "cache_key": {
+    "asset_sha256": "884ef45ff76ae0fbcfbc14214a35d04346f57c4d3525d8c43cc3f8cf1177f47f",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "c2aa1f5f1c137c71a1ae0ad9fd91069d395cd1a57f53a0b1325e95d6e21a8c42"
+  },
+  "cached_at": "2026-12-13T13:45:02.167792+00:00",
+  "result": {
+    "asset_id": "ad_33:stack-leatherette-fit-and-finish-2566306807184176-06.jpg",
+    "ad_id": "ad_33",
+    "asset_type": "image",
+    "main_subject": "A person wearing a blazer and trousers, holding a smartphone with a black case.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Smartphone with case",
+      "secondary_element": "Person's hand and blazer sleeve",
+      "tertiary_element": "Person's boots"
+    },
+    "message_clarity": 0.6,
+    "campaign_alignment": 0.5,
+    "visual_quality": 0.9,
+    "strengths": [
+      "High-quality, professional photography",
+      "Clean, minimalist aesthetic",
+      "Clear focus on the product"
+    ],
+    "weaknesses": [
+      "Lack of brand messaging or headline",
+      "No call to action",
+      "No clear value proposition"
+    ],
+    "observations": [
+      "The brand logo is visible on the phone case, though very small.",
+      "The image focuses on lifestyle/fashion context for the product.",
+      "The OCR text '20e' is not clearly visible in the main composition and may be an artifact or metadata."
+    ],
+    "uncertainties": [
+      "The text '20e' detected by OCR is not clearly legible in the image.",
+      "The specific brand identity is not explicitly stated beyond the small logo on the case."
+    ],
+    "confidence": 0.9,
+    "ocr_text": [
+      "20e"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Small logo on the back of the phone case.",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg",
+    "asset_sha256": "884ef45ff76ae0fbcfbc14214a35d04346f57c4d3525d8c43cc3f8cf1177f47f",
+    "prompt_hash": "c2aa1f5f1c137c71a1ae0ad9fd91069d395cd1a57f53a0b1325e95d6e21a8c42",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

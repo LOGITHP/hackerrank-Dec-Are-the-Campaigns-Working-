@@ -1,0 +1,72 @@
+{
+  "cache_key": {
+    "asset_sha256": "878f16afcef82c3dd2fd85f6b7746b0a410f691d714c8952da2b36ae4c7458c2",
+    "model_id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "prompt_hash": "4d74373dc5847039519ba2f10e64554e3b37bcc43320f5fb5c168954f7388bab"
+  },
+  "cached_at": "2026-12-13T10:58:28.721720+00:00",
+  "result": {
+    "asset_id": "ad_07:airpods-max-product-still-1136690552479592.jpg",
+    "ad_id": "ad_07",
+    "asset_type": "image",
+    "main_subject": "White wireless earbuds (AirPods)",
+    "brand_visible": false,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "white wireless earbuds",
+      "secondary_element": null,
+      "tertiary_element": null
+    },
+    "message_clarity": 0.8,
+    "campaign_alignment": 0.3,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clean product photography",
+      "Clear product details",
+      "White background isolates product",
+      "Minimalist composition"
+    ],
+    "weaknesses": [
+      "No brand logo visible",
+      "No headline or CTA",
+      "No offer or promotional text",
+      "No audience targeting cues",
+      "No holiday or pickup messaging visible"
+    ],
+    "observations": [
+      "Two white wireless earbuds shown against white background",
+      "Right earbud stem shows 'R' marking",
+      "Black mesh speaker grilles visible on both units",
+      "No visible Apple branding or logo",
+      "No text overlays, headlines, or calls to action",
+      "OCR detected ':' and 'R' characters"
+    ],
+    "uncertainties": [
+      "Brand not explicitly visible though product resembles AirPods",
+      "Campaign context not reflected in visible creative elements"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      ":",
+      "R"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": null,
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "asset_path": "media/target/airpods-max-product-still-1136690552479592.jpg",
+    "asset_sha256": "878f16afcef82c3dd2fd85f6b7746b0a410f691d714c8952da2b36ae4c7458c2",
+    "prompt_hash": "4d74373dc5847039519ba2f10e64554e3b37bcc43320f5fb5c168954f7388bab",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

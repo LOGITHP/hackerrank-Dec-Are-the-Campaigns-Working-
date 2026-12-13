@@ -1,0 +1,81 @@
+{
+  "cache_key": {
+    "asset_sha256": "2ac05aa5357c7cbc24c51e39e489ca95f87fa4299b39242773f5fce6fa94cf84",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "d59fc143878804463c9bd4068331fb2bdc0cad4f1bdb30ba810e3f0a8f4705ba"
+  },
+  "cached_at": "2026-12-13T13:37:35.762358+00:00",
+  "result": {
+    "asset_id": "ad_71:nashik-scooping-parlour-1931441694681199.jpg",
+    "ad_id": "ad_71",
+    "asset_type": "image",
+    "main_subject": "Amul Ice-cream Parlour storefront",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU.",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Amul Ice-cream Parlour storefront image",
+      "secondary_element": "Headline text",
+      "tertiary_element": "Store address"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.7,
+    "visual_quality": 0.8,
+    "strengths": [
+      "Clear branding",
+      "Professional photography of the parlour",
+      "Clear location information provided"
+    ],
+    "weaknesses": [
+      "Lack of a clear call-to-action",
+      "Text-heavy address block",
+      "No specific offer or incentive to visit"
+    ],
+    "observations": [
+      "The ad functions as a store opening announcement",
+      "The address is clearly listed at the bottom",
+      "The design uses brand-consistent colors and icons"
+    ],
+    "uncertainties": [
+      "The exact zip code in the OCR text (431136) vs the image text (31136) is slightly ambiguous due to resolution"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "Amul",
+      "Read Mill. Head Iew Creass",
+      "Amul H\u092e",
+      "Ice-cream",
+      "Pariour",
+      "of",
+      "The",
+      "Tuste",
+      "lec-cregnt",
+      "Real Milk",
+      "Heal",
+      "YOUR FAVOURITE",
+      "FLAVOURS,",
+      "NOW CLOSER TO YOU.",
+      "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO",
+      "WALUJ MAHANAGAR SAMBHAJINAGAR,MAHARASHTRA -31136"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top left corner",
+    "offer_visibility": "None",
+    "distractions": [
+      "Multiple decorative icons around the text block"
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+    "asset_sha256": "2ac05aa5357c7cbc24c51e39e489ca95f87fa4299b39242773f5fce6fa94cf84",
+    "prompt_hash": "d59fc143878804463c9bd4068331fb2bdc0cad4f1bdb30ba810e3f0a8f4705ba",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

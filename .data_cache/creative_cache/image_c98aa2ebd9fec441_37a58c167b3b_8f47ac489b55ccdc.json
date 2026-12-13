@@ -1,0 +1,72 @@
+{
+  "cache_key": {
+    "asset_sha256": "c98aa2ebd9fec44106ddb0b71b151e803eb2f856af7aac38ce7a1b1c6343baea",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "8f47ac489b55ccdc33bf563b082f8a017815547b7e84a3e15029e5ba3bdd7e27"
+  },
+  "cached_at": "2026-12-13T12:06:22.728553+00:00",
+  "result": {
+    "asset_id": "ad_28:bring-your-phone-still-1448495016928983.jpg",
+    "ad_id": "ad_28",
+    "asset_type": "image",
+    "main_subject": "Four hands holding different colored smartphones against a blue background with promotional text about AT&T unlimited service.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "AT&T unlimited starting at $25 mo per line for 4 lines",
+    "cta": {
+      "text": "Learn how to get",
+      "visible": true,
+      "placement": "Top center, above the main headline"
+    },
+    "visual_hierarchy": {
+      "primary_element": "Pricing callout ($25 mo per line for 4 lines)",
+      "secondary_element": "AT&T unlimited text and logo",
+      "tertiary_element": "Four hands holding colorful smartphones at the bottom"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.85,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clear pricing structure highlighted prominently",
+      "Strong brand presence with logo at the top",
+      "Vibrant and diverse hand/phone visuals imply bring-your-own-device or multi-line household appeal"
+    ],
+    "weaknesses": [
+      "Small disclaimer text at the bottom is slightly dense",
+      "CTA 'Learn how to get' is somewhat generic"
+    ],
+    "observations": [
+      "The image displays four distinct hands holding colored smartphones (yellow, white, blue, orange).",
+      "AT&T logo is placed centrally near the top.",
+      "Promotional pricing of $25 per month per line for 4 lines is the focal point."
+    ],
+    "uncertainties": [
+      "Exact terms and conditions details in the fine print are partially abbreviated or hard to read fully."
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "AT&T",
+      "Learn how to get",
+      "AT&T unlimited",
+      "starting at",
+      "$25 mo",
+      "per line",
+      "for",
+      "lines",
+      "AT&T may temporarily slow data speeds th the network is busy.",
+      "Taxes &fees extra. Terms &restts appply"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top center",
+    "offer_visibility": "High visibility, centered text highlights '$25 mo per line for 4 lines'",
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+    "asset_sha256": "c98aa2ebd9fec44106ddb0b71b151e803eb2f856af7aac38ce7a1b1c6343baea",
+    "prompt_hash": "8f47ac489b55ccdc33bf563b082f8a017815547b7e84a3e15029e5ba3bdd7e27",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

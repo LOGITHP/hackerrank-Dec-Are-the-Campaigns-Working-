@@ -1,0 +1,62 @@
+{
+  "cache_key": {
+    "asset_sha256": "b277ccf313c8c81b782781f03ace008b55ac56a9fc0bdd637f546ffddf7272ef",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "f9a9858dbbc321f534d7b2a30e10c68e880f072b3c6f2515fabf10d0b738e028"
+  },
+  "cached_at": "2026-12-13T13:26:12.105318+00:00",
+  "result": {
+    "asset_id": "ad_98:app-exclusive-drops-1080446293931056.jpg",
+    "ad_id": "ad_98",
+    "asset_type": "image",
+    "main_subject": "A woman holding a smartphone while wearing a Puma athletic jacket in a brightly lit, pink-toned studio setting.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Woman holding a smartphone",
+      "secondary_element": "Puma logo on the jacket and top right corner",
+      "tertiary_element": "Pink studio background"
+    },
+    "message_clarity": 0.4,
+    "campaign_alignment": 0.6,
+    "visual_quality": 0.8,
+    "strengths": [
+      "High visual quality",
+      "Clear brand presence through logo placement and apparel",
+      "Relatable subject interacting with a mobile device"
+    ],
+    "weaknesses": [
+      "Lack of headline text or clear call to action regarding app downloads",
+      "Message clarity is low as the exact offer is not explicitly stated in the visual"
+    ],
+    "observations": [
+      "The woman is holding a smartphone, which implicitly ties into app-based campaigns.",
+      "Puma branding is visible both on the jacket and as a standalone logo in the upper right corner."
+    ],
+    "uncertainties": [
+      "Exact promotional message or app installation instructions are missing from the visible text."
+    ],
+    "confidence": 0.9,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Top right corner and on the left chest of the jacket",
+    "offer_visibility": null,
+    "distractions": [
+      "None significant"
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/puma/app-exclusive-drops-1080446293931056.jpg",
+    "asset_sha256": "b277ccf313c8c81b782781f03ace008b55ac56a9fc0bdd637f546ffddf7272ef",
+    "prompt_hash": "f9a9858dbbc321f534d7b2a30e10c68e880f072b3c6f2515fabf10d0b738e028",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

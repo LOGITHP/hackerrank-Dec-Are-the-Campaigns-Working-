@@ -1,0 +1,62 @@
+{
+  "cache_key": {
+    "asset_sha256": "f0e7995f3fa212d1dbe2885fc8222d190445a6b52516460651399e0acfb32705",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "24f7e5e7992ed2270c657433cd060ffa97aa9ecab9744c708fa93533e750609e"
+  },
+  "cached_at": "2026-12-13T12:10:28.477638+00:00",
+  "result": {
+    "asset_id": "ad_37:android-trade-in-1059952120380116.jpg",
+    "ad_id": "ad_37",
+    "asset_type": "image",
+    "main_subject": "Two black smartphones, one showing the back with camera array and Apple logo, the other showing the front screen.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Black smartphone showing the back camera array and Apple logo",
+      "secondary_element": "Black smartphone showing the front screen",
+      "tertiary_element": null
+    },
+    "message_clarity": 0.2,
+    "campaign_alignment": 0.3,
+    "visual_quality": 0.95,
+    "strengths": [
+      "High-quality product photography",
+      "Clean, minimalist aesthetic",
+      "Strong brand recognition through the Apple logo"
+    ],
+    "weaknesses": [
+      "No text or call-to-action present",
+      "Lack of context regarding trade-in offer",
+      "Does not communicate the campaign objective"
+    ],
+    "observations": [
+      "The image contains no text or branding other than the Apple logo on the device.",
+      "The image is a standard product render.",
+      "There is no indication of a trade-in program or promotional offer."
+    ],
+    "uncertainties": [
+      "The specific model of the phone is not explicitly labeled, though it resembles an iPhone Pro model."
+    ],
+    "confidence": 1.0,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Center of the back of the smartphone",
+    "offer_visibility": "None",
+    "distractions": [],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/apple/android-trade-in-1059952120380116.jpg",
+    "asset_sha256": "f0e7995f3fa212d1dbe2885fc8222d190445a6b52516460651399e0acfb32705",
+    "prompt_hash": "24f7e5e7992ed2270c657433cd060ffa97aa9ecab9744c708fa93533e750609e",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

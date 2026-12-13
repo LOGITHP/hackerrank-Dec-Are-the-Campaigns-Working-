@@ -1,0 +1,68 @@
+{
+  "cache_key": {
+    "asset_sha256": "a2487de8a1e335f3be547e45f1481804f8bc7f77a7b70be5c4aa6a3ab4f9a376",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "815306f7cbb67362951d3866ff4b3ee9b2af109430bca5be94b92451a4692a2a"
+  },
+  "cached_at": "2026-12-13T13:49:07.797961+00:00",
+  "result": {
+    "asset_id": "ad_131:designed-to-work-1117316390974202.jpg",
+    "ad_id": "ad_131",
+    "asset_type": "image",
+    "main_subject": "A man sitting in a modern, curved armchair using a laptop.",
+    "brand_visible": true,
+    "product_visible": false,
+    "headline": "Cut the bull$pend.",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline text",
+      "secondary_element": "Man in the armchair",
+      "tertiary_element": "LinkedIn logo"
+    },
+    "message_clarity": 0.8,
+    "campaign_alignment": 0.3,
+    "visual_quality": 0.9,
+    "strengths": [
+      "High-quality photography",
+      "Bold, provocative headline",
+      "Strong visual contrast between text and background"
+    ],
+    "weaknesses": [
+      "Lack of clear call-to-action",
+      "No direct link to the specific sandbox campaign objective",
+      "Ambiguous connection between the headline and the visual"
+    ],
+    "observations": [
+      "The headline uses a dollar sign in 'bull$pend' to imply financial efficiency.",
+      "The LinkedIn logo is clearly visible at the bottom left.",
+      "The man is in a relaxed, informal posture."
+    ],
+    "uncertainties": [
+      "The specific meaning of 'bull$pend' in the context of the sandbox campaign objective is not explicitly defined."
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "Cut the",
+      "bullspend.",
+      "Linked in"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Bottom left",
+    "offer_visibility": "None",
+    "distractions": [
+      "None"
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+    "asset_sha256": "a2487de8a1e335f3be547e45f1481804f8bc7f77a7b70be5c4aa6a3ab4f9a376",
+    "prompt_hash": "815306f7cbb67362951d3866ff4b3ee9b2af109430bca5be94b92451a4692a2a",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "cache_key": {
+    "asset_sha256": "92e01a8abb7320e4d6b83290a9a3ab34dc833a8659e0e5aa9bd7739dde492268",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "c28d1c7210ace83f26ad7598b4047ccbce5dffc7b6054530a4f64c57cadb3f58"
+  },
+  "cached_at": "2026-12-13T11:54:23.275646+00:00",
+  "result": {
+    "asset_id": "ad_132:views-without-conversions-1132163459198338.jpg",
+    "ad_id": "ad_132",
+    "asset_type": "image",
+    "main_subject": "A woman standing in an office setting looking up skeptically, with smoke rising from a small beaker on the counter in front of her.",
+    "brand_visible": true,
+    "product_visible": false,
+    "headline": "Cut the bull$pend.",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline text 'Cut the bull$pend.'",
+      "secondary_element": "Woman's skeptical facial expression",
+      "tertiary_element": "LinkedIn logo"
+    },
+    "message_clarity": 0.8,
+    "campaign_alignment": 0.7,
+    "visual_quality": 0.85,
+    "strengths": [
+      "Bold and humorous headline that immediately grabs attention",
+      "Clear brand visibility with the LinkedIn logo",
+      "Expressive subject conveys skepticism effectively matching the ad's tone"
+    ],
+    "weaknesses": [
+      "No explicit call to action visible in the image",
+      "The connection between the smoke/beaker setup and the product is somewhat abstract"
+    ],
+    "observations": [
+      "The text incorporates a dollar sign into the word spend ('bull$pend')",
+      "The setting is a modern office pantry or breakroom",
+      "The LinkedIn logo is prominently placed near the bottom left"
+    ],
+    "uncertainties": [
+      "Exact nature of the apparatus on the counter (looks like a small science experiment or coffee setup with smoke)"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "Cut the",
+      "bullspend.",
+      "Linked in"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Bottom left, above the counter level",
+    "offer_visibility": null,
+    "distractions": [
+      "Smoke wisps partially obscuring parts of the background and text"
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+    "asset_sha256": "92e01a8abb7320e4d6b83290a9a3ab34dc833a8659e0e5aa9bd7739dde492268",
+    "prompt_hash": "c28d1c7210ace83f26ad7598b4047ccbce5dffc7b6054530a4f64c57cadb3f58",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

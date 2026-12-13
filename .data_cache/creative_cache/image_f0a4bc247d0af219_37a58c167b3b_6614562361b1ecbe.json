@@ -1,0 +1,67 @@
+{
+  "cache_key": {
+    "asset_sha256": "f0a4bc247d0af219b41aa76311d3e308f0666a8fb0b948a66885bd867a777cd6",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "6614562361b1ecbe48dcc575b9794619f208b34b96663e25670c1153e5799239"
+  },
+  "cached_at": "2026-12-13T14:10:59.733261+00:00",
+  "result": {
+    "asset_id": "ad_123:coastal-sport-open-earbuds-2400310990780695.jpg",
+    "ad_id": "ad_123",
+    "asset_type": "image",
+    "main_subject": "A young person wearing Bose Sport Open Earbuds in a blue colorway.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "Flex a cool hue",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The person wearing the earbuds",
+      "secondary_element": "Headline text 'Flex a cool hue'",
+      "tertiary_element": "Bose logo and product name"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.5,
+    "visual_quality": 0.95,
+    "strengths": [
+      "High-quality photography",
+      "Clear product demonstration",
+      "Strong brand recognition"
+    ],
+    "weaknesses": [
+      "No call to action",
+      "Lack of specific product information or pricing"
+    ],
+    "observations": [
+      "The image is split into two panels showing the product in context and a close-up of the earbud.",
+      "The Bose logo is clearly visible in the bottom right.",
+      "The text 'Flex a cool hue' is prominent."
+    ],
+    "uncertainties": [
+      "None"
+    ],
+    "confidence": 1.0,
+    "ocr_text": [
+      "Flex cool hue",
+      "BOSE",
+      "Sport Open Earbuds"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Bottom right",
+    "offer_visibility": "None",
+    "distractions": [
+      "None"
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+    "asset_sha256": "f0a4bc247d0af219b41aa76311d3e308f0666a8fb0b948a66885bd867a777cd6",
+    "prompt_hash": "6614562361b1ecbe48dcc575b9794619f208b34b96663e25670c1153e5799239",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

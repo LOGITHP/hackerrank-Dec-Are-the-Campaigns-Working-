@@ -1,0 +1,75 @@
+{
+  "cache_key": {
+    "asset_sha256": "6ebe1c340744153d76f7b3c8d9a82fbbe4f24ec6645b6c19e44430104c2c7a24",
+    "model_id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "prompt_hash": "ef35d4c390b65000901559f250c923e48cfa39aa860c79cf5a3f21e9c34874ac"
+  },
+  "cached_at": "2026-12-13T11:04:31.341623+00:00",
+  "result": {
+    "asset_id": "ad_25:api-platform-finserv-guide-4126846444292440.jpg",
+    "ad_id": "ad_25",
+    "asset_type": "image",
+    "main_subject": "Platform Engineering for Financial Services guide about API sprawl and governance",
+    "brand_visible": true,
+    "product_visible": false,
+    "headline": "A faster way to tame API sprawl.",
+    "cta": {
+      "text": "Read the guide",
+      "visible": true,
+      "placement": "bottom left button"
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline 'A faster way to tame API sprawl.'",
+      "secondary_element": "Guide/booklet mockup on right side",
+      "tertiary_element": "Subheadline 'Platform engineering tips for a growing API footprint.'"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.85,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clear and prominent headline",
+      "Visible brand logo at top left",
+      "Tangible guide mockup makes the offer concrete",
+      "Prominent CTA button with action-oriented text",
+      "Clean layout with good contrast"
+    ],
+    "weaknesses": [
+      "Actual software product interface not shown",
+      "No pricing or specific offer details visible",
+      "Small text on guide cover may be hard to read at smaller sizes"
+    ],
+    "observations": [
+      "POSTMAN logo appears at top left and on guide cover",
+      "Headline is the largest text element",
+      "CTA button is orange with white text",
+      "Guide cover title reads 'Platform Engineering for Financial Services: From API Sprawl to Governed by Default'",
+      "Background uses white to peach gradient",
+      "OCR text matches visible content"
+    ],
+    "uncertainties": [],
+    "confidence": 0.95,
+    "ocr_text": [
+      "POSTMAN",
+      "A faster way to tame API sprawl.",
+      "Platform engineering tips for a growing API footprint.",
+      "Platform Engineering for",
+      "Financial Services:",
+      "From API Sprawl to",
+      "Governed by Default",
+      "00o",
+      "Read the guide"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top left corner and on guide cover",
+    "offer_visibility": "Read the guide (free download implied)",
+    "distractions": [],
+    "model_used": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "asset_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+    "asset_sha256": "6ebe1c340744153d76f7b3c8d9a82fbbe4f24ec6645b6c19e44430104c2c7a24",
+    "prompt_hash": "ef35d4c390b65000901559f250c923e48cfa39aa860c79cf5a3f21e9c34874ac",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "cache_key": {
+    "asset_sha256": "4b736c58689f025cc7bbd5288845167dfdccc734f601bd87d1fef7f49fd187a6",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "47ca7c0a5b075e84e9b92dbf1b0bd8d70ae9138c5df9d8446ee2610c3c8cc5c4"
+  },
+  "cached_at": "2026-12-13T12:13:11.644717+00:00",
+  "result": {
+    "asset_id": "ad_121:soundgear-sisters-getaway-1148597707925628.mp4",
+    "ad_id": "ad_121",
+    "asset_type": "video",
+    "duration_seconds": 43.067,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 10.7,
+        "scene": "Airport travel and meetup",
+        "visual_description": "A woman holding luggage walking in an airport terminal, transitioning to hugging her sister.",
+        "text_overlay": "I have a yes sister",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 10.7,
+        "end_seconds": 13.3,
+        "scene": "Outdoor running",
+        "visual_description": "Two women running outdoors on a sunny street, wearing activewear and audio gear.",
+        "text_overlay": "and do a 5K",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 13.3,
+        "end_seconds": 21.5,
+        "scene": "Concert/Event nightlife",
+        "visual_description": "A woman dancing and enjoying a concert or festival with stage lights.",
+        "text_overlay": "And she was like",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 21.5,
+        "end_seconds": 25.2,
+        "scene": "Photo review",
+        "visual_description": "Viewing a digital photo frame displaying the two sisters with fireworks in the background, featuring a JBL logo.",
+        "text_overlay": "which was so",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 25.2,
+        "end_seconds": 32.2,
+        "scene": "Festival night out",
+        "visual_description": "A woman dancing outdoors at night amidst a crowd with stage lights in the background.",
+        "text_overlay": "like we both needed",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 32.2,
+        "end_seconds": 39.7,
+        "scene": "Active lifestyle close-up",
+        "visual_description": "Close-up profile of a woman running outdoors with blue JBL Soundgear Clips visible on her ear.",
+        "text_overlay": "to talk and",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 39.7,
+        "end_seconds": 43.1,
+        "scene": "Airport departure",
+        "visual_description": "A woman walking through an airport terminal pulling luggage with Port Authority signage visible.",
+        "text_overlay": "My fiance picked",
+        "brand_visible": false
+      }
+    ],
+    "hook_strength": 0.7,
+    "message_clarity": 0.6,
+    "product_visibility": 0.5,
+    "cta_visibility": 0.0,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.6,
+    "creative_strengths": [
+      "Engaging user-generated content style vlog format",
+      "Clear lifestyle integration showing the product during activities like running",
+      "Relatable storytelling about traveling and bonding with a sister"
+    ],
+    "creative_weaknesses": [
+      "Product is not prominently featured in the opening seconds",
+      "No explicit call to action or purchase link at the end",
+      "Audio transcript unavailable in metadata limits full dialogue comprehension"
+    ],
+    "confidence": 0.85,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "SSSU",
+      "like we both needed",
+      "ITOP",
+      "I",
+      "have a yes sister"
+    ],
+    "uncertainties": [
+      "Exact spoken dialogue is missing due to unavailable audio transcript",
+      "Specific promotional offer or call to action is absent from visual overlays",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+    "asset_sha256": "4b736c58689f025cc7bbd5288845167dfdccc734f601bd87d1fef7f49fd187a6",
+    "prompt_hash": "47ca7c0a5b075e84e9b92dbf1b0bd8d70ae9138c5df9d8446ee2610c3c8cc5c4",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      10.733,
+      13.3,
+      21.467,
+      25.2,
+      32.2,
+      39.667,
+      43.033
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "A woman enthusiastically walking through an airport terminal to meet her sister.",
+    "closing_frame_summary": "A woman pulling her luggage through an airport terminal looking back at the camera."
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "cache_key": {
+    "asset_sha256": "2ac05aa5357c7cbc24c51e39e489ca95f87fa4299b39242773f5fce6fa94cf84",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "8ed71c5ad724953edbe1f4b015b7281e8b693929bbeaec19f71fa20a5673c80c"
+  },
+  "cached_at": "2026-12-13T13:45:20.112824+00:00",
+  "result": {
+    "asset_id": "ad_167:nashik-scooping-parlour-1931441694681199.jpg",
+    "ad_id": "ad_167",
+    "asset_type": "image",
+    "main_subject": "Amul Ice-cream Parlour storefront",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU.",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline text",
+      "secondary_element": "Amul Ice-cream Parlour storefront image",
+      "tertiary_element": "Location address"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.7,
+    "visual_quality": 0.8,
+    "strengths": [
+      "Clear branding",
+      "Professional storefront visualization",
+      "Legible typography",
+      "Strong color contrast"
+    ],
+    "weaknesses": [
+      "Lack of a clear call-to-action",
+      "Dense address text",
+      "No specific offer or incentive"
+    ],
+    "observations": [
+      "The image features a digital rendering of an Amul ice-cream parlour.",
+      "The address is provided in detail at the bottom.",
+      "Multiple icons related to ice cream are used as decorative elements.",
+      "The Amul logo is present at the top left and on the storefront signage."
+    ],
+    "uncertainties": [
+      "The exact purpose of the decorative icons is unclear as they do not link to specific actions."
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "Amul",
+      "Read Mill. Head Iew Creass",
+      "Amul H\u092e",
+      "Ice-cream",
+      "Pariour",
+      "of",
+      "The",
+      "Tuste",
+      "lec-cregnt",
+      "Real Milk",
+      "Heal",
+      "YOUR FAVOURITE",
+      "FLAVOURS,",
+      "NOW CLOSER TO YOU.",
+      "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO",
+      "WALUJ MAHANAGAR SAMBHAJINAGAR,MAHARASHTRA -31136"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top left and on the storefront signage",
+    "offer_visibility": "None",
+    "distractions": [
+      "Multiple decorative icons surrounding the text"
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+    "asset_sha256": "2ac05aa5357c7cbc24c51e39e489ca95f87fa4299b39242773f5fce6fa94cf84",
+    "prompt_hash": "8ed71c5ad724953edbe1f4b015b7281e8b693929bbeaec19f71fa20a5673c80c",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "cache_key": {
+    "asset_sha256": "9cbb12cb2f6e639f51b6b21e70e61bf560bd34804bf26165ff4c13316f29eca5",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "9862771851fd3bc88378f00d326a553369ce501824b71ad714e3aedbc874ec51"
+  },
+  "cached_at": "2026-12-13T11:27:18.368505+00:00",
+  "result": {
+    "asset_id": "ad_08:apple-holiday-assortment-1332346628909092.jpg",
+    "ad_id": "ad_08",
+    "asset_type": "image",
+    "main_subject": "Apple holiday product assortment including iPhones, iPad with keyboard, and AirTag",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "Give the gift of whoa!",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline text 'Give the gift of whoa!'",
+      "secondary_element": "Three iPhones in different colors/cases",
+      "tertiary_element": "iPad with keyboard and AirTag on dark green background blocks"
+    },
+    "message_clarity": 0.85,
+    "campaign_alignment": 0.9,
+    "visual_quality": 0.95,
+    "strengths": [
+      "Clean and minimalist design consistent with Apple product aesthetics",
+      "Clear headline establishing holiday gifting theme",
+      "High-quality product photography"
+    ],
+    "weaknesses": [
+      "No explicit call-to-action (CTA) text or retail partner branding visible in the frame"
+    ],
+    "observations": [
+      "Features three iPhones at the top in orange/clear, black, and yellow cases",
+      "Features an iPad with a keyboard accessory inside a dark green block on the bottom left",
+      "Features an AirTag inside a dark green block on the bottom right",
+      "Apple logo is visible on the products themselves"
+    ],
+    "uncertainties": [
+      "Specific retail distributor (e.g., Target) is not explicitly visible in the creative asset"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "Give the gift of whoa!"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "On the physical products (Apple logo)",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/target/apple-holiday-assortment-1332346628909092.jpg",
+    "asset_sha256": "9cbb12cb2f6e639f51b6b21e70e61bf560bd34804bf26165ff4c13316f29eca5",
+    "prompt_hash": "9862771851fd3bc88378f00d326a553369ce501824b71ad714e3aedbc874ec51",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

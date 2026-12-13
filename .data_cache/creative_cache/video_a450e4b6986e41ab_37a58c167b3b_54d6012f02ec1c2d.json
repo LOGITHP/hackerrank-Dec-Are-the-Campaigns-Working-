@@ -1,0 +1,116 @@
+{
+  "cache_key": {
+    "asset_sha256": "a450e4b6986e41abbc189f42bc1f6349a63299963027c97182cbab11582fe971",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "54d6012f02ec1c2d39b9649be1d780eea2f6abe51c1b43d658a10b3c960f6cf1"
+  },
+  "cached_at": "2026-12-13T13:32:18.479436+00:00",
+  "result": {
+    "asset_id": "ad_135:review-agent-work-faster-1594766782215046.mp4",
+    "ad_id": "ad_135",
+    "asset_type": "video",
+    "duration_seconds": 27.861,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 7.007,
+        "scene": "Introduction",
+        "visual_description": "A man in a green sweater sits at a desk, looking down and speaking directly to the camera.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 7.007,
+        "end_seconds": 13.889,
+        "scene": "Direct Address",
+        "visual_description": "The man, now in a dark blue sweater, continues speaking to the camera.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 13.889,
+        "end_seconds": 17.017,
+        "scene": "Product Demonstration",
+        "visual_description": "The man is shown sitting at a desk with a laptop, looking at the screen and speaking.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 17.017,
+        "end_seconds": 20.395,
+        "scene": "Direct Address",
+        "visual_description": "Close-up of the man speaking to the camera.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 20.395,
+        "end_seconds": 21.522,
+        "scene": "Direct Address",
+        "visual_description": "Close-up of the man speaking to the camera.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 21.522,
+        "end_seconds": 24.9,
+        "scene": "Product Demonstration",
+        "visual_description": "The man is shown sitting at a desk with a laptop, looking at the screen and speaking.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 24.9,
+        "end_seconds": 27.819,
+        "scene": "Branding",
+        "visual_description": "A white screen displays the Cursor logo, followed by the text 'CURSOR'.",
+        "text_overlay": "CURSOR",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.5,
+    "message_clarity": 0.6,
+    "product_visibility": 0.4,
+    "cta_visibility": 0.0,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.5,
+    "creative_strengths": [
+      "Clean, professional aesthetic",
+      "Direct, personal communication style"
+    ],
+    "creative_weaknesses": [
+      "Lack of clear call to action",
+      "No explicit mention of the product's value proposition in the visual overlays",
+      "Repetitive visual framing"
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "CURSOR"
+    ],
+    "uncertainties": [
+      "Audio transcript is unavailable, making it difficult to assess the strength of the messaging or the specific value proposition being communicated.",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "asset_sha256": "a450e4b6986e41abbc189f42bc1f6349a63299963027c97182cbab11582fe971",
+    "prompt_hash": "54d6012f02ec1c2d39b9649be1d780eea2f6abe51c1b43d658a10b3c960f6cf1",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      7.007,
+      13.889,
+      17.017,
+      20.395,
+      21.522,
+      24.9,
+      27.819
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "The video opens with a direct-to-camera address from a person, establishing a personal tone.",
+    "closing_frame_summary": "The video concludes with the brand logo and name 'CURSOR' on a white background."
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "cache_key": {
+    "asset_sha256": "6caf158879b1636c06a7a09665b487bc46880665ec43348208c4edf8c6ed411b",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "6e9f372f269f4e0ff1347d634ec99490be951eb412836284237023a626ab2fcc"
+  },
+  "cached_at": "2026-12-13T11:50:38.251183+00:00",
+  "result": {
+    "asset_id": "ad_47:ai-factory-roi-1124811817134233.jpg",
+    "ad_id": "ad_47",
+    "asset_type": "image",
+    "main_subject": "A modern server room or data center aisle lined with server racks and industrial computing hardware",
+    "brand_visible": false,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Rows of server racks",
+      "secondary_element": "Raised floor grating",
+      "tertiary_element": "Overhead lighting and corridor perspective"
+    },
+    "message_clarity": 0.4,
+    "campaign_alignment": 0.3,
+    "visual_quality": 0.9,
+    "strengths": [
+      "High-quality, clean, professional photography of technical infrastructure",
+      "Strong visual relevance to enterprise hardware and data centers"
+    ],
+    "weaknesses": [
+      "Lacks any textual messaging, headline, or call to action",
+      "No visible brand logo or clear product identification",
+      "Does not communicate specific campaign offers like guide downloads"
+    ],
+    "observations": [
+      "The image shows a well-lit server corridor with organized hardware racks and a gridded floor",
+      "No text or branding is discernible anywhere in the frame"
+    ],
+    "uncertainties": [
+      "Exact hardware manufacturer cannot be visually verified without logos",
+      "Connection to the AI factory guide download campaign is purely thematic"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": null,
+    "offer_visibility": null,
+    "distractions": [
+      "None significant, composition is clean and focused"
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+    "asset_sha256": "6caf158879b1636c06a7a09665b487bc46880665ec43348208c4edf8c6ed411b",
+    "prompt_hash": "6e9f372f269f4e0ff1347d634ec99490be951eb412836284237023a626ab2fcc",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

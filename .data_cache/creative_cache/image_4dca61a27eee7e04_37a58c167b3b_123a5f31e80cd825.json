@@ -1,0 +1,62 @@
+{
+  "cache_key": {
+    "asset_sha256": "4dca61a27eee7e046b4b507105a08c7e6799be52fab2d8199526250cea228891",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "123a5f31e80cd825198472343926f74f7d1c65cd67b63ce4fb1dc5c788e52d3e"
+  },
+  "cached_at": "2026-12-13T12:01:47.152630+00:00",
+  "result": {
+    "asset_id": "ad_46:ai-factory-build-1713723466935127.jpg",
+    "ad_id": "ad_46",
+    "asset_type": "image",
+    "main_subject": "A woman with long reddish-brown braids interacting with a server rack featuring NVIDIA branding",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The woman interacting with the server rack",
+      "secondary_element": "The server hardware and NVIDIA logo",
+      "tertiary_element": "Background server racks"
+    },
+    "message_clarity": 0.4,
+    "campaign_alignment": 0.5,
+    "visual_quality": 0.8,
+    "strengths": [
+      "High-quality photography with clear focus on the subject and hardware",
+      "Subtle, professional brand integration visible on the server chassis"
+    ],
+    "weaknesses": [
+      "Lack of headline, text overlays, or call to action makes the specific offer unclear",
+      "Does not explicitly communicate the 'AI factory guide' download objective"
+    ],
+    "observations": [
+      "The NVIDIA logo is visible vertically on the edges of the server units",
+      "The woman is actively touching a textured server unit inside a data center environment"
+    ],
+    "uncertainties": [
+      "Exact server model or specific product line beyond the NVIDIA brand",
+      "Intended landing page destination or promotional offer details"
+    ],
+    "confidence": 0.9,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Vertical on the side bezel of the server hardware",
+    "offer_visibility": null,
+    "distractions": [
+      "Complex background of server racks"
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+    "asset_sha256": "4dca61a27eee7e046b4b507105a08c7e6799be52fab2d8199526250cea228891",
+    "prompt_hash": "123a5f31e80cd825198472343926f74f7d1c65cd67b63ce4fb1dc5c788e52d3e",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

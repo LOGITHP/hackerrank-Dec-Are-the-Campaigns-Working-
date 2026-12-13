@@ -1,0 +1,122 @@
+{
+  "cache_key": {
+    "asset_sha256": "116610e31f2f5d22c3b6e6781e068460926638439a6e620c106fab9414bb4299",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "2bf59884e21bea8c039ddedb935fdfe99d3266a817bf29254e7c45e513e57c36"
+  },
+  "cached_at": "2026-12-13T11:38:42.147827+00:00",
+  "result": {
+    "asset_id": "ad_130:creme-bars-15s-1419606686685883.mp4",
+    "ad_id": "ad_130",
+    "asset_type": "video",
+    "duration_seconds": 15.015,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 2.586,
+        "scene": "Subway interior opening",
+        "visual_description": "A blonde woman in a yellow top pulls a Hershey's Creme Bar out of her black bag inside a subway car.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 2.586,
+        "end_seconds": 3.754,
+        "scene": "Subway dance transition",
+        "visual_description": "The blonde woman dances and holds up a Hershey's Creme Bar.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 3.754,
+        "end_seconds": 6.006,
+        "scene": "Subway dancing continuation",
+        "visual_description": "The blonde woman continues dancing energetically inside the subway car.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 6.006,
+        "end_seconds": 7.508,
+        "scene": "Passenger showcasing product",
+        "visual_description": "A woman with brown hair sitting on a subway bench displays a Hershey's bar.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 7.508,
+        "end_seconds": 10.928,
+        "scene": "Another passenger showcasing product",
+        "visual_description": "A bald man with glasses and a beard points at a Hershey's bar.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 10.928,
+        "end_seconds": 11.595,
+        "scene": "Platform passenger",
+        "visual_description": "A woman in a leather jacket on a subway platform poses with her finger up.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 11.595,
+        "end_seconds": 14.973,
+        "scene": "Closing brand shot",
+        "visual_description": "Two hands hold up different flavors of Hershey's Creme Bars against a motion-blurred background.",
+        "text_overlay": "NEW HERSHEY'S Creme Bars",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.8,
+    "message_clarity": 0.9,
+    "product_visibility": 0.95,
+    "cta_visibility": 0.9,
+    "cta_timestamp_seconds": 11.595,
+    "campaign_alignment": 0.85,
+    "creative_strengths": [
+      "High energy urban setting",
+      "Clear product shots featuring multiple flavors",
+      "Strong branding throughout the video",
+      "Dynamic character choreography"
+    ],
+    "creative_weaknesses": [
+      "Audio transcript unavailable",
+      "Fast cuts might cause brief disorientation"
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "HERSHEY",
+      "HERSHEY'S",
+      "S",
+      "A",
+      "NEW",
+      "Creme Bars"
+    ],
+    "uncertainties": [
+      "Audio/spoken messaging content is unverified due to unavailable transcript.",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+    "asset_sha256": "116610e31f2f5d22c3b6e6781e068460926638439a6e620c106fab9414bb4299",
+    "prompt_hash": "2bf59884e21bea8c039ddedb935fdfe99d3266a817bf29254e7c45e513e57c36",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      2.586,
+      3.754,
+      6.006,
+      7.508,
+      10.928,
+      11.595,
+      14.973
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "A stylish blonde woman pulling a new Hershey's bar out of her bag inside a moving subway train.",
+    "closing_frame_summary": "Two hands holding up Hershey's Creme Bars with bold 'NEW HERSHEY'S Creme Bars' text overlay."
+  }
+}

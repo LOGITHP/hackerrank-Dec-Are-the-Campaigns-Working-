@@ -1,0 +1,67 @@
+{
+  "cache_key": {
+    "asset_sha256": "a2487de8a1e335f3be547e45f1481804f8bc7f77a7b70be5c4aa6a3ab4f9a376",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "49ff69b13a8e47e66979caeea23717cfe1e3923b7b2e9910e41c76b92599976b"
+  },
+  "cached_at": "2026-12-13T11:47:12.742446+00:00",
+  "result": {
+    "asset_id": "ad_131:designed-to-work-1117316390974202.jpg",
+    "ad_id": "ad_131",
+    "asset_type": "image",
+    "main_subject": "A man lounging casually in a modern, uniquely shaped green armchair while looking at a laptop",
+    "brand_visible": true,
+    "product_visible": false,
+    "headline": "Cut the bull$pend.",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline text ('Cut the bull$pend.')",
+      "secondary_element": "The man sitting in the unconventional armchair with a laptop",
+      "tertiary_element": "LinkedIn logo at the bottom left"
+    },
+    "message_clarity": 0.85,
+    "campaign_alignment": 0.8,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Bold and attention-grabbing headline with a play on words",
+      "Strong brand presence with clear LinkedIn logo placement",
+      "Relatable modern professional setting appealing to B2B audience"
+    ],
+    "weaknesses": [
+      "No explicit call-to-action is visible",
+      "Product or specific feature being advertised is not directly shown"
+    ],
+    "observations": [
+      "The man is wearing business-casual attire with red sweater and slacks",
+      "The typography is clean, white, and high-contrast against the green furniture background",
+      "The phrase 'bull$pend' uses a dollar sign to tie into advertising expenditure"
+    ],
+    "uncertainties": [
+      "Exact nature of the specific campaign offer beyond brand awareness and efficiency messaging is unclear from the image alone"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "Cut the",
+      "bullspend.",
+      "Linked in"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Bottom left overlay",
+    "offer_visibility": null,
+    "distractions": [
+      "Unusual shape of the furniture might draw initial visual attention away from the text"
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+    "asset_sha256": "a2487de8a1e335f3be547e45f1481804f8bc7f77a7b70be5c4aa6a3ab4f9a376",
+    "prompt_hash": "49ff69b13a8e47e66979caeea23717cfe1e3923b7b2e9910e41c76b92599976b",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

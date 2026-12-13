@@ -1,0 +1,63 @@
+{
+  "cache_key": {
+    "asset_sha256": "ed3d55f6e5c9ea4656bbd0a4962a2d7398817a4ec9e5b9f5407b3eb97405ef52",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "d1e997a9020a519bc43677a2ddf2228450c71f126d79ab54cb3e6958a71dbc60"
+  },
+  "cached_at": "2026-12-13T13:40:52.617138+00:00",
+  "result": {
+    "asset_id": "ad_153:stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+    "ad_id": "ad_153",
+    "asset_type": "image",
+    "main_subject": "Three smartphone cases in different colors (blue, black, and red) arranged on a circular red table.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The three smartphone cases",
+      "secondary_element": "The circular red table",
+      "tertiary_element": null
+    },
+    "message_clarity": 0.8,
+    "campaign_alignment": 0.5,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clean, minimalist aesthetic",
+      "High-quality product photography",
+      "Clear visibility of product design and color variations"
+    ],
+    "weaknesses": [
+      "Lack of text or call-to-action",
+      "No clear value proposition or brand messaging",
+      "Does not provide information relevant to the campaign objective"
+    ],
+    "observations": [
+      "The brand logo 'DO' is visible on the bottom right corner of each phone case.",
+      "The image is a product-focused lifestyle shot.",
+      "No text is present in the image."
+    ],
+    "uncertainties": [
+      "The specific brand name is inferred from the 'DO' logo, but not explicitly written.",
+      "The campaign objective cannot be evaluated through this image alone as it lacks context or conversion elements."
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Bottom right corner of each phone case",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+    "asset_sha256": "ed3d55f6e5c9ea4656bbd0a4962a2d7398817a4ec9e5b9f5407b3eb97405ef52",
+    "prompt_hash": "d1e997a9020a519bc43677a2ddf2228450c71f126d79ab54cb3e6958a71dbc60",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

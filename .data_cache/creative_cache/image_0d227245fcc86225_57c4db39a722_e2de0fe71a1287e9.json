@@ -1,0 +1,72 @@
+{
+  "cache_key": {
+    "asset_sha256": "0d227245fcc86225e28241b211894a9f5a5676819dad57b005e7756cc2893983",
+    "model_id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "prompt_hash": "e2de0fe71a1287e99a75711c6ce9bb072f757760fc16cae522cefcd41e14da99"
+  },
+  "cached_at": "2026-12-13T11:09:01.451924+00:00",
+  "result": {
+    "asset_id": "ad_33:stack-leatherette-fit-and-finish-2566306807184176-02.jpg",
+    "ad_id": "ad_33",
+    "asset_type": "image",
+    "main_subject": "Dark grey leatherette phone case shown from back and side angles",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "Simply Timeless",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Phone case product image",
+      "secondary_element": "Headline 'Simply Timeless'",
+      "tertiary_element": "Subheadline 'A Refined Silhouette of Rich Leatherette.'"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.6,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clean minimalist aesthetic",
+      "Clear product focus",
+      "Premium typography and layout",
+      "Professional product photography"
+    ],
+    "weaknesses": [
+      "No call-to-action visible",
+      "No pricing or offer information",
+      "No direct response elements for cost_per_outcome objective",
+      "Limited urgency or stock messaging"
+    ],
+    "observations": [
+      "DX logo in top right corner",
+      "Two product angles displayed (back and side profile)",
+      "White background",
+      "Text positioned in top left",
+      "Camera cutouts visible on case"
+    ],
+    "uncertainties": [
+      "Exact smartphone model compatibility",
+      "Whether 'DX' represents the full brand name",
+      "Specific material confirmation beyond visual texture"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "Simply Timeless",
+      "DX",
+      "A Refined Silhouette of Rich Leatherette."
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top right corner",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "asset_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg",
+    "asset_sha256": "0d227245fcc86225e28241b211894a9f5a5676819dad57b005e7756cc2893983",
+    "prompt_hash": "e2de0fe71a1287e99a75711c6ce9bb072f757760fc16cae522cefcd41e14da99",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

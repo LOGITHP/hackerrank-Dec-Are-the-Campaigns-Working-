@@ -1,0 +1,64 @@
+{
+  "cache_key": {
+    "asset_sha256": "7999716b2a3f99e5164a14b123ecd51f92bcbd6ee43fb1a3d0a50b5bf7928cb3",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "d8e2fc7b8352361904699acd1be494043a22614811c2a1f895f1400d1022b6ff"
+  },
+  "cached_at": "2026-12-13T12:04:24.533757+00:00",
+  "result": {
+    "asset_id": "ad_33:stack-leatherette-fit-and-finish-2566306807184176-07.jpg",
+    "ad_id": "ad_33",
+    "asset_type": "image",
+    "main_subject": "Stack Leatherette phone cases with accessories and customization options",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "Do More With Stack",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The hanging phone case with a green strap",
+      "secondary_element": "The lineup of colorful phone cases on the surface",
+      "tertiary_element": "Headline text in the top left"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.7,
+    "visual_quality": 0.95,
+    "strengths": [
+      "Clean minimalist aesthetic",
+      "Clear product display showing modular features and colors",
+      "Strong brand visibility with logo in top right"
+    ],
+    "weaknesses": [
+      "No explicit call-to-action text visible"
+    ],
+    "observations": [
+      "Features multiple phone cases in different colors",
+      "Includes a hanging strap accessory and a card wallet attachment",
+      "Text reads 'Do More With Stack' and 'Mix. Match. Make It Yours!'"
+    ],
+    "uncertainties": [
+      "Exact pricing and direct purchase links are not visible in the static image"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "Do More With Stack",
+      "DX",
+      "Mix. Match. Make It Yours!"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top right corner",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg",
+    "asset_sha256": "7999716b2a3f99e5164a14b123ecd51f92bcbd6ee43fb1a3d0a50b5bf7928cb3",
+    "prompt_hash": "d8e2fc7b8352361904699acd1be494043a22614811c2a1f895f1400d1022b6ff",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "cache_key": {
+    "asset_sha256": "a2487de8a1e335f3be547e45f1481804f8bc7f77a7b70be5c4aa6a3ab4f9a376",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "19cbc479888016fd47fa916209038e72975bf67fbe13b959b568d4315b8d70e7"
+  },
+  "cached_at": "2026-12-13T12:10:42.550533+00:00",
+  "result": {
+    "asset_id": "ad_131:designed-to-work-1117316390974202.jpg",
+    "ad_id": "ad_131",
+    "asset_type": "image",
+    "main_subject": "A man reclining uncomfortably in a curved modern office chair while working on a laptop with his feet propped up.",
+    "brand_visible": true,
+    "product_visible": false,
+    "headline": "Cut the bull$pend.",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline text 'Cut the bull$pend.'",
+      "secondary_element": "Man relaxing in the unusual chair with a laptop",
+      "tertiary_element": "LinkedIn logo at the bottom left"
+    },
+    "message_clarity": 0.8,
+    "campaign_alignment": 0.7,
+    "visual_quality": 0.85,
+    "strengths": [
+      "Bold, attention-grabbing headline using a clever play on words regarding ad spending.",
+      "Strong brand logo placement.",
+      "Relatable and humorous professional context (awkward workspace posture)."
+    ],
+    "weaknesses": [
+      "No clear call to action.",
+      "Specific product features or sandbox campaign details are entirely absent from the visual."
+    ],
+    "observations": [
+      "The person in the ad is wearing business-casual attire (shirt, sweater, dress pants) while sitting in an unconventional, ergonomic-looking lounge chair.",
+      "The laptop is open in his lap, suggesting he is working or reviewing campaigns."
+    ],
+    "uncertainties": [
+      "Exact nature of the target audience action expected beyond brand awareness."
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "Cut the",
+      "bullspend.",
+      "Linked in"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Bottom left, next to the text",
+    "offer_visibility": null,
+    "distractions": [
+      "Unusual shape of the green seating furniture might slightly draw attention away from the headline."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+    "asset_sha256": "a2487de8a1e335f3be547e45f1481804f8bc7f77a7b70be5c4aa6a3ab4f9a376",
+    "prompt_hash": "19cbc479888016fd47fa916209038e72975bf67fbe13b959b568d4315b8d70e7",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

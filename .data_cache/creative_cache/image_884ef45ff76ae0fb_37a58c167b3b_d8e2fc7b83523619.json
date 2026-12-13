@@ -1,0 +1,67 @@
+{
+  "cache_key": {
+    "asset_sha256": "884ef45ff76ae0fbcfbc14214a35d04346f57c4d3525d8c43cc3f8cf1177f47f",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "d8e2fc7b8352361904699acd1be494043a22614811c2a1f895f1400d1022b6ff"
+  },
+  "cached_at": "2026-12-13T12:04:05.570103+00:00",
+  "result": {
+    "asset_id": "ad_33:stack-leatherette-fit-and-finish-2566306807184176-06.jpg",
+    "ad_id": "ad_33",
+    "asset_type": "image",
+    "main_subject": "A person sitting while holding a black phone case with a camera cutout design, wearing a suit jacket and boots.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The person holding the phone case",
+      "secondary_element": "The phone case itself",
+      "tertiary_element": "The person's boots and outfit"
+    },
+    "message_clarity": 0.5,
+    "campaign_alignment": 0.6,
+    "visual_quality": 0.8,
+    "strengths": [
+      "Clean, professional lifestyle aesthetic",
+      "Clear product placement in use",
+      "Good lighting and professional photography style"
+    ],
+    "weaknesses": [
+      "No headline, text, or explicit call to action",
+      "Brand logo is extremely subtle and hard to read clearly",
+      "Lacks specific product details or value propositions"
+    ],
+    "observations": [
+      "A small brand mark 'DO.' is visible on the upper corner of the phone case",
+      "The person is dressed in business casual attire (suit jacket, dark trousers, boots)",
+      "OCR text detected '20e' which likely refers to faint text or artifacts, but no prominent text overlay exists in the visual"
+    ],
+    "uncertainties": [
+      "Exact brand logo details on the phone case due to small scale",
+      "Specific model of the phone case"
+    ],
+    "confidence": 0.9,
+    "ocr_text": [
+      "20e"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top right corner of the phone case",
+    "offer_visibility": null,
+    "distractions": [
+      "Cropped composition cutting off the person's face"
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg",
+    "asset_sha256": "884ef45ff76ae0fbcfbc14214a35d04346f57c4d3525d8c43cc3f8cf1177f47f",
+    "prompt_hash": "d8e2fc7b8352361904699acd1be494043a22614811c2a1f895f1400d1022b6ff",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

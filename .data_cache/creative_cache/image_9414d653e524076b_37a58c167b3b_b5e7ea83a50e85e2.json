@@ -1,0 +1,71 @@
+{
+  "cache_key": {
+    "asset_sha256": "9414d653e524076b956c1c3d8d7ae76eb603e9555f6ec33fefab3b640895a415",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "b5e7ea83a50e85e2a50c956f9ef7f7d9e1fd57ded9b31de30d1b9d725a48487c"
+  },
+  "cached_at": "2026-12-13T13:53:08.778153+00:00",
+  "result": {
+    "asset_id": "ad_33:stack-leatherette-fit-and-finish-2566306807184176-05.jpg",
+    "ad_id": "ad_33",
+    "asset_type": "image",
+    "main_subject": "Exploded view diagram of a phone case component",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "Always In Control",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Exploded view diagram of the camera control component",
+      "secondary_element": "Headline and sub-headline text",
+      "tertiary_element": "Brand logo"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.5,
+    "visual_quality": 0.95,
+    "strengths": [
+      "Clean, minimalist aesthetic",
+      "Clear technical breakdown of product materials",
+      "High-quality product rendering"
+    ],
+    "weaknesses": [
+      "Lack of a clear call-to-action",
+      "Does not directly address the campaign objective of tracking order retention"
+    ],
+    "observations": [
+      "The image uses an exploded view to highlight the material composition of the camera control area",
+      "The brand logo 'DX' is positioned in the top right corner",
+      "The text labels clearly identify the layers: Matte Glass, Metal Frame, Silicone, Printed Circuit Board, and Silicone Coating"
+    ],
+    "uncertainties": [
+      "The relationship between the product diagram and the specific campaign objective of tracking retained orders is unclear"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "Always In Control",
+      "DX",
+      "Intuitive Camera Control For Effortless Interaction.",
+      "100",
+      "Matte Glass",
+      "Metal Frame",
+      "Silicone",
+      "Printed Circuit Board",
+      "Silicone Coating"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top right",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg",
+    "asset_sha256": "9414d653e524076b956c1c3d8d7ae76eb603e9555f6ec33fefab3b640895a415",
+    "prompt_hash": "b5e7ea83a50e85e2a50c956f9ef7f7d9e1fd57ded9b31de30d1b9d725a48487c",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

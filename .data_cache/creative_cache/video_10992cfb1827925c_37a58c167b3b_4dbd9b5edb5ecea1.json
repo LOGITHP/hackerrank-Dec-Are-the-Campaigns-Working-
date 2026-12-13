@@ -1,0 +1,117 @@
+{
+  "cache_key": {
+    "asset_sha256": "10992cfb1827925cf34289d6e01a79e6822657451ac396ec366e75e441a21367",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "4dbd9b5edb5ecea14e6a945665d2e8148c82af4ea5336eb585f3cf5ed238f6b6"
+  },
+  "cached_at": "2026-12-13T11:54:05.585498+00:00",
+  "result": {
+    "asset_id": "ad_136:demo-first-review-1533986461599660.mp4",
+    "ad_id": "ad_136",
+    "asset_type": "video",
+    "duration_seconds": 26.36,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 3.75,
+        "scene": "Introduction",
+        "visual_description": "A man sits at a wooden table in front of a laptop computer with a chalkboard background containing diagrams and notes.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 3.75,
+        "end_seconds": 6.63,
+        "scene": "Dialogue 1",
+        "visual_description": "Close-up of the man speaking while looking slightly off-camera.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 6.63,
+        "end_seconds": 13.14,
+        "scene": "Dialogue 2",
+        "visual_description": "Medium shot of the man speaking and gesturing with his hand.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 13.14,
+        "end_seconds": 15.77,
+        "scene": "Dialogue 3",
+        "visual_description": "Close-up of the man continuing to speak.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 15.77,
+        "end_seconds": 19.77,
+        "scene": "Dialogue 4",
+        "visual_description": "Close-up view focusing on the man's expression while talking.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 19.77,
+        "end_seconds": 23.4,
+        "scene": "Dialogue 5",
+        "visual_description": "Close-up view of the man finishing his explanation.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 23.4,
+        "end_seconds": 26.32,
+        "scene": "Branding Outro",
+        "visual_description": "Transition to a clean off-white background displaying a geometric cube logo alongside the text 'CURSOR'.",
+        "text_overlay": "CURSOR",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.4,
+    "message_clarity": 0.5,
+    "product_visibility": 0.3,
+    "cta_visibility": 0.1,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.5,
+    "creative_strengths": [
+      "Clean and professional visual setting",
+      "Clear final brand reveal"
+    ],
+    "creative_weaknesses": [
+      "Audio transcript unavailable making spoken context unclear",
+      "Lacks explicit call-to-action",
+      "Limited product interface visibility during the main segment"
+    ],
+    "confidence": 0.7,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "\u25c6",
+      "CURSOR"
+    ],
+    "uncertainties": [
+      "Spoken transcript is unavailable, making the precise messaging and intent uncertain",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/cursor/demo-first-review-1533986461599660.mp4",
+    "asset_sha256": "10992cfb1827925cf34289d6e01a79e6822657451ac396ec366e75e441a21367",
+    "prompt_hash": "4dbd9b5edb5ecea14e6a945665d2e8148c82af4ea5336eb585f3cf5ed238f6b6",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      3.754,
+      6.632,
+      13.138,
+      15.766,
+      19.77,
+      23.398,
+      26.318
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "A man sitting in front of a laptop talking directly to the camera.",
+    "closing_frame_summary": "An off-white screen displaying the Cursor geometric logo and brand name."
+  }
+}

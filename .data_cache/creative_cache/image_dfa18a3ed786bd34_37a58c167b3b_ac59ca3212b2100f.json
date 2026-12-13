@@ -1,0 +1,62 @@
+{
+  "cache_key": {
+    "asset_sha256": "dfa18a3ed786bd348178ee9d297675d1d49fd56f2c39fdc5e79dc8c2d9e87291",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "ac59ca3212b2100fd78960a61b906f6447a0a6a394eda491a22fc94ef524ad9b"
+  },
+  "cached_at": "2026-12-13T13:53:09.832378+00:00",
+  "result": {
+    "asset_id": "ad_38:iphone-trade-in-1446205074020714.jpg",
+    "ad_id": "ad_38",
+    "asset_type": "image",
+    "main_subject": "Two Apple iPhones shown from different angles (back and front)",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The two iPhones",
+      "secondary_element": "The Apple logo on the back of the phone",
+      "tertiary_element": null
+    },
+    "message_clarity": 0.2,
+    "campaign_alignment": 0.1,
+    "visual_quality": 0.95,
+    "strengths": [
+      "High-quality product photography",
+      "Clean, minimalist aesthetic consistent with Apple branding"
+    ],
+    "weaknesses": [
+      "No text or call to action",
+      "Fails to communicate any specific campaign offer or trade-in information",
+      "Lack of context for the viewer"
+    ],
+    "observations": [
+      "The image shows the back of one iPhone and the front of another",
+      "The Apple logo is clearly visible on the back of the device",
+      "No text is present in the image"
+    ],
+    "uncertainties": [
+      "The specific model of the iPhone is not explicitly labeled",
+      "The purpose of the image in relation to a trade-in campaign is not supported by any visual evidence"
+    ],
+    "confidence": 1.0,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Center of the back of the left-most iPhone",
+    "offer_visibility": "None",
+    "distractions": [],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/apple/iphone-trade-in-1446205074020714.jpg",
+    "asset_sha256": "dfa18a3ed786bd348178ee9d297675d1d49fd56f2c39fdc5e79dc8c2d9e87291",
+    "prompt_hash": "ac59ca3212b2100fd78960a61b906f6447a0a6a394eda491a22fc94ef524ad9b",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

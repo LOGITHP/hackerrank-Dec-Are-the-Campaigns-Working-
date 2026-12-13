@@ -1,0 +1,112 @@
+{
+  "cache_key": {
+    "asset_sha256": "8cb7d7203b3bbdac35a47a4a9ddc0f239b4279b04f3c8df212de08aea75f4108",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "f45bd667ae662571201a0aee2763f5340f3fc62b58a31fed45da38b0c001e426"
+  },
+  "cached_at": "2026-12-13T13:25:32.423247+00:00",
+  "result": {
+    "asset_id": "ad_124:coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "ad_id": "ad_124",
+    "asset_type": "video",
+    "duration_seconds": 13.067,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 1.733,
+        "scene": "Product showcase",
+        "visual_description": "Stack of Bose Coastal Collection audio gear including headphones and earbuds against a blue background with reflection.",
+        "text_overlay": "BOSE COASTAL LIMITED-EDITION COLLECTION",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 1.733,
+        "end_seconds": 3.267,
+        "scene": "Model introduction",
+        "visual_description": "Model wearing blue Bose headphones and a denim jacket looking directly at the camera.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 3.267,
+        "end_seconds": 6.533,
+        "scene": "Model feature shot",
+        "visual_description": "Model gripping her denim jacket collar while wearing the blue Bose headphones.",
+        "text_overlay": "Soak up epic sound",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 6.533,
+        "end_seconds": 7.733,
+        "scene": "Product identification",
+        "visual_description": "Close-up profile of the model posing in blue headphones and denim jacket.",
+        "text_overlay": "QuietComfort Headphones (2nd Gen)",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 7.733,
+        "end_seconds": 9.467,
+        "scene": "Product display on prop",
+        "visual_description": "Bose headphones displayed resting against rolled denim fabric.",
+        "text_overlay": "QuietComfort Headphones (2nd Gen)",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 9.467,
+        "end_seconds": 13.067,
+        "scene": "Closing branding shot",
+        "visual_description": "Model in profile with hair blowing in the wind wearing the blue Bose headphones.",
+        "text_overlay": "BOSE",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.8,
+    "message_clarity": 0.9,
+    "product_visibility": 0.95,
+    "cta_visibility": 0.0,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.85,
+    "creative_strengths": [
+      "High aesthetic production quality with clean color grading matching the coastal theme",
+      "Clear product naming and branding visible throughout the spot",
+      "Effective lifestyle integration showing the product worn by a model"
+    ],
+    "creative_weaknesses": [
+      "Lack of an explicit call-to-action (CTA) or purchasing instruction",
+      "Audio transcript was unavailable to reinforce the visual messaging"
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "BOSE",
+      "COASTAL",
+      "LIMITED-EDITION COLLECTION",
+      "QuietComfort",
+      "Headphones (2nd Gen)"
+    ],
+    "uncertainties": [
+      "Audio track and spoken transcript were unavailable for analysis",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "asset_sha256": "8cb7d7203b3bbdac35a47a4a9ddc0f239b4279b04f3c8df212de08aea75f4108",
+    "prompt_hash": "f45bd667ae662571201a0aee2763f5340f3fc62b58a31fed45da38b0c001e426",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      1.733,
+      3.267,
+      6.533,
+      7.733,
+      9.467,
+      10.0,
+      13.033
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "A stylish, high-contrast product stack of limited-edition Bose Coastal Collection items set against a sleek blue backdrop.",
+    "closing_frame_summary": "A profile shot of the model wearing the blue Bose headphones with hair blowing in the wind and the Bose logo displayed."
+  }
+}

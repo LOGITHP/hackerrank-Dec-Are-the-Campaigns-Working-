@@ -1,0 +1,117 @@
+{
+  "cache_key": {
+    "asset_sha256": "ec83bda8a98502fabaaee871c05d1130a55c3dd1cadb47668f8a8b4f521ff1b3",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "795498e230240c6fd278d167c6ac48abd0893a06ec83d131a9eefaa71ccb6b01"
+  },
+  "cached_at": "2026-12-13T12:02:27.502732+00:00",
+  "result": {
+    "asset_id": "ad_50:calico-critters-cozy-cottage-1540755104503237.mp4",
+    "ad_id": "ad_50",
+    "asset_type": "video",
+    "duration_seconds": 15.015,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 1.668,
+        "scene": "Introduction / Product Showcase",
+        "visual_description": "Animated setup showing the Calico Critters Red Roof Cozy Cottage Starter Home surrounded by multiple animal figurines in a miniature outdoor landscape.",
+        "text_overlay": "Calico Critters",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 1.668,
+        "end_seconds": 3.737,
+        "scene": "Children playing",
+        "visual_description": "A young girl and boy smiling and reacting excitedly as they look at the physical cottage playset on a table.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 3.737,
+        "end_seconds": 5.138,
+        "scene": "Interactive demonstration",
+        "visual_description": "The boy opens the front door of the cottage toy, revealing a figurine standing inside.",
+        "text_overlay": "Actual product may differ in design and specifications",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 5.138,
+        "end_seconds": 7.474,
+        "scene": "Playset features close-up",
+        "visual_description": "Split view showcasing the exterior front door opening and interior furniture setup with a couch and table.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 7.474,
+        "end_seconds": 10.21,
+        "scene": "Child interaction",
+        "visual_description": "A young girl holding one of the bunny figurines near her cheek with a happy expression.",
+        "text_overlay": "Actual product may differ in design and specifications",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 10.21,
+        "end_seconds": 15.015,
+        "scene": "Closing / Product packaging",
+        "visual_description": "Display of the product packaging box alongside the fully set up playset with interior rooms, bathtub, ladder, and figurines.",
+        "text_overlay": "Calico Critters Red Roof Cozy Cottage Starter Home Premier chalet douillet au toit rouge WARNING:",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.7,
+    "message_clarity": 0.9,
+    "product_visibility": 0.95,
+    "cta_visibility": 0.2,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.8,
+    "creative_strengths": [
+      "Clear and prominent display of the product and its features",
+      "Engaging reactions from children demonstrating real play value",
+      "Clean transition between animated scenes and live-action play"
+    ],
+    "creative_weaknesses": [
+      "No explicit spoken call to action or text-based purchasing instructions",
+      "Audio transcript unavailable limits auditory engagement analysis"
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "Calico Critters",
+      "\uc2a4",
+      "\u00ae",
+      "Red Roof Cozy Cottage Starter Home",
+      "Premier chalet douillet au toit rouge",
+      "4",
+      "Colico Critters",
+      "AVEETESSEEMENE:",
+      "A",
+      "WARNING:"
+    ],
+    "uncertainties": [
+      "Audio transcript was unavailable, limiting analysis of spoken messaging and exact CTA timing.",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+    "asset_sha256": "ec83bda8a98502fabaaee871c05d1130a55c3dd1cadb47668f8a8b4f521ff1b3",
+    "prompt_hash": "795498e230240c6fd278d167c6ac48abd0893a06ec83d131a9eefaa71ccb6b01",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      1.668,
+      3.737,
+      5.138,
+      7.474,
+      10.21,
+      11.278,
+      14.982
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "An inviting showcase of the Calico Critters dollhouse and characters set in a vibrant miniature world.",
+    "closing_frame_summary": "The retail packaging box displayed next to the open cottage playset, featuring branding and safety warnings."
+  }
+}

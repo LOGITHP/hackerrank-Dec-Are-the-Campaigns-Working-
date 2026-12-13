@@ -1,0 +1,72 @@
+{
+  "cache_key": {
+    "asset_sha256": "9c4da10e0beca1b0b9a2e599e97571a2522e463030147905b445d904bdb1e0ec",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "bdc5142c2f99264f64731652588758e1af488f1450a14d43e059c537dcb422de"
+  },
+  "cached_at": "2026-12-13T13:54:14.726495+00:00",
+  "result": {
+    "asset_id": "ad_72:parbhani-parlour-1705825387657865.jpg",
+    "ad_id": "ad_72",
+    "asset_type": "image",
+    "main_subject": "Amul Parlour storefront",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "ALL OF AMUL. ALL IN ONE PLACE.",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Amul Parlour storefront image",
+      "secondary_element": "Headline text",
+      "tertiary_element": "Location address"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.7,
+    "visual_quality": 0.8,
+    "strengths": [
+      "Clear branding",
+      "Direct communication of new location",
+      "Consistent brand color palette"
+    ],
+    "weaknesses": [
+      "Lack of a clear call to action",
+      "No incentive or offer mentioned to drive in-store visits"
+    ],
+    "observations": [
+      "The image features a physical Amul Parlour storefront",
+      "The location address is clearly stated",
+      "The iconic Amul girl mascot is present",
+      "The background is a simple blue with a red polka dot pattern at the bottom"
+    ],
+    "uncertainties": [
+      "The specific campaign objective of 'cost_per_outcome' is not directly supported by any visible offer or tracking mechanism in the creative"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "ALL OF AMUL.",
+      "ALL IN ONE PLACE.",
+      "Amul",
+      "Amull",
+      "Milk",
+      "AMUL PARLOUR NOW OPEN AT",
+      "VIDYA NAGAR, NANDKHEDA ROAD, PARBHANI, MAHARASHTRA -431001"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top center on the storefront signage",
+    "offer_visibility": "None",
+    "distractions": [
+      "None"
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/amul/parbhani-parlour-1705825387657865.jpg",
+    "asset_sha256": "9c4da10e0beca1b0b9a2e599e97571a2522e463030147905b445d904bdb1e0ec",
+    "prompt_hash": "bdc5142c2f99264f64731652588758e1af488f1450a14d43e059c537dcb422de",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

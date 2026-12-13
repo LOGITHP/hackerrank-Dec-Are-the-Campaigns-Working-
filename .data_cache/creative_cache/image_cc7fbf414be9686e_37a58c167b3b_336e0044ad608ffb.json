@@ -1,0 +1,61 @@
+{
+  "cache_key": {
+    "asset_sha256": "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "336e0044ad608ffb40b6696b231ad79b7651dc13c04f5d5d69fc7c666669a4dd"
+  },
+  "cached_at": "2026-12-13T11:44:23.662102+00:00",
+  "result": {
+    "asset_id": "ad_85:apparel-first-order-2747340085716616.jpg",
+    "ad_id": "ad_85",
+    "asset_type": "image",
+    "main_subject": "A male model wearing a black Nike polo shirt",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": "null",
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The male model wearing the black polo shirt",
+      "secondary_element": "The Nike logo on the chest",
+      "tertiary_element": "Plain white background"
+    },
+    "message_clarity": 0.5,
+    "campaign_alignment": 0.4,
+    "visual_quality": 0.85,
+    "strengths": [
+      "Clean studio lighting",
+      "Clear product visibility",
+      "High contrast branding"
+    ],
+    "weaknesses": [
+      "Lack of promotional text or call-to-action",
+      "No pricing or offer details visible"
+    ],
+    "observations": [
+      "The image shows a model wearing a black polo shirt against a plain light gray/white background.",
+      "The Nike swoosh logo is clearly visible on the upper left chest of the shirt."
+    ],
+    "uncertainties": [
+      "Exact material and fabric composition of the polo shirt",
+      "Whether this specific asset is intended for app-first orders or general catalog display"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Upper left chest",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+    "asset_sha256": "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46",
+    "prompt_hash": "336e0044ad608ffb40b6696b231ad79b7651dc13c04f5d5d69fc7c666669a4dd",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

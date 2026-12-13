@@ -1,0 +1,73 @@
+{
+  "cache_key": {
+    "asset_sha256": "d62dd3a0d7a83e5c4386a8aa57b28d848fc784f9b945acee81fc02c7a673e5db",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "e8655999a1e167e377d5be073bd1fcd958187c1a3c223de9e4a37fd12338ed36"
+  },
+  "cached_at": "2026-12-13T11:36:03.346311+00:00",
+  "result": {
+    "asset_id": "ad_103:tiramisu-teas-1-1714832280077078-03.jpg",
+    "ad_id": "ad_103",
+    "asset_type": "image",
+    "main_subject": "A branded beverage cup presented in a polaroid frame style with handwritten text callouts describing ingredients.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "tiramisu Da Hong Pao milk tea",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The branded CHAGEE cup in the center",
+      "secondary_element": "Handwritten text callouts pointing to the cup ('tiramisu Base', 'Da Hong Pao tea', 'velvety, full-bodied, smooth')",
+      "tertiary_element": "CHAGEE logo at the top"
+    },
+    "message_clarity": 0.85,
+    "campaign_alignment": 0.6,
+    "visual_quality": 0.8,
+    "strengths": [
+      "Clear product and brand presentation",
+      "Descriptive handwritten annotations effectively highlight key ingredients and texture",
+      "Clean, appealing aesthetic"
+    ],
+    "weaknesses": [
+      "No explicit call-to-action",
+      "Some handwritten text elements overlap or are slightly less prominent"
+    ],
+    "observations": [
+      "The image features a styled photo within stacked polaroid borders",
+      "Text includes 'velvety, full-bodied, smooth', 'tiramisu Base', 'Da Hong Pao tea', and 'tiramisu Da Hong Pao milk tea'",
+      "The cup design is clearly visible with the CHAGEE branding"
+    ],
+    "uncertainties": [
+      "Exact font rendering of some handwritten annotations is slightly ambiguous but legible via OCR"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "CHAGEE",
+      ",",
+      "-",
+      "I",
+      "tiramiou Base",
+      "V",
+      "Da Hony Paotte",
+      "tearamion Da Hong Pao",
+      "milk tea"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top center",
+    "offer_visibility": null,
+    "distractions": [
+      "Stacked polaroid background layers"
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/chagee/tiramisu-teas-1-1714832280077078-03.jpg",
+    "asset_sha256": "d62dd3a0d7a83e5c4386a8aa57b28d848fc784f9b945acee81fc02c7a673e5db",
+    "prompt_hash": "e8655999a1e167e377d5be073bd1fcd958187c1a3c223de9e4a37fd12338ed36",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "cache_key": {
+    "asset_sha256": "c926cfa439764c5913253a374d8002cf8c819f0d08738139107c6aabb9858c55",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "b46a724d79d179b9e16e01ee9417874beb23a01f074689e770cf9e6ff0312f38"
+  },
+  "cached_at": "2026-12-13T14:11:39.794848+00:00",
+  "result": {
+    "asset_id": "ad_174:app-early-access-1829335934289583.jpg",
+    "ad_id": "ad_174",
+    "asset_type": "image",
+    "main_subject": "Two models posing in a vintage-styled room, wearing Puma apparel and footwear.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The male model seated on a speaker",
+      "secondary_element": "The female model standing behind",
+      "tertiary_element": "Puma logo in the top left corner"
+    },
+    "message_clarity": 0.6,
+    "campaign_alignment": 0.5,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Strong lifestyle aesthetic and brand identity",
+      "High-quality photography",
+      "Clear product visibility (footwear and apparel)"
+    ],
+    "weaknesses": [
+      "Lack of clear call-to-action (CTA)",
+      "No text or messaging to drive app installs or early access",
+      "No information regarding the specific campaign offer"
+    ],
+    "observations": [
+      "The Puma logo is prominently placed in the top left corner",
+      "The setting is a retro-themed room with a boombox and fan",
+      "No text overlays are present in the image"
+    ],
+    "uncertainties": [
+      "The image does not contain any text to confirm it is an 'early access' ad as suggested by the file name",
+      "The connection to the specific 'first app order' objective is not visually supported"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Top left corner",
+    "offer_visibility": "None",
+    "distractions": [
+      "Wall posters and room decor are busy but fit the aesthetic"
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/puma/app-early-access-1829335934289583.jpg",
+    "asset_sha256": "c926cfa439764c5913253a374d8002cf8c819f0d08738139107c6aabb9858c55",
+    "prompt_hash": "b46a724d79d179b9e16e01ee9417874beb23a01f074689e770cf9e6ff0312f38",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 314,
+    "audience_relevance": null
+  }
+}

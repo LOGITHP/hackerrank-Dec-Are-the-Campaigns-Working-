@@ -1,0 +1,62 @@
+{
+  "cache_key": {
+    "asset_sha256": "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "82fdd931c32a8b175772afcf2e03a7413d344f29ab4d539fa6f68e01cf5f7591"
+  },
+  "cached_at": "2026-12-13T13:31:01.863455+00:00",
+  "result": {
+    "asset_id": "ad_171:apparel-first-order-2747340085716616.jpg",
+    "ad_id": "ad_171",
+    "asset_type": "image",
+    "main_subject": "A male model wearing a black Nike polo shirt against a plain light grey background.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Male model wearing the black polo shirt",
+      "secondary_element": "Nike logo on the chest",
+      "tertiary_element": null
+    },
+    "message_clarity": 0.3,
+    "campaign_alignment": 0.2,
+    "visual_quality": 0.9,
+    "strengths": [
+      "High-quality, professional studio photography",
+      "Clear product visibility",
+      "Clean, minimalist aesthetic"
+    ],
+    "weaknesses": [
+      "Lack of any call-to-action or promotional text",
+      "No indication of the 'first order' offer mentioned in the campaign context",
+      "No brand or platform context (e.g., Flipkart branding)"
+    ],
+    "observations": [
+      "The image is a standard product catalog shot",
+      "The Nike logo is clearly visible on the left chest of the shirt",
+      "There is no text overlay present in the image"
+    ],
+    "uncertainties": [
+      "It is unclear how this specific image drives 'first app orders' without any supporting text or promotional messaging"
+    ],
+    "confidence": 1.0,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Left chest of the polo shirt",
+    "offer_visibility": "None",
+    "distractions": [],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+    "asset_sha256": "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46",
+    "prompt_hash": "82fdd931c32a8b175772afcf2e03a7413d344f29ab4d539fa6f68e01cf5f7591",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

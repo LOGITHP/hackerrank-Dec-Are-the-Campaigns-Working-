@@ -1,0 +1,64 @@
+{
+  "cache_key": {
+    "asset_sha256": "b277ccf313c8c81b782781f03ace008b55ac56a9fc0bdd637f546ffddf7272ef",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "2e5e1352a45abc63b56af797a9f0b27bd29e83857faaca03ba0229ff37aef333"
+  },
+  "cached_at": "2026-12-13T13:28:11.245339+00:00",
+  "result": {
+    "asset_id": "ad_98:app-exclusive-drops-1080446293931056.jpg",
+    "ad_id": "ad_98",
+    "asset_type": "image",
+    "main_subject": "A woman holding a smartphone while wearing a Puma branded jacket in a brightly lit studio setting",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The woman holding the smartphone",
+      "secondary_element": "The Puma logo on her jacket and in the top right corner",
+      "tertiary_element": "The studio background with pinkish lighting"
+    },
+    "message_clarity": 0.5,
+    "campaign_alignment": 0.6,
+    "visual_quality": 0.8,
+    "strengths": [
+      "Clean and modern visual aesthetic with striking lighting",
+      "Clear brand visibility via logos",
+      "Contextual relevance to mobile app usage"
+    ],
+    "weaknesses": [
+      "Absence of text, headline, or call to action limits direct communication of the offer",
+      "Product (app or clothing) details are not fully elaborated"
+    ],
+    "observations": [
+      "The woman is interacting with a smartphone, suggesting mobile app engagement",
+      "Puma logo is visible both on the jacket and floating in the top right corner",
+      "The lighting creates a distinct purple and white hue"
+    ],
+    "uncertainties": [
+      "Specific app features or exclusive drop details are not visually explained",
+      "Whether this image is part of an animated video sequence with missing text overlays"
+    ],
+    "confidence": 0.9,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Top right corner and on the left chest of the jacket",
+    "offer_visibility": null,
+    "distractions": [
+      "None significant"
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/puma/app-exclusive-drops-1080446293931056.jpg",
+    "asset_sha256": "b277ccf313c8c81b782781f03ace008b55ac56a9fc0bdd637f546ffddf7272ef",
+    "prompt_hash": "2e5e1352a45abc63b56af797a9f0b27bd29e83857faaca03ba0229ff37aef333",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

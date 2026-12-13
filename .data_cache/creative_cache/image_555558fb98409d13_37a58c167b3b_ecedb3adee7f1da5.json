@@ -1,0 +1,64 @@
+{
+  "cache_key": {
+    "asset_sha256": "555558fb98409d134305b82e0a97e9c6b32d1a08da4d2c454493972ef3d4e929",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "ecedb3adee7f1da547dd4047695c8ffa4e91a7fb5b3521c4af016575e61fe586"
+  },
+  "cached_at": "2026-12-13T13:29:35.894569+00:00",
+  "result": {
+    "asset_id": "ad_05:wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+    "ad_id": "ad_05",
+    "asset_type": "image",
+    "main_subject": "A woman standing next to a white chest of drawers that is tipping forward with open drawers.",
+    "brand_visible": false,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Tipping chest of drawers",
+      "secondary_element": "Woman gesturing towards the furniture",
+      "tertiary_element": "Items spilling out of the drawers"
+    },
+    "message_clarity": 0.8,
+    "campaign_alignment": 0.9,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Strong visual metaphor for the danger of unsecured furniture",
+      "Clear focus on the product and the safety issue",
+      "High-quality studio lighting and composition"
+    ],
+    "weaknesses": [
+      "Lack of text or branding makes the specific call to action unclear",
+      "No information provided on how to obtain the wall-anchoring kit"
+    ],
+    "observations": [
+      "The image depicts a safety hazard (tipping furniture) which aligns with the campaign context of wall-anchoring kits",
+      "The woman is gesturing towards the tipping unit, emphasizing the danger",
+      "No text or logo is present in the image"
+    ],
+    "uncertainties": [
+      "The specific brand identity is not visible",
+      "The intended call to action is not explicitly stated"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": null,
+    "offer_visibility": "none",
+    "distractions": [
+      "None; the composition is clean and focused on the subject matter"
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+    "asset_sha256": "555558fb98409d134305b82e0a97e9c6b32d1a08da4d2c454493972ef3d4e929",
+    "prompt_hash": "ecedb3adee7f1da547dd4047695c8ffa4e91a7fb5b3521c4af016575e61fe586",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

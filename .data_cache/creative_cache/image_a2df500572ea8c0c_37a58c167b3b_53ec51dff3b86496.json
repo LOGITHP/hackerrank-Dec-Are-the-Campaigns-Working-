@@ -1,0 +1,63 @@
+{
+  "cache_key": {
+    "asset_sha256": "a2df500572ea8c0ce9c336acfbc6d9ef93f4d2ad3a80897f7fb1cb822d1217c3",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "53ec51dff3b86496cd54adc6d694e35c1ce3978beca42e07920b05bf281280e5"
+  },
+  "cached_at": "2026-12-13T13:38:32.025105+00:00",
+  "result": {
+    "asset_id": "ad_11:airpods-max-sound-waves-3648227128660176.jpg",
+    "ad_id": "ad_11",
+    "asset_type": "image",
+    "main_subject": "Apple AirPods Max 2 headphones displayed in a nested, wave-like formation",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "AirPods Max 2",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Nested AirPods Max 2 headphones",
+      "secondary_element": "Apple logo and text headline",
+      "tertiary_element": null
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.5,
+    "visual_quality": 1.0,
+    "strengths": [
+      "Clean, minimalist aesthetic",
+      "Strong product focus",
+      "Effective use of color and symmetry"
+    ],
+    "weaknesses": [
+      "Lack of a clear call to action",
+      "No information regarding purchase or fulfillment"
+    ],
+    "observations": [
+      "The image features multiple AirPods Max 2 units in different colors arranged in a concentric pattern",
+      "The Apple logo is present next to the text",
+      "The background is a solid, neutral light gray"
+    ],
+    "uncertainties": [
+      "The specific campaign objective of counting fulfilled units cannot be determined from this static image"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "AirPods Max 2"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top center, next to the headline",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/target/airpods-max-sound-waves-3648227128660176.jpg",
+    "asset_sha256": "a2df500572ea8c0ce9c336acfbc6d9ef93f4d2ad3a80897f7fb1cb822d1217c3",
+    "prompt_hash": "53ec51dff3b86496cd54adc6d694e35c1ce3978beca42e07920b05bf281280e5",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "cache_key": {
+    "asset_sha256": "4b736c58689f025cc7bbd5288845167dfdccc734f601bd87d1fef7f49fd187a6",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "15173f01d3138c7993b08aa196c867b25add9183adaacdb34d6e0ae0f3e25b0a"
+  },
+  "cached_at": "2026-12-13T13:40:04.040478+00:00",
+  "result": {
+    "asset_id": "ad_117:soundgear-sisters-getaway-1148597707925628.mp4",
+    "ad_id": "ad_117",
+    "asset_type": "video",
+    "duration_seconds": 43.067,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 10.733,
+        "scene": "Airport arrival/greeting",
+        "visual_description": "A woman walks through an airport terminal, then greets her sister with a hug.",
+        "text_overlay": "I have a yes sister",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 10.733,
+        "end_seconds": 13.3,
+        "scene": "Outdoor running",
+        "visual_description": "Two women running outdoors, one wearing JBL Soundgear earbuds.",
+        "text_overlay": "like we both needed",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 13.3,
+        "end_seconds": 21.467,
+        "scene": "Nighttime event/concert",
+        "visual_description": "The women are at a nighttime event with bright lights and fireworks.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 21.467,
+        "end_seconds": 25.2,
+        "scene": "Digital interface/editing",
+        "visual_description": "A tablet screen showing a photo of the two women with a JBL logo.",
+        "text_overlay": "SSSU",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 25.2,
+        "end_seconds": 32.2,
+        "scene": "Outdoor activity",
+        "visual_description": "Close-up of a woman running outdoors wearing the JBL Soundgear.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 32.2,
+        "end_seconds": 39.667,
+        "scene": "Airport terminal",
+        "visual_description": "A woman walking through an airport terminal with luggage.",
+        "text_overlay": "ITOP",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 39.667,
+        "end_seconds": 43.033,
+        "scene": "Final embrace",
+        "visual_description": "The two women hugging in an airport terminal.",
+        "text_overlay": "I",
+        "brand_visible": false
+      }
+    ],
+    "hook_strength": 0.6,
+    "message_clarity": 0.5,
+    "product_visibility": 0.7,
+    "cta_visibility": 0.0,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.4,
+    "creative_strengths": [
+      "Authentic, user-generated content style",
+      "High energy and relatable lifestyle context"
+    ],
+    "creative_weaknesses": [
+      "Lack of clear call-to-action",
+      "Disjointed narrative flow",
+      "Text overlays are fragmented and lack context"
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "SSSU",
+      "like we both needed",
+      "ITOP",
+      "I",
+      "have a yes sister"
+    ],
+    "uncertainties": [
+      "Audio transcript is unavailable, making it difficult to fully assess the narrative intent",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+    "asset_sha256": "4b736c58689f025cc7bbd5288845167dfdccc734f601bd87d1fef7f49fd187a6",
+    "prompt_hash": "15173f01d3138c7993b08aa196c867b25add9183adaacdb34d6e0ae0f3e25b0a",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      10.733,
+      13.3,
+      21.467,
+      25.2,
+      32.2,
+      39.667,
+      43.033
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "A woman walking through an airport terminal, setting a travel/reunion theme.",
+    "closing_frame_summary": "The two women hugging in an airport terminal, concluding the reunion narrative."
+  }
+}

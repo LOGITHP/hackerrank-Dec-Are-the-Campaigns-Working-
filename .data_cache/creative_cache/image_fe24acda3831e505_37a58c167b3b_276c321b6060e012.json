@@ -1,0 +1,66 @@
+{
+  "cache_key": {
+    "asset_sha256": "fe24acda3831e505153c723d89e9e56fa6adddc9e090254ba65a2d2d8404466b",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "276c321b6060e0123e168a3fe1bf58146edc6dc8c07630ec14b6a3dde8430a91"
+  },
+  "cached_at": "2026-12-13T11:51:29.805328+00:00",
+  "result": {
+    "asset_id": "ad_75:discover-kangoo-28046608111677272.jpg",
+    "ad_id": "ad_75",
+    "asset_type": "image",
+    "main_subject": "Renault Kangoo Van",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "RENAULT KANGOO VAN",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "White Renault Kangoo Van",
+      "secondary_element": "RENAULT KANGOO VAN text overlay",
+      "tertiary_element": "Renault diamond logo graphic"
+    },
+    "message_clarity": 0.85,
+    "campaign_alignment": 0.7,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clean and minimalist design",
+      "Clear product and brand visibility",
+      "High-contrast text against gradient background"
+    ],
+    "weaknesses": [
+      "No call to action present",
+      "No specific promotional or test-drive offer visible"
+    ],
+    "observations": [
+      "The image features a white Renault Kangoo Van against a grey gradient background",
+      "The Renault wordmark and model name appear in the top left",
+      "The Renault diamond logo appears in the bottom right",
+      "The vehicle's front license plate reads 'KANGOO VAN'"
+    ],
+    "uncertainties": [
+      "Whether this specific trim shown is strictly the E-Tech electric version or standard ICE model based on visual badges alone"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "RENAULT",
+      "KANGOO VAN",
+      "KANGOO ANN"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Bottom right and on vehicle front grille",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+    "asset_sha256": "fe24acda3831e505153c723d89e9e56fa6adddc9e090254ba65a2d2d8404466b",
+    "prompt_hash": "276c321b6060e0123e168a3fe1bf58146edc6dc8c07630ec14b6a3dde8430a91",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

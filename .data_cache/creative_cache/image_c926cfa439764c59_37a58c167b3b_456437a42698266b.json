@@ -1,0 +1,64 @@
+{
+  "cache_key": {
+    "asset_sha256": "c926cfa439764c5913253a374d8002cf8c819f0d08738139107c6aabb9858c55",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "456437a42698266b178a93d7c61e0ede81f9d71a435cc3a5cffe9db394043067"
+  },
+  "cached_at": "2026-12-13T11:49:12.883988+00:00",
+  "result": {
+    "asset_id": "ad_97:app-early-access-1829335934289583.jpg",
+    "ad_id": "ad_97",
+    "asset_type": "image",
+    "main_subject": "Two models wearing Puma apparel and footwear in a vintage-styled room setting",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Male model sitting on a speaker wearing Puma matching set and sneakers",
+      "secondary_element": "Female model standing in the background wearing Puma apparel",
+      "tertiary_element": "Puma logo in the top left corner"
+    },
+    "message_clarity": 0.3,
+    "campaign_alignment": 0.2,
+    "visual_quality": 0.8,
+    "strengths": [
+      "High aesthetic appeal and strong lifestyle branding",
+      "Clear visibility of Puma logo and apparel products",
+      "Cohesive retro color palette and set design"
+    ],
+    "weaknesses": [
+      "No text overlays indicating app-related messaging or first-order cues required by the campaign",
+      "Lacks a clear call to action",
+      "Message clarity is very low regarding app installs or shopping incentives"
+    ],
+    "observations": [
+      "The Puma leaping cat logo is prominently placed in the top left corner in white",
+      "Two models are styled in Puma clothing and footwear",
+      "No text or app-specific browsing cues are visible in the image"
+    ],
+    "uncertainties": [
+      "Whether this specific creative satisfies the app order wording and visual requirements without text"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Top left corner",
+    "offer_visibility": null,
+    "distractions": [
+      "Retro background elements like the boombox and wall posters compete slightly for attention, though they reinforce the lifestyle theme"
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/puma/app-early-access-1829335934289583.jpg",
+    "asset_sha256": "c926cfa439764c5913253a374d8002cf8c819f0d08738139107c6aabb9858c55",
+    "prompt_hash": "456437a42698266b178a93d7c61e0ede81f9d71a435cc3a5cffe9db394043067",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 314,
+    "audience_relevance": null
+  }
+}

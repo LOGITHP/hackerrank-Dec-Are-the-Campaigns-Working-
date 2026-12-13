@@ -1,0 +1,111 @@
+{
+  "cache_key": {
+    "asset_sha256": "091501a2a5173d7235facd65a23b7415700d96cecfc9ac07d485c5f61906bca5",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "e39dcfd13984e07e42b86e16c3b37b32025ea3967604716a7d4f3bde2e9016d8"
+  },
+  "cached_at": "2026-12-13T14:09:07.684025+00:00",
+  "result": {
+    "asset_id": "ad_200:soundgear-sisters-training-1022795287549995.mp4",
+    "ad_id": "ad_200",
+    "asset_type": "video",
+    "duration_seconds": 53.933,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 13.6,
+        "scene": "Opening/Context",
+        "visual_description": "A woman in athletic wear is walking outdoors, talking to the camera, wearing JBL Soundgear open-ear headphones.",
+        "text_overlay": "Signed up for a 5K with my runner sister... accidentally joined training camp",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 13.6,
+        "end_seconds": 15.7,
+        "scene": "Preparation",
+        "visual_description": "The woman is indoors, adjusting her running vest/gear.",
+        "text_overlay": "...her two seconds later",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 15.7,
+        "end_seconds": 26.9,
+        "scene": "Lifestyle/Activity",
+        "visual_description": "The woman is walking a small dog on a sidewalk, demonstrating the open-ear nature of the product.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 26.9,
+        "end_seconds": 36.0,
+        "scene": "Event/Activation",
+        "visual_description": "The woman is at an outdoor event, likely a race or training camp, interacting with the environment.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 36.0,
+        "end_seconds": 40.5,
+        "scene": "Product Showcase",
+        "visual_description": "Close-up of a JBL branded vending machine or display unit featuring Soundgear Clips.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 40.5,
+        "end_seconds": 53.9,
+        "scene": "Closing",
+        "visual_description": "Final branding and product shot.",
+        "text_overlay": null,
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.8,
+    "message_clarity": 0.7,
+    "product_visibility": 0.9,
+    "cta_visibility": 0.0,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.8,
+    "creative_strengths": [
+      "Relatable 'accidental training' narrative",
+      "Clear demonstration of open-ear benefit (situational awareness)",
+      "Strong brand integration via physical display"
+    ],
+    "creative_weaknesses": [
+      "Lack of explicit CTA",
+      "No audio transcript makes it difficult to assess verbal messaging",
+      "Pacing is somewhat disjointed between lifestyle and event scenes"
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "Signed up for a 5K with my",
+      "runner sister... accidentally",
+      "ooned training camp"
+    ],
+    "uncertainties": [
+      "Audio content is unavailable, so the effectiveness of the spoken narrative is inferred from visual context only.",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+    "asset_sha256": "091501a2a5173d7235facd65a23b7415700d96cecfc9ac07d485c5f61906bca5",
+    "prompt_hash": "e39dcfd13984e07e42b86e16c3b37b32025ea3967604716a7d4f3bde2e9016d8",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      13.6,
+      15.733,
+      26.933,
+      36.0,
+      40.533,
+      44.8,
+      53.9
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "The text overlay 'Signed up for a 5K with my runner sister... accidentally joined training camp' creates an immediate relatable conflict.",
+    "closing_frame_summary": "The video ends on a branded JBL display unit, reinforcing the product presence without a clear call to action."
+  }
+}

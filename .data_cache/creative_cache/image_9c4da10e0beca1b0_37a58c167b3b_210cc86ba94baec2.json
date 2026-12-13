@@ -1,0 +1,71 @@
+{
+  "cache_key": {
+    "asset_sha256": "9c4da10e0beca1b0b9a2e599e97571a2522e463030147905b445d904bdb1e0ec",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "210cc86ba94baec217b9e22426b9fb78158a7e8b3f29166f5871ba830fc3f431"
+  },
+  "cached_at": "2026-12-13T12:14:44.571569+00:00",
+  "result": {
+    "asset_id": "ad_72:parbhani-parlour-1705825387657865.jpg",
+    "ad_id": "ad_72",
+    "asset_type": "image",
+    "main_subject": "An announcement ad for a new Amul Parlour opening in Parbhani, Maharashtra, featuring an illustration of an Amul store front and location details.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "ALL OF AMUL. ALL IN ONE PLACE.",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline text 'ALL OF AMUL. ALL IN ONE PLACE.'",
+      "secondary_element": "Illustration of the Amul Parlour storefront",
+      "tertiary_element": "Location address text at the bottom"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.7,
+    "visual_quality": 0.8,
+    "strengths": [
+      "Clear branding with prominent Amul logo and iconic mascot",
+      "Specific location details provided clearly for local audience",
+      "Clean and bright color palette matching brand identity"
+    ],
+    "weaknesses": [
+      "Lack of a clear call to action (CTA)",
+      "No specific promotional offer visible"
+    ],
+    "observations": [
+      "The image shows an illustrated storefront of an Amul parlour with two workers inside",
+      "Text includes store address: VIDYA NAGAR, NANDKHEDA ROAD, PARBHANI, MAHARASHTRA -431001",
+      "A map pin icon is positioned above the location address"
+    ],
+    "uncertainties": [
+      "Whether the image is an illustration or a heavily edited photo is slightly ambiguous"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "ALL OF AMUL.",
+      "ALL IN ONE PLACE.",
+      "Amul",
+      "Amull",
+      "Milk",
+      "AMUL PARLOUR NOW OPEN AT",
+      "VIDYA NAGAR, NANDKHEDA ROAD, PARBHANI, MAHARASHTRA -431001"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top center on the parlour storefront fascia and inside the store",
+    "offer_visibility": null,
+    "distractions": [
+      "Red dotted pattern at the very bottom border"
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/amul/parbhani-parlour-1705825387657865.jpg",
+    "asset_sha256": "9c4da10e0beca1b0b9a2e599e97571a2522e463030147905b445d904bdb1e0ec",
+    "prompt_hash": "210cc86ba94baec217b9e22426b9fb78158a7e8b3f29166f5871ba830fc3f431",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

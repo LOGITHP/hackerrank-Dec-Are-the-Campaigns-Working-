@@ -1,0 +1,66 @@
+{
+  "cache_key": {
+    "asset_sha256": "dfa18a3ed786bd348178ee9d297675d1d49fd56f2c39fdc5e79dc8c2d9e87291",
+    "model_id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "prompt_hash": "a573fdf19c2e50d890adec4a9dbb7beaf7355f3ad87e84ced1bcc2cf82e07121"
+  },
+  "cached_at": "2026-12-13T11:16:08.380826+00:00",
+  "result": {
+    "asset_id": "ad_38:iphone-trade-in-1446205074020714.jpg",
+    "ad_id": "ad_38",
+    "asset_type": "image",
+    "main_subject": "White iPhone with triple camera system",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "iPhone device",
+      "secondary_element": "Apple logo on device back",
+      "tertiary_element": null
+    },
+    "message_clarity": 0.2,
+    "campaign_alignment": 0.3,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clean product photography on white background",
+      "Clear visibility of iPhone design and camera system",
+      "Prominent Apple brand logo"
+    ],
+    "weaknesses": [
+      "No headline or body copy visible",
+      "No call-to-action present",
+      "No trade-in offer or pricing messaging despite campaign context",
+      "No market-specific copy for California or New York"
+    ],
+    "observations": [
+      "Image shows rear and front view of a white iPhone",
+      "Apple logo is centered on the back of the device",
+      "Triple-lens camera array visible in top-left corner",
+      "No text overlays detected in the image",
+      "Minimalist white background"
+    ],
+    "uncertainties": [
+      "Exact iPhone model generation",
+      "Whether this is a standalone image or part of a multi-panel ad"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Centered on back of iPhone",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "asset_path": "media/apple/iphone-trade-in-1446205074020714.jpg",
+    "asset_sha256": "dfa18a3ed786bd348178ee9d297675d1d49fd56f2c39fdc5e79dc8c2d9e87291",
+    "prompt_hash": "a573fdf19c2e50d890adec4a9dbb7beaf7355f3ad87e84ced1bcc2cf82e07121",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

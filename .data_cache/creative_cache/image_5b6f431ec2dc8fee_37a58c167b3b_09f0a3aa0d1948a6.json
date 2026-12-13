@@ -1,0 +1,63 @@
+{
+  "cache_key": {
+    "asset_sha256": "5b6f431ec2dc8feee49f76090b09d0d652b156dadb906102678a76a5aebbaf4b",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "09f0a3aa0d1948a68676edcfe11afd46c8460805f489d1efbe0f5c15f8d2e412"
+  },
+  "cached_at": "2026-12-13T14:09:07.639062+00:00",
+  "result": {
+    "asset_id": "ad_93:air-monarch-work-3422506447952881.jpg",
+    "ad_id": "ad_93",
+    "asset_type": "image",
+    "main_subject": "A single black Nike Air Monarch sneaker shown in profile view against a white background.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Black Nike Air Monarch sneaker",
+      "secondary_element": null,
+      "tertiary_element": null
+    },
+    "message_clarity": 0.8,
+    "campaign_alignment": 0.5,
+    "visual_quality": 0.95,
+    "strengths": [
+      "Clean, high-quality product photography",
+      "Clear visibility of the product design",
+      "Minimalist aesthetic"
+    ],
+    "weaknesses": [
+      "Lack of call-to-action",
+      "No brand messaging or value proposition",
+      "No context for the campaign objective"
+    ],
+    "observations": [
+      "The Nike swoosh is visible on the side of the shoe.",
+      "The word 'AIR' is visible on the heel midsole.",
+      "The text 'AIR MONARCH' is visible on the tongue.",
+      "The image is a standard e-commerce product shot."
+    ],
+    "uncertainties": [
+      "The specific campaign objective cannot be inferred from this static product image."
+    ],
+    "confidence": 1.0,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "The Nike swoosh is integrated into the side panel of the shoe.",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+    "asset_sha256": "5b6f431ec2dc8feee49f76090b09d0d652b156dadb906102678a76a5aebbaf4b",
+    "prompt_hash": "09f0a3aa0d1948a68676edcfe11afd46c8460805f489d1efbe0f5c15f8d2e412",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

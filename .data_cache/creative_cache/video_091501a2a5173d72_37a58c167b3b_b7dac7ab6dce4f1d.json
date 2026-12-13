@@ -1,0 +1,120 @@
+{
+  "cache_key": {
+    "asset_sha256": "091501a2a5173d7235facd65a23b7415700d96cecfc9ac07d485c5f61906bca5",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "b7dac7ab6dce4f1de1ab3ebc166d8c6dbe1427197f5a9313a4d0553ecc7e04a9"
+  },
+  "cached_at": "2026-12-13T11:37:43.308851+00:00",
+  "result": {
+    "asset_id": "ad_120:soundgear-sisters-training-1022795287549995.mp4",
+    "ad_id": "ad_120",
+    "asset_type": "video",
+    "duration_seconds": 53.933,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 13.6,
+        "scene": "Introduction / Jogging outdoors",
+        "visual_description": "A woman wearing workout attire and a running vest runs outdoors in a suburban neighborhood while talking to the camera.",
+        "text_overlay": "Signed up for a 5K with my runner sister... accidentally joined training camp",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 13.6,
+        "end_seconds": 15.7,
+        "scene": "Indoor preparation",
+        "visual_description": "The woman is indoors by a doorway, adjusting her running gear and zippers on her vest.",
+        "text_overlay": "her two seconds later",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 15.7,
+        "end_seconds": 26.9,
+        "scene": "Indoor resting / room setup",
+        "visual_description": "A different person or different angle inside a bedroom or hotel room with an orange headboard.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 26.9,
+        "end_seconds": 36.0,
+        "scene": "Outdoor running / street walking",
+        "visual_description": "Shots of outdoor running, feet on pavement, and passing a person walking a pug on a leash.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 36.0,
+        "end_seconds": 40.5,
+        "scene": "Event venue arrival",
+        "visual_description": "The woman arrives at an outdoor event venue or pop-up area with tents and people gathered in the background.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 40.5,
+        "end_seconds": 44.8,
+        "scene": "Brand display / JBL booth",
+        "visual_description": "Close up of a JBL branded display stand featuring audio products and promotional text like 'HEAR YOUR WORLD'.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 44.8,
+        "end_seconds": 53.9,
+        "scene": "Closing black screen",
+        "visual_description": "Transition to a completely black screen ending the video.",
+        "text_overlay": null,
+        "brand_visible": false
+      }
+    ],
+    "hook_strength": 0.8,
+    "message_clarity": 0.5,
+    "product_visibility": 0.4,
+    "cta_visibility": 0.0,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.4,
+    "creative_strengths": [
+      "Relatable and humorous storytelling about training with a runner sibling",
+      "Natural UGC-style pacing that fits short-form video platforms",
+      "Clear narrative progression from registration to training and event arrival"
+    ],
+    "creative_weaknesses": [
+      "Lack of spoken transcript or clear verbal explanation of the product",
+      "Product and brand visibility appear late and briefly",
+      "No explicit call to action provided at the end of the video"
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "Signed up for a 5K with my",
+      "runner sister... accidentally",
+      "ooned training camp"
+    ],
+    "uncertainties": [
+      "Audio transcript was unavailable, limiting analysis of spoken messaging",
+      "Exact model of JBL product shown on display cannot be fully verified from keyframe resolution alone",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+    "asset_sha256": "091501a2a5173d7235facd65a23b7415700d96cecfc9ac07d485c5f61906bca5",
+    "prompt_hash": "b7dac7ab6dce4f1de1ab3ebc166d8c6dbe1427197f5a9313a4d0553ecc7e04a9",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      13.6,
+      15.733,
+      26.933,
+      36.0,
+      40.533,
+      44.8,
+      53.9
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "Signed up for a 5K with my runner sister... accidentally joined training camp",
+    "closing_frame_summary": "The video ends abruptly on a solid black screen after showing the JBL display stand."
+  }
+}

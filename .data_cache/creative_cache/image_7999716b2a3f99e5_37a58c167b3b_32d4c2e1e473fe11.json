@@ -1,0 +1,64 @@
+{
+  "cache_key": {
+    "asset_sha256": "7999716b2a3f99e5164a14b123ecd51f92bcbd6ee43fb1a3d0a50b5bf7928cb3",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "32d4c2e1e473fe116f256a90f1a3ea44393997835e9b23281cad254d636f8d1a"
+  },
+  "cached_at": "2026-12-13T13:24:10.309518+00:00",
+  "result": {
+    "asset_id": "ad_33:stack-leatherette-fit-and-finish-2566306807184176-07.jpg",
+    "ad_id": "ad_33",
+    "asset_type": "image",
+    "main_subject": "Stack leatherette phone cases and accessories displayed in multiple colors and configurations",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "Do More With Stack",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Suspended beige phone case with green strap",
+      "secondary_element": "Other phone case arrangements on the surface",
+      "tertiary_element": "Top-left headline text"
+    },
+    "message_clarity": 0.85,
+    "campaign_alignment": 0.6,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clean minimalist studio lighting",
+      "Clear product variety display",
+      "Legible typography"
+    ],
+    "weaknesses": [
+      "No explicit call-to-action",
+      "No direct pricing or purchase link"
+    ],
+    "observations": [
+      "Multiple phone cases in different colors showing modular features like straps, stands, and cardholders",
+      "Brand logo 'DX' visible in top right and on product"
+    ],
+    "uncertainties": [
+      "Exact material composition beyond visual leatherette appearance"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "Do More With Stack",
+      "DX",
+      "Mix. Match. Make It Yours!"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top right corner",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg",
+    "asset_sha256": "7999716b2a3f99e5164a14b123ecd51f92bcbd6ee43fb1a3d0a50b5bf7928cb3",
+    "prompt_hash": "32d4c2e1e473fe116f256a90f1a3ea44393997835e9b23281cad254d636f8d1a",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

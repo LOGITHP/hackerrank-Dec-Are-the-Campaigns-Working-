@@ -1,0 +1,123 @@
+{
+  "cache_key": {
+    "asset_sha256": "9ca1992e45a042047f27da99b46e4973bcd38536222882194b446ad2dce296df",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "1c8b8c0b3f3358a5c5b5e19efa7ffc066ad101067ee6babdc67a38eb5edd45b1"
+  },
+  "cached_at": "2026-12-13T13:27:53.763897+00:00",
+  "result": {
+    "asset_id": "ad_107:share-a-payment-link-1683921193299585.mp4",
+    "ad_id": "ad_107",
+    "asset_type": "video",
+    "duration_seconds": 46.296,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 11.512,
+        "scene": "Introduction & Client Setup",
+        "visual_description": "A man wearing a cap and glasses speaks to the camera while screen recordings show Stripe product setup pages.",
+        "text_overlay": "I WAS THE CLIENT",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 11.512,
+        "end_seconds": 17.267,
+        "scene": "Website Consultation Preview",
+        "visual_description": "The speaker continues talking with an overlay showing consultation booking pricing and website preview.",
+        "text_overlay": "Helping Businesses Leverage AI & Automation to Scale Winning Ad Campaigns",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 17.267,
+        "end_seconds": 23.023,
+        "scene": "Payment Method Selection",
+        "visual_description": "A close-up of a checkout form showing various payment options like cards, direct debit, WeChat Pay, and Alipay.",
+        "text_overlay": "PREFER",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 23.023,
+        "end_seconds": 26.026,
+        "scene": "Dashboard Analytics",
+        "visual_description": "The speaker appears again with a Stripe dashboard overlay showing financial overview and daily revenue graphs.",
+        "text_overlay": "DASHBOARD",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 26.026,
+        "end_seconds": 33.033,
+        "scene": "Explanation Segment",
+        "visual_description": "The presenter talks directly to the camera with dynamic captions appearing word by word.",
+        "text_overlay": "FROM",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 33.033,
+        "end_seconds": 35.035,
+        "scene": "Continuation of Explanation",
+        "visual_description": "Close-up shot of the speaker continuing his narrative.",
+        "text_overlay": "RECEIVING",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 35.035,
+        "end_seconds": 46.296,
+        "scene": "Closing Brand Screen",
+        "visual_description": "A clean white screen featuring the official purple Stripe logo.",
+        "text_overlay": "stripe",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.7,
+    "message_clarity": 0.8,
+    "product_visibility": 0.9,
+    "cta_visibility": 0.4,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.75,
+    "creative_strengths": [
+      "Clear screen recordings demonstrating actual Stripe product features and setup",
+      "Engaging creator-led format with dynamic captions",
+      "Clean transition to brand logo at the closing frame"
+    ],
+    "creative_weaknesses": [
+      "Audio transcript is unavailable",
+      "Call to action is implicit rather than explicit"
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "WAS",
+      "Today",
+      "6418:00",
+      "Your everview",
+      "AGA05.00",
+      "#14479:30",
+      "DASHBOARD",
+      "stripe"
+    ],
+    "uncertainties": [
+      "Exact spoken audio details are missing due to unavailable transcript",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+    "asset_sha256": "9ca1992e45a042047f27da99b46e4973bcd38536222882194b446ad2dce296df",
+    "prompt_hash": "1c8b8c0b3f3358a5c5b5e19efa7ffc066ad101067ee6babdc67a38eb5edd45b1",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      11.512,
+      17.267,
+      23.023,
+      26.026,
+      33.033,
+      35.035,
+      46.255
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "I was the client...",
+    "closing_frame_summary": "The Stripe logo centered on a solid white background."
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "cache_key": {
+    "asset_sha256": "05e4be2f1dbec68878f5411224639ada6a65303067f853fdf3c183b93ec07953",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "d8e2fc7b8352361904699acd1be494043a22614811c2a1f895f1400d1022b6ff"
+  },
+  "cached_at": "2026-12-13T12:03:36.889036+00:00",
+  "result": {
+    "asset_id": "ad_33:stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+    "ad_id": "ad_33",
+    "asset_type": "image",
+    "main_subject": "A woman in a black blazer holding a dark red leatherette phone case",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The dark red phone case held by the woman",
+      "secondary_element": "The woman holding the phone",
+      "tertiary_element": "The background and clothing"
+    },
+    "message_clarity": 0.6,
+    "campaign_alignment": 0.7,
+    "visual_quality": 0.85,
+    "strengths": [
+      "Clean, professional lifestyle photography",
+      "Clear product visibility showing fit and finish",
+      "Subtle branding integrated onto the product"
+    ],
+    "weaknesses": [
+      "No headline or descriptive text",
+      "No explicit call to action",
+      "Value proposition not communicated visually"
+    ],
+    "observations": [
+      "The model wears a professional black blazer, complementing the phone case's aesthetic.",
+      "A small 'DX' logo monogram is visible on the bottom corner of the phone case.",
+      "The lighting highlights the texture and finish of the leatherette phone case."
+    ],
+    "uncertainties": [
+      "Exact brand name corresponding to the 'DX' monogram is inferred from metadata rather than fully spelled out."
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "DX"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Bottom left corner of the phone case",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+    "asset_sha256": "05e4be2f1dbec68878f5411224639ada6a65303067f853fdf3c183b93ec07953",
+    "prompt_hash": "d8e2fc7b8352361904699acd1be494043a22614811c2a1f895f1400d1022b6ff",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

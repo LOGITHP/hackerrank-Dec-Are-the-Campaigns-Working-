@@ -1,0 +1,113 @@
+{
+  "cache_key": {
+    "asset_sha256": "116610e31f2f5d22c3b6e6781e068460926638439a6e620c106fab9414bb4299",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "968fde8a950e4e28e6798ee326d55ed5888eee979adf3c7933f4784f5dbaf9a2"
+  },
+  "cached_at": "2026-12-13T12:00:31.148808+00:00",
+  "result": {
+    "asset_id": "ad_127:creme-bars-15s-1419606686685883.mp4",
+    "ad_id": "ad_127",
+    "asset_type": "video",
+    "duration_seconds": 15.015,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 2.586,
+        "scene": "Subway interior opening",
+        "visual_description": "A blonde woman in a yellow top pulls out a Hershey's Creme Bar from her handbag inside a moving subway train.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 2.586,
+        "end_seconds": 3.754,
+        "scene": "Subway dance transition",
+        "visual_description": "The blonde woman dances and holds up the Hershey's bar in the subway car.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 3.754,
+        "end_seconds": 6.006,
+        "scene": "Passenger showcasing product",
+        "visual_description": "Another passenger on the subway holds up a Hershey's Creme Bar flavor variant.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 6.006,
+        "end_seconds": 7.508,
+        "scene": "Bald passenger showcasing product",
+        "visual_description": "A bald man with glasses in a dark suit displays a Hershey's Creme Bar and points upward.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 7.508,
+        "end_seconds": 10.928,
+        "scene": "Subway platform shot",
+        "visual_description": "A dark-haired woman poses with a product on a subway platform as a train passes by in the background.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 10.928,
+        "end_seconds": 15.015,
+        "scene": "Closing brand shot",
+        "visual_description": "Two hands hold up two different Hershey's Creme Bar varieties against a blurred background with bold product text overlay.",
+        "text_overlay": "NEW HERSHEY'S Creme Bars",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.8,
+    "message_clarity": 0.9,
+    "product_visibility": 0.95,
+    "cta_visibility": 0.0,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.7,
+    "creative_strengths": [
+      "High-energy pacing",
+      "Clear product placement",
+      "Vibrant styling and modern setting"
+    ],
+    "creative_weaknesses": [
+      "No explicit call-to-action",
+      "Audio transcript unavailable"
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "HERSHEY",
+      "HERSHEY'S",
+      "S",
+      "A",
+      "NEW",
+      "Creme Bars"
+    ],
+    "uncertainties": [
+      "Exact spoken dialogue is missing due to audio transcript unavailability",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+    "asset_sha256": "116610e31f2f5d22c3b6e6781e068460926638439a6e620c106fab9414bb4299",
+    "prompt_hash": "968fde8a950e4e28e6798ee326d55ed5888eee979adf3c7933f4784f5dbaf9a2",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      2.586,
+      3.754,
+      6.006,
+      7.508,
+      10.928,
+      11.595,
+      14.973
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "A stylish blonde woman pulling out a new candy bar from her bag on a moving subway.",
+    "closing_frame_summary": "Two hands holding up different Hershey's Creme Bar flavors with the text 'NEW HERSHEY'S Creme Bars' centered on screen."
+  }
+}

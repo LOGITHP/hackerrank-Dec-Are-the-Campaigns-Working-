@@ -1,0 +1,59 @@
+{
+  "cache_key": {
+    "asset_sha256": "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "39a11d45b33c90ff5c3f652d50b19d12dcb29094bb9c8967cd0771bdf5bb46a9"
+  },
+  "cached_at": "2026-12-13T12:01:21.175321+00:00",
+  "result": {
+    "asset_id": "ad_85:apparel-first-order-2747340085716616.jpg",
+    "ad_id": "ad_85",
+    "asset_type": "image",
+    "main_subject": "A male model wearing a black polo shirt and dark trousers against a plain white background",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The male model and the black polo shirt he is wearing",
+      "secondary_element": "The Nike logo on the left chest of the shirt",
+      "tertiary_element": "The plain white background"
+    },
+    "message_clarity": 0.4,
+    "campaign_alignment": 0.3,
+    "visual_quality": 0.85,
+    "strengths": [
+      "Clean, professional studio photography with clear product visibility",
+      "High contrast between the dark apparel and the white background"
+    ],
+    "weaknesses": [
+      "No headline, text overlays, or call to action present",
+      "Does not communicate specific campaign offers or incentives for first app orders"
+    ],
+    "observations": [
+      "The model is captured from the torso up, showcasing the fit and details of the black polo shirt",
+      "The Nike swoosh logo is visible on the upper left chest area"
+    ],
+    "uncertainties": [
+      "Exact material composition of the apparel is unclear from visual inspection alone"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Upper left chest of the black polo shirt",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+    "asset_sha256": "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46",
+    "prompt_hash": "39a11d45b33c90ff5c3f652d50b19d12dcb29094bb9c8967cd0771bdf5bb46a9",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

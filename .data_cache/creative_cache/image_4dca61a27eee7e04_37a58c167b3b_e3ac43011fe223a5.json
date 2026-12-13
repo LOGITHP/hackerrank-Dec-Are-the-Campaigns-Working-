@@ -1,0 +1,65 @@
+{
+  "cache_key": {
+    "asset_sha256": "4dca61a27eee7e046b4b507105a08c7e6799be52fab2d8199526250cea228891",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "e3ac43011fe223a5831197f2b9f11ec1a060fbcd903fba446cff7807374ffac2"
+  },
+  "cached_at": "2026-12-13T13:48:38.530753+00:00",
+  "result": {
+    "asset_id": "ad_46:ai-factory-build-1713723466935127.jpg",
+    "ad_id": "ad_46",
+    "asset_type": "image",
+    "main_subject": "A woman interacting with a server rack unit featuring NVIDIA branding.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The woman's hands and the server unit she is touching",
+      "secondary_element": "The woman's profile",
+      "tertiary_element": "The background server racks"
+    },
+    "message_clarity": 0.3,
+    "campaign_alignment": 0.4,
+    "visual_quality": 0.9,
+    "strengths": [
+      "High-quality photography",
+      "Clear brand association with NVIDIA hardware",
+      "Professional aesthetic"
+    ],
+    "weaknesses": [
+      "Complete lack of text or call-to-action",
+      "No indication of the 'AI factory guide' offer",
+      "Ambiguous purpose for the viewer"
+    ],
+    "observations": [
+      "The NVIDIA logo is visible on the server hardware.",
+      "The image is purely visual with no text overlays.",
+      "The subject is positioned in a data center environment."
+    ],
+    "uncertainties": [
+      "The specific intent of the ad is impossible to determine without accompanying text.",
+      "Whether this image is intended to be a standalone ad or part of a larger carousel."
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "On the vertical trim of the server hardware.",
+    "offer_visibility": "None",
+    "distractions": [
+      "None"
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+    "asset_sha256": "4dca61a27eee7e046b4b507105a08c7e6799be52fab2d8199526250cea228891",
+    "prompt_hash": "e3ac43011fe223a5831197f2b9f11ec1a060fbcd903fba446cff7807374ffac2",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

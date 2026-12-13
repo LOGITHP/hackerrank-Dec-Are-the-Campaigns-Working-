@@ -1,0 +1,103 @@
+{
+  "cache_key": {
+    "asset_sha256": "08d02f11cb52ac9dce6da9fce9ba23812b932fb6633b96cbd634d91009188d23",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "a6f95a2dd9ea0cf57100ece1bb3d38cfb986f2934d48c2bbe747041416d652a7"
+  },
+  "cached_at": "2026-12-13T11:54:52.865409+00:00",
+  "result": {
+    "asset_id": "ad_13:scheduled-pickup-1094349916323568.mp4",
+    "ad_id": "ad_13",
+    "asset_type": "video",
+    "duration_seconds": 10.0,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 2.033,
+        "scene": "Opening Hook",
+        "visual_description": "A smiling woman holding a green iced beverage in a Starbucks cup, looking towards the camera.",
+        "text_overlay": "STARBUCKS REWARDS",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 2.033,
+        "end_seconds": 4.033,
+        "scene": "App Interaction",
+        "visual_description": "Close up of a person holding a smartphone and keys outdoors.",
+        "text_overlay": "Order ahead in the app",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 4.033,
+        "end_seconds": 7.367,
+        "scene": "Product Feature / Coffee Pour",
+        "visual_description": "Close-up macro shot of swirling coffee and milk mixture with bubbles.",
+        "text_overlay": "Pick the time that works for you, Pickup time 3-6 mins or schedule, ASAP in 3-6 mins",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 7.367,
+        "end_seconds": 9.967,
+        "scene": "Call to Action",
+        "visual_description": "Continuation of the coffee macro background with promotional text.",
+        "text_overlay": "Download the app and join",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.8,
+    "message_clarity": 0.9,
+    "product_visibility": 0.85,
+    "cta_visibility": 0.9,
+    "cta_timestamp_seconds": 7.367,
+    "campaign_alignment": 0.9,
+    "creative_strengths": [
+      "Clear value proposition showing pickup time flexibility",
+      "High-quality and appetizing macro b-roll of coffee",
+      "Strong branding throughout the video"
+    ],
+    "creative_weaknesses": [
+      "Audio transcript unavailable to assess voiceover effectiveness",
+      "Fast transitions in the first few seconds"
+    ],
+    "confidence": 0.95,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "STARBUCKS' REWARDS",
+      "[FUNKY MUSIC]",
+      "Pick the time that",
+      "works for you",
+      "Pickup time",
+      "3-6 mins",
+      "or schedule",
+      "ASAP in 3-6 mins",
+      "Download",
+      "the app",
+      "and join",
+      "At participating stores.Ressrictions applyy See Starbucks.com/rewards/terms for detailss"
+    ],
+    "uncertainties": [
+      "Audio track specifics beyond funky music notation",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "asset_sha256": "08d02f11cb52ac9dce6da9fce9ba23812b932fb6633b96cbd634d91009188d23",
+    "prompt_hash": "a6f95a2dd9ea0cf57100ece1bb3d38cfb986f2934d48c2bbe747041416d652a7",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      2.033,
+      2.5,
+      4.033,
+      5.0,
+      7.367,
+      7.767,
+      9.967
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "A friendly customer holding up a Starbucks iced beverage to engage the viewer immediately.",
+    "closing_frame_summary": "Macro coffee shot displaying the final 'Download the app and join' call to action and terms disclaimer."
+  }
+}

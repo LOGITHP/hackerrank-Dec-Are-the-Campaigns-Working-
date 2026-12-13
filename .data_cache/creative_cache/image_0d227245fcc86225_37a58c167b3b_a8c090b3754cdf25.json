@@ -1,0 +1,65 @@
+{
+  "cache_key": {
+    "asset_sha256": "0d227245fcc86225e28241b211894a9f5a5676819dad57b005e7756cc2893983",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "a8c090b3754cdf25133c976d71ce5257fa76152cdb89ccea33cd293834739439"
+  },
+  "cached_at": "2026-12-13T12:09:41.136056+00:00",
+  "result": {
+    "asset_id": "ad_33:stack-leatherette-fit-and-finish-2566306807184176-02.jpg",
+    "ad_id": "ad_33",
+    "asset_type": "image",
+    "main_subject": "A blue leatherette phone case displayed with the phone inside, highlighting its texture and fit.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "Simply Timeless",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The blue phone case and smartphone being showcased in the foreground",
+      "secondary_element": "Headline text 'Simply Timeless' and subtext at the top left",
+      "tertiary_element": "Brand logo 'DX' at the top right"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.6,
+    "visual_quality": 0.95,
+    "strengths": [
+      "Clean, minimalist aesthetic that clearly showcases product texture and color.",
+      "High-quality product render with strong focus on details like the camera bump and side buttons."
+    ],
+    "weaknesses": [
+      "Lacks a clear call-to-action (CTA) to drive conversions or purchases.",
+      "Does not convey specific promotional offers or pricing."
+    ],
+    "observations": [
+      "The image features clean typography in the top-left corner ('Simply Timeless' and 'A Refined Silhouette of Rich Leatherette.').",
+      "A minimal brand monogram 'DX' is placed in the top-right corner.",
+      "The background is plain white or very light grey, emphasizing the product."
+    ],
+    "uncertainties": [
+      "Whether the brand 'DX' refers directly to DailyObjects or a sub-brand.",
+      "Exact material composition beyond the visual appearance of leatherette."
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "Simply Timeless",
+      "DX",
+      "A Refined Silhouette of Rich Leatherette."
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top right corner",
+    "offer_visibility": "None",
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg",
+    "asset_sha256": "0d227245fcc86225e28241b211894a9f5a5676819dad57b005e7756cc2893983",
+    "prompt_hash": "a8c090b3754cdf25133c976d71ce5257fa76152cdb89ccea33cd293834739439",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

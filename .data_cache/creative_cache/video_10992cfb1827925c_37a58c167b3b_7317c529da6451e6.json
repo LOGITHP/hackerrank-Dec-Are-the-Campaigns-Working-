@@ -1,0 +1,124 @@
+{
+  "cache_key": {
+    "asset_sha256": "10992cfb1827925cf34289d6e01a79e6822657451ac396ec366e75e441a21367",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "7317c529da6451e68780c9a29668b20c2a9d3feacc0df3483f74684aebf6658a"
+  },
+  "cached_at": "2026-12-13T11:39:17.530361+00:00",
+  "result": {
+    "asset_id": "ad_136:demo-first-review-1533986461599660.mp4",
+    "ad_id": "ad_136",
+    "asset_type": "video",
+    "duration_seconds": 26.36,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 3.754,
+        "scene": "Opening introduction",
+        "visual_description": "A man sits at a desk in front of a laptop and blackboard, speaking to the camera.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 3.754,
+        "end_seconds": 6.632,
+        "scene": "Mid-discussion",
+        "visual_description": "Close-up of the man talking and gesturing.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 6.632,
+        "end_seconds": 13.138,
+        "scene": "Continued talking",
+        "visual_description": "Slightly tighter close-up on the man's face as he continues speaking.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 13.138,
+        "end_seconds": 15.766,
+        "scene": "Desk view return",
+        "visual_description": "Wide shot returning to the man sitting at the desk with his laptop.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 15.766,
+        "end_seconds": 19.77,
+        "scene": "Close-up expression",
+        "visual_description": "Close-up shot of the man speaking with animated facial expressions.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 19.77,
+        "end_seconds": 23.398,
+        "scene": "Close-up reaction",
+        "visual_description": "Tight close-up of the man looking down and talking.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 23.398,
+        "end_seconds": 26.318,
+        "scene": "Logo transition",
+        "visual_description": "Transition to a white screen displaying a geometric cube logo.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 26.318,
+        "end_seconds": 26.36,
+        "scene": "Closing frame",
+        "visual_description": "White screen showing the geometric cube logo alongside the brand name 'CURSOR'.",
+        "text_overlay": "CURSOR",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.4,
+    "message_clarity": 0.5,
+    "product_visibility": 0.3,
+    "cta_visibility": 0.2,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.6,
+    "creative_strengths": [
+      "Clean aesthetic",
+      "Professional presenter"
+    ],
+    "creative_weaknesses": [
+      "Lack of audio transcript limits narrative context",
+      "No clear call-to-action text"
+    ],
+    "confidence": 0.8,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "\u25c6",
+      "CURSOR"
+    ],
+    "uncertainties": [
+      "Exact spoken message is missing due to unavailable audio transcript",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/cursor/demo-first-review-1533986461599660.mp4",
+    "asset_sha256": "10992cfb1827925cf34289d6e01a79e6822657451ac396ec366e75e441a21367",
+    "prompt_hash": "7317c529da6451e68780c9a29668b20c2a9d3feacc0df3483f74684aebf6658a",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      3.754,
+      6.632,
+      13.138,
+      15.766,
+      19.77,
+      23.398,
+      26.318
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "A man speaking directly to the viewer in a well-lit office setup.",
+    "closing_frame_summary": "The Cursor logo centered on a plain white background with accompanying brand text."
+  }
+}

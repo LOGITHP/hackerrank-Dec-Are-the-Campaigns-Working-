@@ -1,0 +1,98 @@
+{
+  "cache_key": {
+    "asset_sha256": "116610e31f2f5d22c3b6e6781e068460926638439a6e620c106fab9414bb4299",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "918b0ff696f3cee8f60e4b30f7ebeb22a1347a23417ae7c77fec9edf3b3dcc3a"
+  },
+  "cached_at": "2026-12-13T13:25:54.984513+00:00",
+  "result": {
+    "asset_id": "ad_127:creme-bars-15s-1419606686685883.mp4",
+    "ad_id": "ad_127",
+    "asset_type": "video",
+    "duration_seconds": 15.015,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 2.586,
+        "scene": "Subway interior introduction",
+        "visual_description": "A blonde woman in a yellow top pulls a Hershey's Creme Bar out of her leather bag inside a moving subway car.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 2.586,
+        "end_seconds": 6.006,
+        "scene": "Subway dance sequence",
+        "visual_description": "The blonde woman dances and poses inside the subway train holding the chocolate bar.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 6.006,
+        "end_seconds": 11.595,
+        "scene": "Multiple commuters showcasing bars",
+        "visual_description": "Quick cuts of different diverse passengers on the subway holding up various Hershey's Creme Bars.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 11.595,
+        "end_seconds": 15.015,
+        "scene": "Closing brand display",
+        "visual_description": "Two hands holding up two different Hershey's Creme Bar products against a blurred moving subway background.",
+        "text_overlay": "NEW HERSHEY'S Creme Bars",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.8,
+    "message_clarity": 0.9,
+    "product_visibility": 1.0,
+    "cta_visibility": 0.3,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.7,
+    "creative_strengths": [
+      "High energy and fast-paced editing",
+      "Clear product placement throughout",
+      "Engaging urban/subway setting",
+      "Strong brand recognition with prominent logos"
+    ],
+    "creative_weaknesses": [
+      "No explicit call-to-action (CTA) text or verbal prompt",
+      "Audio transcript unavailable"
+    ],
+    "confidence": 0.95,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "HERSHEY",
+      "HERSHEY'S",
+      "S",
+      "A",
+      "NEW",
+      "Creme Bars"
+    ],
+    "uncertainties": [
+      "Exact audio content and spoken messaging are unavailable due to missing transcript.",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+    "asset_sha256": "116610e31f2f5d22c3b6e6781e068460926638439a6e620c106fab9414bb4299",
+    "prompt_hash": "918b0ff696f3cee8f60e4b30f7ebeb22a1347a23417ae7c77fec9edf3b3dcc3a",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      2.586,
+      3.754,
+      6.006,
+      7.508,
+      10.928,
+      11.595,
+      14.973
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "A stylish passenger pulling a new chocolate bar out of her bag inside a subway car.",
+    "closing_frame_summary": "Two hands holding up new Hershey's Creme Bars against a motion-blurred subway background with bold white and gold text overlays."
+  }
+}

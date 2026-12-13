@@ -1,0 +1,66 @@
+{
+  "cache_key": {
+    "asset_sha256": "f0a4bc247d0af219b41aa76311d3e308f0666a8fb0b948a66885bd867a777cd6",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "e0f771472ce3aa49a237a7f3566eeb5e2fe84db0ac3cb8a86114ac7195acaee1"
+  },
+  "cached_at": "2026-12-13T11:37:54.651306+00:00",
+  "result": {
+    "asset_id": "ad_123:coastal-sport-open-earbuds-2400310990780695.jpg",
+    "ad_id": "ad_123",
+    "asset_type": "image",
+    "main_subject": "A young male wearing Bose Sport Open Earbuds and a blue jacket with a hood",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "Flex a cool hue",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The person wearing the earbuds and the headline text 'Flex a cool hue'",
+      "secondary_element": "The product close-up showing the Bose Sport Open Earbuds on the ear",
+      "tertiary_element": "The Bose brand logo in the bottom right of the top frame"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.7,
+    "visual_quality": 0.85,
+    "strengths": [
+      "Clear product demonstration showing how the earbuds fit on the ear",
+      "Clean and modern aesthetic matching lifestyle branding",
+      "Prominent and clear headline text"
+    ],
+    "weaknesses": [
+      "No explicit call to action (CTA) provided in the ad",
+      "Split composition can feel slightly crowded"
+    ],
+    "observations": [
+      "The image is split into two frames featuring the same individual wearing the product",
+      "The top frame shows the upper body and features the headline 'Flex a cool hue'",
+      "The bottom frame provides a macro view of the earbud in the ear and the product name 'Sport Open Earbuds'",
+      "The Bose logo is placed near the bottom right of the top section"
+    ],
+    "uncertainties": [
+      "Exact color accuracy of the earbuds due to lighting conditions"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "Flex cool hue",
+      "BOSE",
+      "Sport Open Earbuds"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Bottom right of the upper section",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+    "asset_sha256": "f0a4bc247d0af219b41aa76311d3e308f0666a8fb0b948a66885bd867a777cd6",
+    "prompt_hash": "e0f771472ce3aa49a237a7f3566eeb5e2fe84db0ac3cb8a86114ac7195acaee1",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

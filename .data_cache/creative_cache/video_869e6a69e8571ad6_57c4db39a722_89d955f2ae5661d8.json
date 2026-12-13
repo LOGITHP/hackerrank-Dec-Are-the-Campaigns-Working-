@@ -1,0 +1,131 @@
+{
+  "cache_key": {
+    "asset_sha256": "869e6a69e8571ad6eb748102ef91bf9dced9531971b6b808edfc743379d7406a",
+    "model_id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "prompt_hash": "89d955f2ae5661d8ce3bdd1aba9c93fbb27550c636fd211852526c732d9e2a01"
+  },
+  "cached_at": "2026-12-13T11:01:43.372710+00:00",
+  "result": {
+    "asset_id": "ad_16:payment-and-rewards-1154833236943632.mp4",
+    "ad_id": "ad_16",
+    "asset_type": "video",
+    "duration_seconds": 10.0,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 2.0,
+        "scene": "App interface order review",
+        "visual_description": "A smartphone screen displays the Starbucks app 'Review order (2)' page showing items like 'Iced Gingerbread Chai Latte' and 'Iced Caff\u00e8 Latte' with prices and calories. Background is beige with gold stars.",
+        "text_overlay": "STARBUCKS REWARDS [HAPPY MUSIC] Review order (2) Label Circle C Ecarpment 1.5 mi Label In store Label 5-8 mins or reschedule Iced Gingerbread Chai Latte Grande 16 fl oz $5.45 310 calories 200* item Iced Caff\u00e8 Latte $5.25 350 calories",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 2.0,
+        "end_seconds": 3.1,
+        "scene": "Headline overlay on app",
+        "visual_description": "The same app interface is visible behind large green text overlay.",
+        "text_overlay": "Order in the app & pay your way",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 3.1,
+        "end_seconds": 4.0,
+        "scene": "Transition to product shot",
+        "visual_description": "The app screen fades into the background as three holiday-themed Starbucks drinks come into focus.",
+        "text_overlay": "Pay with cash,",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 4.0,
+        "end_seconds": 6.4,
+        "scene": "Three holiday drinks",
+        "visual_description": "Three festive Starbucks beverages (red cup, hot drink, iced drink) are displayed on a reflective surface.",
+        "text_overlay": "Pay with cash, card or the app",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 6.4,
+        "end_seconds": 8.0,
+        "scene": "Drinks and cookie",
+        "visual_description": "The scene shifts slightly to show two drinks and a snowman-shaped cookie on a silver tray.",
+        "text_overlay": "Pay with cash, card or the app",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 8.0,
+        "end_seconds": 10.0,
+        "scene": "Rewards message",
+        "visual_description": "Final shot of drinks and cookie with rewards messaging and fine print at the bottom.",
+        "text_overlay": "Whatever you use, earn Rewards Must be a Starbucks Rewards member to earn benefits. At participating stores. Restrictions apply. See Starbucks.com/rewards/terms for program details.",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.7,
+    "message_clarity": 0.9,
+    "product_visibility": 0.8,
+    "cta_visibility": 0.6,
+    "cta_timestamp_seconds": 2.0,
+    "campaign_alignment": 0.8,
+    "creative_strengths": [
+      "Clear value proposition for using the app",
+      "Festive holiday visuals",
+      "Demonstration of app interface"
+    ],
+    "creative_weaknesses": [
+      "No explicit download button or link",
+      "Fine print may be difficult to read on mobile"
+    ],
+    "confidence": 0.95,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "STARBUCKS REWARDS",
+      "[HAPPY MUSIC]",
+      "485*",
+      "Review order (2)",
+      "Label",
+      "Circle C Ecarpment",
+      "1.5 mi",
+      "In store",
+      "5-8 mins",
+      "or reschedule",
+      "Iced Gingerbread Chai Latte",
+      "Grande 16 fl oz",
+      "$5.45",
+      "310 calories",
+      "200* item",
+      "Iced Caff\u00e9 Latte",
+      "$5.25",
+      "350 calories",
+      "STARBUCKS' REWARDS",
+      "Pay with cash,",
+      "card or the app",
+      "Whatever you use,",
+      "earn Rewards",
+      "Must be a Starbucks Rewards member to earn benefits. At participating stores.",
+      "Restrictions apply. See Starbucks.com/rewards/terms for program details."
+    ],
+    "uncertainties": [
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "asset_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+    "asset_sha256": "869e6a69e8571ad6eb748102ef91bf9dced9531971b6b808edfc743379d7406a",
+    "prompt_hash": "89d955f2ae5661d8ce3bdd1aba9c93fbb27550c636fd211852526c732d9e2a01",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      2.0,
+      3.067,
+      4.0,
+      6.0,
+      6.4,
+      8.0,
+      9.967
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "STARBUCKS REWARDS [HAPPY MUSIC] Review order (2)",
+    "closing_frame_summary": "Shot of holiday drinks and a snowman cookie with text 'Whatever you use, earn Rewards' and program terms."
+  }
+}

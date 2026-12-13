@@ -1,0 +1,68 @@
+{
+  "cache_key": {
+    "asset_sha256": "884ef45ff76ae0fbcfbc14214a35d04346f57c4d3525d8c43cc3f8cf1177f47f",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "d1e997a9020a519bc43677a2ddf2228450c71f126d79ab54cb3e6958a71dbc60"
+  },
+  "cached_at": "2026-12-13T13:40:47.557030+00:00",
+  "result": {
+    "asset_id": "ad_153:stack-leatherette-fit-and-finish-2566306807184176-06.jpg",
+    "ad_id": "ad_153",
+    "asset_type": "image",
+    "main_subject": "A person wearing a blazer and trousers, holding a smartphone with a black case.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Smartphone with case",
+      "secondary_element": "Person's hand and blazer sleeve",
+      "tertiary_element": "Person's boots"
+    },
+    "message_clarity": 0.4,
+    "campaign_alignment": 0.3,
+    "visual_quality": 0.9,
+    "strengths": [
+      "High-quality, professional photography",
+      "Clean, minimalist aesthetic",
+      "Clear focus on the product"
+    ],
+    "weaknesses": [
+      "Lack of brand messaging or headline",
+      "No call to action",
+      "Ambiguous purpose of the advertisement"
+    ],
+    "observations": [
+      "The brand logo 'DO.' is visible on the phone case.",
+      "The text '20e' is visible on the phone case, though its meaning is unclear.",
+      "The image focuses on lifestyle/fashion context for the product.",
+      "The subject's face is not visible."
+    ],
+    "uncertainties": [
+      "The meaning of the text '20e' on the phone case.",
+      "Whether this image is intended to be a standalone ad or part of a larger carousel."
+    ],
+    "confidence": 0.9,
+    "ocr_text": [
+      "20e"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "On the phone case",
+    "offer_visibility": null,
+    "distractions": [
+      "None, the composition is very clean."
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg",
+    "asset_sha256": "884ef45ff76ae0fbcfbc14214a35d04346f57c4d3525d8c43cc3f8cf1177f47f",
+    "prompt_hash": "d1e997a9020a519bc43677a2ddf2228450c71f126d79ab54cb3e6958a71dbc60",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

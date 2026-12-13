@@ -1,0 +1,96 @@
+{
+  "cache_key": {
+    "asset_sha256": "c73eeb90b9393caca7372697777019d19b84211e37c38349ddc7308bb369f92f",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "527f3341c165d6f2a216fa9421b260a8080be51ee0728f655dc93cc709e4ba39"
+  },
+  "cached_at": "2026-12-13T12:08:32.146600+00:00",
+  "result": {
+    "asset_id": "ad_128:creme-bars-6s-1071196952278470.mp4",
+    "ad_id": "ad_128",
+    "asset_type": "video",
+    "duration_seconds": 6.048,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 1.335,
+        "scene": "Close-up product shot of a hand holding a Hershey's Salted Caramel Creme bar",
+        "visual_description": "A person's hand with stylized nails holds up a Hershey's Salted Caramel Creme King Size bar against a blurred transit background.",
+        "text_overlay": "KING SIZE",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 1.335,
+        "end_seconds": 2.753,
+        "scene": "Close-up product transition to Hershey's Affogato bar",
+        "visual_description": "The hand switches to display a Hershey's Affogato King Size bar.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 2.753,
+        "end_seconds": 3.962,
+        "scene": "Subway transit dance sequence opening",
+        "visual_description": "Cut to a group of fashionable young women dancing inside a moving subway car.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 3.962,
+        "end_seconds": 6.048,
+        "scene": "Subway dance sequence with branding overlay",
+        "visual_description": "The group continues dancing in the subway car while text overlays introduce the new product line.",
+        "text_overlay": "NEW HERSHEY'S Creme Bars",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.8,
+    "message_clarity": 0.9,
+    "product_visibility": 0.95,
+    "cta_visibility": 0.0,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.85,
+    "creative_strengths": [
+      "High-impact product close-ups right at the beginning",
+      "Dynamic and energetic choreography in a trendy setting",
+      "Clear and stylish branding overlays"
+    ],
+    "creative_weaknesses": [
+      "Lack of explicit spoken call to action (CTA)",
+      "Short duration leaves little time for detailed product USP explanation"
+    ],
+    "confidence": 0.95,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "KIn",
+      "SIZE",
+      "HERSHEY'S",
+      "NEW",
+      "Creme Bars"
+    ],
+    "uncertainties": [
+      "Audio transcript was unavailable, relying entirely on visual elements and OCR",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+    "asset_sha256": "c73eeb90b9393caca7372697777019d19b84211e37c38349ddc7308bb369f92f",
+    "prompt_hash": "527f3341c165d6f2a216fa9421b260a8080be51ee0728f655dc93cc709e4ba39",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      1.335,
+      1.585,
+      2.753,
+      3.045,
+      3.962,
+      4.546,
+      6.006
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "A vibrant close-up shot of a hand holding up a new Hershey's King Size Creme Bar against a moving background.",
+    "closing_frame_summary": "A group of women dancing inside a subway car with prominent text overlays reading 'NEW HERSHEY'S Creme Bars'."
+  }
+}

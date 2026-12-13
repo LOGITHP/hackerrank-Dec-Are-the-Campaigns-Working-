@@ -1,0 +1,69 @@
+{
+  "cache_key": {
+    "asset_sha256": "6ebe1c340744153d76f7b3c8d9a82fbbe4f24ec6645b6c19e44430104c2c7a24",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "eea09923a39c97895cd384d6e79d25008852b0174aa8d95b33358f576fe89afb"
+  },
+  "cached_at": "2026-12-13T11:46:06.485578+00:00",
+  "result": {
+    "asset_id": "ad_25:api-platform-finserv-guide-4126846444292440.jpg",
+    "ad_id": "ad_25",
+    "asset_type": "image",
+    "main_subject": "An advertisement for a guide titled Platform Engineering for Financial Services",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "A faster way to tame API sprawl.",
+    "cta": {
+      "text": "Read the guide",
+      "visible": true,
+      "placement": "Bottom left, below the subheadline text"
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline text: A faster way to tame API sprawl.",
+      "secondary_element": "The guide cover image featuring financial services graphics",
+      "tertiary_element": "CTA button: Read the guide"
+    },
+    "message_clarity": 0.95,
+    "campaign_alignment": 0.9,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clean, professional design with clear typography",
+      "Strong value proposition targeted at financial services",
+      "Prominent and clear CTA"
+    ],
+    "weaknesses": [
+      "Background gradient is plain"
+    ],
+    "observations": [
+      "The Postman logo is clearly visible at the top left and on the guide cover.",
+      "The guide cover clearly depicts financial services context via icons."
+    ],
+    "uncertainties": [
+      "Exact dimensions or format of the downloadable guide are not specified beyond the cover graphic."
+    ],
+    "confidence": 0.98,
+    "ocr_text": [
+      "POSTMAN",
+      "A faster way to tame API sprawl.",
+      "Platform engineering tips for a growing API footprint.",
+      "Platform Engineering for",
+      "Financial Services:",
+      "From API Sprawl to",
+      "Governed by Default",
+      "00o",
+      "Read the guide"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top left corner",
+    "offer_visibility": "High, clearly promotes reading a specific guide",
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+    "asset_sha256": "6ebe1c340744153d76f7b3c8d9a82fbbe4f24ec6645b6c19e44430104c2c7a24",
+    "prompt_hash": "eea09923a39c97895cd384d6e79d25008852b0174aa8d95b33358f576fe89afb",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

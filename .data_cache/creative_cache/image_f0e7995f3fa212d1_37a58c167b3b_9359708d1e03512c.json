@@ -1,0 +1,61 @@
+{
+  "cache_key": {
+    "asset_sha256": "f0e7995f3fa212d1dbe2885fc8222d190445a6b52516460651399e0acfb32705",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "9359708d1e03512ccae3c340f32148bbd7bc58a1da611431b09563eeeee3a6f5"
+  },
+  "cached_at": "2026-12-13T14:13:46.384913+00:00",
+  "result": {
+    "asset_id": "ad_214:android-trade-in-1059952120380116.jpg",
+    "ad_id": "ad_214",
+    "asset_type": "image",
+    "main_subject": "Two black Apple iPhone devices, one showing the rear camera array and logo, the other showing the front display.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Rear view of the black iPhone",
+      "secondary_element": "Front view of the black iPhone",
+      "tertiary_element": null
+    },
+    "message_clarity": 0.2,
+    "campaign_alignment": 0.3,
+    "visual_quality": 1.0,
+    "strengths": [
+      "High-quality, clean product photography",
+      "Strong brand recognition through the Apple logo"
+    ],
+    "weaknesses": [
+      "No text, headline, or call-to-action present",
+      "Lacks context regarding the trade-in offer",
+      "Does not communicate the campaign objective"
+    ],
+    "observations": [
+      "The image is a pure product render with no marketing copy",
+      "The Apple logo is clearly visible on the rear of the device",
+      "The front device shows a stylized abstract wallpaper"
+    ],
+    "uncertainties": [
+      "Cannot confirm if this specific render meets the 'eligible model' requirement for the California trade-in campaign without further technical specifications of the device model shown"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Center of the rear device",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/apple/android-trade-in-1059952120380116.jpg",
+    "asset_sha256": "f0e7995f3fa212d1dbe2885fc8222d190445a6b52516460651399e0acfb32705",
+    "prompt_hash": "9359708d1e03512ccae3c340f32148bbd7bc58a1da611431b09563eeeee3a6f5",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

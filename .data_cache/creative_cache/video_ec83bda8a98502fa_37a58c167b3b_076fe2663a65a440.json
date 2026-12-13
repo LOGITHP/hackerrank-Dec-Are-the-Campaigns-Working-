@@ -1,0 +1,117 @@
+{
+  "cache_key": {
+    "asset_sha256": "ec83bda8a98502fabaaee871c05d1130a55c3dd1cadb47668f8a8b4f521ff1b3",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "076fe2663a65a44037498a68f3223f4053b996329de52b27382d0e49fe4b1165"
+  },
+  "cached_at": "2026-12-13T11:32:52.712244+00:00",
+  "result": {
+    "asset_id": "ad_52:calico-critters-cozy-cottage-1540755104503237.mp4",
+    "ad_id": "ad_52",
+    "asset_type": "video",
+    "duration_seconds": 15.015,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 1.668,
+        "scene": "Introduction of Calico Critters playset and characters in a natural landscape setting",
+        "visual_description": "An outdoor playset scene showing the Red Roof Cozy Cottage with multiple animal figures standing on grass surrounded by miniature trees and flowers.",
+        "text_overlay": "Calico Critters",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 1.668,
+        "end_seconds": 3.737,
+        "scene": "Children playing with the cottage indoors",
+        "visual_description": "A young girl and boy sitting at a table interacting with the Calico Critters Red Roof Cozy Cottage playset, opening the door.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 3.737,
+        "end_seconds": 5.138,
+        "scene": "Close-up of the boy opening the front door",
+        "visual_description": "A young boy opening the front door of the cottage playset to reveal a character figurine inside.",
+        "text_overlay": "Actual product may differ in design and specifications",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 5.138,
+        "end_seconds": 7.474,
+        "scene": "Animated product demonstration",
+        "visual_description": "Close-up shot of the playset opening up to show detailed interior rooms, furniture, and a figure sitting on a couch.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 7.474,
+        "end_seconds": 10.21,
+        "scene": "Child smiling with figurine",
+        "visual_description": "A young girl smiling happily while holding a small Calico Critters rabbit figurine near her cheek next to the cottage.",
+        "text_overlay": "Actual product may differ in design and specifications",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 10.21,
+        "end_seconds": 15.015,
+        "scene": "Product packaging and final view",
+        "visual_description": "Display of the product box alongside the fully assembled playset showing interior rooms, furniture, and figures.",
+        "text_overlay": "Calico Critters Red Roof Cozy Cottage Starter Home",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.7,
+    "message_clarity": 0.9,
+    "product_visibility": 0.95,
+    "cta_visibility": 0.0,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.6,
+    "creative_strengths": [
+      "High product visibility with clear close-ups of the toy house and figures",
+      "Engaging child actors demonstrating real play scenarios",
+      "Clear brand labeling throughout"
+    ],
+    "creative_weaknesses": [
+      "Lack of spoken transcript/audio context in metadata",
+      "Absence of an explicit call-to-action (CTA)"
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "Calico Critters",
+      "\uc2a4",
+      "\u00ae",
+      "Red Roof Cozy Cottage Starter Home",
+      "Premier chalet douillet au toit rouge",
+      "4",
+      "Colico Critters",
+      "AVEETESSEEMENE:",
+      "A",
+      "WARNING:"
+    ],
+    "uncertainties": [
+      "Audio transcript was unavailable, limiting analysis of spoken messaging",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+    "asset_sha256": "ec83bda8a98502fabaaee871c05d1130a55c3dd1cadb47668f8a8b4f521ff1b3",
+    "prompt_hash": "076fe2663a65a44037498a68f3223f4053b996329de52b27382d0e49fe4b1165",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      1.668,
+      3.737,
+      5.138,
+      7.474,
+      10.21,
+      11.278,
+      14.982
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "Vibrant introduction featuring the Calico Critters Red Roof Cozy Cottage playset with multiple animal figurines in a detailed miniature world.",
+    "closing_frame_summary": "Display of the Calico Critters Red Roof Cozy Cottage Starter Home product box next to the assembled playset interior."
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "asset_sha256": "54c9fbf06c627531fa7a4b52a754c8ad416efc8b4ed2190eb8fdc20a3f2db9da",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "92865af5fca6553d51b088b2d0746730577d4920935340904f6a9040fa210353"
+  },
+  "cached_at": "2026-12-13T13:41:26.555558+00:00",
+  "result": {
+    "asset_id": "ad_45:fold8-quick-share-2640137879781161.mp4",
+    "ad_id": "ad_45",
+    "asset_type": "video",
+    "duration_seconds": 15.015,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 3.003,
+        "scene": "Opening shot of a woman holding a Samsung foldable phone on a couch.",
+        "visual_description": "A woman in a yellow cardigan sits on a blue couch, holding a folded Samsung device. A man is partially visible in the foreground.",
+        "text_overlay": "SAMSUNG presents",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 3.003,
+        "end_seconds": 3.754,
+        "scene": "Close-up of the woman.",
+        "visual_description": "The woman looks down at the device in her hand.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 3.754,
+        "end_seconds": 7.174,
+        "scene": "Close-up of the woman's face.",
+        "visual_description": "The woman is looking slightly off-camera, appearing to listen or react.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 7.174,
+        "end_seconds": 7.841,
+        "scene": "Close-up of the man.",
+        "visual_description": "A man is shown looking towards the woman, speaking.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 7.841,
+        "end_seconds": 10.677,
+        "scene": "Product demonstration of Quick Share.",
+        "visual_description": "Close-up of the Samsung foldable phone screen showing the Quick Share interface.",
+        "text_overlay": "Quick Share",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 10.677,
+        "end_seconds": 11.345,
+        "scene": "Close-up of the man.",
+        "visual_description": "The man is shown again, shirtless, looking towards the woman.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 11.345,
+        "end_seconds": 14.973,
+        "scene": "Closing brand logo.",
+        "visual_description": "The screen fades to black with the Samsung logo.",
+        "text_overlay": "SAMSUNG",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.6,
+    "message_clarity": 0.8,
+    "product_visibility": 0.9,
+    "cta_visibility": 0.0,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.7,
+    "creative_strengths": [
+      "Clear product demonstration of the Quick Share feature.",
+      "High-quality visual production.",
+      "Direct brand association from the start."
+    ],
+    "creative_weaknesses": [
+      "Lack of a clear call-to-action (CTA).",
+      "No audio transcript available to confirm messaging.",
+      "The narrative context between the two characters is unclear."
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "SAMSUNG",
+      "presents",
+      "12:45"
+    ],
+    "uncertainties": [
+      "The audio transcript is missing, making it difficult to confirm the exact spoken message or if a verbal CTA was present.",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+    "asset_sha256": "54c9fbf06c627531fa7a4b52a754c8ad416efc8b4ed2190eb8fdc20a3f2db9da",
+    "prompt_hash": "92865af5fca6553d51b088b2d0746730577d4920935340904f6a9040fa210353",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      3.003,
+      3.754,
+      7.174,
+      7.841,
+      10.677,
+      11.345,
+      14.973
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "The video opens with a lifestyle shot of a woman holding the Samsung foldable device, establishing the product immediately.",
+    "closing_frame_summary": "The video ends with the Samsung logo on a black background."
+  }
+}

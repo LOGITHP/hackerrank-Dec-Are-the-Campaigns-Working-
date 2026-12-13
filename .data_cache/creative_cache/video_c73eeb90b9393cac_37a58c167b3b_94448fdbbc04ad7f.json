@@ -1,0 +1,96 @@
+{
+  "cache_key": {
+    "asset_sha256": "c73eeb90b9393caca7372697777019d19b84211e37c38349ddc7308bb369f92f",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "94448fdbbc04ad7f5acb4effb3026ef40c480058fabbb848453f4eb94ed04100"
+  },
+  "cached_at": "2026-12-13T11:47:56.889047+00:00",
+  "result": {
+    "asset_id": "ad_128:creme-bars-6s-1071196952278470.mp4",
+    "ad_id": "ad_128",
+    "asset_type": "video",
+    "duration_seconds": 6.048,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 1.335,
+        "scene": "Close-up product shot",
+        "visual_description": "A hand holds up a King Size Hershey's Salted Caramel Creme bar against a blurred subway interior background.",
+        "text_overlay": "HERSHEY'S Salted Caramel Creme",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 1.335,
+        "end_seconds": 2.753,
+        "scene": "Close-up product transition",
+        "visual_description": "The hand switches to a Hershey's Affogato bar packaging.",
+        "text_overlay": "HERSHEY'S Affogato",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 2.753,
+        "end_seconds": 3.962,
+        "scene": "Subway dance choreography",
+        "visual_description": "Several women in fashionable outfits dance inside a moving subway car.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 3.962,
+        "end_seconds": 6.048,
+        "scene": "Subway group dance with branding",
+        "visual_description": "Dancers continue performing inside the subway car with product branding text overlaid.",
+        "text_overlay": "NEW HERSHEY'S Creme Bars",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.8,
+    "message_clarity": 0.9,
+    "product_visibility": 0.9,
+    "cta_visibility": 0.0,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.7,
+    "creative_strengths": [
+      "High contrast and visually engaging product packaging shots at the beginning",
+      "Fast pacing that keeps viewer attention",
+      "Clear product naming and branding text overlays"
+    ],
+    "creative_weaknesses": [
+      "Lack of explicit call-to-action (CTA)",
+      "Audio transcript unavailable to reinforce messaging"
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "KIn",
+      "SIZE",
+      "HERSHEY'S",
+      "NEW",
+      "Creme Bars"
+    ],
+    "uncertainties": [
+      "Audio transcript and voiceover content are unavailable, so only visual elements could be analyzed.",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+    "asset_sha256": "c73eeb90b9393caca7372697777019d19b84211e37c38349ddc7308bb369f92f",
+    "prompt_hash": "94448fdbbc04ad7f5acb4effb3026ef40c480058fabbb848453f4eb94ed04100",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      1.335,
+      1.585,
+      2.753,
+      3.045,
+      3.962,
+      4.546,
+      6.006
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "A close-up shot of a hand holding a new Hershey's Creme Bar flavor right at the start of the video.",
+    "closing_frame_summary": "A group of dancers performing in a subway car with large 'NEW HERSHEY'S Creme Bars' text overlaid on the screen."
+  }
+}

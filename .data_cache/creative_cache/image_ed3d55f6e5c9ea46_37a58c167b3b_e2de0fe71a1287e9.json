@@ -1,0 +1,61 @@
+{
+  "cache_key": {
+    "asset_sha256": "ed3d55f6e5c9ea4656bbd0a4962a2d7398817a4ec9e5b9f5407b3eb97405ef52",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "e2de0fe71a1287e99a75711c6ce9bb072f757760fc16cae522cefcd41e14da99"
+  },
+  "cached_at": "2026-12-13T11:29:45.139211+00:00",
+  "result": {
+    "asset_id": "ad_33:stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+    "ad_id": "ad_33",
+    "asset_type": "image",
+    "main_subject": "Three Stack Leatherette phone cases displayed on a red round table",
+    "brand_visible": false,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The three phone cases on the red table",
+      "secondary_element": "The red round table surface",
+      "tertiary_element": "Plain background"
+    },
+    "message_clarity": 0.7,
+    "campaign_alignment": 0.6,
+    "visual_quality": 0.85,
+    "strengths": [
+      "Clean product display",
+      "Good color contrast between the phone cases, the table, and the background",
+      "High visual quality and clear details"
+    ],
+    "weaknesses": [
+      "No headline, text, or call to action to guide consumer behavior",
+      "Brand logo is not distinctly visible on the cases"
+    ],
+    "observations": [
+      "Three distinct phone cases (blue, red, black) are arranged on a red pedestal table",
+      "No text or promotional offers are present in the image"
+    ],
+    "uncertainties": [
+      "Exact brand identification from visible cues alone is uncertain without external context",
+      "Specific phone models supported by the cases are not explicitly stated"
+    ],
+    "confidence": 0.9,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": null,
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+    "asset_sha256": "ed3d55f6e5c9ea4656bbd0a4962a2d7398817a4ec9e5b9f5407b3eb97405ef52",
+    "prompt_hash": "e2de0fe71a1287e99a75711c6ce9bb072f757760fc16cae522cefcd41e14da99",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

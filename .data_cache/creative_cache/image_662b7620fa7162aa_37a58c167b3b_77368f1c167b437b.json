@@ -1,0 +1,69 @@
+{
+  "cache_key": {
+    "asset_sha256": "662b7620fa7162aa9448c4ef9bd165ee6b99edd7f7bae5715f85ce963925a6dc",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "77368f1c167b437b4f2727819f2fb33586aae7c43a71ea722eecd96d100c2d2f"
+  },
+  "cached_at": "2026-12-13T11:28:52.796293+00:00",
+  "result": {
+    "asset_id": "ad_27:api-platform-guide-908447204974668.jpg",
+    "ad_id": "ad_27",
+    "asset_type": "image",
+    "main_subject": "An informational guide titled 'API Platform Engineering: From API Sprawl to Governed by Default'",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "A faster way to tame API sprawl.",
+    "cta": {
+      "text": "Read the guide",
+      "visible": true,
+      "placement": "Bottom left, below the descriptive body text"
+    },
+    "visual_hierarchy": {
+      "primary_element": "Large headline text ('A faster way to tame API sprawl.')",
+      "secondary_element": "The visual representation of the guide cover on the right",
+      "tertiary_element": "CTA button ('Read the guide') and brand logo at top left"
+    },
+    "message_clarity": 0.95,
+    "campaign_alignment": 0.9,
+    "visual_quality": 0.92,
+    "strengths": [
+      "Clean and professional layout with a distinct visual hierarchy",
+      "Clear value proposition addressing a specific developer/engineer pain point",
+      "Strong brand presence with consistent color schemes and logo placement"
+    ],
+    "weaknesses": [
+      "Limited dynamic imagery beyond the static guide mockup"
+    ],
+    "observations": [
+      "The background features a subtle gradient transitioning from white to warm orange",
+      "The guide cover graphic includes illustrative icons related to software infrastructure and APIs",
+      "The brand logo combines a distinctive orange circular icon with the word 'POSTMAN'"
+    ],
+    "uncertainties": [
+      "Exact format and distribution method of the guide beyond the landing page call to action"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "POSTMAN",
+      "A faster way to tame API sprawl.",
+      "Platform engineering tips for a growing API footprint.",
+      "API Platform Engineering:",
+      "From API Sprawl to Governed by Default",
+      "000",
+      "00o",
+      "Read the guide"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top left corner",
+    "offer_visibility": "High, presented via the guide mockup and clear CTA",
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/postman/api-platform-guide-908447204974668.jpg",
+    "asset_sha256": "662b7620fa7162aa9448c4ef9bd165ee6b99edd7f7bae5715f85ce963925a6dc",
+    "prompt_hash": "77368f1c167b437b4f2727819f2fb33586aae7c43a71ea722eecd96d100c2d2f",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

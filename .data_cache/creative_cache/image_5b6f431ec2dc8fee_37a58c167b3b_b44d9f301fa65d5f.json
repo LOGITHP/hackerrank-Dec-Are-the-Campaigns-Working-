@@ -1,0 +1,60 @@
+{
+  "cache_key": {
+    "asset_sha256": "5b6f431ec2dc8feee49f76090b09d0d652b156dadb906102678a76a5aebbaf4b",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "b44d9f301fa65d5fbdb08f24b5f0ba54f980e5d70525f64e3240a352a111e594"
+  },
+  "cached_at": "2026-12-13T11:35:30.545690+00:00",
+  "result": {
+    "asset_id": "ad_96:air-monarch-work-3422506447952881.jpg",
+    "ad_id": "ad_96",
+    "asset_type": "image",
+    "main_subject": "A black Nike sneaker (Air Monarch IV) isolated on a white background",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Black Nike sneaker",
+      "secondary_element": null,
+      "tertiary_element": null
+    },
+    "message_clarity": 0.8,
+    "campaign_alignment": 0.7,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clean product shot with high contrast against a white background",
+      "Clear visibility of product design and details"
+    ],
+    "weaknesses": [
+      "Lacks headline, CTA, or descriptive text",
+      "No explicit pricing or campaign context in the image"
+    ],
+    "observations": [
+      "The image shows a single black athletic shoe in profile view facing left",
+      "The Nike Swoosh logo is visible on the side of the shoe",
+      "There are no promotional elements or background details"
+    ],
+    "uncertainties": [
+      "Exact model name cannot be definitively read from the visual alone without prior knowledge"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Side of the shoe (Nike Swoosh)",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+    "asset_sha256": "5b6f431ec2dc8feee49f76090b09d0d652b156dadb906102678a76a5aebbaf4b",
+    "prompt_hash": "b44d9f301fa65d5fbdb08f24b5f0ba54f980e5d70525f64e3240a352a111e594",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

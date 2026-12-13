@@ -1,0 +1,70 @@
+{
+  "cache_key": {
+    "asset_sha256": "951577ec4a09c80896815c7ecc31426eec6dad24ec2edc789a2f4c88dbdb4578",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "682a4642be4d2dc2865a44947949ca56890afdf43f26d676355076fa4ef3ce7b"
+  },
+  "cached_at": "2026-12-13T11:35:58.734317+00:00",
+  "result": {
+    "asset_id": "ad_102:tiramisu-teas-1-1714832280077078-01.jpg",
+    "ad_id": "ad_102",
+    "asset_type": "image",
+    "main_subject": "CHAGEE tiramisu milk tea drink presented in a polaroid-style frame with descriptive callout text.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "tiramisu Da Hong Pao Milk tea with Cap",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The central polaroid image displaying the CHAGEE beverage cup",
+      "secondary_element": "The main headline text at the bottom",
+      "tertiary_element": "Handwritten callout labels pointing to different features of the drink"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.7,
+    "visual_quality": 0.95,
+    "strengths": [
+      "Clear product visualization",
+      "Appetizing presentation with highlighted ingredients",
+      "Clean and professional layout",
+      "Strong brand recognition via logo and cup branding"
+    ],
+    "weaknesses": [
+      "No call-to-action (CTA) present"
+    ],
+    "observations": [
+      "The ad uses a polaroid aesthetic to showcase the drink and its texture.",
+      "Text callouts point to specific elements like 'layered, creamy, indulgent', 'silky cap & cocoa dusting', 'tiramisu Base', and 'Da Hong Pao tea'.",
+      "Logo is placed prominently at the top center."
+    ],
+    "uncertainties": [
+      "Exact campaign conversion goal alignment beyond product promotion"
+    ],
+    "confidence": 0.98,
+    "ocr_text": [
+      "CHAGEE",
+      "layered, creamy",
+      "indulyent",
+      "Lilky cap & colod dusting",
+      "Da Hongg Pootea",
+      "tiramiau Base",
+      "tearamiou Da HHng Pao",
+      "milk tea with Cap"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top center",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+    "asset_sha256": "951577ec4a09c80896815c7ecc31426eec6dad24ec2edc789a2f4c88dbdb4578",
+    "prompt_hash": "682a4642be4d2dc2865a44947949ca56890afdf43f26d676355076fa4ef3ce7b",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

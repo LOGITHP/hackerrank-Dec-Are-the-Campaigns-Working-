@@ -1,0 +1,68 @@
+{
+  "cache_key": {
+    "asset_sha256": "a2487de8a1e335f3be547e45f1481804f8bc7f77a7b70be5c4aa6a3ab4f9a376",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "cf9893e077485f6770f031f7adfbf040fcf723a5fb4780c28a81c8143539a3fa"
+  },
+  "cached_at": "2026-12-13T14:06:57.741488+00:00",
+  "result": {
+    "asset_id": "ad_131:designed-to-work-1117316390974202.jpg",
+    "ad_id": "ad_131",
+    "asset_type": "image",
+    "main_subject": "A man sitting in a modern, uniquely shaped green chair while using a laptop.",
+    "brand_visible": true,
+    "product_visible": false,
+    "headline": "Cut the bull$pend.",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline text",
+      "secondary_element": "Man in the chair",
+      "tertiary_element": "LinkedIn logo"
+    },
+    "message_clarity": 0.8,
+    "campaign_alignment": 0.7,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Bold, provocative headline",
+      "High-quality photography",
+      "Strong visual contrast between text and background"
+    ],
+    "weaknesses": [
+      "No clear call to action",
+      "Ambiguous product/service offering",
+      "The term 'bull$pend' may be perceived as unprofessional by some audiences"
+    ],
+    "observations": [
+      "The LinkedIn logo is clearly visible at the bottom left of the headline.",
+      "The man's posture suggests a relaxed or informal work environment.",
+      "The text uses a dollar sign in 'bull$pend' to emphasize financial waste."
+    ],
+    "uncertainties": [
+      "The specific product or service being advertised is not explicitly shown or described beyond the brand name."
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "Cut the",
+      "bullspend.",
+      "Linked in"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Bottom left, below the headline text.",
+    "offer_visibility": null,
+    "distractions": [
+      "The unusual shape of the chair could be considered a visual distraction from the core message."
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+    "asset_sha256": "a2487de8a1e335f3be547e45f1481804f8bc7f77a7b70be5c4aa6a3ab4f9a376",
+    "prompt_hash": "cf9893e077485f6770f031f7adfbf040fcf723a5fb4780c28a81c8143539a3fa",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

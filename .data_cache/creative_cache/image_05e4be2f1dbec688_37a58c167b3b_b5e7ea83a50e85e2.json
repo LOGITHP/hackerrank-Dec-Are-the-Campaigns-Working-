@@ -1,0 +1,65 @@
+{
+  "cache_key": {
+    "asset_sha256": "05e4be2f1dbec68878f5411224639ada6a65303067f853fdf3c183b93ec07953",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "b5e7ea83a50e85e2a50c956f9ef7f7d9e1fd57ded9b31de30d1b9d725a48487c"
+  },
+  "cached_at": "2026-12-13T13:53:03.538912+00:00",
+  "result": {
+    "asset_id": "ad_33:stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+    "ad_id": "ad_33",
+    "asset_type": "image",
+    "main_subject": "A person holding a maroon-colored smartphone case.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The maroon smartphone case",
+      "secondary_element": "The person's hands and torso",
+      "tertiary_element": "The brand logo on the case"
+    },
+    "message_clarity": 0.5,
+    "campaign_alignment": 0.3,
+    "visual_quality": 0.9,
+    "strengths": [
+      "High-quality photography",
+      "Clean, professional aesthetic",
+      "Clear product focus"
+    ],
+    "weaknesses": [
+      "Lack of call to action",
+      "No descriptive text or value proposition",
+      "Brand identity is subtle and potentially unrecognizable"
+    ],
+    "observations": [
+      "The logo 'DX' is visible on the bottom corner of the phone case.",
+      "The person is wearing professional attire (blazer).",
+      "The lighting is soft and studio-like."
+    ],
+    "uncertainties": [
+      "The brand name is not explicitly stated beyond the 'DX' logo.",
+      "The specific campaign objective is not supported by any visible text or context."
+    ],
+    "confidence": 0.9,
+    "ocr_text": [
+      "DX"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Bottom corner of the phone case",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+    "asset_sha256": "05e4be2f1dbec68878f5411224639ada6a65303067f853fdf3c183b93ec07953",
+    "prompt_hash": "b5e7ea83a50e85e2a50c956f9ef7f7d9e1fd57ded9b31de30d1b9d725a48487c",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

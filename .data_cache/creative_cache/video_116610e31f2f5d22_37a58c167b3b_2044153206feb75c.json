@@ -1,0 +1,122 @@
+{
+  "cache_key": {
+    "asset_sha256": "116610e31f2f5d22c3b6e6781e068460926638439a6e620c106fab9414bb4299",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "2044153206feb75cbc2f41b51294267491d22803c60467812a5db36edbc29a81"
+  },
+  "cached_at": "2026-12-13T13:45:47.598279+00:00",
+  "result": {
+    "asset_id": "ad_127:creme-bars-15s-1419606686685883.mp4",
+    "ad_id": "ad_127",
+    "asset_type": "video",
+    "duration_seconds": 15.015,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 2.586,
+        "scene": "Subway interior, woman pulling a Hershey's bar from her bag.",
+        "visual_description": "A blonde woman in a yellow top is on a subway train, pulling a Hershey's Creme Bar out of her black handbag.",
+        "text_overlay": "HERSHEY",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 2.586,
+        "end_seconds": 3.754,
+        "scene": "Woman holding the bar.",
+        "visual_description": "The same woman holds the Hershey's bar up near her face.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 3.754,
+        "end_seconds": 6.006,
+        "scene": "Woman dancing on the subway.",
+        "visual_description": "The woman dances in the aisle of the subway car.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 6.006,
+        "end_seconds": 7.508,
+        "scene": "Different woman holding a bar.",
+        "visual_description": "A different woman with long brown hair holds a Hershey's bar while sitting on the subway.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 7.508,
+        "end_seconds": 10.928,
+        "scene": "Man holding a bar.",
+        "visual_description": "A bald man with a beard and glasses holds a Hershey's bar and points upward.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 10.928,
+        "end_seconds": 11.595,
+        "scene": "Woman in leather jacket.",
+        "visual_description": "A woman with long dark hair and a leather jacket points upward while on the subway.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 11.595,
+        "end_seconds": 14.973,
+        "scene": "Closing product shot.",
+        "visual_description": "Two hands hold up two different Hershey's Creme Bars against a blurred subway background.",
+        "text_overlay": "NEW HERSHEY'S Creme Bars",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.7,
+    "message_clarity": 0.8,
+    "product_visibility": 0.9,
+    "cta_visibility": 0.0,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.5,
+    "creative_strengths": [
+      "High product visibility throughout the video.",
+      "Fast-paced, energetic editing fits the subway setting.",
+      "Clear branding with multiple product shots."
+    ],
+    "creative_weaknesses": [
+      "No explicit call to action (CTA).",
+      "Lack of audio transcript makes it difficult to assess the full messaging impact.",
+      "The connection to the specific campaign objective (net value/retained baskets) is not visually supported."
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "HERSHEY",
+      "HERSHEY'S",
+      "S",
+      "A",
+      "NEW",
+      "Creme Bars"
+    ],
+    "uncertainties": [
+      "Audio transcript is unavailable, so the spoken messaging is unknown.",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+    "asset_sha256": "116610e31f2f5d22c3b6e6781e068460926638439a6e620c106fab9414bb4299",
+    "prompt_hash": "2044153206feb75cbc2f41b51294267491d22803c60467812a5db36edbc29a81",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      2.586,
+      3.754,
+      6.006,
+      7.508,
+      10.928,
+      11.595,
+      14.973
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "A woman pulling a Hershey's bar from her bag on a subway train.",
+    "closing_frame_summary": "Two hands holding up two Hershey's Creme Bars with the text 'NEW HERSHEY'S Creme Bars' overlaid."
+  }
+}

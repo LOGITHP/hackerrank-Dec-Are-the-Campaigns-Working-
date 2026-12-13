@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "asset_sha256": "54c9fbf06c627531fa7a4b52a754c8ad416efc8b4ed2190eb8fdc20a3f2db9da",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "443fb73ebec5b24cccc39a797ab3560b6af22bafe38e665d9f0b9a12695f4ac2"
+  },
+  "cached_at": "2026-12-13T13:33:43.173689+00:00",
+  "result": {
+    "asset_id": "ad_42:fold8-quick-share-2640137879781161.mp4",
+    "ad_id": "ad_42",
+    "asset_type": "video",
+    "duration_seconds": 15.015,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 3.003,
+        "scene": "Living room setting",
+        "visual_description": "A woman and a man are sitting on a blue couch. The woman is holding a Samsung Galaxy Fold device.",
+        "text_overlay": "SAMSUNG presents",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 3.003,
+        "end_seconds": 3.754,
+        "scene": "Close-up of woman",
+        "visual_description": "Close-up shot of the woman looking at the device.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 3.754,
+        "end_seconds": 7.174,
+        "scene": "Close-up of man",
+        "visual_description": "Close-up shot of the man looking at the device.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 7.174,
+        "end_seconds": 7.841,
+        "scene": "Product focus",
+        "visual_description": "Close-up of the Samsung Galaxy Fold device being held, showing the screen.",
+        "text_overlay": "12:45",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 7.841,
+        "end_seconds": 10.677,
+        "scene": "Demonstration",
+        "visual_description": "Hands using the Quick Share feature on the unfolded device to share a photo of the couple.",
+        "text_overlay": "Quick Share",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 10.677,
+        "end_seconds": 11.345,
+        "scene": "Reaction shot",
+        "visual_description": "The man looking towards the camera.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 11.345,
+        "end_seconds": 14.973,
+        "scene": "Closing",
+        "visual_description": "Black screen with the Samsung logo.",
+        "text_overlay": "SAMSUNG",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.6,
+    "message_clarity": 0.8,
+    "product_visibility": 0.9,
+    "cta_visibility": 0.0,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.5,
+    "creative_strengths": [
+      "Clear product demonstration",
+      "High production quality",
+      "Effective use of close-ups to show device features"
+    ],
+    "creative_weaknesses": [
+      "No clear call to action",
+      "Lack of audio transcript makes it difficult to assess persuasive messaging",
+      "No explicit incentive for switching"
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "SAMSUNG",
+      "presents",
+      "12:45"
+    ],
+    "uncertainties": [
+      "Audio content is missing, which may contain the CTA or specific value proposition",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+    "asset_sha256": "54c9fbf06c627531fa7a4b52a754c8ad416efc8b4ed2190eb8fdc20a3f2db9da",
+    "prompt_hash": "443fb73ebec5b24cccc39a797ab3560b6af22bafe38e665d9f0b9a12695f4ac2",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      3.003,
+      3.754,
+      7.174,
+      7.841,
+      10.677,
+      11.345,
+      14.973
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "The video opens with a lifestyle shot of a couple interacting with the device, establishing a relatable context.",
+    "closing_frame_summary": "The video ends with a simple Samsung logo on a black background."
+  }
+}

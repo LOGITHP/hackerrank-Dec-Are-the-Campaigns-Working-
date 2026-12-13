@@ -1,0 +1,61 @@
+{
+  "cache_key": {
+    "asset_sha256": "f0e7995f3fa212d1dbe2885fc8222d190445a6b52516460651399e0acfb32705",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "144b1e2e4a74de58547a9509d5edede68a0acba7ba4ae270fbd3f75e6242fbe1"
+  },
+  "cached_at": "2026-12-13T13:38:42.939793+00:00",
+  "result": {
+    "asset_id": "ad_37:android-trade-in-1059952120380116.jpg",
+    "ad_id": "ad_37",
+    "asset_type": "image",
+    "main_subject": "Two black smartphones, one showing the rear camera array and Apple logo, the other showing the front display.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Rear view of the smartphone",
+      "secondary_element": "Front view of the smartphone",
+      "tertiary_element": null
+    },
+    "message_clarity": 0.2,
+    "campaign_alignment": 0.1,
+    "visual_quality": 0.95,
+    "strengths": [
+      "High-quality product photography",
+      "Clean, minimalist aesthetic"
+    ],
+    "weaknesses": [
+      "Complete lack of text or call-to-action",
+      "No information regarding trade-in offers or campaign objectives",
+      "Fails to communicate the value proposition for the trade-in campaign"
+    ],
+    "observations": [
+      "The image contains only product visuals with no text overlays.",
+      "The Apple logo is clearly visible on the rear of the device.",
+      "The image does not provide any context for a trade-in program."
+    ],
+    "uncertainties": [
+      "The specific model of the phone is not explicitly labeled, though it resembles recent iPhone Pro models."
+    ],
+    "confidence": 1.0,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Center of the rear phone casing",
+    "offer_visibility": "None",
+    "distractions": [],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/apple/android-trade-in-1059952120380116.jpg",
+    "asset_sha256": "f0e7995f3fa212d1dbe2885fc8222d190445a6b52516460651399e0acfb32705",
+    "prompt_hash": "144b1e2e4a74de58547a9509d5edede68a0acba7ba4ae270fbd3f75e6242fbe1",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

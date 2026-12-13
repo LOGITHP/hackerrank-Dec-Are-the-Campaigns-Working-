@@ -1,0 +1,74 @@
+{
+  "cache_key": {
+    "asset_sha256": "ed212e2f50c41f0e578bb2216f518f11baaf5faa44a54157422d616297410221",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "5a52e3217d2bd2c5c4773a3603783811875a83c6cf6c2b812458940da1d17eae"
+  },
+  "cached_at": "2026-12-13T13:39:34.993906+00:00",
+  "result": {
+    "asset_id": "ad_09:apple-watch-series-12-1413050974101019.jpg",
+    "ad_id": "ad_09",
+    "asset_type": "image",
+    "main_subject": "Apple Watch Series 12",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "The most accurate heart rate sensing in a wearable.",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline text",
+      "secondary_element": "Apple Watch Series 12 product imagery",
+      "tertiary_element": "Apple Watch logo and product name"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.2,
+    "visual_quality": 0.95,
+    "strengths": [
+      "Clean, minimalist design consistent with Apple's brand identity",
+      "Clear value proposition regarding heart rate sensing",
+      "High-quality product rendering"
+    ],
+    "weaknesses": [
+      "No call-to-action present",
+      "Does not feature AirPods Max 2 as required by the placement review criteria",
+      "Small, dense legal disclaimer text at the bottom"
+    ],
+    "observations": [
+      "The ad features one Apple Watch Series 12 unit",
+      "The Apple logo is present above the product name",
+      "The ad does not contain any holiday pickup information",
+      "The ad does not contain AirPods Max 2 creative"
+    ],
+    "uncertainties": [
+      "The OCR text for the disclaimer is slightly garbled due to resolution, though the intent is clear"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "New",
+      "The most accurate heart rate sensing",
+      "in a wearable.",
+      "62",
+      "WATCH SERIES 12",
+      "Appie Watch Series 12 requires iPhone 11 or later with iOS 27 or latec Apple-conducted study  of",
+      "heart rate accuracy  Juy-Aug  200,  uinn wwerrates commeeccallyaaaaaaable    o  uune 2222.",
+      "Visit httpo//apple.comHHAAccrracy"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Centered below the product imagery",
+    "offer_visibility": null,
+    "distractions": [
+      "Dense legal disclaimer text at the bottom"
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/target/apple-watch-series-12-1413050974101019.jpg",
+    "asset_sha256": "ed212e2f50c41f0e578bb2216f518f11baaf5faa44a54157422d616297410221",
+    "prompt_hash": "5a52e3217d2bd2c5c4773a3603783811875a83c6cf6c2b812458940da1d17eae",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

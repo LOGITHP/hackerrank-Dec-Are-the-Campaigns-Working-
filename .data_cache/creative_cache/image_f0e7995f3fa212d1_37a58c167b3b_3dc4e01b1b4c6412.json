@@ -1,0 +1,61 @@
+{
+  "cache_key": {
+    "asset_sha256": "f0e7995f3fa212d1dbe2885fc8222d190445a6b52516460651399e0acfb32705",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "3dc4e01b1b4c64123144d8bb0ec5e37568de6e457630ec73b38eaea5c514d1ae"
+  },
+  "cached_at": "2026-12-13T14:33:26.485650+00:00",
+  "result": {
+    "asset_id": "ad_37:android-trade-in-1059952120380116.jpg",
+    "ad_id": "ad_37",
+    "asset_type": "image",
+    "main_subject": "Two black smartphones shown from front and back perspectives",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Back view of the smartphone showing camera module and Apple logo",
+      "secondary_element": "Front view of the smartphone showing screen display",
+      "tertiary_element": null
+    },
+    "message_clarity": 0.2,
+    "campaign_alignment": 0.3,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clean, high-quality product rendering",
+      "Clear visibility of the Apple logo and product design",
+      "Professional lighting and minimalist aesthetic"
+    ],
+    "weaknesses": [
+      "No text, headline, or call to action explaining the trade-in offer",
+      "Lacks context for the specific campaign objective regarding trade-in estimates"
+    ],
+    "observations": [
+      "The image displays two black iPhones, one facing backward to show the camera layout and Apple logo, and one facing forward showing the display wallpaper.",
+      "No textual overlay or UI elements are present in the provided asset."
+    ],
+    "uncertainties": [
+      "Exact iPhone model cannot be definitively verified purely from the rear camera module without additional specs",
+      "No visible indication of the trade-in campaign message within the image itself"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Center of the rear phone casing",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/apple/android-trade-in-1059952120380116.jpg",
+    "asset_sha256": "f0e7995f3fa212d1dbe2885fc8222d190445a6b52516460651399e0acfb32705",
+    "prompt_hash": "3dc4e01b1b4c64123144d8bb0ec5e37568de6e457630ec73b38eaea5c514d1ae",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

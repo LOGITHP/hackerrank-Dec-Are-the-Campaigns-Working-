@@ -1,0 +1,121 @@
+{
+  "cache_key": {
+    "asset_sha256": "4b736c58689f025cc7bbd5288845167dfdccc734f601bd87d1fef7f49fd187a6",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "3ebf0e25cf38dfd86aac799a0e13005d3bb124ada012ff2a91eeb9c3a163c5ce"
+  },
+  "cached_at": "2026-12-13T13:54:36.431931+00:00",
+  "result": {
+    "asset_id": "ad_117:soundgear-sisters-getaway-1148597707925628.mp4",
+    "ad_id": "ad_117",
+    "asset_type": "video",
+    "duration_seconds": 43.067,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 10.733,
+        "scene": "Airport terminal",
+        "visual_description": "A woman walking through an airport terminal, pulling a suitcase, looking at the camera.",
+        "text_overlay": "My fiance picked",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 10.733,
+        "end_seconds": 13.3,
+        "scene": "Airport terminal",
+        "visual_description": "The woman meets her sister and they embrace.",
+        "text_overlay": "I have a yes sister",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 13.3,
+        "end_seconds": 21.467,
+        "scene": "Outdoor running path",
+        "visual_description": "Two women running outdoors, wearing JBL Soundgear Clips.",
+        "text_overlay": "and do a 5K",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 21.467,
+        "end_seconds": 25.2,
+        "scene": "Nighttime event",
+        "visual_description": "The women dancing at a nighttime event with bright green lighting.",
+        "text_overlay": "And she was like",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 25.2,
+        "end_seconds": 32.2,
+        "scene": "Nighttime event",
+        "visual_description": "The women dancing at night with fireworks in the background.",
+        "text_overlay": "like we both needed",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 32.2,
+        "end_seconds": 39.667,
+        "scene": "Outdoor street",
+        "visual_description": "A woman walking outdoors, wearing JBL Soundgear Clips, gesturing.",
+        "text_overlay": "to talk and",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 39.667,
+        "end_seconds": 43.033,
+        "scene": "Digital screen display",
+        "visual_description": "A tablet screen showing a photo of the two women with fireworks, with a JBL logo overlay.",
+        "text_overlay": "which was so",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.6,
+    "message_clarity": 0.5,
+    "product_visibility": 0.7,
+    "cta_visibility": 0.0,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.4,
+    "creative_strengths": [
+      "Authentic, user-generated content style",
+      "Clear demonstration of product usage in active scenarios",
+      "Relatable lifestyle narrative"
+    ],
+    "creative_weaknesses": [
+      "Lack of a clear call-to-action",
+      "Fragmented narrative structure",
+      "No explicit product benefit messaging"
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "SSSU",
+      "like we both needed",
+      "ITOP",
+      "I",
+      "have a yes sister"
+    ],
+    "uncertainties": [
+      "Audio transcript is unavailable, making it difficult to fully assess the narrative flow",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+    "asset_sha256": "4b736c58689f025cc7bbd5288845167dfdccc734f601bd87d1fef7f49fd187a6",
+    "prompt_hash": "3ebf0e25cf38dfd86aac799a0e13005d3bb124ada012ff2a91eeb9c3a163c5ce",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      10.733,
+      13.3,
+      21.467,
+      25.2,
+      32.2,
+      39.667,
+      43.033
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "A woman walking through an airport terminal, setting up a personal travel story.",
+    "closing_frame_summary": "A digital screen displaying a photo of the two women with fireworks, featuring a JBL logo."
+  }
+}

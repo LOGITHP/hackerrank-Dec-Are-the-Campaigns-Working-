@@ -1,0 +1,61 @@
+{
+  "cache_key": {
+    "asset_sha256": "b277ccf313c8c81b782781f03ace008b55ac56a9fc0bdd637f546ffddf7272ef",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "7c19266c1bb28ff5ef64a04f43365f2291da79c3ce46b68de398155567a2fb66"
+  },
+  "cached_at": "2026-12-13T11:55:07.378850+00:00",
+  "result": {
+    "asset_id": "ad_98:app-exclusive-drops-1080446293931056.jpg",
+    "ad_id": "ad_98",
+    "asset_type": "image",
+    "main_subject": "A young woman wearing a Puma tracksuit interacting with a smartphone in a studio with pink lighting.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The woman's face and upper body",
+      "secondary_element": "The smartphone in her hand",
+      "tertiary_element": "The Puma logo in the top right corner"
+    },
+    "message_clarity": 0.5,
+    "campaign_alignment": 0.6,
+    "visual_quality": 0.8,
+    "strengths": [
+      "Clean, professional studio lighting and aesthetic",
+      "Clear brand presence through clothing and logo",
+      "Engaging subject looking directly at the camera while using a phone"
+    ],
+    "weaknesses": [
+      "No visible headline, text, or call to action to communicate app-exclusive offers",
+      "Lack of explicit first-order or app cues in the creative to address the campaign testing question"
+    ],
+    "observations": [
+      "The subject is wearing a Puma jacket featuring the Puma branding on the chest",
+      "A white Puma jumping cat logo is positioned in the upper right corner",
+      "The subject holds a smartphone, hinting at mobile app usage context"
+    ],
+    "uncertainties": [
+      "Whether this creative version represents the earlier first-order cue variant mentioned in context"
+    ],
+    "confidence": 0.9,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Top right corner and on the jacket chest",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/puma/app-exclusive-drops-1080446293931056.jpg",
+    "asset_sha256": "b277ccf313c8c81b782781f03ace008b55ac56a9fc0bdd637f546ffddf7272ef",
+    "prompt_hash": "7c19266c1bb28ff5ef64a04f43365f2291da79c3ce46b68de398155567a2fb66",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

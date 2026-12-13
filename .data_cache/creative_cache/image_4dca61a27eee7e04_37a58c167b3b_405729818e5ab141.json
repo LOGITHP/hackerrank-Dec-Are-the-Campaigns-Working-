@@ -1,0 +1,61 @@
+{
+  "cache_key": {
+    "asset_sha256": "4dca61a27eee7e046b4b507105a08c7e6799be52fab2d8199526250cea228891",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "405729818e5ab141ccbd67e2949383ee413017bf00ba6fcf875cefcbbd924a42"
+  },
+  "cached_at": "2026-12-13T12:03:15.194587+00:00",
+  "result": {
+    "asset_id": "ad_49:ai-factory-build-1713723466935127.jpg",
+    "ad_id": "ad_49",
+    "asset_type": "image",
+    "main_subject": "A woman interacting with server infrastructure featuring NVIDIA branding",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Woman interacting with the server rack",
+      "secondary_element": "Textured server modules with NVIDIA logo",
+      "tertiary_element": "Background server racks"
+    },
+    "message_clarity": 0.5,
+    "campaign_alignment": 0.8,
+    "visual_quality": 0.85,
+    "strengths": [
+      "High visual clarity of the hardware and brand logo",
+      "Relatable human element showing infrastructure management"
+    ],
+    "weaknesses": [
+      "Lack of textual headline or clear call-to-action explaining the AI factory build concept directly in the image"
+    ],
+    "observations": [
+      "A woman with long braided red hair is touching the handle of a specialized textured server unit",
+      "The NVIDIA logo is vertically oriented on the bezel of the server units"
+    ],
+    "uncertainties": [
+      "Exact model of the hardware shown",
+      "Whether text overlays are intended to be added externally"
+    ],
+    "confidence": 0.9,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Vertically printed on the bezel of the server hardware modules on the right",
+    "offer_visibility": null,
+    "distractions": [
+      "None significant"
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+    "asset_sha256": "4dca61a27eee7e046b4b507105a08c7e6799be52fab2d8199526250cea228891",
+    "prompt_hash": "405729818e5ab141ccbd67e2949383ee413017bf00ba6fcf875cefcbbd924a42",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "cache_key": {
+    "asset_sha256": "c1a24b1e5c84ac351dd72523cd33c556bc1c53755c5777cd244c6b90b0cf2643",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "7f3990bd37ac7d49a26e5d8141a27cb4bf8399e9a932ec1c837ef4172108f37c"
+  },
+  "cached_at": "2026-12-13T13:48:58.395668+00:00",
+  "result": {
+    "asset_id": "ad_219:air-monarch-on-and-off-field-1362780035846833.jpg",
+    "ad_id": "ad_219",
+    "asset_type": "image",
+    "main_subject": "Nike Air Monarch IV sneaker",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Nike Air Monarch IV sneaker",
+      "secondary_element": "Nike Swoosh logo",
+      "tertiary_element": "AIR branding on midsole"
+    },
+    "message_clarity": 0.8,
+    "campaign_alignment": 0.5,
+    "visual_quality": 0.95,
+    "strengths": [
+      "Clean, high-quality product photography",
+      "Minimalist background keeps focus entirely on the shoe",
+      "Clear visibility of product details and branding"
+    ],
+    "weaknesses": [
+      "Lack of call-to-action",
+      "No campaign messaging or value proposition",
+      "No brand logo other than the Swoosh on the product"
+    ],
+    "observations": [
+      "The image is a standard product shot of a white and navy Nike Air Monarch IV",
+      "Partial text 'RCH' and 'AIR' is visible on the tongue and midsole respectively",
+      "The background is plain white"
+    ],
+    "uncertainties": [
+      "The full text on the tongue is partially obscured, likely 'MONARCH'"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "RCH",
+      "AIR"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Nike Swoosh is on the side panel of the shoe",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+    "asset_sha256": "c1a24b1e5c84ac351dd72523cd33c556bc1c53755c5777cd244c6b90b0cf2643",
+    "prompt_hash": "7f3990bd37ac7d49a26e5d8141a27cb4bf8399e9a932ec1c837ef4172108f37c",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

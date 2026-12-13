@@ -1,0 +1,64 @@
+{
+  "cache_key": {
+    "asset_sha256": "4dca61a27eee7e046b4b507105a08c7e6799be52fab2d8199526250cea228891",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "795eb49115d6a3991a603b94c8cbe3e0a308f7818ca80f698a6951a97f8c894f"
+  },
+  "cached_at": "2026-12-13T12:02:50.731134+00:00",
+  "result": {
+    "asset_id": "ad_49:ai-factory-build-1713723466935127.jpg",
+    "ad_id": "ad_49",
+    "asset_type": "image",
+    "main_subject": "A woman interacting with server equipment in a data center.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Woman interacting with server hardware",
+      "secondary_element": "Server racks in the background",
+      "tertiary_element": "NVIDIA brand logo on the hardware edge"
+    },
+    "message_clarity": 0.5,
+    "campaign_alignment": 0.6,
+    "visual_quality": 0.8,
+    "strengths": [
+      "Professional context",
+      "Clear brand visibility via hardware labeling",
+      "Good lighting and composition"
+    ],
+    "weaknesses": [
+      "Lack of text or headline to explain capacity or cost sizing guide",
+      "No explicit call to action"
+    ],
+    "observations": [
+      "A woman with reddish-brown braided hair is shown touching a server chassis.",
+      "NVIDIA branding is vertically visible on the side of the server modules.",
+      "Server racks fill the background."
+    ],
+    "uncertainties": [
+      "Exact model of the server hardware",
+      "Whether the image communicates cost and capacity sizing clearly without text overlays"
+    ],
+    "confidence": 0.9,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Vertical on the left edge of the server hardware modules",
+    "offer_visibility": null,
+    "distractions": [
+      "Complex background server details"
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+    "asset_sha256": "4dca61a27eee7e046b4b507105a08c7e6799be52fab2d8199526250cea228891",
+    "prompt_hash": "795eb49115d6a3991a603b94c8cbe3e0a308f7818ca80f698a6951a97f8c894f",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

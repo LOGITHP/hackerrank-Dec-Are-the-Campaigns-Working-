@@ -1,0 +1,63 @@
+{
+  "cache_key": {
+    "asset_sha256": "6caf158879b1636c06a7a09665b487bc46880665ec43348208c4edf8c6ed411b",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "f8c97137645851d309845e747d0b42c3ba90c9fdb88f2a5863d401aa0062f206"
+  },
+  "cached_at": "2026-12-13T12:03:10.919998+00:00",
+  "result": {
+    "asset_id": "ad_47:ai-factory-roi-1124811817134233.jpg",
+    "ad_id": "ad_47",
+    "asset_type": "image",
+    "main_subject": "An interior view of a modern data center server room with rows of server racks and a raised floor.",
+    "brand_visible": false,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Rows of server racks",
+      "secondary_element": "Raised lattice floor",
+      "tertiary_element": "Overhead lighting"
+    },
+    "message_clarity": 0.4,
+    "campaign_alignment": 0.5,
+    "visual_quality": 0.85,
+    "strengths": [
+      "Clean, high-tech aesthetic",
+      "Strong sense of depth and scale",
+      "Professional lighting"
+    ],
+    "weaknesses": [
+      "Lack of visible text, branding, or call to action",
+      "Does not explicitly show AI factory build or infrastructure guide messaging"
+    ],
+    "observations": [
+      "The image displays a structured server room environment with server hardware.",
+      "No brand logos or text overlays are visible in the frame."
+    ],
+    "uncertainties": [
+      "Exact hardware manufacturer cannot be confirmed visually without branding",
+      "Whether this specific visual meets the exact placement guidelines for the AI factory guide without accompanying text"
+    ],
+    "confidence": 0.9,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": null,
+    "offer_visibility": null,
+    "distractions": [
+      "None"
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+    "asset_sha256": "6caf158879b1636c06a7a09665b487bc46880665ec43348208c4edf8c6ed411b",
+    "prompt_hash": "f8c97137645851d309845e747d0b42c3ba90c9fdb88f2a5863d401aa0062f206",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

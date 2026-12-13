@@ -1,0 +1,64 @@
+{
+  "cache_key": {
+    "asset_sha256": "ed3d55f6e5c9ea4656bbd0a4962a2d7398817a4ec9e5b9f5407b3eb97405ef52",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "403625bb2a06ced2f0beffa2f9e9861ecca2939e52937c9e3b867dfafc21f35b"
+  },
+  "cached_at": "2026-12-13T13:24:46.616602+00:00",
+  "result": {
+    "asset_id": "ad_33:stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+    "ad_id": "ad_33",
+    "asset_type": "image",
+    "main_subject": "Three smartphone cases in different colors (blue, black, and red) arranged on a circular red table.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Three smartphone cases",
+      "secondary_element": "Circular red table",
+      "tertiary_element": "Brand logo on the cases"
+    },
+    "message_clarity": 0.4,
+    "campaign_alignment": 0.3,
+    "visual_quality": 0.9,
+    "strengths": [
+      "High-quality product photography",
+      "Clean, minimalist aesthetic",
+      "Clear visibility of product design and texture"
+    ],
+    "weaknesses": [
+      "No text or call-to-action",
+      "Does not communicate compatibility or phone model selection",
+      "Lacks context for the specific campaign objective"
+    ],
+    "observations": [
+      "The brand logo 'DA' is visible on the bottom right of each phone case.",
+      "The image focuses purely on product aesthetics.",
+      "There is no information regarding phone model compatibility."
+    ],
+    "uncertainties": [
+      "The specific phone model compatibility is not indicated."
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Bottom right corner of each phone case",
+    "offer_visibility": null,
+    "distractions": [
+      "None"
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+    "asset_sha256": "ed3d55f6e5c9ea4656bbd0a4962a2d7398817a4ec9e5b9f5407b3eb97405ef52",
+    "prompt_hash": "403625bb2a06ced2f0beffa2f9e9861ecca2939e52937c9e3b867dfafc21f35b",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

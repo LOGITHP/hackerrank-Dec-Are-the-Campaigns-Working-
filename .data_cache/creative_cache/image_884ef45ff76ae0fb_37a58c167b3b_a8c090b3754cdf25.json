@@ -1,0 +1,62 @@
+{
+  "cache_key": {
+    "asset_sha256": "884ef45ff76ae0fbcfbc14214a35d04346f57c4d3525d8c43cc3f8cf1177f47f",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "a8c090b3754cdf25133c976d71ce5257fa76152cdb89ccea33cd293834739439"
+  },
+  "cached_at": "2026-12-13T12:09:48.850775+00:00",
+  "result": {
+    "asset_id": "ad_33:stack-leatherette-fit-and-finish-2566306807184176-06.jpg",
+    "ad_id": "ad_33",
+    "asset_type": "image",
+    "main_subject": "A person holding a phone case while sitting, showcasing lifestyle apparel and accessories.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The person holding the phone case",
+      "secondary_element": "The phone case itself",
+      "tertiary_element": "The boots and attire"
+    },
+    "message_clarity": 0.5,
+    "campaign_alignment": 0.4,
+    "visual_quality": 0.85,
+    "strengths": [
+      "Clean, professional studio lighting and minimalist aesthetic",
+      "High product visibility showing how the item looks in context"
+    ],
+    "weaknesses": [
+      "Lack of headline, call-to-action, or explicit value proposition",
+      "Does not communicate specific product features or pricing directly"
+    ],
+    "observations": [
+      "A small brand mark is visible on the upper corner of the phone case.",
+      "The image focuses on a lifestyle/fashion presentation rather than direct e-commerce promotion."
+    ],
+    "uncertainties": [
+      "Exact brand identity from the small logo alone is ambiguous without context.",
+      "Unclear what specific promotion or offer applies to this creative asset."
+    ],
+    "confidence": 0.9,
+    "ocr_text": [
+      "20e"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top right corner of the phone case",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg",
+    "asset_sha256": "884ef45ff76ae0fbcfbc14214a35d04346f57c4d3525d8c43cc3f8cf1177f47f",
+    "prompt_hash": "a8c090b3754cdf25133c976d71ce5257fa76152cdb89ccea33cd293834739439",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "cache_key": {
+    "asset_sha256": "fe24acda3831e505153c723d89e9e56fa6adddc9e090254ba65a2d2d8404466b",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "00d1ee124c3e9441e8c047c1ea96d8f31ef6f1fae9bea1280b09318f55c8c3fc"
+  },
+  "cached_at": "2026-12-13T14:06:34.262750+00:00",
+  "result": {
+    "asset_id": "ad_75:discover-kangoo-28046608111677272.jpg",
+    "ad_id": "ad_75",
+    "asset_type": "image",
+    "main_subject": "Renault Kangoo Van",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "RENAULT KANGOO VAN",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Renault Kangoo Van vehicle",
+      "secondary_element": "Renault logo",
+      "tertiary_element": "Headline text"
+    },
+    "message_clarity": 0.8,
+    "campaign_alignment": 0.3,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clean, professional studio photography",
+      "Strong brand identity",
+      "Clear product focus"
+    ],
+    "weaknesses": [
+      "No call to action",
+      "No mention of the E-Tech model or test drive offer",
+      "Lack of persuasive copy"
+    ],
+    "observations": [
+      "The image features a white Renault Kangoo Van against a neutral gradient background.",
+      "The Renault logo is prominently displayed in the bottom right corner.",
+      "The text 'RENAULT KANGOO VAN' appears in the top left.",
+      "The vehicle has a license plate reading 'KANGOO VAN'."
+    ],
+    "uncertainties": [
+      "The specific trim level is not explicitly stated in the text, though the prompt mentions E-Tech."
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "RENAULT",
+      "KANGOO VAN",
+      "KANGOO ANN"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Bottom right",
+    "offer_visibility": "None",
+    "distractions": [],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+    "asset_sha256": "fe24acda3831e505153c723d89e9e56fa6adddc9e090254ba65a2d2d8404466b",
+    "prompt_hash": "00d1ee124c3e9441e8c047c1ea96d8f31ef6f1fae9bea1280b09318f55c8c3fc",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

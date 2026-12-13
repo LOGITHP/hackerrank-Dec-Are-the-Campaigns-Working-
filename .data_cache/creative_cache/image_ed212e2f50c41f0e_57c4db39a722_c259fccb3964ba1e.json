@@ -1,0 +1,75 @@
+{
+  "cache_key": {
+    "asset_sha256": "ed212e2f50c41f0e578bb2216f518f11baaf5faa44a54157422d616297410221",
+    "model_id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "prompt_hash": "c259fccb3964ba1ee389e59f655df53103e30e7c5f75ab2519e84d3a527130f9"
+  },
+  "cached_at": "2026-12-13T10:59:06.669612+00:00",
+  "result": {
+    "asset_id": "ad_09:apple-watch-series-12-1413050974101019.jpg",
+    "ad_id": "ad_09",
+    "asset_type": "image",
+    "main_subject": "Apple Watch Series 12 with a black woven band",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "The most accurate heart rate sensing in a wearable.",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Apple Watch product image",
+      "secondary_element": "Headline text",
+      "tertiary_element": "Product name 'WATCH SERIES 12'"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.2,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clear product focus",
+      "Strong benefit-driven headline",
+      "Clean layout"
+    ],
+    "weaknesses": [
+      "No explicit call-to-action button",
+      "Fine print is difficult to read",
+      "No visible retailer branding (Target) despite context"
+    ],
+    "observations": [
+      "Red 'New' badge at top center",
+      "Watch screen displays heart rate '62'",
+      "Apple logo and 'WATCH SERIES 12' text at bottom",
+      "Fine print contains legal disclaimers and a URL"
+    ],
+    "uncertainties": [
+      "The OCR text for the fine print is garbled, making specific details uncertain",
+      "The relationship between this Apple creative and the 'Target' campaign context is unclear visually"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "New",
+      "The most accurate heart rate sensing",
+      "in a wearable.",
+      "62",
+      "WATCH SERIES 12",
+      "Appie Watch Series 12 requires iPhone 11 or later with iOS 27 or latec Apple-conducted study  of",
+      "heart rate accuracy  Juy-Aug  200,  uinn wwerrates commeeccallyaaaaaaable    o  uune 2222.",
+      "Visit httpo//apple.comHHAAccrracy"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Bottom center, left of 'WATCH SERIES 12' text",
+    "offer_visibility": null,
+    "distractions": [
+      "Small fine print text at bottom"
+    ],
+    "model_used": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "asset_path": "media/target/apple-watch-series-12-1413050974101019.jpg",
+    "asset_sha256": "ed212e2f50c41f0e578bb2216f518f11baaf5faa44a54157422d616297410221",
+    "prompt_hash": "c259fccb3964ba1ee389e59f655df53103e30e7c5f75ab2519e84d3a527130f9",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

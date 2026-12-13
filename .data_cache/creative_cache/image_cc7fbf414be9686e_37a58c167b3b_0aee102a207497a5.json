@@ -1,0 +1,62 @@
+{
+  "cache_key": {
+    "asset_sha256": "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "0aee102a207497a5aab37a594fd75b8cc1391037bb41c64ad7d47bc7e1c0e27d"
+  },
+  "cached_at": "2026-12-13T11:44:21.662843+00:00",
+  "result": {
+    "asset_id": "ad_172:apparel-first-order-2747340085716616.jpg",
+    "ad_id": "ad_172",
+    "asset_type": "image",
+    "main_subject": "A male model wearing a black polo shirt",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Male model",
+      "secondary_element": "Black polo shirt",
+      "tertiary_element": "Nike logo on the shirt"
+    },
+    "message_clarity": 0.5,
+    "campaign_alignment": 0.4,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clean studio background",
+      "Clear product visibility",
+      "High-quality professional photography"
+    ],
+    "weaknesses": [
+      "No headline text or copy",
+      "No call to action",
+      "Lacks explicit value proposition for first-time app orders"
+    ],
+    "observations": [
+      "The image shows a male model wearing a black polo shirt with a visible Nike swoosh logo on the left chest.",
+      "The background is plain white/light grey, keeping the focus entirely on the apparel item.",
+      "There are no promotional badges, discount offers, or text overlays visible in the image."
+    ],
+    "uncertainties": [
+      "Whether this specific creative asset alone can drive app conversions without accompanying text overlays or promotional banners"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Left chest of the polo shirt",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+    "asset_sha256": "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46",
+    "prompt_hash": "0aee102a207497a5aab37a594fd75b8cc1391037bb41c64ad7d47bc7e1c0e27d",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

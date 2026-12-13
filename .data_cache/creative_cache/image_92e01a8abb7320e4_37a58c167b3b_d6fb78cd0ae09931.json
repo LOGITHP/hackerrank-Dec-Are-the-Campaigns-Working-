@@ -1,0 +1,67 @@
+{
+  "cache_key": {
+    "asset_sha256": "92e01a8abb7320e4d6b83290a9a3ab34dc833a8659e0e5aa9bd7739dde492268",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "d6fb78cd0ae099310bd45cb85d283647868e9799b74f0e703d5029468f5dde22"
+  },
+  "cached_at": "2026-12-13T12:10:45.359283+00:00",
+  "result": {
+    "asset_id": "ad_132:views-without-conversions-1132163459198338.jpg",
+    "ad_id": "ad_132",
+    "asset_type": "image",
+    "main_subject": "A woman standing in an office setting looking up skeptically, with smoke swirling from a small beaker on a wooden tray in the foreground.",
+    "brand_visible": true,
+    "product_visible": false,
+    "headline": "Cut the bull$pend.",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Large bold text overlay 'Cut the bull$pend.'",
+      "secondary_element": "The woman's skeptical expression and gesture",
+      "tertiary_element": "LinkedIn brand logo"
+    },
+    "message_clarity": 0.8,
+    "campaign_alignment": 0.6,
+    "visual_quality": 0.9,
+    "strengths": [
+      "High-contrast, bold typography that grabs attention immediately",
+      "Clever headline that addresses wasted ad spend directly",
+      "Professional and relatable B2B office environment context"
+    ],
+    "weaknesses": [
+      "No clear call-to-action is visible in the creative",
+      "Does not explicitly demonstrate sandbox campaigns or specific outcome metrics"
+    ],
+    "observations": [
+      "The text 'Cut the bull$pend.' is prominently displayed over the central subject.",
+      "The LinkedIn logo is clearly visible below the headline.",
+      "A steaming glass beaker and coffee beans sit on a wooden tray in the foreground."
+    ],
+    "uncertainties": [
+      "Exact intended action or landing page destination due to lack of CTA text"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "Cut the",
+      "bullspend.",
+      "Linked in"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Bottom left of the text overlay area",
+    "offer_visibility": null,
+    "distractions": [
+      "Smoke and scientific glassware in an office kitchen setting are somewhat abstract metaphors"
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+    "asset_sha256": "92e01a8abb7320e4d6b83290a9a3ab34dc833a8659e0e5aa9bd7739dde492268",
+    "prompt_hash": "d6fb78cd0ae099310bd45cb85d283647868e9799b74f0e703d5029468f5dde22",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

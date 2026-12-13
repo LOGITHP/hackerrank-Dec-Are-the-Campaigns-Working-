@@ -1,0 +1,119 @@
+{
+  "cache_key": {
+    "asset_sha256": "091501a2a5173d7235facd65a23b7415700d96cecfc9ac07d485c5f61906bca5",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "dc4727462ff629ae4e009364efc39a2d31e07890772e2866122b400fc7e31787"
+  },
+  "cached_at": "2026-12-13T13:45:05.309838+00:00",
+  "result": {
+    "asset_id": "ad_118:soundgear-sisters-training-1022795287549995.mp4",
+    "ad_id": "ad_118",
+    "asset_type": "video",
+    "duration_seconds": 53.933,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 13.6,
+        "scene": "Introduction",
+        "visual_description": "A woman in athletic wear is walking outdoors, talking to the camera, wearing JBL Soundgear Clips.",
+        "text_overlay": "Signed up for a 5K with my runner sister... accidentally joined training camp",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 13.6,
+        "end_seconds": 15.7,
+        "scene": "Preparation",
+        "visual_description": "The woman is indoors, adjusting her running vest.",
+        "text_overlay": "...her two seconds later",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 15.7,
+        "end_seconds": 26.9,
+        "scene": "Transition",
+        "visual_description": "A quick cut to a different person or setting, appearing to be a transition shot.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 26.9,
+        "end_seconds": 36.0,
+        "scene": "Activity",
+        "visual_description": "The woman is running outdoors, talking to the camera while wearing the JBL Soundgear Clips.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 36.0,
+        "end_seconds": 40.5,
+        "scene": "Lifestyle",
+        "visual_description": "A first-person perspective of walking a dog on a sidewalk.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 40.5,
+        "end_seconds": 44.8,
+        "scene": "Event",
+        "visual_description": "The woman is at an outdoor event, talking to the camera.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 44.8,
+        "end_seconds": 53.9,
+        "scene": "Product Display",
+        "visual_description": "A close-up of a JBL branded display stand featuring various Soundgear Clips products.",
+        "text_overlay": null,
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.7,
+    "message_clarity": 0.6,
+    "product_visibility": 0.8,
+    "cta_visibility": 0.0,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.7,
+    "creative_strengths": [
+      "Authentic, user-generated content style",
+      "Clear product placement in a relevant lifestyle context",
+      "Relatable narrative hook"
+    ],
+    "creative_weaknesses": [
+      "Lack of a clear call-to-action",
+      "Audio transcript is missing, making it difficult to assess the full messaging impact",
+      "Pacing is somewhat disjointed between scenes"
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "Signed up for a 5K with my",
+      "runner sister... accidentally",
+      "ooned training camp"
+    ],
+    "uncertainties": [
+      "The audio content is unavailable, which limits the assessment of the spoken message and overall narrative flow.",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+    "asset_sha256": "091501a2a5173d7235facd65a23b7415700d96cecfc9ac07d485c5f61906bca5",
+    "prompt_hash": "dc4727462ff629ae4e009364efc39a2d31e07890772e2866122b400fc7e31787",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      13.6,
+      15.733,
+      26.933,
+      36.0,
+      40.533,
+      44.8,
+      53.9
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "The text overlay 'Signed up for a 5K with my runner sister... accidentally joined training camp' provides a relatable and humorous hook.",
+    "closing_frame_summary": "The video ends on a static shot of a JBL product display stand, reinforcing the brand and product availability."
+  }
+}

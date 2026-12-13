@@ -1,0 +1,66 @@
+{
+  "cache_key": {
+    "asset_sha256": "18910fcb79c79eca313bab5e580bede1938df2591dd472538624b541a3bcfc86",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "b6046f7278b27bf3b53552800e6b06024358dfd1c726ad767b50679040e61928"
+  },
+  "cached_at": "2026-12-13T14:12:45.859437+00:00",
+  "result": {
+    "asset_id": "ad_01:free-kit-family-context-1336231831609815.jpg",
+    "ad_id": "ad_01",
+    "asset_type": "image",
+    "main_subject": "A woman holding a power drill with a child playing with blocks in the foreground and a white dresser in the background.",
+    "brand_visible": false,
+    "product_visible": true,
+    "headline": "Anchoring furniture keeps homes safer",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline text",
+      "secondary_element": "Woman holding a drill",
+      "tertiary_element": "Child playing with blocks"
+    },
+    "message_clarity": 1.0,
+    "campaign_alignment": 0.5,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clear, concise safety message",
+      "Strong visual storytelling connecting the tool to the furniture and child safety",
+      "High-quality, professional photography"
+    ],
+    "weaknesses": [
+      "No visible brand logo",
+      "No call to action",
+      "No specific offer or product details related to the campaign context"
+    ],
+    "observations": [
+      "The image focuses on the safety aspect of furniture anchoring",
+      "The dresser in the background is the implied product being anchored",
+      "The woman is holding a power drill, reinforcing the 'do-it-yourself' safety theme"
+    ],
+    "uncertainties": [
+      "The brand identity is not explicitly stated in the image",
+      "The relationship between this image and the specific IKEA dresser model-check campaign is not visually established"
+    ],
+    "confidence": 0.9,
+    "ocr_text": [
+      "Anchoring furniture",
+      "keeps homes safer"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": null,
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+    "asset_sha256": "18910fcb79c79eca313bab5e580bede1938df2591dd472538624b541a3bcfc86",
+    "prompt_hash": "b6046f7278b27bf3b53552800e6b06024358dfd1c726ad767b50679040e61928",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

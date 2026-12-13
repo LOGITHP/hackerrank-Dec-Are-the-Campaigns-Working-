@@ -1,0 +1,68 @@
+{
+  "cache_key": {
+    "asset_sha256": "18910fcb79c79eca313bab5e580bede1938df2591dd472538624b541a3bcfc86",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "c0a1600d9fc6a9a66f89ec5af74b30d1c32c362b3cb5ae087632525f1dc97a00"
+  },
+  "cached_at": "2026-12-13T12:12:32.259902+00:00",
+  "result": {
+    "asset_id": "ad_01:free-kit-family-context-1336231831609815.jpg",
+    "ad_id": "ad_01",
+    "asset_type": "image",
+    "main_subject": "A woman holding a power drill with a child playing with blocks in the background near a white dresser.",
+    "brand_visible": false,
+    "product_visible": false,
+    "headline": "Anchoring furniture keeps homes safer",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline text",
+      "secondary_element": "Woman holding a drill",
+      "tertiary_element": "Child playing with blocks"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.8,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clear, concise safety message",
+      "Relatable imagery",
+      "Strong visual focus on the subject"
+    ],
+    "weaknesses": [
+      "No brand identification",
+      "No call to action",
+      "No mention of the specific offer (anchoring kit)"
+    ],
+    "observations": [
+      "The image focuses on home safety and furniture anchoring",
+      "The woman is holding a power drill, implying the action of anchoring",
+      "The background includes a dresser and a child, reinforcing the safety context"
+    ],
+    "uncertainties": [
+      "Brand identity is not present in the visual",
+      "No specific instructions or links for the anchoring kit request"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "Anchoring furniture",
+      "keeps homes safer"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": null,
+    "offer_visibility": "Not visible",
+    "distractions": [
+      "None"
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+    "asset_sha256": "18910fcb79c79eca313bab5e580bede1938df2591dd472538624b541a3bcfc86",
+    "prompt_hash": "c0a1600d9fc6a9a66f89ec5af74b30d1c32c362b3cb5ae087632525f1dc97a00",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

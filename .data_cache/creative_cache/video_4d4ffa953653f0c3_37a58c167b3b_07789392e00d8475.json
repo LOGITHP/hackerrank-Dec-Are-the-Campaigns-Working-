@@ -1,0 +1,94 @@
+{
+  "cache_key": {
+    "asset_sha256": "4d4ffa953653f0c338b81774ad1360b25f5186e9999007dd8874d0af227369c2",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "07789392e00d84757713826151395263e6102228a7fffdd0e3fbe68fb9c5a8ef"
+  },
+  "cached_at": "2026-12-13T11:37:09.286796+00:00",
+  "result": {
+    "asset_id": "ad_115:tools-that-fit-35s-1553684446562893.mp4",
+    "ad_id": "ad_115",
+    "asset_type": "video",
+    "duration_seconds": 34.633,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 7.0,
+        "scene": "Introduction hook",
+        "visual_description": "A young man talking directly to the camera in front of wall art and a bookshelf, transitioning to screen recording of a website builder interface.",
+        "text_overlay": "So I built this on Lovable.",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 7.0,
+        "end_seconds": 17.333,
+        "scene": "Product demonstration & building",
+        "visual_description": "Close-up of a laptop screen showing a prompt input for an AI booking assistant and the resulting website layout.",
+        "text_overlay": "I asked it to build / I just asked for it.",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 17.333,
+        "end_seconds": 30.333,
+        "scene": "Feature showcase & testing",
+        "visual_description": "Laptop screen displaying the chat interface of the AI booking assistant handling appointments and prices.",
+        "text_overlay": "for Thursday?\" / answered with prices,",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 30.333,
+        "end_seconds": 34.6,
+        "scene": "Call to action",
+        "visual_description": "Man holding a red smartphone talking to the camera, pointing downwards to direct viewers to the description link.",
+        "text_overlay": "Your phone should / The links down below.",
+        "brand_visible": false
+      }
+    ],
+    "hook_strength": 0.8,
+    "message_clarity": 0.9,
+    "product_visibility": 0.9,
+    "cta_visibility": 0.85,
+    "cta_timestamp_seconds": 30.333,
+    "campaign_alignment": 0.85,
+    "creative_strengths": [
+      "Clear end-to-end demonstration of building an app with natural language",
+      "Engaging creator-led format with direct call to action",
+      "Legible text overlays highlighting key steps and dialogue"
+    ],
+    "creative_weaknesses": [
+      "Audio transcript was unavailable in metadata, relying entirely on visual and OCR context",
+      "Some screen transitions are fast and may require multiple viewings to read all UI text"
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "TAXIOHIA",
+      "for Thursday?\"",
+      "The links down below."
+    ],
+    "uncertainties": [
+      "Audio transcript was missing from the source metadata, so spoken dialogue is inferred strictly from OCR text overlays.",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/lovable/tools-that-fit-35s-1553684446562893.mp4",
+    "asset_sha256": "4d4ffa953653f0c338b81774ad1360b25f5186e9999007dd8874d0af227369c2",
+    "prompt_hash": "07789392e00d84757713826151395263e6102228a7fffdd0e3fbe68fb9c5a8ef",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      7.0,
+      8.667,
+      17.333,
+      23.0,
+      26.0,
+      30.333,
+      34.6
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "A creator talking to the camera and quickly demonstrating how he built an application using Lovable.",
+    "closing_frame_summary": "The creator holds a red phone and points down to indicate the link below, concluding the call to action."
+  }
+}

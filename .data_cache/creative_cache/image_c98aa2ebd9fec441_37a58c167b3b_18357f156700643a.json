@@ -1,0 +1,72 @@
+{
+  "cache_key": {
+    "asset_sha256": "c98aa2ebd9fec44106ddb0b71b151e803eb2f856af7aac38ce7a1b1c6343baea",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "18357f156700643aff2e29f0616e1fd7c344f67c83dec0e56f8ab33e4d047c00"
+  },
+  "cached_at": "2026-12-13T12:12:25.206014+00:00",
+  "result": {
+    "asset_id": "ad_28:bring-your-phone-still-1448495016928983.jpg",
+    "ad_id": "ad_28",
+    "asset_type": "image",
+    "main_subject": "Four hands holding four different colored smartphones against a blue background with promotional text.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "AT&T unlimited starting at $25 mo per line for 4 lines",
+    "cta": {
+      "text": "Learn how to get",
+      "visible": true,
+      "placement": "Top center, above the main headline"
+    },
+    "visual_hierarchy": {
+      "primary_element": "The pricing offer '$25 mo per line'",
+      "secondary_element": "Headline 'AT&T unlimited starting at'",
+      "tertiary_element": "Four colored smartphones held by hands at the bottom"
+    },
+    "message_clarity": 0.95,
+    "campaign_alignment": 0.9,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clear and bold pricing callout",
+      "High contrast text on solid blue background",
+      "Directly visualizes the four lines condition with four phones"
+    ],
+    "weaknesses": [
+      "Small disclaimer text at the bottom is harder to read"
+    ],
+    "observations": [
+      "The ad explicitly mentions 'for 4 lines' and shows four phones being held, which aligns with multi-line campaign requirements.",
+      "The AT&T logo is placed prominently at the top."
+    ],
+    "uncertainties": [
+      "Exact details of the terms and restrictions in the fine print."
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "AT&T",
+      "Learn how to get",
+      "AT&T unlimited",
+      "starting at",
+      "$25 mo",
+      "per line",
+      "for",
+      "lines",
+      "AT&T may temporarily slow data speeds th the network is busy.",
+      "Taxes &fees extra. Terms &restts appply"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top center",
+    "offer_visibility": "$25 mo per line for 4 lines",
+    "distractions": [
+      "None"
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+    "asset_sha256": "c98aa2ebd9fec44106ddb0b71b151e803eb2f856af7aac38ce7a1b1c6343baea",
+    "prompt_hash": "18357f156700643aff2e29f0616e1fd7c344f67c83dec0e56f8ab33e4d047c00",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

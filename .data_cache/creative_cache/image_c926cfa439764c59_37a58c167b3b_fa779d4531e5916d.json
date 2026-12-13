@@ -1,0 +1,65 @@
+{
+  "cache_key": {
+    "asset_sha256": "c926cfa439764c5913253a374d8002cf8c819f0d08738139107c6aabb9858c55",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "fa779d4531e5916d9768d5b644cb4f712baa858c7bb6e899e5406d4286d93bf6"
+  },
+  "cached_at": "2026-12-13T13:29:47.233827+00:00",
+  "result": {
+    "asset_id": "ad_97:app-early-access-1829335934289583.jpg",
+    "ad_id": "ad_97",
+    "asset_type": "image",
+    "main_subject": "Two models posing in a vintage-styled room wearing Puma apparel and footwear.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The male model sitting on a speaker",
+      "secondary_element": "The female model standing behind",
+      "tertiary_element": "Puma logo in the top left corner"
+    },
+    "message_clarity": 0.4,
+    "campaign_alignment": 0.3,
+    "visual_quality": 0.9,
+    "strengths": [
+      "High-quality photography",
+      "Strong brand identity through logo placement",
+      "Cohesive lifestyle aesthetic"
+    ],
+    "weaknesses": [
+      "No call to action",
+      "No text or messaging to indicate app early access or promotional offer",
+      "Lack of clear value proposition"
+    ],
+    "observations": [
+      "The Puma logo is prominently placed in the top left corner.",
+      "The models are wearing branded Puma clothing and sneakers.",
+      "The setting is a stylized, retro-themed room.",
+      "There is no text overlay present in the image."
+    ],
+    "uncertainties": [
+      "The image does not contain any information regarding 'app early access' or 'fulfilled first app orders' as requested in the context."
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Top left corner",
+    "offer_visibility": "None",
+    "distractions": [
+      "None"
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/puma/app-early-access-1829335934289583.jpg",
+    "asset_sha256": "c926cfa439764c5913253a374d8002cf8c819f0d08738139107c6aabb9858c55",
+    "prompt_hash": "fa779d4531e5916d9768d5b644cb4f712baa858c7bb6e899e5406d4286d93bf6",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 314,
+    "audience_relevance": null
+  }
+}

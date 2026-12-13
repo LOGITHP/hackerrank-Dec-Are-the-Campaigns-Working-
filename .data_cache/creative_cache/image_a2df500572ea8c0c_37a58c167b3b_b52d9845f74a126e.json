@@ -1,0 +1,62 @@
+{
+  "cache_key": {
+    "asset_sha256": "a2df500572ea8c0ce9c336acfbc6d9ef93f4d2ad3a80897f7fb1cb822d1217c3",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "b52d9845f74a126e37b096438862c5768b356cb4a5fd8f8610be8cb5853d79b1"
+  },
+  "cached_at": "2026-12-13T11:45:09.619177+00:00",
+  "result": {
+    "asset_id": "ad_11:airpods-max-sound-waves-3648227128660176.jpg",
+    "ad_id": "ad_11",
+    "asset_type": "image",
+    "main_subject": "Apple AirPods Max 2 headphones displayed in nested, rainbow-like concentric arches showing multiple color options against a white background",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "AirPods Max 2",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Nested concentric AirPods Max headphones in various pastel/dark colors",
+      "secondary_element": "Apple logo and text 'AirPods Max 2' at the top center",
+      "tertiary_element": null
+    },
+    "message_clarity": 0.95,
+    "campaign_alignment": 0.9,
+    "visual_quality": 0.95,
+    "strengths": [
+      "Clean, minimalist Apple-style aesthetic",
+      "Creative display of multiple colorways using nested concentric positioning",
+      "High contrast and clear product visibility"
+    ],
+    "weaknesses": [
+      "No call-to-action (CTA) present",
+      "No pricing or purchase information available"
+    ],
+    "observations": [
+      "The Apple logo is placed directly to the left of the headline text at the top",
+      "The headphones are layered from largest (outermost, beige) to smallest (innermost, dark grey/blue) creating a wave-like or rainbow effect"
+    ],
+    "uncertainties": [
+      "Whether 'AirPods Max 2' is an official product name or speculative concept based on the image context"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "AirPods Max 2"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top center, next to the product headline",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/target/airpods-max-sound-waves-3648227128660176.jpg",
+    "asset_sha256": "a2df500572ea8c0ce9c336acfbc6d9ef93f4d2ad3a80897f7fb1cb822d1217c3",
+    "prompt_hash": "b52d9845f74a126e37b096438862c5768b356cb4a5fd8f8610be8cb5853d79b1",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

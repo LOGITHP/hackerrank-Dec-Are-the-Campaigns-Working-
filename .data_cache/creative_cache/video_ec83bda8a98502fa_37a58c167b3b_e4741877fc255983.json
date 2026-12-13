@@ -1,0 +1,117 @@
+{
+  "cache_key": {
+    "asset_sha256": "ec83bda8a98502fabaaee871c05d1130a55c3dd1cadb47668f8a8b4f521ff1b3",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "e4741877fc255983389c716f4f41e604b4bbbf287f65f1b8f0575425d9aee38c"
+  },
+  "cached_at": "2026-12-13T11:52:54.404206+00:00",
+  "result": {
+    "asset_id": "ad_50:calico-critters-cozy-cottage-1540755104503237.mp4",
+    "ad_id": "ad_50",
+    "asset_type": "video",
+    "duration_seconds": 15.015,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 1.668,
+        "scene": "Introduction",
+        "visual_description": "Display of the Calico Critters Red Roof Cozy Cottage Starter Home with multiple animal figurines standing in front.",
+        "text_overlay": "Calico Critters",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 1.668,
+        "end_seconds": 3.737,
+        "scene": "Product demonstration",
+        "visual_description": "Two children look excitedly at the dollhouse set up on a table indoors.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 3.737,
+        "end_seconds": 5.138,
+        "scene": "Interaction",
+        "visual_description": "A young boy opens the front door of the dollhouse revealing a bunny figure inside.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 5.138,
+        "end_seconds": 7.474,
+        "scene": "Product showcase",
+        "visual_description": "Split screen showing exterior and interior layout with furniture and figurines.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 7.474,
+        "end_seconds": 10.21,
+        "scene": "Child interaction",
+        "visual_description": "A young girl smiling while holding and playing with a rabbit figurine.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 10.21,
+        "end_seconds": 14.982,
+        "scene": "Ending packshot",
+        "visual_description": "Product packaging and open dollhouse side-by-side display with product title text overlay.",
+        "text_overlay": "Calico Critters Red Roof Cozy Cottage Starter Home",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.6,
+    "message_clarity": 0.9,
+    "product_visibility": 0.95,
+    "cta_visibility": 0.0,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.5,
+    "creative_strengths": [
+      "Clear product demonstration",
+      "Engaging child reactions",
+      "Clean visual presentation of playset features"
+    ],
+    "creative_weaknesses": [
+      "No explicit call to action",
+      "Audio transcript unavailable"
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "Calico Critters",
+      "\uc2a4",
+      "\u00ae",
+      "Red Roof Cozy Cottage Starter Home",
+      "Premier chalet douillet au toit rouge",
+      "4",
+      "Colico Critters",
+      "AVEETESSEEMENE:",
+      "A",
+      "WARNING:"
+    ],
+    "uncertainties": [
+      "Audio transcript is unavailable, making spoken messaging unverified",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+    "asset_sha256": "ec83bda8a98502fabaaee871c05d1130a55c3dd1cadb47668f8a8b4f521ff1b3",
+    "prompt_hash": "e4741877fc255983389c716f4f41e604b4bbbf287f65f1b8f0575425d9aee38c",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      1.668,
+      3.737,
+      5.138,
+      7.474,
+      10.21,
+      11.278,
+      14.982
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "A vibrant showcase of the Calico Critters dollhouse and figurines.",
+    "closing_frame_summary": "Side-by-side display of the product packaging box and the assembled playset with brand and product name text overlays."
+  }
+}

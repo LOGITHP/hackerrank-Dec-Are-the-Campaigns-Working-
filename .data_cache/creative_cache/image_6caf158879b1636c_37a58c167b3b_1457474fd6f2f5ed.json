@@ -1,0 +1,63 @@
+{
+  "cache_key": {
+    "asset_sha256": "6caf158879b1636c06a7a09665b487bc46880665ec43348208c4edf8c6ed411b",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "1457474fd6f2f5eda2ff264a655c4f5ad75143d44b6c2686368dc782ad49b1f1"
+  },
+  "cached_at": "2026-12-13T12:01:51.262601+00:00",
+  "result": {
+    "asset_id": "ad_47:ai-factory-roi-1124811817134233.jpg",
+    "ad_id": "ad_47",
+    "asset_type": "image",
+    "main_subject": "A modern, high-tech server room or data center corridor with rows of server racks and raised flooring.",
+    "brand_visible": false,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Rows of server racks lining the corridor",
+      "secondary_element": "White perforated raised floor",
+      "tertiary_element": "Illuminated ceiling lights extending into the background"
+    },
+    "message_clarity": 0.3,
+    "campaign_alignment": 0.4,
+    "visual_quality": 0.85,
+    "strengths": [
+      "Clean, professional, and high-quality photography of enterprise infrastructure.",
+      "Strong sense of depth and perspective leading the viewer's eye into the data center."
+    ],
+    "weaknesses": [
+      "Lacks any visible headline, text, or explicit call to action to drive guide downloads.",
+      "Brand logo is not clearly visible to attribute the ad to NVIDIA or connect it directly to the AI factory guide campaign."
+    ],
+    "observations": [
+      "The image shows a structured server hallway with specialized hardware.",
+      "No text or OCR elements are present in the asset.",
+      "Lighting highlights the metallic and textured surfaces of the hardware."
+    ],
+    "uncertainties": [
+      "Whether the hardware pictured strictly represents specific NVIDIA AI factory infrastructure without visible branding.",
+      "Exact intended context of the guide download without accompanying copy."
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": null,
+    "offer_visibility": null,
+    "distractions": [
+      "Absence of orienting text or brand cues makes the image feel purely stock-like rather than conversion-optimized."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+    "asset_sha256": "6caf158879b1636c06a7a09665b487bc46880665ec43348208c4edf8c6ed411b",
+    "prompt_hash": "1457474fd6f2f5eda2ff264a655c4f5ad75143d44b6c2686368dc782ad49b1f1",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

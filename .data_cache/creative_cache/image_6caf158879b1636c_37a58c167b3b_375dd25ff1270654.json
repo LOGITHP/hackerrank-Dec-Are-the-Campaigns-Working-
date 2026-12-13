@@ -1,0 +1,62 @@
+{
+  "cache_key": {
+    "asset_sha256": "6caf158879b1636c06a7a09665b487bc46880665ec43348208c4edf8c6ed411b",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "375dd25ff1270654041eec1e975f737ec35702db1fa69520a9a5bc883c6bf29a"
+  },
+  "cached_at": "2026-12-13T12:13:30.737482+00:00",
+  "result": {
+    "asset_id": "ad_47:ai-factory-roi-1124811817134233.jpg",
+    "ad_id": "ad_47",
+    "asset_type": "image",
+    "main_subject": "Modern server room or AI data center interior featuring rows of server racks and a raised perforated floor",
+    "brand_visible": false,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Rows of server racks lining the left side",
+      "secondary_element": "Corridor and raised white grid flooring",
+      "tertiary_element": "Illuminated ceiling lights extending into the background"
+    },
+    "message_clarity": 0.4,
+    "campaign_alignment": 0.5,
+    "visual_quality": 0.85,
+    "strengths": [
+      "Clean, high-resolution imagery of technical infrastructure",
+      "Strong sense of depth and perspective"
+    ],
+    "weaknesses": [
+      "No headline, text, or CTA visible",
+      "Absence of branding or logo makes product context ambiguous"
+    ],
+    "observations": [
+      "Image depicts a server room aisle with specialized computing equipment",
+      "No text or explicit branding is detected in the visual"
+    ],
+    "uncertainties": [
+      "Exact brand or specific server model cannot be verified visually",
+      "Intended call to action or campaign messaging is entirely missing from the image asset"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": null,
+    "offer_visibility": null,
+    "distractions": [
+      "None significant, clean professional composition"
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+    "asset_sha256": "6caf158879b1636c06a7a09665b487bc46880665ec43348208c4edf8c6ed411b",
+    "prompt_hash": "375dd25ff1270654041eec1e975f737ec35702db1fa69520a9a5bc883c6bf29a",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

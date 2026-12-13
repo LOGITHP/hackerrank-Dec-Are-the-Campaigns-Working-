@@ -1,0 +1,63 @@
+{
+  "cache_key": {
+    "asset_sha256": "555558fb98409d134305b82e0a97e9c6b32d1a08da4d2c454493972ef3d4e929",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "fb94fbe3b7daccb8f5281ba871890158517fb516fbb98bfc30b90ce4aa636fd1"
+  },
+  "cached_at": "2026-12-13T11:27:07.214887+00:00",
+  "result": {
+    "asset_id": "ad_05:wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+    "ad_id": "ad_05",
+    "asset_type": "image",
+    "main_subject": "A woman gesturing towards a tipping white dresser with open drawers and items spilling out",
+    "brand_visible": false,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The tipping white dresser with open drawers",
+      "secondary_element": "The woman standing next to it gesturing",
+      "tertiary_element": "Objects on top and inside the drawers (lamp, stuffed animal, picture frame)"
+    },
+    "message_clarity": 0.8,
+    "campaign_alignment": 0.7,
+    "visual_quality": 0.85,
+    "strengths": [
+      "Clear visual demonstration of a safety hazard related to unanchored furniture",
+      "Strong focal point on the unstable dresser"
+    ],
+    "weaknesses": [
+      "No visible brand logo or text to explicitly identify the company or campaign message",
+      "Lacks a clear call to action or informational text overlay"
+    ],
+    "observations": [
+      "A woman stands next to a white chest of drawers that is tilting forward dangerously",
+      "Drawers are open with items spilling out, including a stuffed animal and clothing",
+      "No text or branding is present anywhere in the image"
+    ],
+    "uncertainties": [
+      "Exact brand identification relying solely on visual context without explicit logos",
+      "Specific campaign call to action"
+    ],
+    "confidence": 0.9,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": null,
+    "offer_visibility": null,
+    "distractions": [
+      "Multiple items scattered inside the open drawers and on top of the dresser"
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+    "asset_sha256": "555558fb98409d134305b82e0a97e9c6b32d1a08da4d2c454493972ef3d4e929",
+    "prompt_hash": "fb94fbe3b7daccb8f5281ba871890158517fb516fbb98bfc30b90ce4aa636fd1",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

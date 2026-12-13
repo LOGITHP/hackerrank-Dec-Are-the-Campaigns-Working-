@@ -1,0 +1,70 @@
+{
+  "cache_key": {
+    "asset_sha256": "6ebe1c340744153d76f7b3c8d9a82fbbe4f24ec6645b6c19e44430104c2c7a24",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "03435de0fa17906e57ef5321d8f22e1279ce4f2334af242c9ef66a833ce3b507"
+  },
+  "cached_at": "2026-12-13T13:33:48.412329+00:00",
+  "result": {
+    "asset_id": "ad_25:api-platform-finserv-guide-4126846444292440.jpg",
+    "ad_id": "ad_25",
+    "asset_type": "image",
+    "main_subject": "A promotional graphic for a Postman guide titled 'Platform Engineering for Financial Services'.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "A faster way to tame API sprawl.",
+    "cta": {
+      "text": "Read the guide",
+      "visible": true,
+      "placement": "Lower left quadrant"
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline text",
+      "secondary_element": "Product cover image",
+      "tertiary_element": "CTA button"
+    },
+    "message_clarity": 0.95,
+    "campaign_alignment": 0.9,
+    "visual_quality": 0.95,
+    "strengths": [
+      "Clean, professional design",
+      "Clear value proposition",
+      "Strong brand identity",
+      "Logical visual flow"
+    ],
+    "weaknesses": [
+      "Minimal whitespace usage",
+      "Limited color palette might feel repetitive"
+    ],
+    "observations": [
+      "The ad uses a consistent orange-to-white gradient background",
+      "The product cover art clearly illustrates the financial services theme with icons",
+      "The Postman logo appears twice (top left and on the guide cover)"
+    ],
+    "uncertainties": [],
+    "confidence": 1.0,
+    "ocr_text": [
+      "POSTMAN",
+      "A faster way to tame API sprawl.",
+      "Platform engineering tips for a growing API footprint.",
+      "Platform Engineering for",
+      "Financial Services:",
+      "From API Sprawl to",
+      "Governed by Default",
+      "00o",
+      "Read the guide"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top left corner and on the guide cover",
+    "offer_visibility": "High, clearly presented as a guide download",
+    "distractions": [],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+    "asset_sha256": "6ebe1c340744153d76f7b3c8d9a82fbbe4f24ec6645b6c19e44430104c2c7a24",
+    "prompt_hash": "03435de0fa17906e57ef5321d8f22e1279ce4f2334af242c9ef66a833ce3b507",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "cache_key": {
+    "asset_sha256": "84641d7970479c13e695d05abef4b0bb6d8c64a00998f6b15059df7952253009",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "6e811fd450ff22f7c9f39bcd1ac5d7be08f95d6688c372913625c4ad2d48cf6a"
+  },
+  "cached_at": "2026-12-13T11:50:55.900185+00:00",
+  "result": {
+    "asset_id": "ad_153:stack-leatherette-fit-and-finish-2566306807184176-01.jpg",
+    "ad_id": "ad_153",
+    "asset_type": "image",
+    "main_subject": "Stack Leatherette phone cases in various colors",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "Stack Leatherette",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Colorful Stack Leatherette phone cases",
+      "secondary_element": "Headline text: Stack Leatherette",
+      "tertiary_element": "Brand logo in top right"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.8,
+    "visual_quality": 0.95,
+    "strengths": [
+      "Clean and minimalist design",
+      "Clear product focus",
+      "Good color contrast and visibility of product features"
+    ],
+    "weaknesses": [
+      "No explicit call to action",
+      "No promotional offer or pricing displayed"
+    ],
+    "observations": [
+      "Multiple phone cases are arranged diagonally",
+      "Logo is visible in the top right corner and embossed on the cases",
+      "Text overlay gives product name and tagline"
+    ],
+    "uncertainties": [
+      "Exact phone models supported are not explicitly stated"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "Stack Leatherette",
+      "DD",
+      "A Finer Way To Stack",
+      "D"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top right corner and embossed on product corners",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg",
+    "asset_sha256": "84641d7970479c13e695d05abef4b0bb6d8c64a00998f6b15059df7952253009",
+    "prompt_hash": "6e811fd450ff22f7c9f39bcd1ac5d7be08f95d6688c372913625c4ad2d48cf6a",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

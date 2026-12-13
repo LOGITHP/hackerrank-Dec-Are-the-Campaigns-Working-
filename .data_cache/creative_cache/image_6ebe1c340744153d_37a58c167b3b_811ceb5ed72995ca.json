@@ -1,0 +1,70 @@
+{
+  "cache_key": {
+    "asset_sha256": "6ebe1c340744153d76f7b3c8d9a82fbbe4f24ec6645b6c19e44430104c2c7a24",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "811ceb5ed72995ca32863d65fbeb955be60f03a791bcb3e05a4b4b8e46e13fe1"
+  },
+  "cached_at": "2026-12-13T11:58:35.211673+00:00",
+  "result": {
+    "asset_id": "ad_210:api-platform-finserv-guide-4126846444292440.jpg",
+    "ad_id": "ad_210",
+    "asset_type": "image",
+    "main_subject": "Platform Engineering for Financial Services guide promotion",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "A faster way to tame API sprawl.",
+    "cta": {
+      "text": "Read the guide",
+      "visible": true,
+      "placement": "Bottom left"
+    },
+    "visual_hierarchy": {
+      "primary_element": "Large bold headline: A faster way to tame API sprawl.",
+      "secondary_element": "Guide cover graphic on the right",
+      "tertiary_element": "CTA button and subcopy on the left"
+    },
+    "message_clarity": 0.95,
+    "campaign_alignment": 0.9,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clean, professional design with clear typography",
+      "Strong value proposition targeted at financial services engineering",
+      "Prominent brand logo and recognizable orange accent color"
+    ],
+    "weaknesses": [
+      "Subcopy text block is relatively dense compared to the headline"
+    ],
+    "observations": [
+      "The ad features the Postman brand logo at the top left and on the guide cover.",
+      "The guide cover includes financial and API-related illustrations.",
+      "The background has a subtle orange-to-white gradient."
+    ],
+    "uncertainties": [
+      "Exact dimensions and platform rendering performance are not visible."
+    ],
+    "confidence": 0.98,
+    "ocr_text": [
+      "POSTMAN",
+      "A faster way to tame API sprawl.",
+      "Platform engineering tips for a growing API footprint.",
+      "Platform Engineering for",
+      "Financial Services:",
+      "From API Sprawl to",
+      "Governed by Default",
+      "00o",
+      "Read the guide"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top left and on the guide cover",
+    "offer_visibility": "High, presented via the guide thumbnail and 'Read the guide' CTA",
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+    "asset_sha256": "6ebe1c340744153d76f7b3c8d9a82fbbe4f24ec6645b6c19e44430104c2c7a24",
+    "prompt_hash": "811ceb5ed72995ca32863d65fbeb955be60f03a791bcb3e05a4b4b8e46e13fe1",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

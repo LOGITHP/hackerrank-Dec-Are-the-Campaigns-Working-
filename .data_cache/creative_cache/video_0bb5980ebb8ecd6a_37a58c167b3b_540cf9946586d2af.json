@@ -1,0 +1,126 @@
+{
+  "cache_key": {
+    "asset_sha256": "0bb5980ebb8ecd6ab90d6a18b0fa9778d97421cef638836192f6cf65fda084e6",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "540cf9946586d2afc26a559cf0d5576861662d31b33b1dc14f0e13be35e98b2e"
+  },
+  "cached_at": "2026-12-13T11:30:03.002824+00:00",
+  "result": {
+    "asset_id": "ad_35:stack-leatherette-camera-control-1737526587462512.mp4",
+    "ad_id": "ad_35",
+    "asset_type": "video",
+    "duration_seconds": 49.633,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 5.6,
+        "scene": "Opening dark frame transition",
+        "visual_description": "Solid dark screen transitioning into product close-up",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 5.6,
+        "end_seconds": 12.533,
+        "scene": "Product camera bump close-up",
+        "visual_description": "Close-up shot of the maroon leatherette phone case showcasing the camera cutouts and texture",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 12.533,
+        "end_seconds": 24.8,
+        "scene": "Side profiles and buttons",
+        "visual_description": "Side-by-side display of tan and dark grey phone cases highlighting physical button covers and slim profile",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 24.8,
+        "end_seconds": 33.867,
+        "scene": "Full back view of black case",
+        "visual_description": "A black leatherette phone case displayed on a clean white background with specialized camera framing",
+        "text_overlay": "jjctt",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 33.867,
+        "end_seconds": 37.333,
+        "scene": "Attachment demonstration",
+        "visual_description": "Blue magnetic cardholder attachment snapping onto the back of a dark phone case",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 37.333,
+        "end_seconds": 45.333,
+        "scene": "Lanyard attachment feature",
+        "visual_description": "Close-up of a blue strap anchor and lanyard attached to the bottom corner of a phone case with brand logo",
+        "text_overlay": "DX",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 45.333,
+        "end_seconds": 49.6,
+        "scene": "Color variant showcase ring",
+        "visual_description": "Multiple color variations of the leatherette phone cases arranged in a circular pattern rotating",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 49.6,
+        "end_seconds": 49.633,
+        "scene": "Closing brand logo",
+        "visual_description": "Minimalist black brand logo on a clean solid white background",
+        "text_overlay": "DX",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.3,
+    "message_clarity": 0.8,
+    "product_visibility": 0.95,
+    "cta_visibility": 0.1,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.6,
+    "creative_strengths": [
+      "High production quality clean studio product shots",
+      "Clear demonstration of modular accessories like cardholders and lanyards",
+      "Effective showcase of multiple color variants and textures"
+    ],
+    "creative_weaknesses": [
+      "Lacks an explicit call to action or purchase instructions",
+      "Opens with an unnecessarily dark and prolonged blank frame",
+      "Audio transcript unavailable, relying entirely on visual pacing"
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "jjctt",
+      "DX"
+    ],
+    "uncertainties": [
+      "Audio transcript is unavailable, so any spoken messaging or audio cues could not be evaluated.",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+    "asset_sha256": "0bb5980ebb8ecd6ab90d6a18b0fa9778d97421cef638836192f6cf65fda084e6",
+    "prompt_hash": "540cf9946586d2afc26a559cf0d5576861662d31b33b1dc14f0e13be35e98b2e",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      5.6,
+      12.533,
+      24.8,
+      33.867,
+      37.333,
+      45.333,
+      49.6
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "A slow fade from black into a macro close-up of a maroon leatherette phone case.",
+    "closing_frame_summary": "A clean white final frame featuring the minimalist black brand logo centered on screen."
+  }
+}

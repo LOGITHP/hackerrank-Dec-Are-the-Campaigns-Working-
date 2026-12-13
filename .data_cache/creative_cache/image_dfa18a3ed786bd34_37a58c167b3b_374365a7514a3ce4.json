@@ -1,0 +1,61 @@
+{
+  "cache_key": {
+    "asset_sha256": "dfa18a3ed786bd348178ee9d297675d1d49fd56f2c39fdc5e79dc8c2d9e87291",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "374365a7514a3ce4437ca3997b16733b12b47714282eb82c982501459317f837"
+  },
+  "cached_at": "2026-12-13T13:39:01.505561+00:00",
+  "result": {
+    "asset_id": "ad_38:iphone-trade-in-1446205074020714.jpg",
+    "ad_id": "ad_38",
+    "asset_type": "image",
+    "main_subject": "Two Apple iPhone devices, one showing the back camera array and one showing the front display.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The two iPhones positioned side-by-side.",
+      "secondary_element": "The Apple logo on the back of the left device.",
+      "tertiary_element": null
+    },
+    "message_clarity": 0.2,
+    "campaign_alignment": 0.3,
+    "visual_quality": 0.95,
+    "strengths": [
+      "High-quality, clean product photography.",
+      "Strong brand recognition through iconic product design."
+    ],
+    "weaknesses": [
+      "Complete lack of text, headline, or call-to-action.",
+      "No information regarding the trade-in offer or campaign objective.",
+      "Fails to communicate any value proposition to the user."
+    ],
+    "observations": [
+      "The image is purely product-focused with no marketing copy.",
+      "The Apple logo is clearly visible on the back of the left device.",
+      "The background is a neutral, clean white."
+    ],
+    "uncertainties": [
+      "It is unclear how this image is intended to drive trade-in estimates without supporting text or a link."
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Center of the back of the left device.",
+    "offer_visibility": "None",
+    "distractions": [],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/apple/iphone-trade-in-1446205074020714.jpg",
+    "asset_sha256": "dfa18a3ed786bd348178ee9d297675d1d49fd56f2c39fdc5e79dc8c2d9e87291",
+    "prompt_hash": "374365a7514a3ce4437ca3997b16733b12b47714282eb82c982501459317f837",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

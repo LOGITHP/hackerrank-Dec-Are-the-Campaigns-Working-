@@ -1,0 +1,63 @@
+{
+  "cache_key": {
+    "asset_sha256": "884ef45ff76ae0fbcfbc14214a35d04346f57c4d3525d8c43cc3f8cf1177f47f",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "386d00bd8f1f3d94b0ecee119a5784ba76146ea6a4702e3795387232ca08de0b"
+  },
+  "cached_at": "2026-12-13T11:48:16.064145+00:00",
+  "result": {
+    "asset_id": "ad_33:stack-leatherette-fit-and-finish-2566306807184176-06.jpg",
+    "ad_id": "ad_33",
+    "asset_type": "image",
+    "main_subject": "A person in a business casual outfit holding a smartphone with a black and silver case.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The smartphone being held",
+      "secondary_element": "The person's hand and upper body",
+      "tertiary_element": "The person's boots and trousers"
+    },
+    "message_clarity": 0.5,
+    "campaign_alignment": 0.6,
+    "visual_quality": 0.85,
+    "strengths": [
+      "Clean, professional lifestyle composition",
+      "Clear visibility of the product's finish and design in a real-world context"
+    ],
+    "weaknesses": [
+      "Lack of explanatory text, headline, or call to action",
+      "Brand logo is extremely subtle and hard to identify clearly"
+    ],
+    "observations": [
+      "A person is sitting, wearing a blazer, dark trousers, and black boots",
+      "The person holds a black smartphone with a contrasting silver camera module cutout",
+      "Tiny text '20e' or similar subtle mark is visible near the phone corner"
+    ],
+    "uncertainties": [
+      "The exact brand logo text on the phone case is partially obscured or very small",
+      "Exact model of the phone case"
+    ],
+    "confidence": 0.9,
+    "ocr_text": [
+      "20e"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top right corner of the phone case back",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg",
+    "asset_sha256": "884ef45ff76ae0fbcfbc14214a35d04346f57c4d3525d8c43cc3f8cf1177f47f",
+    "prompt_hash": "386d00bd8f1f3d94b0ecee119a5784ba76146ea6a4702e3795387232ca08de0b",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

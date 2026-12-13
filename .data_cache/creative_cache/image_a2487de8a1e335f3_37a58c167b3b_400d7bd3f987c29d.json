@@ -1,0 +1,67 @@
+{
+  "cache_key": {
+    "asset_sha256": "a2487de8a1e335f3be547e45f1481804f8bc7f77a7b70be5c4aa6a3ab4f9a376",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "400d7bd3f987c29de52eb57e47d6d755777ab00eb4fe12adbb10ece7650184c2"
+  },
+  "cached_at": "2026-12-13T13:51:47.890489+00:00",
+  "result": {
+    "asset_id": "ad_131:designed-to-work-1117316390974202.jpg",
+    "ad_id": "ad_131",
+    "asset_type": "image",
+    "main_subject": "A man sitting in a modern, curved armchair using a laptop.",
+    "brand_visible": true,
+    "product_visible": false,
+    "headline": "Cut the bull$pend.",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline text",
+      "secondary_element": "Man in the armchair",
+      "tertiary_element": "LinkedIn logo"
+    },
+    "message_clarity": 0.8,
+    "campaign_alignment": 0.6,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Bold, provocative headline",
+      "High-quality photography",
+      "Strong visual contrast between text and background"
+    ],
+    "weaknesses": [
+      "Lack of a clear call to action",
+      "Ambiguous connection between the visual and the 'bull$pend' message"
+    ],
+    "observations": [
+      "The text uses a dollar sign in 'bull$pend' to emphasize financial efficiency.",
+      "The man's posture is relaxed, suggesting ease of use or efficiency.",
+      "The LinkedIn logo is clearly placed below the headline."
+    ],
+    "uncertainties": [
+      "The specific product or service being advertised is not explicitly shown."
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "Cut the",
+      "bullspend.",
+      "Linked in"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Bottom left, below the headline",
+    "offer_visibility": "None",
+    "distractions": [
+      "None"
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+    "asset_sha256": "a2487de8a1e335f3be547e45f1481804f8bc7f77a7b70be5c4aa6a3ab4f9a376",
+    "prompt_hash": "400d7bd3f987c29de52eb57e47d6d755777ab00eb4fe12adbb10ece7650184c2",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

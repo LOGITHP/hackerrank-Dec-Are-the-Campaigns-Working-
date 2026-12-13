@@ -1,0 +1,71 @@
+{
+  "cache_key": {
+    "asset_sha256": "9c4da10e0beca1b0b9a2e599e97571a2522e463030147905b445d904bdb1e0ec",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "5b8c1956007528ad7c1a6124d174ffd270b01619ea918d65272830b3250f439e"
+  },
+  "cached_at": "2026-12-13T11:34:13.490619+00:00",
+  "result": {
+    "asset_id": "ad_72:parbhani-parlour-1705825387657865.jpg",
+    "ad_id": "ad_72",
+    "asset_type": "image",
+    "main_subject": "An Amul parlour grand opening announcement for a new location in Parbhani, Maharashtra.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "ALL OF AMUL. ALL IN ONE PLACE.",
+    "cta": {
+      "text": "AMUL PARLOUR NOW OPEN AT VIDYA NAGAR, NANDKHEDA ROAD, PARBHANI, MAHARASHTRA -431001",
+      "visible": true,
+      "placement": "Bottom center, overlaid on white section with a location pin icon"
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline text 'ALL OF AMUL. ALL IN ONE PLACE.'",
+      "secondary_element": "Illustration of the Amul parlour storefront",
+      "tertiary_element": "Location address and map pin at the bottom"
+    },
+    "message_clarity": 0.95,
+    "campaign_alignment": 0.9,
+    "visual_quality": 0.85,
+    "strengths": [
+      "Clear headline establishing brand identity and variety",
+      "Prominent display of the brand name and classic mascot",
+      "Specific location and address provided for local relevance"
+    ],
+    "weaknesses": [
+      "Complex layout with multiple text blocks and graphical elements",
+      "Store details inside the illustration are small and difficult to read on mobile"
+    ],
+    "observations": [
+      "The ad features the signature Amul red and white branding with the iconic mascot.",
+      "The image depicts an actual physical store front with shelves stocked with products and staff inside.",
+      "A location pin icon is placed directly above the store opening announcement text."
+    ],
+    "uncertainties": [
+      "Exact readable details of the small shelves inside the parlour illustration"
+    ],
+    "confidence": 0.98,
+    "ocr_text": [
+      "ALL OF AMUL.",
+      "ALL IN ONE PLACE.",
+      "Amul",
+      "Amull",
+      "Milk",
+      "AMUL PARLOUR NOW OPEN AT",
+      "VIDYA NAGAR, NANDKHEDA ROAD, PARBHANI, MAHARASHTRA -431001"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top center on the store signboard and on small banners flanking the awning",
+    "offer_visibility": null,
+    "distractions": [
+      "Red polka dot pattern at the very bottom edge"
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/amul/parbhani-parlour-1705825387657865.jpg",
+    "asset_sha256": "9c4da10e0beca1b0b9a2e599e97571a2522e463030147905b445d904bdb1e0ec",
+    "prompt_hash": "5b8c1956007528ad7c1a6124d174ffd270b01619ea918d65272830b3250f439e",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

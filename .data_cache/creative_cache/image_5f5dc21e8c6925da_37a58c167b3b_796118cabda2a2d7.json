@@ -1,0 +1,67 @@
+{
+  "cache_key": {
+    "asset_sha256": "5f5dc21e8c6925dad8cd04a84ce4e2d41fc129476507396210f61b27bc8a14ae",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "796118cabda2a2d711a1d3c08441894cc5ad046a3b65250ddc2a8187430aef33"
+  },
+  "cached_at": "2026-12-13T13:54:35.517755+00:00",
+  "result": {
+    "asset_id": "ad_76:kangoo-electric-test-drive-958576530566999.jpg",
+    "ad_id": "ad_76",
+    "asset_type": "image",
+    "main_subject": "White Renault Kangoo E-Tech Electric van parked in an urban setting",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "RENAULT KANGOO E-TECH ELECTRIC",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Renault Kangoo E-Tech Electric van",
+      "secondary_element": "Headline text",
+      "tertiary_element": "Renault logo"
+    },
+    "message_clarity": 0.8,
+    "campaign_alignment": 0.4,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clean, professional product photography",
+      "High brand recognition through logo and text",
+      "Strong visual contrast between the white vehicle and the background"
+    ],
+    "weaknesses": [
+      "No call-to-action present",
+      "No information regarding test drives or offers",
+      "Lacks urgency or specific campaign messaging"
+    ],
+    "observations": [
+      "The image is a static product shot",
+      "The Renault logo is prominently displayed in the bottom right",
+      "The text is clearly legible against the sky background"
+    ],
+    "uncertainties": [
+      "None"
+    ],
+    "confidence": 1.0,
+    "ocr_text": [
+      "RENAULT KANGOO",
+      "E-TECH ELECTRIC"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Bottom right",
+    "offer_visibility": "None",
+    "distractions": [
+      "None"
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+    "asset_sha256": "5f5dc21e8c6925dad8cd04a84ce4e2d41fc129476507396210f61b27bc8a14ae",
+    "prompt_hash": "796118cabda2a2d711a1d3c08441894cc5ad046a3b65250ddc2a8187430aef33",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

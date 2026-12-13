@@ -1,0 +1,66 @@
+{
+  "cache_key": {
+    "asset_sha256": "18910fcb79c79eca313bab5e580bede1938df2591dd472538624b541a3bcfc86",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "eefe6a18b26d17b0b869a84d1acc6a69c898818560e45205c80479379be4b749"
+  },
+  "cached_at": "2026-12-13T12:11:02.403720+00:00",
+  "result": {
+    "asset_id": "ad_02:free-kit-family-context-1336231831609815.jpg",
+    "ad_id": "ad_02",
+    "asset_type": "image",
+    "main_subject": "An adult holding a power drill with a child playing with blocks nearby in front of a white dresser",
+    "brand_visible": false,
+    "product_visible": true,
+    "headline": "Anchoring furniture keeps homes safer",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline text at the top",
+      "secondary_element": "Adult holding a drill",
+      "tertiary_element": "Child playing with blocks and dresser in the background"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.8,
+    "visual_quality": 0.85,
+    "strengths": [
+      "Clear and legible headline",
+      "Strong emotional and safety-oriented imagery",
+      "Direct relevance to home safety and furniture anchoring"
+    ],
+    "weaknesses": [
+      "Lack of visible brand logo or explicit brand identifier",
+      "No call to action present"
+    ],
+    "observations": [
+      "An adult in a red cardigan holds a cordless drill across their chest",
+      "A young child is sitting on the floor playing with colorful building blocks",
+      "A white dresser and a small lamp are visible in the background"
+    ],
+    "uncertainties": [
+      "Exact brand identity is not visually confirmed in the image without external context"
+    ],
+    "confidence": 0.9,
+    "ocr_text": [
+      "Anchoring furniture",
+      "keeps homes safer"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": null,
+    "offer_visibility": null,
+    "distractions": [
+      "None major, composition is clean and focused"
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+    "asset_sha256": "18910fcb79c79eca313bab5e580bede1938df2591dd472538624b541a3bcfc86",
+    "prompt_hash": "eefe6a18b26d17b0b869a84d1acc6a69c898818560e45205c80479379be4b749",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

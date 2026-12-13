@@ -1,0 +1,80 @@
+{
+  "cache_key": {
+    "asset_sha256": "c98aa2ebd9fec44106ddb0b71b151e803eb2f856af7aac38ce7a1b1c6343baea",
+    "model_id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "prompt_hash": "e3e861984f846129efa45bf367a0ae636c074234ce964fbbab3d14f8a2adbc3d"
+  },
+  "cached_at": "2026-12-13T11:06:45.616312+00:00",
+  "result": {
+    "asset_id": "ad_28:bring-your-phone-still-1448495016928983.jpg",
+    "ad_id": "ad_28",
+    "asset_type": "image",
+    "main_subject": "AT&T unlimited wireless plan offer with multiple smartphones",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "AT&T unlimited starting at $25 mo per line for 4 lines",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline text about $25 unlimited plan",
+      "secondary_element": "AT&T logo at top center",
+      "tertiary_element": "Group of hands holding smartphones at bottom"
+    },
+    "message_clarity": 0.8,
+    "campaign_alignment": 0.6,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Prominent AT&T branding",
+      "Clear price point ($25/mo)",
+      "Vibrant smartphone imagery",
+      "High contrast blue background"
+    ],
+    "weaknesses": [
+      "No visible call-to-action button",
+      "Fine print is small",
+      "Does not visually address household billing or porting requirements mentioned in campaign context"
+    ],
+    "observations": [
+      "AT&T logo appears at top center",
+      "Headline states unlimited starting at $25 per line for 4 lines",
+      "Four hands hold four different colored phones (yellow, white, teal, orange)",
+      "Fine print mentions network slowdowns, taxes, fees, and terms",
+      "No CTA button is visible in the frame"
+    ],
+    "uncertainties": [
+      "Whether 'Learn how to get' functions as a CTA or headline intro",
+      "If phones shown are AT&T devices or generic smartphones",
+      "Whether this asset includes an off-canvas CTA not visible in the image"
+    ],
+    "confidence": 0.92,
+    "ocr_text": [
+      "AT&T",
+      "Learn how to get",
+      "AT&T unlimited",
+      "starting at",
+      "$25 mo",
+      "per line",
+      "for",
+      "lines",
+      "AT&T may temporarily slow data speeds th the network is busy.",
+      "Taxes &fees extra. Terms &restts appply"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top center",
+    "offer_visibility": "$25 mo per line for 4 lines",
+    "distractions": [
+      "Cluster of hands and phones at bottom may draw eye away from headline"
+    ],
+    "model_used": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "asset_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+    "asset_sha256": "c98aa2ebd9fec44106ddb0b71b151e803eb2f856af7aac38ce7a1b1c6343baea",
+    "prompt_hash": "e3e861984f846129efa45bf367a0ae636c074234ce964fbbab3d14f8a2adbc3d",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

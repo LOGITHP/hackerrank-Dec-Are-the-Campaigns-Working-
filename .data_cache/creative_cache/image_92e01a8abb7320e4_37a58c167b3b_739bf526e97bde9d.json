@@ -1,0 +1,66 @@
+{
+  "cache_key": {
+    "asset_sha256": "92e01a8abb7320e4d6b83290a9a3ab34dc833a8659e0e5aa9bd7739dde492268",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "739bf526e97bde9d527f1fabd76e00ce66421a42fdb33a63b023f3708cd021d5"
+  },
+  "cached_at": "2026-12-13T11:53:41.233449+00:00",
+  "result": {
+    "asset_id": "ad_132:views-without-conversions-1132163459198338.jpg",
+    "ad_id": "ad_132",
+    "asset_type": "image",
+    "main_subject": "A woman standing in an office environment holding a coffee mug, looking up and away with visible smoke or vapor rising from a small apparatus on the table.",
+    "brand_visible": true,
+    "product_visible": false,
+    "headline": "Cut the bull$pend.",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The headline text 'Cut the bull$pend.'",
+      "secondary_element": "The woman's face and expression",
+      "tertiary_element": "The LinkedIn logo"
+    },
+    "message_clarity": 0.8,
+    "campaign_alignment": 0.7,
+    "visual_quality": 0.85,
+    "strengths": [
+      "Bold and catchy headline with wordplay on ad spend",
+      "Clear branding with the LinkedIn logo",
+      "Professional yet relatable office setting"
+    ],
+    "weaknesses": [
+      "No explicit call-to-action visible",
+      "The product or specific service being advertised is not directly shown"
+    ],
+    "observations": [
+      "The woman wears a reddish-brown sweater and holds a white coffee mug",
+      "There is a wooden tray with coffee beans and a small glass container emitting smoke in the foreground"
+    ],
+    "uncertainties": [
+      "Exact product feature or specific offer being promoted is unclear from the visual alone"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "Cut the",
+      "bullspend.",
+      "Linked in"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Bottom left, adjacent to the headline text",
+    "offer_visibility": null,
+    "distractions": [
+      "Rising smoke or vapor could slightly distract from the text if viewed quickly"
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+    "asset_sha256": "92e01a8abb7320e4d6b83290a9a3ab34dc833a8659e0e5aa9bd7739dde492268",
+    "prompt_hash": "739bf526e97bde9d527f1fabd76e00ce66421a42fdb33a63b023f3708cd021d5",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

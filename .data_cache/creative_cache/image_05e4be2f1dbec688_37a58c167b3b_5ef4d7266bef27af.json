@@ -1,0 +1,65 @@
+{
+  "cache_key": {
+    "asset_sha256": "05e4be2f1dbec68878f5411224639ada6a65303067f853fdf3c183b93ec07953",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "5ef4d7266bef27af95b92f7ca3c60b08299f5043be9f8339eb660ec8902f264e"
+  },
+  "cached_at": "2026-12-13T14:13:10.669818+00:00",
+  "result": {
+    "asset_id": "ad_153:stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+    "ad_id": "ad_153",
+    "asset_type": "image",
+    "main_subject": "A person wearing a black blazer holding a maroon smartphone case.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Maroon smartphone case",
+      "secondary_element": "Person's hands and torso",
+      "tertiary_element": "Brand logo on the case"
+    },
+    "message_clarity": 0.7,
+    "campaign_alignment": 0.5,
+    "visual_quality": 0.9,
+    "strengths": [
+      "High-quality photography",
+      "Clean, professional aesthetic",
+      "Clear focus on the product"
+    ],
+    "weaknesses": [
+      "No headline or call to action",
+      "Lack of contextual information about the product features",
+      "Brand logo is very small and subtle"
+    ],
+    "observations": [
+      "The logo 'DX' is visible on the bottom corner of the phone case.",
+      "The person is dressed in professional attire.",
+      "The lighting is soft and studio-like."
+    ],
+    "uncertainties": [
+      "The brand identity is not explicitly clear beyond the 'DX' mark.",
+      "The specific material or 'leatherette' quality is difficult to verify visually."
+    ],
+    "confidence": 0.9,
+    "ocr_text": [
+      "DX"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Bottom corner of the phone case",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+    "asset_sha256": "05e4be2f1dbec68878f5411224639ada6a65303067f853fdf3c183b93ec07953",
+    "prompt_hash": "5ef4d7266bef27af95b92f7ca3c60b08299f5043be9f8339eb660ec8902f264e",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

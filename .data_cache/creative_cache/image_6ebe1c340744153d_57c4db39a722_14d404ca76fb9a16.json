@@ -1,0 +1,80 @@
+{
+  "cache_key": {
+    "asset_sha256": "6ebe1c340744153d76f7b3c8d9a82fbbe4f24ec6645b6c19e44430104c2c7a24",
+    "model_id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "prompt_hash": "14d404ca76fb9a16e1d72021c6eb9302015d35eb65b048d96c03dc9aed1b276c"
+  },
+  "cached_at": "2026-12-13T11:04:52.160424+00:00",
+  "result": {
+    "asset_id": "ad_26:api-platform-finserv-guide-4126846444292440.jpg",
+    "ad_id": "ad_26",
+    "asset_type": "image",
+    "main_subject": "Postman guide advertisement for platform engineering and API sprawl management",
+    "brand_visible": true,
+    "product_visible": false,
+    "headline": "A faster way to tame API sprawl.",
+    "cta": {
+      "text": "Read the guide",
+      "visible": true,
+      "placement": "bottom left orange button"
+    },
+    "visual_hierarchy": {
+      "primary_element": "Main headline 'A faster way to tame API sprawl.'",
+      "secondary_element": "Subhead text and guide cover illustration",
+      "tertiary_element": "CTA button 'Read the guide'"
+    },
+    "message_clarity": 0.92,
+    "campaign_alignment": 0.85,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clear POSTMAN branding at top left and on guide cover",
+      "Large, legible headline communicating core value proposition",
+      "High-contrast orange CTA button",
+      "Guide cover preview provides tangible asset context",
+      "Clean layout with ample whitespace"
+    ],
+    "weaknesses": [
+      "Actual Postman software interface not shown",
+      "Guide cover text may be difficult to read at smaller sizes",
+      "OCR artifact '00o' suggests possible unclear design element"
+    ],
+    "observations": [
+      "POSTMAN logo appears in top left corner and on guide cover",
+      "Subhead reads 'Platform engineering tips for a growing API footprint.'",
+      "Guide cover title reads 'Platform Engineering for Financial Services: From API Sprawl to Governed by Default'",
+      "Background is a soft peach/orange gradient",
+      "Illustrations on guide cover include building, hexagon, charts, and stamp-like graphic"
+    ],
+    "uncertainties": [
+      "Whether '00o' visible in OCR is an intentional design element or scanning artifact",
+      "Whether the guide is gated or freely downloadable"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "POSTMAN",
+      "A faster way to tame API sprawl.",
+      "Platform engineering tips for a growing API footprint.",
+      "Platform Engineering for",
+      "Financial Services:",
+      "From API Sprawl to",
+      "Governed by Default",
+      "00o",
+      "Read the guide"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top left corner and top left of guide cover",
+    "offer_visibility": "Guide download offered via 'Read the guide' CTA",
+    "distractions": [
+      "Gradient background",
+      "Multiple illustrative elements on guide cover"
+    ],
+    "model_used": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "asset_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+    "asset_sha256": "6ebe1c340744153d76f7b3c8d9a82fbbe4f24ec6645b6c19e44430104c2c7a24",
+    "prompt_hash": "14d404ca76fb9a16e1d72021c6eb9302015d35eb65b048d96c03dc9aed1b276c",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

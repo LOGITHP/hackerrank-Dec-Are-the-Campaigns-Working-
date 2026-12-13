@@ -1,0 +1,126 @@
+{
+  "cache_key": {
+    "asset_sha256": "7b7320fd2f14dcc723438f5b8254759cc2cc4be4d7c6f519fd823e148af2f990",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "637a55ea6e783d653002ebebbfe42555d1c39f3db6024addf34f0938fddb1539"
+  },
+  "cached_at": "2026-12-13T11:44:05.877980+00:00",
+  "result": {
+    "asset_id": "ad_41:fold8-keep-group-chats-1127073049896464.mp4",
+    "ad_id": "ad_41",
+    "asset_type": "video",
+    "duration_seconds": 15.015,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 3.754,
+        "scene": "Opening hook",
+        "visual_description": "A woman sitting in a chair speaking to someone off-camera.",
+        "text_overlay": "SAMSUNG presents",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 3.754,
+        "end_seconds": 6.757,
+        "scene": "Discussion continues",
+        "visual_description": "Close up of the woman talking in her chair.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 6.757,
+        "end_seconds": 7.508,
+        "scene": "Scene change to man on sofa",
+        "visual_description": "A man sitting on a blue sofa talking and gesturing.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 7.508,
+        "end_seconds": 9.843,
+        "scene": "Man speaking on sofa",
+        "visual_description": "Man talking on the blue sofa with small legal disclaimer text at the bottom.",
+        "text_overlay": "Availability of RCS and features may vary by device model, region and carrier...",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 9.843,
+        "end_seconds": 11.261,
+        "scene": "Second man holding a smartphone",
+        "visual_description": "Another man holding a phone showing the lock screen.",
+        "text_overlay": "Availability of RCS and features may vary by device model, region and carrier...",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 11.261,
+        "end_seconds": 12.262,
+        "scene": "Handing over the phone",
+        "visual_description": "One man hands a white phone to the other man on the sofa.",
+        "text_overlay": "Availability of RCS and features may vary by device model, region and carrier...",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 12.262,
+        "end_seconds": 14.973,
+        "scene": "Product showcase",
+        "visual_description": "Two Samsung Galaxy Z Fold8 models standing on a wooden surface.",
+        "text_overlay": "The all-new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 14.973,
+        "end_seconds": 15.015,
+        "scene": "Closing frame",
+        "visual_description": "Solid black screen with white Samsung logo.",
+        "text_overlay": "SAMSUNG",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.7,
+    "message_clarity": 0.8,
+    "product_visibility": 0.75,
+    "cta_visibility": 0.4,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.8,
+    "creative_strengths": [
+      "Clean product display at the end",
+      "Relatable conversational setup",
+      "Clear highlighting of RCS messaging feature"
+    ],
+    "creative_weaknesses": [
+      "No direct explicit call-to-action (CTA) text or spoken prompt",
+      "Prolonged dialogue scenes without the product visible"
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "SAMSUNG",
+      "presents",
+      "in"
+    ],
+    "uncertainties": [
+      "Audio transcript was unavailable, relying purely on visual cues and text overlays",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+    "asset_sha256": "7b7320fd2f14dcc723438f5b8254759cc2cc4be4d7c6f519fd823e148af2f990",
+    "prompt_hash": "637a55ea6e783d653002ebebbfe42555d1c39f3db6024addf34f0938fddb1539",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      3.754,
+      6.757,
+      7.508,
+      9.843,
+      11.261,
+      12.262,
+      14.973
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "A woman speaks dramatically in a cozy setting under a Samsung presentation title.",
+    "closing_frame_summary": "White Samsung logo centered on a solid black background."
+  }
+}

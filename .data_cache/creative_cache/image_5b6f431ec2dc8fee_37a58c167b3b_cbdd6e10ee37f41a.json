@@ -1,0 +1,63 @@
+{
+  "cache_key": {
+    "asset_sha256": "5b6f431ec2dc8feee49f76090b09d0d652b156dadb906102678a76a5aebbaf4b",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "cbdd6e10ee37f41a065cf9172d72a24195b0adbc46434077004a7acd1889bc50"
+  },
+  "cached_at": "2026-12-13T13:40:57.313824+00:00",
+  "result": {
+    "asset_id": "ad_93:air-monarch-work-3422506447952881.jpg",
+    "ad_id": "ad_93",
+    "asset_type": "image",
+    "main_subject": "A single black Nike Air Monarch IV sneaker shown in profile view against a white background.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Black Nike Air Monarch IV sneaker",
+      "secondary_element": null,
+      "tertiary_element": null
+    },
+    "message_clarity": 0.5,
+    "campaign_alignment": 0.4,
+    "visual_quality": 0.9,
+    "strengths": [
+      "High-quality, clean product photography",
+      "Clear, unobstructed view of the product",
+      "Minimalist aesthetic"
+    ],
+    "weaknesses": [
+      "Lack of brand logo (Swoosh is subtle/tonal)",
+      "No call to action",
+      "No marketing copy or value proposition",
+      "Does not communicate the 'work' or 'performance' aspect of the campaign objective"
+    ],
+    "observations": [
+      "The image is a standard e-commerce product shot",
+      "The Nike Swoosh is present but tonal (black on black), making it less prominent",
+      "The text 'AIR MONARCH' is visible on the tongue, but very small"
+    ],
+    "uncertainties": [
+      "Whether this image is intended to be a standalone ad or part of a larger carousel/template"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Subtle tonal Swoosh on the side panel",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+    "asset_sha256": "5b6f431ec2dc8feee49f76090b09d0d652b156dadb906102678a76a5aebbaf4b",
+    "prompt_hash": "cbdd6e10ee37f41a065cf9172d72a24195b0adbc46434077004a7acd1889bc50",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

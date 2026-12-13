@@ -1,0 +1,64 @@
+{
+  "cache_key": {
+    "asset_sha256": "555558fb98409d134305b82e0a97e9c6b32d1a08da4d2c454493972ef3d4e929",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "db63be1a65f81868f7b6c401e53b400d7095bb5ad9a281f3c9246b3895918492"
+  },
+  "cached_at": "2026-12-13T14:13:02.232717+00:00",
+  "result": {
+    "asset_id": "ad_05:wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+    "ad_id": "ad_05",
+    "asset_type": "image",
+    "main_subject": "A woman standing next to a white dresser with open drawers, gesturing with her hand.",
+    "brand_visible": false,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The woman",
+      "secondary_element": "The white dresser",
+      "tertiary_element": "The open drawers and items inside"
+    },
+    "message_clarity": 0.6,
+    "campaign_alignment": 0.5,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clear, high-quality photography",
+      "Strong human element creates a relatable scenario"
+    ],
+    "weaknesses": [
+      "No brand identification visible",
+      "No call to action or instructional text",
+      "Ambiguous message regarding safety or product features"
+    ],
+    "observations": [
+      "The dresser is shown with multiple drawers open, which is often a safety concern for furniture stability",
+      "The woman is gesturing towards the dresser",
+      "The background is a neutral, plain studio setting"
+    ],
+    "uncertainties": [
+      "The specific intent of the gesture (warning vs. demonstration)",
+      "Lack of branding makes it difficult to confirm this as an IKEA asset without external context"
+    ],
+    "confidence": 0.9,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": null,
+    "offer_visibility": null,
+    "distractions": [
+      "The items inside the drawers are somewhat cluttered"
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+    "asset_sha256": "555558fb98409d134305b82e0a97e9c6b32d1a08da4d2c454493972ef3d4e929",
+    "prompt_hash": "db63be1a65f81868f7b6c401e53b400d7095bb5ad9a281f3c9246b3895918492",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

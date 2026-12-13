@@ -1,0 +1,72 @@
+{
+  "cache_key": {
+    "asset_sha256": "ed212e2f50c41f0e578bb2216f518f11baaf5faa44a54157422d616297410221",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "ac62fb5932e2e9220765730b61079216f8d7bb5e6707a556de472eace5f1f058"
+  },
+  "cached_at": "2026-12-13T13:45:14.912378+00:00",
+  "result": {
+    "asset_id": "ad_09:apple-watch-series-12-1413050974101019.jpg",
+    "ad_id": "ad_09",
+    "asset_type": "image",
+    "main_subject": "Apple Watch Series 12",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "The most accurate heart rate sensing in a wearable.",
+    "cta": {
+      "text": "Visit http://apple.com/HRAccuracy",
+      "visible": true,
+      "placement": "Bottom of the ad, within the legal disclaimer text"
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline text",
+      "secondary_element": "Product image (Apple Watch Series 12)",
+      "tertiary_element": "Brand logo and product name"
+    },
+    "message_clarity": 0.95,
+    "campaign_alignment": 0.85,
+    "visual_quality": 0.95,
+    "strengths": [
+      "Clean, minimalist design consistent with brand identity",
+      "Clear value proposition focused on health tracking accuracy",
+      "High-quality product rendering"
+    ],
+    "weaknesses": [
+      "CTA is buried within dense legal disclaimer text",
+      "Lack of a clear, high-contrast call-to-action button"
+    ],
+    "observations": [
+      "The ad uses a 'New' badge at the top to drive interest",
+      "The product is shown from two angles to highlight the sensor and the display",
+      "The legal text is quite small and dense, potentially reducing readability"
+    ],
+    "uncertainties": [
+      "The URL in the OCR text contains typos ('httpo//apple.comHHAAccrracy') which may be due to OCR error or actual text distortion in the image"
+    ],
+    "confidence": 0.9,
+    "ocr_text": [
+      "New",
+      "The most accurate heart rate sensing",
+      "in a wearable.",
+      "62",
+      "WATCH SERIES 12",
+      "Appie Watch Series 12 requires iPhone 11 or later with iOS 27 or latec Apple-conducted study  of",
+      "heart rate accuracy  Juy-Aug  200,  uinn wwerrates commeeccallyaaaaaaable    o  uune 2222.",
+      "Visit httpo//apple.comHHAAccrracy"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Center, below the product image",
+    "offer_visibility": "None",
+    "distractions": [
+      "Dense legal disclaimer text at the bottom"
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/target/apple-watch-series-12-1413050974101019.jpg",
+    "asset_sha256": "ed212e2f50c41f0e578bb2216f518f11baaf5faa44a54157422d616297410221",
+    "prompt_hash": "ac62fb5932e2e9220765730b61079216f8d7bb5e6707a556de472eace5f1f058",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

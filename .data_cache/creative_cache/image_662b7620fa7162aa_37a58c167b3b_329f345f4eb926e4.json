@@ -1,0 +1,70 @@
+{
+  "cache_key": {
+    "asset_sha256": "662b7620fa7162aa9448c4ef9bd165ee6b99edd7f7bae5715f85ce963925a6dc",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "329f345f4eb926e4a57f80f1ccc5c0c8b028efea8a797e22472e60e6f01c114b"
+  },
+  "cached_at": "2026-12-13T14:30:08.306471+00:00",
+  "result": {
+    "asset_id": "ad_149:api-platform-guide-908447204974668.jpg",
+    "ad_id": "ad_149",
+    "asset_type": "image",
+    "main_subject": "A digital guide or whitepaper titled 'API Platform Engineering: From API Sprawl to Governed by Default'.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "A faster way to tame API sprawl.",
+    "cta": {
+      "text": "Read the guide",
+      "visible": true,
+      "placement": "Bottom left, below the sub-headline."
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline text",
+      "secondary_element": "Product image (the guide cover)",
+      "tertiary_element": "CTA button"
+    },
+    "message_clarity": 0.95,
+    "campaign_alignment": 0.9,
+    "visual_quality": 0.95,
+    "strengths": [
+      "Clean, professional design",
+      "Clear value proposition",
+      "Strong visual hierarchy",
+      "Consistent brand identity"
+    ],
+    "weaknesses": [
+      "Minimal visual context regarding the 'how' of the solution"
+    ],
+    "observations": [
+      "The ad uses a high-contrast layout with a clear call to action.",
+      "The product is clearly depicted as a downloadable resource.",
+      "The brand logo is present in both the top left corner and on the cover of the guide."
+    ],
+    "uncertainties": [
+      "None"
+    ],
+    "confidence": 1.0,
+    "ocr_text": [
+      "POSTMAN",
+      "A faster way to tame API sprawl.",
+      "Platform engineering tips for a growing API footprint.",
+      "API Platform Engineering:",
+      "From API Sprawl to Governed by Default",
+      "000",
+      "00o",
+      "Read the guide"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top left corner and on the guide cover.",
+    "offer_visibility": "High; the CTA button is prominent and clearly linked to the guide.",
+    "distractions": [],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/postman/api-platform-guide-908447204974668.jpg",
+    "asset_sha256": "662b7620fa7162aa9448c4ef9bd165ee6b99edd7f7bae5715f85ce963925a6dc",
+    "prompt_hash": "329f345f4eb926e4a57f80f1ccc5c0c8b028efea8a797e22472e60e6f01c114b",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

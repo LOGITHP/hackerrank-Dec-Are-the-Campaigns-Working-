@@ -1,0 +1,68 @@
+{
+  "cache_key": {
+    "asset_sha256": "ed3d55f6e5c9ea4656bbd0a4962a2d7398817a4ec9e5b9f5407b3eb97405ef52",
+    "model_id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "prompt_hash": "e2de0fe71a1287e99a75711c6ce9bb072f757760fc16cae522cefcd41e14da99"
+  },
+  "cached_at": "2026-12-13T11:10:46.599361+00:00",
+  "result": {
+    "asset_id": "ad_33:stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+    "ad_id": "ad_33",
+    "asset_type": "image",
+    "main_subject": "Three leatherette phone cases in navy, black, and maroon displayed on a red circular table",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Three phone cases on red table",
+      "secondary_element": "Red circular table surface",
+      "tertiary_element": "White background and table leg"
+    },
+    "message_clarity": 0.7,
+    "campaign_alignment": 0.6,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clean product presentation",
+      "Multiple color variants shown",
+      "Minimalist aesthetic",
+      "Professional lighting"
+    ],
+    "weaknesses": [
+      "No headline or copy",
+      "No call-to-action",
+      "No pricing or offer information",
+      "Brand logo is small and may be missed"
+    ],
+    "observations": [
+      "Three phone cases displayed in navy, black, and maroon",
+      "Cases feature four circular bottom elements",
+      "Small circular logo mark visible on lower right of each case",
+      "Red circular table as backdrop",
+      "Plain white background",
+      "No text overlays detected"
+    ],
+    "uncertainties": [
+      "Exact brand name from logo is not clearly legible",
+      "Specific phone model compatibility is not shown"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Bottom right corner of each phone case",
+    "offer_visibility": "none",
+    "distractions": [],
+    "model_used": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "asset_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+    "asset_sha256": "ed3d55f6e5c9ea4656bbd0a4962a2d7398817a4ec9e5b9f5407b3eb97405ef52",
+    "prompt_hash": "e2de0fe71a1287e99a75711c6ce9bb072f757760fc16cae522cefcd41e14da99",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "cache_key": {
+    "asset_sha256": "ed212e2f50c41f0e578bb2216f518f11baaf5faa44a54157422d616297410221",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "0d2f1d10911b76511024d280e905e3e4e2431153758251df9e8f347fe53662bd"
+  },
+  "cached_at": "2026-12-13T13:39:25.883959+00:00",
+  "result": {
+    "asset_id": "ad_09:apple-watch-series-12-1413050974101019.jpg",
+    "ad_id": "ad_09",
+    "asset_type": "image",
+    "main_subject": "Apple Watch Series 12",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "The most accurate heart rate sensing in a wearable.",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline text",
+      "secondary_element": "Apple Watch Series 12 product imagery",
+      "tertiary_element": "Product name and logo"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.7,
+    "visual_quality": 0.95,
+    "strengths": [
+      "Clean, minimalist aesthetic consistent with brand identity",
+      "Clear value proposition regarding health tracking",
+      "High-quality product rendering"
+    ],
+    "weaknesses": [
+      "Lack of a clear call-to-action",
+      "Small, dense legal disclaimer text at the bottom"
+    ],
+    "observations": [
+      "The image shows two views of the Apple Watch Series 12, one showing the screen with a heart rate reading and one showing the sensor array",
+      "The 'New' badge is prominently displayed at the top",
+      "The Apple logo is present above the product name"
+    ],
+    "uncertainties": [
+      "The URL in the disclaimer text is partially obscured or contains typos in the OCR metadata provided"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "New",
+      "The most accurate heart rate sensing",
+      "in a wearable.",
+      "62",
+      "WATCH SERIES 12",
+      "Appie Watch Series 12 requires iPhone 11 or later with iOS 27 or latec Apple-conducted study  of",
+      "heart rate accuracy  Juy-Aug  200,  uinn wwerrates commeeccallyaaaaaaable    o  uune 2222.",
+      "Visit httpo//apple.comHHAAccrracy"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Center, below the product imagery",
+    "offer_visibility": "None",
+    "distractions": [
+      "Dense legal disclaimer text at the bottom of the ad"
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/target/apple-watch-series-12-1413050974101019.jpg",
+    "asset_sha256": "ed212e2f50c41f0e578bb2216f518f11baaf5faa44a54157422d616297410221",
+    "prompt_hash": "0d2f1d10911b76511024d280e905e3e4e2431153758251df9e8f347fe53662bd",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

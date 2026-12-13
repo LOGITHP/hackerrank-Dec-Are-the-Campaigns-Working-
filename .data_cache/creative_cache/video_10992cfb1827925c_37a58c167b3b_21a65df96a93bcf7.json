@@ -1,0 +1,125 @@
+{
+  "cache_key": {
+    "asset_sha256": "10992cfb1827925cf34289d6e01a79e6822657451ac396ec366e75e441a21367",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "21a65df96a93bcf73f1845cde0509eeb2ee8452632c3843973b6cf158e84dbb6"
+  },
+  "cached_at": "2026-12-13T11:39:23.601176+00:00",
+  "result": {
+    "asset_id": "ad_137:demo-first-review-1533986461599660.mp4",
+    "ad_id": "ad_137",
+    "asset_type": "video",
+    "duration_seconds": 26.36,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 3.754,
+        "scene": "Opening hook",
+        "visual_description": "A man in a dark sweater sits at a wooden desk with a laptop in front of him, speaking directly to the camera in a room with framed art and a chalkboard on the wall.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 3.754,
+        "end_seconds": 6.632,
+        "scene": "Developer testimonial or explanation",
+        "visual_description": "Close-up shot of the same man speaking, gesturing slightly while explaining a concept.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 6.632,
+        "end_seconds": 13.138,
+        "scene": "Continuation of dialogue",
+        "visual_description": "Slightly tighter close-up shot maintaining focus on the man talking.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 13.138,
+        "end_seconds": 15.766,
+        "scene": "Wider conversation angle",
+        "visual_description": "Medium shot showing the man at the desk with his laptop, continuing his explanation.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 15.766,
+        "end_seconds": 19.77,
+        "scene": "Close-up expression",
+        "visual_description": "Close-up of the man speaking with animated facial expressions.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 19.77,
+        "end_seconds": 23.398,
+        "scene": "Final speaking segment",
+        "visual_description": "Another close-up angle of the man delivering his concluding remarks.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 23.398,
+        "end_seconds": 26.318,
+        "scene": "Brand transition",
+        "visual_description": "Transition to a clean white background featuring a black geometric cube logo.",
+        "text_overlay": "\u25c6",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 26.318,
+        "end_seconds": 26.36,
+        "scene": "Closing brand slate",
+        "visual_description": "White background showing the black geometric cube logo alongside the text 'CURSOR'.",
+        "text_overlay": "\u25c6 CURSOR",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.5,
+    "message_clarity": 0.6,
+    "product_visibility": 0.4,
+    "cta_visibility": 0.2,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.5,
+    "creative_strengths": [
+      "Clean, professional aesthetic",
+      "Relatable presenter format",
+      "Clear branding at the conclusion"
+    ],
+    "creative_weaknesses": [
+      "Lack of spoken transcript or clear audio context makes message verification difficult",
+      "No explicit call to action or website link provided at the end"
+    ],
+    "confidence": 0.8,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "\u25c6",
+      "CURSOR"
+    ],
+    "uncertainties": [
+      "Audio transcript is unavailable, so the exact spoken message and product value proposition cannot be verified from audio.",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/cursor/demo-first-review-1533986461599660.mp4",
+    "asset_sha256": "10992cfb1827925cf34289d6e01a79e6822657451ac396ec366e75e441a21367",
+    "prompt_hash": "21a65df96a93bcf73f1845cde0509eeb2ee8452632c3843973b6cf158e84dbb6",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      3.754,
+      6.632,
+      13.138,
+      15.766,
+      19.77,
+      23.398,
+      26.318
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "A man at a desk addressing the viewer directly about a developer tool.",
+    "closing_frame_summary": "A minimalist white closing slate displaying the brand logo cube and the word 'CURSOR'."
+  }
+}

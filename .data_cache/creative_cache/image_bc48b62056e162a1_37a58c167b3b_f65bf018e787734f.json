@@ -1,0 +1,76 @@
+{
+  "cache_key": {
+    "asset_sha256": "bc48b62056e162a1f0544210309bbb1f4ee10de0aa98268d96493ab2a8e10dac",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "f65bf018e787734f2d0b16231ddc12967b412fd7dc132ec6df81dfd7e6f84d26"
+  },
+  "cached_at": "2026-12-13T11:40:18.808952+00:00",
+  "result": {
+    "asset_id": "ad_101:tiramisu-teas-1-1714832280077078-02.jpg",
+    "ad_id": "ad_101",
+    "asset_type": "image",
+    "main_subject": "Two variations of CHAGEE tea'ramisu Matcha Latte displayed in cups",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "tea'ramisu Matcha Latte",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The framed image showing two cups of tea'ramisu Matcha Latte with descriptive arrows",
+      "secondary_element": "CHAGEE logo and top headline text",
+      "tertiary_element": "Bottom descriptive text overlay explaining the second drink option with cap"
+    },
+    "message_clarity": 0.85,
+    "campaign_alignment": 0.7,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clean, premium product photography styled like a polaroid",
+      "Clear labeling and ingredient breakdown for the two beverage variations",
+      "Strong and recognizable brand presence at the top and on the cups"
+    ],
+    "weaknesses": [
+      "No explicit call to action (CTA) present",
+      "Dual-cup framing might introduce complexity compared to a focused single-cup composition"
+    ],
+    "observations": [
+      "Shows two cups labeled 1 and 2 representing different preparations of the tea'ramisu Matcha Latte",
+      "Handwritten-style font used for annotations pointing out 'tiramisu base', 'Matcha tea base', and 'silky cap'",
+      "Logo is placed centrally at the top of the creative"
+    ],
+    "uncertainties": [
+      "Exact performance metrics for single-cup versus dual-cup framing are not visually indicated",
+      "Promotional pricing or availability details are missing"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "CHAGEE",
+      "1",
+      "Otairamiou matcha Satte",
+      "(earthy, creamy. smooth)",
+      "tiraniou base",
+      "2",
+      "matcha tea base",
+      "dilky cap",
+      "\u00a9tearamioa matcha fatte",
+      "with Cap",
+      "(layered. creamy, indulgent)"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top center",
+    "offer_visibility": null,
+    "distractions": [
+      "Slightly busy annotations surrounding the main product photo"
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+    "asset_sha256": "bc48b62056e162a1f0544210309bbb1f4ee10de0aa98268d96493ab2a8e10dac",
+    "prompt_hash": "f65bf018e787734f2d0b16231ddc12967b412fd7dc132ec6df81dfd7e6f84d26",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

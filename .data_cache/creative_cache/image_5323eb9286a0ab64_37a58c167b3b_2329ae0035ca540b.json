@@ -1,0 +1,61 @@
+{
+  "cache_key": {
+    "asset_sha256": "5323eb9286a0ab649c8d3d11720c318541ad16b6c48bbf77cf75e57dad464807",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "2329ae0035ca540bb99861679351dceb222c1c9a175b728df081f9c1396dd953"
+  },
+  "cached_at": "2026-12-13T12:14:41.167484+00:00",
+  "result": {
+    "asset_id": "ad_86:pet-accessory-first-order-4829636330599991.jpg",
+    "ad_id": "ad_86",
+    "asset_type": "image",
+    "main_subject": "Red plastic fitness waist twisting disc with textured foot placements and magnetic nodes",
+    "brand_visible": false,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Red plastic twisting disc",
+      "secondary_element": null,
+      "tertiary_element": null
+    },
+    "message_clarity": 0.3,
+    "campaign_alignment": 0.2,
+    "visual_quality": 0.6,
+    "strengths": [
+      "Clean product shot against a plain white background",
+      "Clear details of the textured surface and magnetic nodes visible"
+    ],
+    "weaknesses": [
+      "No brand logo or text present",
+      "Lacks headline, call to action, or marketing context",
+      "No contextual usage or lifestyle element showing how to use the product"
+    ],
+    "observations": [
+      "Image displays a single red fitness disc on a white background",
+      "No text or promotional offers are visible in the frame"
+    ],
+    "uncertainties": [
+      "Exact brand and manufacturer are unknown from the visual",
+      "Intended promotional campaign messaging is missing"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": null,
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+    "asset_sha256": "5323eb9286a0ab649c8d3d11720c318541ad16b6c48bbf77cf75e57dad464807",
+    "prompt_hash": "2329ae0035ca540bb99861679351dceb222c1c9a175b728df081f9c1396dd953",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 396,
+    "audience_relevance": null
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "cache_key": {
+    "asset_sha256": "fe24acda3831e505153c723d89e9e56fa6adddc9e090254ba65a2d2d8404466b",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "d6badd3b2d17c41dd5a3427827e3ead07df7e00887ac9430532bee118b02d0a8"
+  },
+  "cached_at": "2026-12-13T13:58:57.114047+00:00",
+  "result": {
+    "asset_id": "ad_75:discover-kangoo-28046608111677272.jpg",
+    "ad_id": "ad_75",
+    "asset_type": "image",
+    "main_subject": "White Renault Kangoo Van",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "RENAULT KANGOO VAN",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Renault Kangoo Van vehicle",
+      "secondary_element": "RENAULT KANGOO VAN text",
+      "tertiary_element": "Renault logo"
+    },
+    "message_clarity": 0.6,
+    "campaign_alignment": 0.3,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clean, professional studio-style product photography",
+      "High brand recognition",
+      "Minimalist aesthetic"
+    ],
+    "weaknesses": [
+      "Lack of a clear call-to-action (CTA)",
+      "No mention of the E-Tech electric model or test drive offer",
+      "No value proposition or incentive for the target audience"
+    ],
+    "observations": [
+      "The ad features the vehicle prominently against a neutral background",
+      "The Renault logo is placed in the bottom right corner",
+      "The text 'KANGOO ANN' appears faintly near the bottom, likely a partial or truncated element",
+      "There is no information regarding the E-Tech variant or test drive opportunities"
+    ],
+    "uncertainties": [
+      "The purpose of the text 'KANGOO ANN' is unclear and appears to be a rendering error or partial text",
+      "Whether this creative is intended for brand awareness rather than direct response"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "RENAULT",
+      "KANGOO VAN",
+      "KANGOO ANN"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Bottom right",
+    "offer_visibility": "None",
+    "distractions": [
+      "The text 'KANGOO ANN' at the bottom is confusing and lacks context"
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+    "asset_sha256": "fe24acda3831e505153c723d89e9e56fa6adddc9e090254ba65a2d2d8404466b",
+    "prompt_hash": "d6badd3b2d17c41dd5a3427827e3ead07df7e00887ac9430532bee118b02d0a8",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

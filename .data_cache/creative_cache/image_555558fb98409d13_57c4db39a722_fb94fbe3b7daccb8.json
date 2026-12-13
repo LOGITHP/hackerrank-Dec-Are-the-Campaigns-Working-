@@ -1,0 +1,68 @@
+{
+  "cache_key": {
+    "asset_sha256": "555558fb98409d134305b82e0a97e9c6b32d1a08da4d2c454493972ef3d4e929",
+    "model_id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "prompt_hash": "fb94fbe3b7daccb8f5281ba871890158517fb516fbb98bfc30b90ce4aa636fd1"
+  },
+  "cached_at": "2026-12-13T10:57:30.612855+00:00",
+  "result": {
+    "asset_id": "ad_05:wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+    "ad_id": "ad_05",
+    "asset_type": "image",
+    "main_subject": "Woman standing beside a white chest of drawers with multiple open drawers",
+    "brand_visible": false,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Woman and white dresser",
+      "secondary_element": "Open drawers with contents",
+      "tertiary_element": "Decorative items on top surface"
+    },
+    "message_clarity": 0.3,
+    "campaign_alignment": 0.2,
+    "visual_quality": 0.8,
+    "strengths": [
+      "Clear product visibility",
+      "Human scale reference",
+      "Clean studio background",
+      "Good lighting"
+    ],
+    "weaknesses": [
+      "No visible brand logo",
+      "No text overlays or headlines",
+      "No call-to-action",
+      "Unclear connection to wall-anchoring campaign"
+    ],
+    "observations": [
+      "Woman wearing red cardigan and maroon pants pointing at dresser",
+      "White dresser with at least four drawers partially open",
+      "Items on top include lamp, picture frame, stuffed animal, and greenery",
+      "Plain light gray background",
+      "No text detected in image"
+    ],
+    "uncertainties": [
+      "Whether image relates to wall anchoring safety",
+      "Specific brand identity not visible",
+      "Intended audience for this creative"
+    ],
+    "confidence": 0.9,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": null,
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "asset_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+    "asset_sha256": "555558fb98409d134305b82e0a97e9c6b32d1a08da4d2c454493972ef3d4e929",
+    "prompt_hash": "fb94fbe3b7daccb8f5281ba871890158517fb516fbb98bfc30b90ce4aa636fd1",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

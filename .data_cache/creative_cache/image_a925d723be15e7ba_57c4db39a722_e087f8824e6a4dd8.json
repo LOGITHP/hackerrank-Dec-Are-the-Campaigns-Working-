@@ -1,0 +1,72 @@
+{
+  "cache_key": {
+    "asset_sha256": "a925d723be15e7bac58cd50eb04752cc723566b143d35be4b5ef65165f2a620d",
+    "model_id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "prompt_hash": "e087f8824e6a4dd8cec1e63140e43e70a3edbc9b813a2d09bb363cb085126c2b"
+  },
+  "cached_at": "2026-12-13T10:57:21.477629+00:00",
+  "result": {
+    "asset_id": "ad_04:wall-anchoring-dresser-1642332730796213.jpg",
+    "ad_id": "ad_04",
+    "asset_type": "image",
+    "main_subject": "Woman standing next to an open white dresser, pointing at it",
+    "brand_visible": false,
+    "product_visible": true,
+    "headline": "Anchoring furniture keeps homes safer",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Text headline 'Anchoring furniture keeps homes safer'",
+      "secondary_element": "Woman pointing at dresser",
+      "tertiary_element": "Open dresser drawers with household items"
+    },
+    "message_clarity": 0.95,
+    "campaign_alignment": 0.9,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clear safety messaging",
+      "Relevant product imagery",
+      "Professional visual quality",
+      "Direct visual demonstration of furniture anchoring"
+    ],
+    "weaknesses": [
+      "No visible brand logo",
+      "No call-to-action visible",
+      "Brand not identifiable from image alone"
+    ],
+    "observations": [
+      "Text overlay reads 'Anchoring furniture keeps homes safer'",
+      "Woman gestures toward white dresser with open drawers",
+      "Dresser contains clothing and household items",
+      "Lamp and stuffed animal on top of dresser",
+      "Neutral gray studio background"
+    ],
+    "uncertainties": [
+      "IKEA brand not visible in image frame",
+      "Specific product model not identifiable",
+      "Whether this is part of a larger campaign with CTA elsewhere"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "Anchoring furniture",
+      "keeps homes safer"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": null,
+    "offer_visibility": null,
+    "distractions": [
+      "Decorative items on top of dresser may draw minor attention away from safety message"
+    ],
+    "model_used": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "asset_path": "media/ikea/wall-anchoring-dresser-1642332730796213.jpg",
+    "asset_sha256": "a925d723be15e7bac58cd50eb04752cc723566b143d35be4b5ef65165f2a620d",
+    "prompt_hash": "e087f8824e6a4dd8cec1e63140e43e70a3edbc9b813a2d09bb363cb085126c2b",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

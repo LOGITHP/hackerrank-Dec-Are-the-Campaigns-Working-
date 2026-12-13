@@ -1,0 +1,62 @@
+{
+  "cache_key": {
+    "asset_sha256": "c926cfa439764c5913253a374d8002cf8c819f0d08738139107c6aabb9858c55",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "56498632163b2db659fdba3bdae50c00de1f19aeedb7fd39c800126e8fd3233f"
+  },
+  "cached_at": "2026-12-13T11:57:10.040533+00:00",
+  "result": {
+    "asset_id": "ad_97:app-early-access-1829335934289583.jpg",
+    "ad_id": "ad_97",
+    "asset_type": "image",
+    "main_subject": "Two fashion models posing in a retro-styled room wearing Puma apparel and sneakers.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The male model sitting in the foreground wearing red and blue patterned track suit and red sneakers",
+      "secondary_element": "The female model standing in the background wearing a patterned skirt and top",
+      "tertiary_element": "The large white Puma logo in the top left corner"
+    },
+    "message_clarity": 0.4,
+    "campaign_alignment": 0.3,
+    "visual_quality": 0.85,
+    "strengths": [
+      "High visual quality and clear brand logo placement",
+      "Strong lifestyle aesthetic and fashion styling"
+    ],
+    "weaknesses": [
+      "Lacks any explicit early-access drop wording or visual cue",
+      "No call-to-action or app install messaging visible"
+    ],
+    "observations": [
+      "Image features two models in a room with vintage props like a boombox and cart",
+      "Prominent white Puma leaping cat logo in the top left corner",
+      "No text overlays are present in the image"
+    ],
+    "uncertainties": [
+      "Whether this specific creative asset contains the required early-access drop messaging"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Top left corner",
+    "offer_visibility": null,
+    "distractions": [
+      "Background art and retro props compete slightly with the main subjects"
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/puma/app-early-access-1829335934289583.jpg",
+    "asset_sha256": "c926cfa439764c5913253a374d8002cf8c819f0d08738139107c6aabb9858c55",
+    "prompt_hash": "56498632163b2db659fdba3bdae50c00de1f19aeedb7fd39c800126e8fd3233f",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 314,
+    "audience_relevance": null
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "cache_key": {
+    "asset_sha256": "c73eeb90b9393caca7372697777019d19b84211e37c38349ddc7308bb369f92f",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "45c639dd56ce81b90385042da54552df1040c739fb478740a86fcb8ab8ee42ee"
+  },
+  "cached_at": "2026-12-13T13:32:00.329125+00:00",
+  "result": {
+    "asset_id": "ad_128:creme-bars-6s-1071196952278470.mp4",
+    "ad_id": "ad_128",
+    "asset_type": "video",
+    "duration_seconds": 6.048,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 1.335,
+        "scene": "Product Close-up",
+        "visual_description": "A hand with stylized nails holds a Hershey's Salted Caramel Creme bar in front of a blurred subway background.",
+        "text_overlay": "HERSHEY'S",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 1.335,
+        "end_seconds": 1.585,
+        "scene": "Product Close-up",
+        "visual_description": "The hand switches to holding a Hershey's Affogato bar.",
+        "text_overlay": "HERSHEY'S",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 1.585,
+        "end_seconds": 2.753,
+        "scene": "Subway Dance",
+        "visual_description": "Three women dancing in a subway car.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 2.753,
+        "end_seconds": 3.045,
+        "scene": "Subway Dance",
+        "visual_description": "The women continue dancing in the subway car.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 3.045,
+        "end_seconds": 3.962,
+        "scene": "Subway Dance",
+        "visual_description": "The women continue dancing in the subway car.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 3.962,
+        "end_seconds": 4.546,
+        "scene": "Branded End Card",
+        "visual_description": "The women pose in the subway car with text overlay.",
+        "text_overlay": "NEW HERSHEY'S Creme Bars",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 4.546,
+        "end_seconds": 6.006,
+        "scene": "Branded End Card",
+        "visual_description": "The women continue posing in the subway car with text overlay.",
+        "text_overlay": "NEW HERSHEY'S Creme Bars",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.7,
+    "message_clarity": 0.8,
+    "product_visibility": 0.9,
+    "cta_visibility": 0.0,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.6,
+    "creative_strengths": [
+      "High-energy visual style",
+      "Clear product identification",
+      "Strong branding in the opening and closing frames"
+    ],
+    "creative_weaknesses": [
+      "Lack of a clear call-to-action",
+      "No audio transcript available to reinforce messaging",
+      "The connection between the subway dance and the product is abstract"
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "KIn",
+      "SIZE",
+      "HERSHEY'S",
+      "NEW",
+      "Creme Bars"
+    ],
+    "uncertainties": [
+      "Audio content is unavailable, which may contain important brand messaging or CTA.",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+    "asset_sha256": "c73eeb90b9393caca7372697777019d19b84211e37c38349ddc7308bb369f92f",
+    "prompt_hash": "45c639dd56ce81b90385042da54552df1040c739fb478740a86fcb8ab8ee42ee",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      1.335,
+      1.585,
+      2.753,
+      3.045,
+      3.962,
+      4.546,
+      6.006
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "Close-up of the product being held by a hand with stylized nails, immediately establishing the brand and product variety.",
+    "closing_frame_summary": "The three women posing in the subway car with the text 'NEW HERSHEY'S Creme Bars' overlaid."
+  }
+}

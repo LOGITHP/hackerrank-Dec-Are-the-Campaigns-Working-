@@ -1,0 +1,81 @@
+{
+  "cache_key": {
+    "asset_sha256": "e800580c8f71544240a20d229a49fc1e23c3746bc4bad96c4450549f72e0906f",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "12a9cddbb89e783aa3ae13db75387c9aa9a521a44f8542a8cea6a5d56eb75a2f"
+  },
+  "cached_at": "2026-12-13T13:58:58.410353+00:00",
+  "result": {
+    "asset_id": "ad_164:battle-royale-app-1697032385453118.jpg",
+    "ad_id": "ad_164",
+    "asset_type": "image",
+    "main_subject": "DraftKings Battle Royale game title",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "INTRODUCING BATTLE ROYALE",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "BATTLE ROYALE text",
+      "secondary_element": "INTRODUCING banner",
+      "tertiary_element": "DraftKings and NFL logos"
+    },
+    "message_clarity": 0.7,
+    "campaign_alignment": 0.3,
+    "visual_quality": 0.9,
+    "strengths": [
+      "High contrast and clean typography",
+      "Strong brand recognition",
+      "Professional aesthetic"
+    ],
+    "weaknesses": [
+      "No clear call to action",
+      "Missing explanation of the first app session",
+      "Lack of functional information about the game"
+    ],
+    "observations": [
+      "The ad focuses entirely on branding rather than user education",
+      "Contains mandatory legal disclaimers for gambling",
+      "Uses a dark, textured background consistent with sports branding"
+    ],
+    "uncertainties": [
+      "The specific mechanics of 'Battle Royale' are not explained",
+      "The ad does not explicitly guide the user on how to start their first session"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "INTRODUCING",
+      "BATTLE",
+      "ROYALE",
+      "GAMBLING PROBLEM? CALL 1-800-GAMBLER",
+      "or 877-8-HOPENY/text HOPENY (467369)",
+      "Call (888) 789-7777 or visit copg.org (CT).",
+      "iNY). Help av alabbe foro oobllem abbambggg.",
+      "Eligibility restrictions apply. Void where proobbited. See",
+      "18+",
+      "termi at drafttings.com",
+      "18+ in most eligible states, but age aanes by uuridiiction",
+      "DRAFT",
+      "KINGS",
+      "Officcl SSaly Raitaay Porteee of the MML",
+      "NFL"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Bottom right",
+    "offer_visibility": "None",
+    "distractions": [
+      "Dense legal text at the bottom"
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+    "asset_sha256": "e800580c8f71544240a20d229a49fc1e23c3746bc4bad96c4450549f72e0906f",
+    "prompt_hash": "12a9cddbb89e783aa3ae13db75387c9aa9a521a44f8542a8cea6a5d56eb75a2f",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

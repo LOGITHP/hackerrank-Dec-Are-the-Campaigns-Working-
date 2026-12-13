@@ -1,0 +1,70 @@
+{
+  "cache_key": {
+    "asset_sha256": "9414d653e524076b956c1c3d8d7ae76eb603e9555f6ec33fefab3b640895a415",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "32d4c2e1e473fe116f256a90f1a3ea44393997835e9b23281cad254d636f8d1a"
+  },
+  "cached_at": "2026-12-13T13:24:06.383936+00:00",
+  "result": {
+    "asset_id": "ad_33:stack-leatherette-fit-and-finish-2566306807184176-05.jpg",
+    "ad_id": "ad_33",
+    "asset_type": "image",
+    "main_subject": "Exploded view of phone case camera control button components",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "Always In Control",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Exploded component layers of the camera control",
+      "secondary_element": "Headline and subheadline text",
+      "tertiary_element": "Brand logo"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.5,
+    "visual_quality": 0.95,
+    "strengths": [
+      "Clean and modern design",
+      "Clear exploded view diagrams showing material layers",
+      "High readability of text elements"
+    ],
+    "weaknesses": [
+      "Lack of clear call to action",
+      "Does not explicitly display the full product context needed for immediate purchase intent"
+    ],
+    "observations": [
+      "The ad breaks down the button into Matte Glass, Metal Frame, Silicone, Printed Circuit Board, and Silicone Coating.",
+      "Brand logo 'DX' is placed in the top right corner."
+    ],
+    "uncertainties": [
+      "Exact product model compatibility is not explicitly visible in the ad copy"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "Always In Control",
+      "DX",
+      "Intuitive Camera Control For Effortless Interaction.",
+      "100",
+      "Matte Glass",
+      "Metal Frame",
+      "Silicone",
+      "Printed Circuit Board",
+      "Silicone Coating"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top right",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg",
+    "asset_sha256": "9414d653e524076b956c1c3d8d7ae76eb603e9555f6ec33fefab3b640895a415",
+    "prompt_hash": "32d4c2e1e473fe116f256a90f1a3ea44393997835e9b23281cad254d636f8d1a",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "cache_key": {
+    "asset_sha256": "0d227245fcc86225e28241b211894a9f5a5676819dad57b005e7756cc2893983",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "32d4c2e1e473fe116f256a90f1a3ea44393997835e9b23281cad254d636f8d1a"
+  },
+  "cached_at": "2026-12-13T13:24:00.264651+00:00",
+  "result": {
+    "asset_id": "ad_33:stack-leatherette-fit-and-finish-2566306807184176-02.jpg",
+    "ad_id": "ad_33",
+    "asset_type": "image",
+    "main_subject": "A dark blue leatherette phone case fitted on a smartphone shown from the back and side profile",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "Simply Timeless",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The phone case product close-up",
+      "secondary_element": "The headline 'Simply Timeless'",
+      "tertiary_element": "The brand logo 'DX'"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.7,
+    "visual_quality": 0.95,
+    "strengths": [
+      "Clean, minimalist product photography",
+      "Clear typography and hierarchy",
+      "High-contrast product presentation highlighting texture and fit"
+    ],
+    "weaknesses": [
+      "No call-to-action (CTA) present",
+      "Lacks direct offer or pricing information"
+    ],
+    "observations": [
+      "The image features a close-up of a blue phone case on a white background.",
+      "Text overlays read 'Simply Timeless' and 'A Refined Silhouette of Rich Leatherette.'",
+      "Brand logo 'DX' is placed in the top right corner."
+    ],
+    "uncertainties": [
+      "Exact product color name in brand catalog",
+      "Specific phone model compatibility"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "Simply Timeless",
+      "DX",
+      "A Refined Silhouette of Rich Leatherette."
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top right corner",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg",
+    "asset_sha256": "0d227245fcc86225e28241b211894a9f5a5676819dad57b005e7756cc2893983",
+    "prompt_hash": "32d4c2e1e473fe116f256a90f1a3ea44393997835e9b23281cad254d636f8d1a",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "cache_key": {
+    "asset_sha256": "92e01a8abb7320e4d6b83290a9a3ab34dc833a8659e0e5aa9bd7739dde492268",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "4291668780bb179f7ad4d38bb7ca94b2189d86f1dd048d88b0982423d53c6cf8"
+  },
+  "cached_at": "2026-12-13T11:47:15.085399+00:00",
+  "result": {
+    "asset_id": "ad_132:views-without-conversions-1132163459198338.jpg",
+    "ad_id": "ad_132",
+    "asset_type": "image",
+    "main_subject": "A woman standing in an office environment, looking skeptically at rising smoke/steam next to a coffee setup.",
+    "brand_visible": true,
+    "product_visible": false,
+    "headline": "Cut the bull$pend.",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline text 'Cut the bull$pend.'",
+      "secondary_element": "Woman's face and skeptical expression",
+      "tertiary_element": "LinkedIn logo"
+    },
+    "message_clarity": 0.85,
+    "campaign_alignment": 0.8,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Strong, humorous headline that addresses advertising budget waste directly.",
+      "Clear brand visibility with the LinkedIn logo positioned well.",
+      "Engaging facial expression and relatable office setting."
+    ],
+    "weaknesses": [
+      "No explicit call-to-action is visible.",
+      "The direct product or service being advertised is not visually shown."
+    ],
+    "observations": [
+      "The text 'Cut the bull$pend.' uses a dollar sign replacing the 's' to emphasize financial waste.",
+      "The woman is holding a coffee mug and standing near a steaming device or flask, creating an office/breakroom context.",
+      "The LinkedIn logo is cleanly placed below the headline."
+    ],
+    "uncertainties": [
+      "Specific platform features or campaign goals beyond the high-level message are not detailed in the visual."
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "Cut the",
+      "bullspend.",
+      "Linked in"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Bottom left area, beneath the headline text",
+    "offer_visibility": null,
+    "distractions": [
+      "Smoking flask on the table is somewhat unusual for a standard office, though it serves as a visual metaphor or quirky element."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+    "asset_sha256": "92e01a8abb7320e4d6b83290a9a3ab34dc833a8659e0e5aa9bd7739dde492268",
+    "prompt_hash": "4291668780bb179f7ad4d38bb7ca94b2189d86f1dd048d88b0982423d53c6cf8",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

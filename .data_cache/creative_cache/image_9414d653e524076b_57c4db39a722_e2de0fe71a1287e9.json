@@ -1,0 +1,78 @@
+{
+  "cache_key": {
+    "asset_sha256": "9414d653e524076b956c1c3d8d7ae76eb603e9555f6ec33fefab3b640895a415",
+    "model_id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "prompt_hash": "e2de0fe71a1287e99a75711c6ce9bb072f757760fc16cae522cefcd41e14da99"
+  },
+  "cached_at": "2026-12-13T11:09:51.405621+00:00",
+  "result": {
+    "asset_id": "ad_33:stack-leatherette-fit-and-finish-2566306807184176-05.jpg",
+    "ad_id": "ad_33",
+    "asset_type": "image",
+    "main_subject": "Exploded view of camera control product layers with partial assembled unit",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "Always In Control",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline 'Always In Control' and product layer visualization",
+      "secondary_element": "Material callouts (Matte Glass, Metal Frame, Silicone, Printed Circuit Board, Silicone Coating)",
+      "tertiary_element": "Brand logo in top right corner"
+    },
+    "message_clarity": 0.85,
+    "campaign_alignment": 0.25,
+    "visual_quality": 0.85,
+    "strengths": [
+      "Clean minimalist layout",
+      "Clear exploded-view product anatomy",
+      "Legible material callouts with leader lines",
+      "Strong headline and descriptive subheadline"
+    ],
+    "weaknesses": [
+      "No visible call-to-action",
+      "Campaign context references Stack Leatherette but creative shows DX-branded camera control product",
+      "No pricing or offer information visible",
+      "Unclear whether '100' text is present in the image"
+    ],
+    "observations": [
+      "Brand logo 'DX' appears in top right corner",
+      "Five material layers labeled with leader lines",
+      "Partial assembled product visible in bottom right corner",
+      "Subheadline reads 'Intuitive Camera Control For Effortless Interaction.'",
+      "No CTA button or purchase link visible"
+    ],
+    "uncertainties": [
+      "Whether the text '100' is actually visible in the image",
+      "Exact product category (case, grip, or accessory)",
+      "Relationship between DX branding and Stack Leatherette campaign context"
+    ],
+    "confidence": 0.85,
+    "ocr_text": [
+      "Always In Control",
+      "DX",
+      "Intuitive Camera Control For Effortless Interaction.",
+      "100",
+      "Matte Glass",
+      "Metal Frame",
+      "Silicone",
+      "Printed Circuit Board",
+      "Silicone Coating"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top right corner",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "asset_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg",
+    "asset_sha256": "9414d653e524076b956c1c3d8d7ae76eb603e9555f6ec33fefab3b640895a415",
+    "prompt_hash": "e2de0fe71a1287e99a75711c6ce9bb072f757760fc16cae522cefcd41e14da99",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

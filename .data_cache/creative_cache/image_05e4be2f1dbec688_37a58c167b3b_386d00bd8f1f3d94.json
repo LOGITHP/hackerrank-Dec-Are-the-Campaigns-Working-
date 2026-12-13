@@ -1,0 +1,63 @@
+{
+  "cache_key": {
+    "asset_sha256": "05e4be2f1dbec68878f5411224639ada6a65303067f853fdf3c183b93ec07953",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "386d00bd8f1f3d94b0ecee119a5784ba76146ea6a4702e3795387232ca08de0b"
+  },
+  "cached_at": "2026-12-13T11:48:09.368982+00:00",
+  "result": {
+    "asset_id": "ad_33:stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+    "ad_id": "ad_33",
+    "asset_type": "image",
+    "main_subject": "A woman in a black blazer holding a dark red or maroon smartphone case",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The dark red smartphone case held in the woman's hands",
+      "secondary_element": "The woman's face and upper body in a professional blazer",
+      "tertiary_element": "The subtle brand monogram on the case"
+    },
+    "message_clarity": 0.7,
+    "campaign_alignment": 0.6,
+    "visual_quality": 0.9,
+    "strengths": [
+      "High-quality, professional lifestyle photography",
+      "Clear visibility of the product texture and fit",
+      "Sleek professional context that appeals to working professionals"
+    ],
+    "weaknesses": [
+      "Lacks explicit headline or promotional text",
+      "Brand logo is extremely minimal (small DX monogram)"
+    ],
+    "observations": [
+      "The woman is wearing a dark blazer, suggesting a business or professional setting.",
+      "The phone case has a distinct maroon or dark red leatherette texture with a cutout for a camera module.",
+      "A small 'DX' monogram is visible on the lower corner of the phone case."
+    ],
+    "uncertainties": [
+      "Exact brand name corresponding to the 'DX' monogram is not fully spelled out in the image"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "DX"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "On the lower back portion of the smartphone case",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+    "asset_sha256": "05e4be2f1dbec68878f5411224639ada6a65303067f853fdf3c183b93ec07953",
+    "prompt_hash": "386d00bd8f1f3d94b0ecee119a5784ba76146ea6a4702e3795387232ca08de0b",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

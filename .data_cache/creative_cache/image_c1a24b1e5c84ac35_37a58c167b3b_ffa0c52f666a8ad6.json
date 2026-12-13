@@ -1,0 +1,66 @@
+{
+  "cache_key": {
+    "asset_sha256": "c1a24b1e5c84ac351dd72523cd33c556bc1c53755c5777cd244c6b90b0cf2643",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "ffa0c52f666a8ad69ea20e062cdca58613e722ce43bb181eb354dc4a21411571"
+  },
+  "cached_at": "2026-12-13T13:59:39.412072+00:00",
+  "result": {
+    "asset_id": "ad_92:air-monarch-on-and-off-field-1362780035846833.jpg",
+    "ad_id": "ad_92",
+    "asset_type": "image",
+    "main_subject": "Nike Air Monarch IV sneaker",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Nike Air Monarch IV sneaker",
+      "secondary_element": "Nike Swoosh logo",
+      "tertiary_element": "AIR branding on the midsole"
+    },
+    "message_clarity": 0.5,
+    "campaign_alignment": 0.3,
+    "visual_quality": 0.95,
+    "strengths": [
+      "High-quality product photography",
+      "Clean, minimalist background",
+      "Clear product identification"
+    ],
+    "weaknesses": [
+      "Lack of call-to-action",
+      "No campaign messaging or value proposition",
+      "No brand logo other than the Swoosh"
+    ],
+    "observations": [
+      "The image is a standard product shot on a white background",
+      "The text 'AIR' is visible on the midsole",
+      "The text 'RCH' is partially visible on the tongue, likely part of 'MONARCH'",
+      "The Nike Swoosh is clearly visible on the side of the shoe"
+    ],
+    "uncertainties": [
+      "The full text on the tongue is obscured, though context suggests 'MONARCH'"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "RCH",
+      "AIR"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Nike Swoosh on the side panel",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+    "asset_sha256": "c1a24b1e5c84ac351dd72523cd33c556bc1c53755c5777cd244c6b90b0cf2643",
+    "prompt_hash": "ffa0c52f666a8ad69ea20e062cdca58613e722ce43bb181eb354dc4a21411571",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

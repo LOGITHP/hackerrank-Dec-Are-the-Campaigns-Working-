@@ -1,0 +1,116 @@
+{
+  "cache_key": {
+    "asset_sha256": "4d89c7306b0ab1fcb8847b9d7f18fb6b16f530e39adfe587e215def6095a5378",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "fb11546585cc3caa4972cf5a1e982fb0ff1d6b1c898b3af136b67675d6908c2f"
+  },
+  "cached_at": "2026-12-13T13:42:02.672101+00:00",
+  "result": {
+    "asset_id": "ad_204:get-paid-without-code-956203527035969.mp4",
+    "ad_id": "ad_204",
+    "asset_type": "video",
+    "duration_seconds": 25.9,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 6.4,
+        "scene": "Opening",
+        "visual_description": "Solid purple background with text appearing.",
+        "text_overlay": "Launch with Stripe",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 6.4,
+        "end_seconds": 7.467,
+        "scene": "Dashboard UI",
+        "visual_description": "Stripe dashboard interface showing navigation icons.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 7.467,
+        "end_seconds": 12.933,
+        "scene": "Product Setup",
+        "visual_description": "User interface showing product creation for 'Lora.app' at $15.00 USD.",
+        "text_overlay": "Product, Lora.app, $15.00 USD",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 12.933,
+        "end_seconds": 15.6,
+        "scene": "Transition",
+        "visual_description": "Empty screen with a speech bubble icon.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 15.6,
+        "end_seconds": 18.133,
+        "scene": "Notifications",
+        "visual_description": "Series of 'Payment Received' notifications appearing on screen.",
+        "text_overlay": "Payment Received!",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 18.133,
+        "end_seconds": 19.467,
+        "scene": "Notifications",
+        "visual_description": "Close up of payment notifications.",
+        "text_overlay": "Payment Received!",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 19.467,
+        "end_seconds": 25.9,
+        "scene": "Closing",
+        "visual_description": "Stripe logo on purple background.",
+        "text_overlay": "stripe, Get started today",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.6,
+    "message_clarity": 0.8,
+    "product_visibility": 0.7,
+    "cta_visibility": 1.0,
+    "cta_timestamp_seconds": 19.467,
+    "campaign_alignment": 0.9,
+    "creative_strengths": [
+      "Clear, minimalist aesthetic",
+      "Direct demonstration of product utility",
+      "Strong brand recognition at start and end"
+    ],
+    "creative_weaknesses": [
+      "Lack of voiceover or audio context",
+      "Pacing is slightly slow in the middle section"
+    ],
+    "confidence": 1.0,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "stripe",
+      "Get started today"
+    ],
+    "uncertainties": [
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/stripe/get-paid-without-code-956203527035969.mp4",
+    "asset_sha256": "4d89c7306b0ab1fcb8847b9d7f18fb6b16f530e39adfe587e215def6095a5378",
+    "prompt_hash": "fb11546585cc3caa4972cf5a1e982fb0ff1d6b1c898b3af136b67675d6908c2f",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      6.4,
+      7.467,
+      12.933,
+      15.6,
+      18.133,
+      19.467,
+      25.867
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "The text 'Launch with Stripe' on a bold purple background.",
+    "closing_frame_summary": "Stripe logo with the CTA 'Get started today'."
+  }
+}

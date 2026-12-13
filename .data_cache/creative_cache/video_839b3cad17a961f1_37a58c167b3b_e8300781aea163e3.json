@@ -1,0 +1,96 @@
+{
+  "cache_key": {
+    "asset_sha256": "839b3cad17a961f1a5c10ff2384af13cab0d05c8695c50530e16f360e20b1690",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "e8300781aea163e36087f3245f4fcaab4bacab594390013528274a9b0930db00"
+  },
+  "cached_at": "2026-12-13T13:37:10.121568+00:00",
+  "result": {
+    "asset_id": "ad_68:festive-plans-2-4732549503647523.mp4",
+    "ad_id": "ad_68",
+    "asset_type": "video",
+    "duration_seconds": 6.0,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 2.8,
+        "scene": "Animated festive party",
+        "visual_description": "Animated characters (reindeer and people) dancing in a festive setting with string lights.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 2.8,
+        "end_seconds": 4.4,
+        "scene": "Transition to product",
+        "visual_description": "A reindeer wearing a scarf moves across the screen, transitioning the focus to the product.",
+        "text_overlay": "Red Bull",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 4.4,
+        "end_seconds": 6.0,
+        "scene": "Product reveal",
+        "visual_description": "Two Red Bull cans (Zero and Pink Edition) sitting in a small pink sleigh.",
+        "text_overlay": "Red Bull gives you wiiings.",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.7,
+    "message_clarity": 0.8,
+    "product_visibility": 1.0,
+    "cta_visibility": 0.0,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.6,
+    "creative_strengths": [
+      "Strong festive theme",
+      "Clear product branding",
+      "Consistent visual style"
+    ],
+    "creative_weaknesses": [
+      "No explicit call to action",
+      "No clear link to multipack purchase",
+      "Very short duration"
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "Red Bull",
+      "ZERO CALORIES",
+      "RedBu",
+      "PINK",
+      "THE",
+      "ZER",
+      "RedBull",
+      "EDITION",
+      "SUGARFESE",
+      "Forest Fruits",
+      "ENERGY",
+      "Red Bull gives you wiiings."
+    ],
+    "uncertainties": [
+      "Audio content is unavailable, which may contain the CTA",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/red-bull/festive-plans-2-4732549503647523.mp4",
+    "asset_sha256": "839b3cad17a961f1a5c10ff2384af13cab0d05c8695c50530e16f360e20b1690",
+    "prompt_hash": "e8300781aea163e36087f3245f4fcaab4bacab594390013528274a9b0930db00",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      1.48,
+      2.8,
+      3.04,
+      3.6,
+      4.4,
+      4.64,
+      5.96
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "Animated festive party scene with dancing characters.",
+    "closing_frame_summary": "Two Red Bull cans in a sleigh with the slogan 'Red Bull gives you wiiings.'"
+  }
+}

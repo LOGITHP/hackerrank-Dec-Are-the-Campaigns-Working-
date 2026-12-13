@@ -1,0 +1,339 @@
+## [2026-12-12T20:04:45+05:30] SESSION START
+
+tool=Copilot SDK in VS Code
+model=runtime model identifier unavailable
+Repo Root: C:\Users\logit\Downloads\HackerRank-Dec-26\hackerrank-orchestrate-december26
+Branch: main
+Worktree: main
+Parent Agent: none
+
+## [2026-12-12T20:04:45+05:30] SQLite readability request
+
+User Prompt:
+Make all the SQLite databases readable.
+
+Agent Response Summary:
+The request was identified as ambiguous and the next step is to clarify whether the databases should be inspected/exported into a readable format or whether SQLite source handling in the implementation should be made readable.
+
+Actions:
+- Inspected the challenge instructions and submission guidance.
+- Confirmed that eight SQLite databases are supplied under dataset/.
+- Checked the current implementation files and found code/main.py is empty.
+- Created log.txt beside AGENTS.md with the required session-start and turn sections.
+
+Context:
+tool=Copilot SDK in VS Code
+model=runtime model identifier unavailable
+Repo Root: C:\Users\logit\Downloads\HackerRank-Dec-26\hackerrank-orchestrate-december26
+Branch: main
+Worktree: main
+
+## [2026-12-13T10:22:23+05:30] SESSION START
+
+tool=Antigravity
+model=Gemini 4 Hydrogen (XHigh) (exact runtime model identifier unavailable)
+Repo Root: c:\Users\logit\Downloads\HackerRank-Dec-26\hackerrank-orchestrate-december26
+Branch: main
+Worktree: main
+Parent Agent: none
+
+## [2026-12-13T10:22:23+05:30] Repository and data feeds analysis
+
+User Prompt:
+Analysis this repo, and data feeds
+
+Agent Response Summary:
+Analyzed the repository structure, challenge rules, empty implementation scaffold in code/, and all data feeds under dataset/ (CSV request/output files, 30 campaign briefs, 8 SQLite databases, and 88 media files). Documented the join schema, temporal cutoff rules (as_of vs reported_on and effective_on), domain pitfalls, and readiness gaps before agent/evaluator implementation.
+
+Actions:
+- Read AGENTS.md, README.md, problem_statement.md, SUBMISSION.md, agent_trace_instructions.md, dataset/output_json.md, and log.txt.
+- Checked code/ directory and confirmed code/main.py, code/evaluation/main.py, code/evaluation/evaluation.md, and code/evaluation/usage_report.md are currently 0-byte placeholders.
+- Inspected schemas, row counts, null/distinct profiles, referential integrity, and temporal cutoffs across all 8 SQLite databases, 4 CSV files, 30 campaign briefs, and 88 media assets under dataset/.
+- Appended session-start and turn entries to log.txt with UTF-8 and LF line endings.
+
+Context:
+tool=Antigravity
+model=Gemini 4 Hydrogen (XHigh) (exact runtime model identifier unavailable)
+Repo Root: c:\Users\logit\Downloads\HackerRank-Dec-26\hackerrank-orchestrate-december26
+Branch: main
+Worktree: main
+Files inspected: problem_statement.md, README.md, SUBMISSION.md, agent_trace_instructions.md, dataset/output_json.md, dataset/*.csv, dataset/*.sqlite, dataset/campaign_briefs/*.md, dataset/media/*, code/*
+
+## [2026-12-13T10:35:34+05:30] Data quality audit and cleaning grill
+
+User Prompt:
+now clean available data set, analysis and find where the cleing is needed, then grill me to slove it
+
+Agent Response Summary:
+Performed a comprehensive data-quality audit across all 8 SQLite databases, 4 CSVs, 30 campaign briefs, and 88 media files without mutating dataset/ (per AGENTS.md). Identified 6 categories of cleaning/normalization issues and initiated a design grill to agree on target layout, normalization rules, temporal snapshot resolution, and multi-delivery/question-extraction handling before implementing the cleaner.
+
+Actions:
+- Audited whitespace, Unicode punctuation, empty strings vs NULLs, date chronology, delivery funnel invariants, duplicate keys, scope collisions, effective_on vs reported_on ad_limits, superseded provisional outcome snapshots, measurement_definition placeholders, and multi-delivery A/B poolability.
+- Appended this turn entry to log.txt with UTF-8 and LF line endings.
+
+Context:
+tool=Antigravity
+model=Gemini 4 Hydrogen (XHigh) (exact runtime model identifier unavailable)
+Repo Root: c:\Users\logit\Downloads\HackerRank-Dec-26\hackerrank-orchestrate-december26
+Branch: main
+Worktree: main
+Files inspected: dataset/*.csv, dataset/*.sqlite, dataset/campaign_briefs/*.md, dataset/media/*
+
+## [2026-12-13T10:57:13+05:30] Deterministic LangGraph Data Foundation implementation
+
+User Prompt:
+Requested building the deterministic Data Foundation first using the LangGraph framework (with startup incremental tool sync skipping unchanged data, dual raw/normalized values, Decimal currency math, media path traversal validation, and /grill-me confirmation on design doubts).
+
+Agent Response Summary:
+Grilled the user on 5 design decisions (cache location, LangGraph graph/tool structure, capacity resolution, quality/pooling flags, and question extraction strictness), then implemented the full deterministic Python + LangGraph Data Foundation under code/data_foundation/, CLI entry point in code/main.py, .gitignore, and 16 unit/integration tests under code/tests/. Verified all 16 tests pass, all 537 cases build CaseEvidencePackage with 0 extraction warnings and exact primary/secondary metric alignment against all 37 sample_output.csv cases, and incremental sync skips all 129 unchanged dataset files on repeat startup.
+
+Actions:
+- Clarified 5 design decisions via ask_question (/grill-me) covering .data_cache/, LangGraph StateGraph + @tool structure, capacity caps, quality/pooling flags, and question extraction.
+- Created .gitignore, code/requirements.txt, and code/data_foundation/ modules: config.py, models.py, normalizer.py, schema_validator.py, audit.py, ingestion.py, quality_and_pooling.py, question_extractor.py, resolvers.py, evidence_builder.py, tools.py, graph.py, __init__.py.
+- Implemented code/main.py CLI entrypoint invoking sync_data_foundation_tool and run_data_foundation_graph.
+- Created code/tests/ (conftest.py, test_normalizer.py, test_incremental_ingestion.py, test_resolvers_and_quality.py, test_langgraph_pipeline.py) and passed 16/16 pytest cases plus 537/537 full dataset verification.
+
+Context:
+tool=Antigravity
+model=Gemini 4 Hydrogen (XHigh) (exact runtime model identifier unavailable)
+Repo Root: c:\Users\logit\Downloads\HackerRank-Dec-26\hackerrank-orchestrate-december26
+Branch: main
+Worktree: main
+Files modified/created: .gitignore, code/requirements.txt, code/main.py, code/data_foundation/*.py, code/tests/*.py
+
+## [2026-12-13T11:28:29+05:30] Environment setup, .env template, architecture spec, and subagent plan
+
+User Prompt:
+you start to install and add the path and plan to develop in sub agent driven mode, and the create env file i will add the apis there
+
+Agent Response Summary:
+Installed missing requested tech-stack dependencies (ortools 9.15.6755, statsmodels 0.15.0, streamlit 1.68.0), verified bundled FFmpeg path via imageio-ffmpeg, updated code/requirements.txt and .gitignore, created gitignored .env (for user API key entry) plus credential-free code/.env.example, and authored the full agent architecture spec and 10-task subagent-driven implementation plan.
+
+Actions:
+- Audited Python packages, system binaries, and NVIDIA NIM endpoints/model IDs (nemotron-3.5-lightning-30b-a3b, nemotron-3.5-super-vl-120b-a12b, nemotron-ocr-v2, parakeet-tdt-0.6b-v3).
+- Installed ortools, statsmodels, and streamlit into Python 3.12 and verified all imports plus code/tests/test_normalizer.py (6/6 passed).
+- Updated .gitignore and code/requirements.txt; created .env (with FFMPEG_PATH resolved to bundled imageio-ffmpeg) and code/.env.example.
+- Wrote docs/superpowers/specs/2026-12-13-full-agent-architecture-design.md and docs/superpowers/plans/2026-12-13-full-agent-implementation.md.
+
+Context:
+tool=Antigravity
+model=Gemini 4 Hydrogen (XHigh) (exact runtime model identifier unavailable)
+Repo Root: c:\Users\logit\Downloads\HackerRank-Dec-26\hackerrank-orchestrate-december26
+Branch: main
+Worktree: main
+Files modified/created: .gitignore, .env (gitignored, no keys stored), code/.env.example, code/requirements.txt, docs/superpowers/specs/2026-12-13-full-agent-architecture-design.md, docs/superpowers/plans/2026-12-13-full-agent-implementation.md
+## [2026-12-13T12:45:40+05:30] Subagent-driven implementation of Tasks 1-6
+
+User Prompt:
+continue
+
+Agent Response Summary:
+Continued Subagent-Driven Development inside isolated worktree .worktrees/feat-full-agent (branch feat-full-agent). Completed and reviewed Tasks 1 through 6 via implementer and reviewer subagents: Canonical Data Layer (17 Pydantic models, SQLAlchemy/Pandas loaders, quality report), Multi-Provider LLM Client with Tenacity retries and token ledger, Multimodal Image/Video/OCR/ASR Creative Pipeline, SciPy/Statsmodels A/B and Financial Engine, Google OR-Tools CP-SAT Optimizer + 6-Gate Validator, and 82 Spec Tools + Startup Sync Tool (83 total tools). Started Task 7 (26-state LangGraph Orchestrator). [Summary; subagent implementation logs preserved separately in Antigravity session exports.]
+
+Actions:
+- Dispatched implementer and reviewer subagents in .worktrees/feat-full-agent for Tasks 1-6 (commits 0258cfa through 99b16cd).
+- Verified unit tests passing per task before dispatching Task 7 Implementer.
+
+Context:
+tool=Antigravity
+model=Gemini 4 Hydrogen (High) (runtime id: gemini-4-hydrogen-high)
+Repo Root: c:\Users\logit\Downloads\HackerRank-Dec-26\hackerrank-orchestrate-december26
+Branch: feat-full-agent
+Worktree: .worktrees/feat-full-agent
+Note: Earlier session history compressed; exact subagent prompts/outputs reside in exported Antigravity trace archives.
+
+## [2026-12-13T14:49:06+05:30] API readiness, output generation, and 3-layer evaluator plan
+
+User Prompt:
+after completeing , i have pasted the api in env, test and give the output as sepcfied in the give ps statemnt and requirment by hackerrank, and after let us build the the evaluation module that is the benchmark for this ai agent that we have build so far. [Omitted long inline specification of 3-layer Evaluator, Efficiency Formulas, Prompt V1-V4, Experiment Matrix A-F, and execution flow diagram; .env credentials redacted.]
+
+Agent Response Summary:
+Loaded evaluator and benchmark specification alongside Task 7 completion, planned 3-layer Evaluator (Layer 1 Challenge Benchmark, Layer 2 Deterministic Agent Trajectory + optional LLM judge, Layer 3 Efficiency & Cost formulas), System Prompt Variants v1-v4, and sequential benchmark matrix A-F. Dispatched Task 7 implementation and Task 8 evaluator build in .worktrees/feat-full-agent. [API keys checked only in gitignored .env without logging secret values.]
+
+Actions:
+- Authored Task 7 & Task 8 implementation targets including prompt variants v1..v4 and evaluation/main.py + evaluation/benchmark.py.
+- Dispatched Task 7 and Task 8 implementer/reviewer subagents (commits 1f69754 through ab2375c).
+
+Context:
+tool=Antigravity
+model=Gemini 4 Hydrogen (High) (runtime id: gemini-4-hydrogen-high)
+Repo Root: c:\Users\logit\Downloads\HackerRank-Dec-26\hackerrank-orchestrate-december26
+Branch: feat-full-agent
+Worktree: .worktrees/feat-full-agent
+Redactions: API keys read from .env in runtime memory only, never echoed.
+
+## [2026-12-13T15:10:25+05:30] Resuming stalled Tasks 7/8 after subagent quota error
+
+User Prompt:
+what about task 7 and 8 and revie final tha thave stoped aa [Two screenshots attached showing subagent Task 7 Implementer HTTP 429 RESOURCE_EXHAUSTED]
+
+Agent Response Summary:
+Diagnosed the subagent 429 resource exhaustion pause, verified completed commits, completed Tasks 7 & 8 directly and via scoped reviewers (commits 305b70b, ab2375c, 264fc38), and cleaned pre-existing ruff lint issues (34dbded). [Screenshots contained no secrets.]
+
+Actions:
+- Addressed Task 7 review findings (305b70b) and received APPROVE from Reviewer ddcda1c0.
+- Completed and reviewed Task 8 Evaluator & Benchmark (ab2375c, 264fc38; 23/23 evaluator tests passed, APPROVE from Reviewer 8d0a088f).
+
+Context:
+tool=Antigravity
+model=Gemini 4 Hydrogen (High) (runtime id: gemini-4-hydrogen-high)
+Repo Root: c:\Users\logit\Downloads\HackerRank-Dec-26\hackerrank-orchestrate-december26
+Branch: feat-full-agent
+Worktree: .worktrees/feat-full-agent
+Subagents: ddcda1c0, 5a1d3eeb, 8d0a088f
+
+## [2026-12-13T16:17:13+05:30] Live NIM verification, profiling, and partial A_v1 sample run
+
+User Prompt:
+contnue
+
+Agent Response Summary:
+Verified live NVIDIA NIM catalog (33 models), fixed VL/ASR timeout bottlenecks via ContextVar-scoped CaseEvidencePackage cache (cutting 67 redundant sync calls / 5.26s overhead per case), cached 404/405 ASR URLs, capped video OCR to 3 frames (commit 3540d7e), and started live NVIDIA NIM A_v1 benchmark on sample cases (completing 9/9 cases at ~151.76s/case cold-cache latency). [Redacted API keys during endpoint probes.]
+
+Actions:
+- Profiled run_case with cProfile and committed performance optimization 3540d7e.
+- Executed partial NIM A_v1 sample run (9 completed traces saved in .data_cache/benchmark/traces/A_v1/).
+
+Context:
+tool=Antigravity
+model=Gemini 4 Hydrogen (High) (runtime id: gemini-4-hydrogen-high)
+Repo Root: c:\Users\logit\Downloads\HackerRank-Dec-26\hackerrank-orchestrate-december26
+Branch: feat-full-agent
+Worktree: .worktrees/feat-full-agent
+
+## [2026-12-13T16:37:13+05:30] Latency bottleneck & remaining model status explanations
+
+User Prompt:
+[Two consecutive queries] (1) "which step consumes more time" (2) "what about all other models"
+
+Agent Response Summary:
+Reported exact cProfile and live NIM A_v1 timing breakdown showing cold-cache NIM multimodal VL + OCR calls dominated latency (~151.76s/case across 9 completed sample cases) and explained that the remaining 8 experiments in the full 9-variant NIM matrix had not yet executed.
+
+Actions:
+- Inspected partial A_v1 trace timings, token counts (1,243,275 tokens across 532 calls), and benchmark checkpoints.
+
+Context:
+tool=Antigravity
+model=Gemini 4 Hydrogen (High) (runtime id: gemini-4-hydrogen-high)
+Repo Root: c:\Users\logit\Downloads\HackerRank-Dec-26\hackerrank-orchestrate-december26
+Branch: feat-full-agent
+Worktree: .worktrees/feat-full-agent
+
+## [2026-12-13T16:48:52+05:30] Gemini multi-provider pivot and 3-variant fast benchmark plan
+
+User Prompt:
+[Combined consecutive turns] Configured GEMINI_API_KEY in .env; requested selecting 3 distinct Gemini models, running remaining benchmark versions fast under a 1-hour submission constraint, and running quickly.
+
+Agent Response Summary:
+Added Google Gemini OpenAI-compatible routing, multi-turn thought_signature preservation, and a 3-variant gemini3 benchmark profile (F deterministic baseline vs G1_flash_lite_v4, G2_flash3_v3, G3_hydrogen_v2) in commits 0febcd5 and f7e6e4c, verifying case_01 live end-to-end completion in 8.56s ($0.000755).
+
+Actions:
+- Verified GEMINI_API_KEY HTTP 200 connectivity without exposing key contents.
+- Implemented dual-provider routing, _PROVIDER_PREFIX_MAP, and thought_signature preservation (0febcd5, f7e6e4c).
+
+Context:
+tool=Antigravity
+model=Gemini 4 Hydrogen (High) (runtime id: gemini-4-hydrogen-high)
+Repo Root: c:\Users\logit\Downloads\HackerRank-Dec-26\hackerrank-orchestrate-december26
+Branch: feat-full-agent
+Worktree: .worktrees/feat-full-agent
+
+## [2026-12-13T17:40:25+05:30] Multi-key parallel pooling and 37-case Gemini benchmark completion
+
+User Prompt:
+[Combined consecutive turns] Added GEMINI_API_KEY1 and GEMINI_API_KEY2 for parallel execution, followed up for rapid status, and checked completion.
+
+Agent Response Summary:
+Implemented atomic os.replace creative cache writes, multi-key ThreadPoolExecutor sharding (0fddb6b), and Server RetryInfo backoff + PerDay quota fast-fail (0bc5fc4). Ran all 37 sample cases across F + G1_flash_lite_v4 + G2_flash3_v3 + G3_hydrogen_v2 in 11m14s: G1_flash_lite_v4 won (36/37, Challenge Score 0.9730, $0.079614, 0.0000 hallucination rate) over G2 (23/37, 14 RPD failures) and G3 (4/37, 32 RPD + 1 RPM failures). [Key values redacted.]
+
+Actions:
+- Committed multi-key pooling & RetryInfo/PerDay handling (0fddb6b, 0bc5fc4).
+- Generated benchmark_comparison.md and benchmark_comparison.json for the 37-case sample split.
+
+Context:
+tool=Antigravity
+model=Gemini 4 Hydrogen (High) (runtime id: gemini-4-hydrogen-high)
+Repo Root: c:\Users\logit\Downloads\HackerRank-Dec-26\hackerrank-orchestrate-december26
+Branch: feat-full-agent
+Worktree: .worktrees/feat-full-agent
+
+## [2026-12-13T19:16:08+05:30] Fourth key resiliency, grounding/optimality fixes, and full 500-case run
+
+User Prompt:
+[Combined turns] Added fourth key (GEMINI_API_KEY3) for resiliency, asked which benchmark version won, and asked which vision/OCR/ASR models and multimodal flows are used.
+
+Agent Response Summary:
+Hardened creative_recommendations.source_id grounding, added OR-Tools optimality upgrade for valid suboptimal LLM proposals, cached daily_quota models (0497a1a), and executed the full 500-case scored batch with G1_flash_lite_v4 across 4 Gemini keys (--workers 4). Produced output.csv (500/500 rows), evaluation.md (497/500 PASS, Challenge Score 0.9970, 0 constraint violations, 0 hallucinations), and usage_report.md (871 live calls, 3,031,253 tokens, $0.269119 est. cost). Explained exact models used for Vision, OCR, and ASR. [All 4 API keys redacted.]
+
+Actions:
+- Committed 0497a1a and ran full 500-case batch + 3-layer evaluator (25m0s).
+- Committed README updates (a0a10c5) and dispatched Final Branch Reviewer (df19a10c).
+
+Context:
+tool=Antigravity
+model=Gemini 4 Hydrogen (High) (runtime id: gemini-4-hydrogen-high)
+Repo Root: c:\Users\logit\Downloads\HackerRank-Dec-26\hackerrank-orchestrate-december26
+Branch: feat-full-agent
+Worktree: .worktrees/feat-full-agent
+Subagent: df19a10c
+
+## [2026-12-13T20:12:32+05:30] Clarifying cached media analyses and stale .data_cache reports
+
+User Prompt:
+[Combined turns] Asked whether vision is active, where cached image/video media files reside (with DB/screenshot attachment), and why .worktrees/feat-full-agent/.data_cache/usage_report.md showed deterministic 0 tokens.
+
+Agent Response Summary:
+Clarified that stale deterministic smoke-test reports remained under .worktrees/feat-full-agent/.data_cache/ and deleted those stale duplicates while pointing to authoritative 500-case LLM reports in code/evaluation/evaluation.md and code/evaluation/usage_report.md, as well as the 1,375 SHA-256 cached JSON creative analyses in .data_cache/creative_cache/. [Screenshot inspected; no secrets.]
+
+Actions:
+- Deleted stale .worktrees/feat-full-agent/.data_cache/{smoke_det_sample.csv,evaluation.md,usage_report.md}.
+- Started full 109-test pytest verification (passed).
+
+Context:
+tool=Antigravity
+model=Gemini 4 Hydrogen (High) (runtime id: gemini-4-hydrogen-high)
+Repo Root: c:\Users\logit\Downloads\HackerRank-Dec-26\hackerrank-orchestrate-december26
+Branch: feat-full-agent
+Worktree: .worktrees/feat-full-agent
+
+## [2026-12-13T20:31:55+05:30] Review resolution, comprehensive README engineering, merge to main, and packaging
+
+User Prompt:
+/readme-engineering /git-workflow-and-versioning hey now analysis the everythinh and use thses skills and document everything properly and deatly, in the bechnmark give the thing sproperly , and the comparisons also and then state the reson for the failure modesl, update all the reamde that needs to give by me for the submission in the benchmarking , evulation,agentstrace ,tocken usages and improved in the vesions, and the things that hs been asked by hackerrank, and then write the complete end to end solution and the proposed architure,flow, and what are the things we done, and setup guide and the limitation that with eveidance from the test results. any doubt /grill-me Constraint is that only mention the things that we have done, do not mention the fake or halicinated metrics.
+
+Agent Response Summary:
+Confirmed via /grill-me to update both README.md and code/README.md and preserve the verified 500-case output.csv (497/500 PASS, documenting the 3 conservative REPAIR cases honestly). Completed and committed all Final Branch Reviewer (df19a10c) fixes (eb21581), comprehensive architecture/benchmark/failure-analysis/setup/limitation docs in README.md and code/README.md (20a7f91), and evaluation/benchmark reports (14dbc07). Received APPROVE from Final Branch Reviewer df19a10c, copied verified output.csv and caches to repo root, merged feat-full-agent into main (5104450) and tagged v1.0.0, verified full tests on main, appended all turns to log.txt, and packaged scrubbed agent-trace.zip, chat_transcript.zip, and code.zip. [All API credentials scrubbed from staged transcripts and logs.]
+
+Actions:
+- Committed review fixes (eb21581), comprehensive README.md & code/README.md with Mermaid diagrams (20a7f91), and evaluation/benchmark reports (14dbc07).
+- Received APPROVE from Final Branch Reviewer df19a10c.
+- Synced output.csv and .data_cache/{traces,creative_cache,benchmark,normalized.sqlite} to repo root, merged feat-full-agent -> main (5104450), and created annotated tag v1.0.0.
+- Verified full ruff + 110-test pytest suite on main, scrubbed secrets across Antigravity transcripts (main + 24 subagents), and built verified agent-trace.zip, chat_transcript.zip, and code.zip (containing runnable code/, reports, and 500 scored traces).
+
+Context:
+tool=Antigravity
+model=Gemini 4 Hydrogen (XHigh) (runtime id: gemini-4-hydrogen-xhigh)
+Repo Root: c:\Users\logit\Downloads\HackerRank-Dec-26\hackerrank-orchestrate-december26
+Branch: main (merged from feat-full-agent, tag v1.0.0)
+Worktree: main (removed temporary worktree after merge)
+Redactions & Omissions: Real API keys from .env stripped from agent-trace/ exports; multi-turn historical summaries labeled cleanly.
+
+## [2026-12-13T20:52:16+05:30] Final git push and release tag v1.0.0
+
+User Prompt:
+continue, push everything in git
+
+Agent Response Summary:
+Verified zero real API credentials across all 227 tracked files, verified that ignored submission archives (output.csv, code.zip, chat_transcript.zip, agent-trace.zip, log.txt, .env, .data_cache/) remain excluded from git, and pushed main (5104450) and annotated tag v1.0.0 to origin (https://github.com/LOGITHP/hackerrank-Dec-Are-the-Campaigns-Working-.git) using Git OpenSSL CAINFO verification (http.sslBackend=openssl). Refreshed log.txt and rebuilt agent-trace.zip + chat_transcript.zip with integrity checks passing.
+
+Actions:
+- Audited all 227 git-tracked files for real credentials (0 leaks).
+- Pushed main (b183eea..5104450) and annotated tag v1.0.0 to origin via git -c http.sslBackend=openssl push.
+- Updated log.txt (UTF-8 LF) and rebuilt agent-trace.zip and chat_transcript.zip.
+
+Context:
+tool=Antigravity
+model=Gemini 4 Hydrogen (XHigh) (runtime id: gemini-4-hydrogen-xhigh)
+Repo Root: c:\Users\logit\Downloads\HackerRank-Dec-26\hackerrank-orchestrate-december26
+Branch: main (5104450 -> origin/main, tag v1.0.0)
+Worktree: main

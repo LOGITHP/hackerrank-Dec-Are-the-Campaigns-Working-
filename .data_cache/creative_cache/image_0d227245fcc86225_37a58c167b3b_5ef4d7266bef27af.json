@@ -1,0 +1,65 @@
+{
+  "cache_key": {
+    "asset_sha256": "0d227245fcc86225e28241b211894a9f5a5676819dad57b005e7756cc2893983",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "5ef4d7266bef27af95b92f7ca3c60b08299f5043be9f8339eb660ec8902f264e"
+  },
+  "cached_at": "2026-12-13T14:13:07.688283+00:00",
+  "result": {
+    "asset_id": "ad_153:stack-leatherette-fit-and-finish-2566306807184176-02.jpg",
+    "ad_id": "ad_153",
+    "asset_type": "image",
+    "main_subject": "A dark blue leatherette smartphone case shown in a partially detached or layered perspective.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "Simply Timeless",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Smartphone case",
+      "secondary_element": "Headline text",
+      "tertiary_element": "Brand logo"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.7,
+    "visual_quality": 0.95,
+    "strengths": [
+      "Minimalist and clean aesthetic",
+      "High-quality product photography",
+      "Clear focus on product texture and design"
+    ],
+    "weaknesses": [
+      "Lack of a clear call-to-action",
+      "No information on where to purchase or learn more"
+    ],
+    "observations": [
+      "The brand logo 'DX' is positioned in the top right corner.",
+      "The text 'A Refined Silhouette of Rich Leatherette' acts as a sub-headline.",
+      "The image uses a light, neutral background to emphasize the product."
+    ],
+    "uncertainties": [
+      "The specific brand name associated with 'DX' is not explicitly stated in the text, though context identifies it as DailyObjects."
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "Simply Timeless",
+      "DX",
+      "A Refined Silhouette of Rich Leatherette."
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top right",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg",
+    "asset_sha256": "0d227245fcc86225e28241b211894a9f5a5676819dad57b005e7756cc2893983",
+    "prompt_hash": "5ef4d7266bef27af95b92f7ca3c60b08299f5043be9f8339eb660ec8902f264e",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

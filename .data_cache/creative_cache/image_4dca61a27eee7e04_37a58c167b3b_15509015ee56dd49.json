@@ -1,0 +1,65 @@
+{
+  "cache_key": {
+    "asset_sha256": "4dca61a27eee7e046b4b507105a08c7e6799be52fab2d8199526250cea228891",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "15509015ee56dd49b45c6f201d7a7e47fabedd27c14c1029b695245aec9262a4"
+  },
+  "cached_at": "2026-12-13T13:42:30.509257+00:00",
+  "result": {
+    "asset_id": "ad_46:ai-factory-build-1713723466935127.jpg",
+    "ad_id": "ad_46",
+    "asset_type": "image",
+    "main_subject": "A woman interacting with a server rack unit featuring NVIDIA branding.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The woman's hands and the server unit she is touching",
+      "secondary_element": "The woman's profile",
+      "tertiary_element": "The background server racks"
+    },
+    "message_clarity": 0.4,
+    "campaign_alignment": 0.5,
+    "visual_quality": 0.9,
+    "strengths": [
+      "High-quality photography",
+      "Clear brand association with NVIDIA hardware",
+      "Professional and modern aesthetic"
+    ],
+    "weaknesses": [
+      "Lack of text or headline to communicate the 'AI factory' value proposition",
+      "No clear call to action",
+      "Ambiguous purpose of the image without supporting copy"
+    ],
+    "observations": [
+      "The NVIDIA logo is visible on the vertical trim of the server hardware.",
+      "The image is a vertical crop focusing on the interaction between the person and the hardware.",
+      "No text overlays are present in the image."
+    ],
+    "uncertainties": [
+      "The specific model of the hardware is not identifiable.",
+      "The intent of the interaction (maintenance, installation, or inspection) is unclear."
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "On the vertical metal trim of the server rack unit.",
+    "offer_visibility": null,
+    "distractions": [
+      "The background is somewhat repetitive, though it provides context."
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+    "asset_sha256": "4dca61a27eee7e046b4b507105a08c7e6799be52fab2d8199526250cea228891",
+    "prompt_hash": "15509015ee56dd49b45c6f201d7a7e47fabedd27c14c1029b695245aec9262a4",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

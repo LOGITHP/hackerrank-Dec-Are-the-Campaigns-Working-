@@ -1,0 +1,61 @@
+{
+  "cache_key": {
+    "asset_sha256": "4dca61a27eee7e046b4b507105a08c7e6799be52fab2d8199526250cea228891",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "bd41d74dfeae82a5acdef7833ff30fb1645e18fe90d3c167872353fbfa764816"
+  },
+  "cached_at": "2026-12-13T11:32:15.830340+00:00",
+  "result": {
+    "asset_id": "ad_46:ai-factory-build-1713723466935127.jpg",
+    "ad_id": "ad_46",
+    "asset_type": "image",
+    "main_subject": "A woman with long reddish-brown braided hair interacting with server rack equipment.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The woman interacting with the server hardware",
+      "secondary_element": "The textured server units",
+      "tertiary_element": "The background server racks"
+    },
+    "message_clarity": 0.6,
+    "campaign_alignment": 0.7,
+    "visual_quality": 0.8,
+    "strengths": [
+      "High-quality professional photography",
+      "Clear visibility of branded enterprise hardware",
+      "Relatable human element showing IT interaction"
+    ],
+    "weaknesses": [
+      "No headline, text, or call to action present",
+      "Message relies entirely on visual context"
+    ],
+    "observations": [
+      "The NVIDIA logo is visible vertically on the edge of the server unit handles",
+      "The woman is wearing a dark top and has distinctive reddish-brown braids",
+      "The setting appears to be a data center or server room"
+    ],
+    "uncertainties": [
+      "Specific product model names cannot be read from the handles"
+    ],
+    "confidence": 0.9,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Vertical text on the handle bezels of the server hardware",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+    "asset_sha256": "4dca61a27eee7e046b4b507105a08c7e6799be52fab2d8199526250cea228891",
+    "prompt_hash": "bd41d74dfeae82a5acdef7833ff30fb1645e18fe90d3c167872353fbfa764816",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

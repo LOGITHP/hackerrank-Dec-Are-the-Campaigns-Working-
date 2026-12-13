@@ -1,0 +1,78 @@
+{
+  "cache_key": {
+    "asset_sha256": "7999716b2a3f99e5164a14b123ecd51f92bcbd6ee43fb1a3d0a50b5bf7928cb3",
+    "model_id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "prompt_hash": "e2de0fe71a1287e99a75711c6ce9bb072f757760fc16cae522cefcd41e14da99"
+  },
+  "cached_at": "2026-12-13T11:10:35.878557+00:00",
+  "result": {
+    "asset_id": "ad_33:stack-leatherette-fit-and-finish-2566306807184176-07.jpg",
+    "ad_id": "ad_33",
+    "asset_type": "image",
+    "main_subject": "Stack phone cases and accessories in multiple colors and configurations",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "Do More With Stack",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Hanging beige phone case with green cord",
+      "secondary_element": "Headline text 'Do More With Stack'",
+      "tertiary_element": "Row of four phone cases in blue, red, black, and beige"
+    },
+    "message_clarity": 0.7,
+    "campaign_alignment": 0.4,
+    "visual_quality": 0.85,
+    "strengths": [
+      "Clean product photography with neutral background",
+      "Multiple color variants displayed",
+      "Clear brand logo in top right",
+      "Lifestyle headline communicates customization"
+    ],
+    "weaknesses": [
+      "No direct call-to-action visible",
+      "No pricing, offer, or purchase information",
+      "Does not visually reference Mumbai stock, return rate, or funded variant from campaign context",
+      "No website URL or shopping destination"
+    ],
+    "observations": [
+      "Text 'Do More With Stack' appears in top left",
+      "Subtext 'Mix. Match. Make It Yours!' appears below headline",
+      "DX logo appears in top right corner",
+      "Small DX logos appear on bottom right of phone cases",
+      "Beige case hangs from green strap at top center",
+      "Black case has orange circular stand attached",
+      "Gray case is propped open showing internal stand mechanism",
+      "Blue and red cases stand upright on left side"
+    ],
+    "uncertainties": [
+      "Whether 'Stack' or 'DX' is the primary brand name",
+      "If the beige case is specifically leatherette material",
+      "What the specific offer or promotion is"
+    ],
+    "confidence": 0.85,
+    "ocr_text": [
+      "Do More With Stack",
+      "DX",
+      "Mix. Match. Make It Yours!"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top right corner; small logos on bottom right of individual phone cases",
+    "offer_visibility": null,
+    "distractions": [
+      "Hanging central case competes with headline for attention",
+      "Multiple product configurations may dilute focus from a single product"
+    ],
+    "model_used": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "asset_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg",
+    "asset_sha256": "7999716b2a3f99e5164a14b123ecd51f92bcbd6ee43fb1a3d0a50b5bf7928cb3",
+    "prompt_hash": "e2de0fe71a1287e99a75711c6ce9bb072f757760fc16cae522cefcd41e14da99",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

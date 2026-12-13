@@ -1,0 +1,63 @@
+{
+  "cache_key": {
+    "asset_sha256": "4dca61a27eee7e046b4b507105a08c7e6799be52fab2d8199526250cea228891",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "50c07dfe039f31bb01b0366331e5b57214104c46bf8f70eeee92fbab46167f45"
+  },
+  "cached_at": "2026-12-13T11:50:09.294267+00:00",
+  "result": {
+    "asset_id": "ad_46:ai-factory-build-1713723466935127.jpg",
+    "ad_id": "ad_46",
+    "asset_type": "image",
+    "main_subject": "A woman interacting with enterprise server hardware racks, one of which features a visible NVIDIA logo.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The woman interacting with the server rack",
+      "secondary_element": "The server hardware and NVIDIA logo",
+      "tertiary_element": "Background server racks"
+    },
+    "message_clarity": 0.4,
+    "campaign_alignment": 0.5,
+    "visual_quality": 0.85,
+    "strengths": [
+      "High-quality professional photography",
+      "Clear depiction of technology infrastructure and hardware integration"
+    ],
+    "weaknesses": [
+      "No headline, text overlays, or CTA visible to guide user action for a download campaign",
+      "Message relies entirely on context without explanatory copy"
+    ],
+    "observations": [
+      "A woman with long reddish-brown braids is shown touching a textured server rack unit.",
+      "An NVIDIA logo is vertically oriented on the bezel of the server hardware.",
+      "No textual elements or call-to-action buttons are present in the frame."
+    ],
+    "uncertainties": [
+      "Exact model of the hardware shown cannot be definitively determined from visual alone beyond the NVIDIA brand",
+      "Specific campaign offering (e.g., AI factory guide) is not explicitly depicted visually"
+    ],
+    "confidence": 0.9,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Vertically printed on the metallic bezel of the server rack hardware units",
+    "offer_visibility": null,
+    "distractions": [
+      "Complex background patterns of server racks"
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+    "asset_sha256": "4dca61a27eee7e046b4b507105a08c7e6799be52fab2d8199526250cea228891",
+    "prompt_hash": "50c07dfe039f31bb01b0366331e5b57214104c46bf8f70eeee92fbab46167f45",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

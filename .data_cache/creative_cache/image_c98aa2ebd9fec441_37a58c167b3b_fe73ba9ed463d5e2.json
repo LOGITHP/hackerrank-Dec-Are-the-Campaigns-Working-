@@ -1,0 +1,71 @@
+{
+  "cache_key": {
+    "asset_sha256": "c98aa2ebd9fec44106ddb0b71b151e803eb2f856af7aac38ce7a1b1c6343baea",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "fe73ba9ed463d5e2093d08e4d9a2b58759a586cc45739d640b86b023cee0c2f9"
+  },
+  "cached_at": "2026-12-13T11:29:02.007610+00:00",
+  "result": {
+    "asset_id": "ad_31:bring-your-phone-still-1448495016928983.jpg",
+    "ad_id": "ad_31",
+    "asset_type": "image",
+    "main_subject": "Four hands holding four different colored smartphones against a blue background",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "Learn how to get AT&T unlimited starting at $25 mo per line for 4 lines",
+    "cta": {
+      "text": "Learn how to get",
+      "visible": true,
+      "placement": "top center, above headline"
+    },
+    "visual_hierarchy": {
+      "primary_element": "Pricing text '$25 mo per line'",
+      "secondary_element": "Headline 'AT&T unlimited starting at'",
+      "tertiary_element": "Four colorful smartphones held by hands at the bottom"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.85,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clear and prominent pricing offer",
+      "Strong brand presence with logo at the top",
+      "High contrast and legible text overlays",
+      "Visually appealing product display showcasing multiple lines"
+    ],
+    "weaknesses": [
+      "Terms and conditions text is very small at the bottom"
+    ],
+    "observations": [
+      "Four distinct hands hold four different colored phones, implicitly referencing a four-line offer",
+      "Solid blue corporate background maintains brand consistency"
+    ],
+    "uncertainties": [
+      "Exact details of the terms and restrictions in the fine print"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "AT&T",
+      "Learn how to get",
+      "AT&T unlimited",
+      "starting at",
+      "$25 mo",
+      "per line",
+      "for",
+      "lines",
+      "AT&T may temporarily slow data speeds th the network is busy.",
+      "Taxes &fees extra. Terms &restts appply"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "top center",
+    "offer_visibility": "prominent",
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+    "asset_sha256": "c98aa2ebd9fec44106ddb0b71b151e803eb2f856af7aac38ce7a1b1c6343baea",
+    "prompt_hash": "fe73ba9ed463d5e2093d08e4d9a2b58759a586cc45739d640b86b023cee0c2f9",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

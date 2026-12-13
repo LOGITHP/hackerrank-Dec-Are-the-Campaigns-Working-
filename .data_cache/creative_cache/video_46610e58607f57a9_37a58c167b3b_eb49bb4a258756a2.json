@@ -1,0 +1,114 @@
+{
+  "cache_key": {
+    "asset_sha256": "46610e58607f57a96862153b7f4da939d22b9127288c64ecdc7800546e414e4d",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "eb49bb4a258756a24474929a897ad913ec6b9b2de3e581ae653b22e47bc96bc1"
+  },
+  "cached_at": "2026-12-13T12:00:36.758011+00:00",
+  "result": {
+    "asset_id": "ad_67:festive-plans-1-1141689365129194.mp4",
+    "ad_id": "ad_67",
+    "asset_type": "video",
+    "duration_seconds": 6.0,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 1.48,
+        "scene": "Animated festive party with dancing characters and reindeer",
+        "visual_description": "Illustrated characters and animated reindeer dancing under festive fairy lights.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 1.48,
+        "end_seconds": 2.8,
+        "scene": "Character celebrating with Red Bull can",
+        "visual_description": "The characters lift small cans while continuing to dance with reindeer.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 2.8,
+        "end_seconds": 3.68,
+        "scene": "Close-up transition on reindeer holding a can",
+        "visual_description": "Animated reindeer in a scarf turning around holding a Red Bull can.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 3.68,
+        "end_seconds": 4.64,
+        "scene": "Reindeer walking away with text overlay",
+        "visual_description": "Rear view of reindeer walking away holding a Red Bull can, with text appearing below.",
+        "text_overlay": "Red Bull gives you wiiings.",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 4.64,
+        "end_seconds": 5.96,
+        "scene": "Closing shot of Red Bull cans in a pink sleigh",
+        "visual_description": "Photorealistic Red Bull Zero and Red Bull Pink Edition cans sitting inside a small pink sleigh against a white background.",
+        "text_overlay": "Red Bull gives you wiiings.",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.7,
+    "message_clarity": 0.8,
+    "product_visibility": 0.85,
+    "cta_visibility": 0.0,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.4,
+    "creative_strengths": [
+      "Fun, engaging festive cartoon animation style",
+      "Clear product placement towards the end",
+      "Recognizable brand tagline"
+    ],
+    "creative_weaknesses": [
+      "No explicit call to action or purchase link for multipacks",
+      "Product is only clearly shown in the final seconds"
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "5",
+      "Red Bu",
+      "you",
+      "ZIRO CALORIES",
+      "RedBu",
+      "THE",
+      "PINK",
+      "ZER",
+      "R",
+      "RedBBll",
+      "EDITION",
+      "SUGARFSEE",
+      "Forist Fruits",
+      "ENERGY",
+      "Red Bull gives you wiiings."
+    ],
+    "uncertainties": [
+      "Audio transcript was unavailable to confirm exact spoken audio content",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+    "asset_sha256": "46610e58607f57a96862153b7f4da939d22b9127288c64ecdc7800546e414e4d",
+    "prompt_hash": "eb49bb4a258756a24474929a897ad913ec6b9b2de3e581ae653b22e47bc96bc1",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      1.48,
+      2.8,
+      3.04,
+      3.68,
+      4.4,
+      4.64,
+      5.96
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "Animated festive party scene featuring dancing reindeer and characters under Christmas lights.",
+    "closing_frame_summary": "A photorealistic shot of Red Bull Zero and Red Bull Pink Edition cans in a pink sleigh with the tagline 'Red Bull gives you wiiings.'"
+  }
+}

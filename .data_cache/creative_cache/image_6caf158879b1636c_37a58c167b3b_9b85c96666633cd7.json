@@ -1,0 +1,63 @@
+{
+  "cache_key": {
+    "asset_sha256": "6caf158879b1636c06a7a09665b487bc46880665ec43348208c4edf8c6ed411b",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "9b85c96666633cd741176c6178c3e1218825d858fa7b5aeb166f8da402a20890"
+  },
+  "cached_at": "2026-12-13T12:02:37.422731+00:00",
+  "result": {
+    "asset_id": "ad_47:ai-factory-roi-1124811817134233.jpg",
+    "ad_id": "ad_47",
+    "asset_type": "image",
+    "main_subject": "A server room or AI data center aisle with rows of server racks and a grated raised floor.",
+    "brand_visible": false,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Rows of server racks lining the aisle",
+      "secondary_element": "Grated raised white floor",
+      "tertiary_element": "Overhead lighting and corridor perspective"
+    },
+    "message_clarity": 0.2,
+    "campaign_alignment": 0.3,
+    "visual_quality": 0.8,
+    "strengths": [
+      "Clean, professional composition of a data center",
+      "Good perspective and lighting"
+    ],
+    "weaknesses": [
+      "Lack of visible branding or logos",
+      "No text overlays, headlines, or calls to action",
+      "Does not explicitly display cost and capacity sizing guide messaging"
+    ],
+    "observations": [
+      "The image displays the interior of a server facility.",
+      "No textual elements are present in the image."
+    ],
+    "uncertainties": [
+      "Exact brand identity is not visible in the image frame",
+      "Specific product model cannot be verified visually without labels"
+    ],
+    "confidence": 0.9,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": null,
+    "offer_visibility": null,
+    "distractions": [
+      "None"
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+    "asset_sha256": "6caf158879b1636c06a7a09665b487bc46880665ec43348208c4edf8c6ed411b",
+    "prompt_hash": "9b85c96666633cd741176c6178c3e1218825d858fa7b5aeb166f8da402a20890",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

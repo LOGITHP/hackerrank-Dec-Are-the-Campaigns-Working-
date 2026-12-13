@@ -1,0 +1,67 @@
+{
+  "cache_key": {
+    "asset_sha256": "a2487de8a1e335f3be547e45f1481804f8bc7f77a7b70be5c4aa6a3ab4f9a376",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "dc0aa0f252799292ce86d00405a39c245856ee1390a45fc34c8873263c54bc5f"
+  },
+  "cached_at": "2026-12-13T13:51:40.023532+00:00",
+  "result": {
+    "asset_id": "ad_131:designed-to-work-1117316390974202.jpg",
+    "ad_id": "ad_131",
+    "asset_type": "image",
+    "main_subject": "A man sitting in a modern, uniquely shaped green chair using a laptop.",
+    "brand_visible": true,
+    "product_visible": false,
+    "headline": "Cut the bull$pend.",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline text",
+      "secondary_element": "Man in the chair",
+      "tertiary_element": "LinkedIn logo"
+    },
+    "message_clarity": 0.8,
+    "campaign_alignment": 0.7,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Bold, provocative headline",
+      "High-quality photography",
+      "Strong visual contrast between text and background"
+    ],
+    "weaknesses": [
+      "No clear call to action",
+      "Ambiguous value proposition regarding the 'bull$pend' claim"
+    ],
+    "observations": [
+      "The word 'bullspend' uses a dollar sign for the 's', implying a focus on marketing budget efficiency.",
+      "The man's posture suggests a relaxed or informal work environment.",
+      "The LinkedIn logo is clearly placed below the headline."
+    ],
+    "uncertainties": [
+      "The specific product or service being advertised is not explicitly stated."
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "Cut the",
+      "bullspend.",
+      "Linked in"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Bottom left, below the headline.",
+    "offer_visibility": "None",
+    "distractions": [
+      "None"
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+    "asset_sha256": "a2487de8a1e335f3be547e45f1481804f8bc7f77a7b70be5c4aa6a3ab4f9a376",
+    "prompt_hash": "dc0aa0f252799292ce86d00405a39c245856ee1390a45fc34c8873263c54bc5f",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

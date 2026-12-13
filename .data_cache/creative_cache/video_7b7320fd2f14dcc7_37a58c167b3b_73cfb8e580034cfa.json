@@ -1,0 +1,126 @@
+{
+  "cache_key": {
+    "asset_sha256": "7b7320fd2f14dcc723438f5b8254759cc2cc4be4d7c6f519fd823e148af2f990",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "73cfb8e580034cfa84962dd7b4612ef4e234176fd3732b034b97dd3d9dfa3335"
+  },
+  "cached_at": "2026-12-13T11:43:59.491695+00:00",
+  "result": {
+    "asset_id": "ad_156:fold8-keep-group-chats-1127073049896464.mp4",
+    "ad_id": "ad_156",
+    "asset_type": "video",
+    "duration_seconds": 15.015,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 3.754,
+        "scene": "Opening discussion in a living room setting",
+        "visual_description": "A woman speaking animatedly in an armchair with Samsung logo overlay.",
+        "text_overlay": "SAMSUNG presents",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 3.754,
+        "end_seconds": 6.757,
+        "scene": "Continuation of dialogue",
+        "visual_description": "Close-up of the woman continuing to talk with hand gestures.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 6.757,
+        "end_seconds": 7.508,
+        "scene": "Cut to male participant",
+        "visual_description": "A man in a grey shirt listening and responding in conversation.",
+        "text_overlay": "Availability of RCS and features may vary by device model, region and carrier...",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 7.508,
+        "end_seconds": 9.843,
+        "scene": "Man holding and discussing a smartphone",
+        "visual_description": "The man talking while holding a smartphone in hand.",
+        "text_overlay": "Availability of RCS and features may vary by device model, region and carrier...",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 9.843,
+        "end_seconds": 11.261,
+        "scene": "Switch to another participant holding phone",
+        "visual_description": "Another man holding a phone displaying time and interface.",
+        "text_overlay": "Availability of RCS and features may vary by device model, region and carrier...",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 11.261,
+        "end_seconds": 12.262,
+        "scene": "Handing over phone interaction",
+        "visual_description": "One man handing a white smartphone to another man on the couch.",
+        "text_overlay": "Availability of RCS and features may vary by device model, region and carrier...",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 12.262,
+        "end_seconds": 14.973,
+        "scene": "Product showcase shot",
+        "visual_description": "Galaxy Z Fold8 Ultra and Fold8 displayed on a wooden surface.",
+        "text_overlay": "The all-new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 14.973,
+        "end_seconds": 15.015,
+        "scene": "End card logo",
+        "visual_description": "Samsung logo centered on a solid black background.",
+        "text_overlay": "SAMSUNG",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.6,
+    "message_clarity": 0.8,
+    "product_visibility": 0.85,
+    "cta_visibility": 0.3,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.75,
+    "creative_strengths": [
+      "Relatable conversational setup",
+      "Clear product naming and feature highlight (RCS Messaging)",
+      "Clean and professional end card"
+    ],
+    "creative_weaknesses": [
+      "No explicit spoken transcript available in feed metadata",
+      "Disclaimer text at the bottom is small and dense"
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "SAMSUNG",
+      "presents",
+      "in"
+    ],
+    "uncertainties": [
+      "Exact spoken dialogue is unavailable due to missing audio transcript",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+    "asset_sha256": "7b7320fd2f14dcc723438f5b8254759cc2cc4be4d7c6f519fd823e148af2f990",
+    "prompt_hash": "73cfb8e580034cfa84962dd7b4612ef4e234176fd3732b034b97dd3d9dfa3335",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      3.754,
+      6.757,
+      7.508,
+      9.843,
+      11.261,
+      12.262,
+      14.973
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "A dramatized group conversation setting where characters discuss messaging and device features.",
+    "closing_frame_summary": "Samsung logo centered on a black screen."
+  }
+}

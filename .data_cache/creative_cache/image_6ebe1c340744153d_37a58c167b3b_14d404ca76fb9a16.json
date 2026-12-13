@@ -1,0 +1,72 @@
+{
+  "cache_key": {
+    "asset_sha256": "6ebe1c340744153d76f7b3c8d9a82fbbe4f24ec6645b6c19e44430104c2c7a24",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "14d404ca76fb9a16e1d72021c6eb9302015d35eb65b048d96c03dc9aed1b276c"
+  },
+  "cached_at": "2026-12-13T11:28:50.162885+00:00",
+  "result": {
+    "asset_id": "ad_26:api-platform-finserv-guide-4126846444292440.jpg",
+    "ad_id": "ad_26",
+    "asset_type": "image",
+    "main_subject": "Platform Engineering for Financial Services guide promotion",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "A faster way to tame API sprawl.",
+    "cta": {
+      "text": "Read the guide",
+      "visible": true,
+      "placement": "bottom left"
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline text: A faster way to tame API sprawl.",
+      "secondary_element": "Guide book cover graphic",
+      "tertiary_element": "CTA button"
+    },
+    "message_clarity": 0.95,
+    "campaign_alignment": 0.9,
+    "visual_quality": 0.95,
+    "strengths": [
+      "Clean and professional layout",
+      "Clear value proposition tailored to financial services",
+      "High contrast typography",
+      "Prominent and clear CTA"
+    ],
+    "weaknesses": [
+      "None notable from a visual design perspective"
+    ],
+    "observations": [
+      "The ad features a distinct orange and white color scheme consistent with Postman's branding.",
+      "The guide mockup includes illustrative icons relevant to banking, security, and APIs."
+    ],
+    "uncertainties": [
+      "None"
+    ],
+    "confidence": 1.0,
+    "ocr_text": [
+      "POSTMAN",
+      "A faster way to tame API sprawl.",
+      "Platform engineering tips for a growing API footprint.",
+      "Platform Engineering for",
+      "Financial Services:",
+      "From API Sprawl to",
+      "Governed by Default",
+      "00o",
+      "Read the guide"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "top left",
+    "offer_visibility": "high",
+    "distractions": [
+      "None"
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+    "asset_sha256": "6ebe1c340744153d76f7b3c8d9a82fbbe4f24ec6645b6c19e44430104c2c7a24",
+    "prompt_hash": "14d404ca76fb9a16e1d72021c6eb9302015d35eb65b048d96c03dc9aed1b276c",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

@@ -1,0 +1,652 @@
+{
+  "schema_version": "1.0.0",
+  "normalization_version": "1.0.0",
+  "updated_at": "2026-12-13T07:33:29.189160+00:00",
+  "files": {
+    "marketing_requests.csv": {
+      "size_bytes": 264084,
+      "mtime_ns": 1797142018679257200,
+      "sha256": "bd60db76ca825e5ef6a67da01a16fa73d169baba00bd3cff5865db974f10e5a4"
+    },
+    "sample_marketing_requests.csv": {
+      "size_bytes": 20306,
+      "mtime_ns": 1797142019031593000,
+      "sha256": "a094dd534a3aac58dacd851c9ab3e5f04766c89a572e1c3ddc6f98d1ce3fa4d5"
+    },
+    "sample_output.csv": {
+      "size_bytes": 204678,
+      "mtime_ns": 1797142019033597100,
+      "sha256": "5b960ed99295102ab2a8cfcbfe37ecf639c28edd82d2d781ffebb94ec52aa93c"
+    },
+    "ads.sqlite": {
+      "size_bytes": 81920,
+      "mtime_ns": 1797142018637368400,
+      "sha256": "1d643d1cacc879c695c28936f6e266aba109cc5faaf305ee978781b0387c9d1a"
+    },
+    "case_scopes.sqlite": {
+      "size_bytes": 217088,
+      "mtime_ns": 1797142018672722400,
+      "sha256": "ccfd591d053aedc31ed8deac245f63cdc1ffe395ec6df1a5864c911c165167c2"
+    },
+    "delivery_report.sqlite": {
+      "size_bytes": 204800,
+      "mtime_ns": 1797142018676258300,
+      "sha256": "74f535b472627766b3ba6e24c1a17a5cf326e30935682937cc2584d9a31c78c1"
+    },
+    "ad_limits.sqlite": {
+      "size_bytes": 184320,
+      "mtime_ns": 1797142018637368400,
+      "sha256": "eac1f09d82df866917ae7a4fd39e9e1f7ec14fd65e8f28cc3034b931868c15e2"
+    },
+    "outcome_reports.sqlite": {
+      "size_bytes": 921600,
+      "mtime_ns": 1797142019027320500,
+      "sha256": "2fed5ee3fcdd6aaaf552dd4575508a0b2e94de55edee7746669274e71341bda0"
+    },
+    "secondary_reports.sqlite": {
+      "size_bytes": 417792,
+      "mtime_ns": 1797142019035341400,
+      "sha256": "da862c65115f33fcae075259ef8ed88999cb7489e0d83e9be8035fd1f4389465"
+    },
+    "ab_tests.sqlite": {
+      "size_bytes": 221184,
+      "mtime_ns": 1797142018637368400,
+      "sha256": "b6710b43a4bdd51d917506df2896c56ee8331ae3c1e54def7d15923df96a1cb9"
+    },
+    "video_segment_metrics.sqlite": {
+      "size_bytes": 106496,
+      "mtime_ns": 1797142019035341400,
+      "sha256": "3c71be2355289c034c7e5116a1d53a9e8c329f794718ecb0b58343cf759806b1"
+    },
+    "campaign_briefs/amazon.md": {
+      "size_bytes": 656,
+      "mtime_ns": 1797142018647580900,
+      "sha256": "05d360b3d8222b3f64a3e7872cc8d9cc795aa127b46879b36a8f96be2a585f0d"
+    },
+    "campaign_briefs/amul.md": {
+      "size_bytes": 657,
+      "mtime_ns": 1797142018647580900,
+      "sha256": "a14e05521cf02ed71c990100dfe157c08eb9fd5647345e155240bef1a3b04137"
+    },
+    "campaign_briefs/apple.md": {
+      "size_bytes": 722,
+      "mtime_ns": 1797142018647580900,
+      "sha256": "4d733b55cde6ac15203d850c657c82db3dca3629e0ed30b12bd791e70715afc2"
+    },
+    "campaign_briefs/att.md": {
+      "size_bytes": 1102,
+      "mtime_ns": 1797142018650505700,
+      "sha256": "d32de9be75bee0ac9acf9eed265d8c6121074b2ef7566b9370e6c3b8ffd7cc08"
+    },
+    "campaign_briefs/barnes-and-noble.md": {
+      "size_bytes": 829,
+      "mtime_ns": 1797142018650505700,
+      "sha256": "db02299a26da24526eeba7fb15d969383d66ab82be56e6bb683c295afb46d246"
+    },
+    "campaign_briefs/bose.md": {
+      "size_bytes": 726,
+      "mtime_ns": 1797142018650505700,
+      "sha256": "c268a0c4d1978ffa9ebcf8e33f9d88e19fdae0601a428f937d56fc3c2b598b0a"
+    },
+    "campaign_briefs/cadbury.md": {
+      "size_bytes": 1076,
+      "mtime_ns": 1797142018650505700,
+      "sha256": "b7681b236b0a682037d25ba2c83d27feb1e648e4a7f793b9596b7e8bbed5272a"
+    },
+    "campaign_briefs/chagee.md": {
+      "size_bytes": 696,
+      "mtime_ns": 1797142018650505700,
+      "sha256": "cff147af40148323da0c06a1954bfefcf1ac98a27e3cfa8b986abeab763ae475"
+    },
+    "campaign_briefs/cursor.md": {
+      "size_bytes": 718,
+      "mtime_ns": 1797142018654113100,
+      "sha256": "c911cf2dd4001220fe43ffecbd600f7a5dca293eeece80bb622ee646b01890bf"
+    },
+    "campaign_briefs/dailyobjects.md": {
+      "size_bytes": 702,
+      "mtime_ns": 1797142018654113100,
+      "sha256": "7c424f81060ed91a7ca5e4ac1d0bef0aab1842cca729ebb587ebc532df664de6"
+    },
+    "campaign_briefs/draftkings.md": {
+      "size_bytes": 688,
+      "mtime_ns": 1797142018654113100,
+      "sha256": "40323af72b8fd918343e18ba89cbe1fafbf59f20b064fbee0a47ecbf7bb6d455"
+    },
+    "campaign_briefs/fanout.md": {
+      "size_bytes": 722,
+      "mtime_ns": 1797142018654113100,
+      "sha256": "bbb886dc1ce0b21c5a6062c362e6e7ba1b02db9ea2d759c93c7f4026d11eccaa"
+    },
+    "campaign_briefs/flipkart.md": {
+      "size_bytes": 674,
+      "mtime_ns": 1797142018656252300,
+      "sha256": "7750970e019af676e4735e8989629e09dfc4967a3a5d38f0c405cfee8b32f9c6"
+    },
+    "campaign_briefs/github.md": {
+      "size_bytes": 773,
+      "mtime_ns": 1797142018656252300,
+      "sha256": "0fd1e3716e4b1989337e1fbffca585ba31b608dc6775e6e600b0285c1c778dd3"
+    },
+    "campaign_briefs/hersheys.md": {
+      "size_bytes": 713,
+      "mtime_ns": 1797142018656252300,
+      "sha256": "a68f5a0bda12cd1dfc7ba835b1c20ab6d93f409de2e837952ed48adaf42b037d"
+    },
+    "campaign_briefs/ikea.md": {
+      "size_bytes": 665,
+      "mtime_ns": 1797142018656252300,
+      "sha256": "e2c5bd7ba5a33c7a538599179248cf0805e7cce4ef5d6abad801d9b4560ed2e3"
+    },
+    "campaign_briefs/jbl.md": {
+      "size_bytes": 641,
+      "mtime_ns": 1797142018656252300,
+      "sha256": "cd588c3d4a38ebd998022ce65d18bb93ea9baf9849c6d62721d975ca63d7f32d"
+    },
+    "campaign_briefs/linkedin.md": {
+      "size_bytes": 699,
+      "mtime_ns": 1797142018656252300,
+      "sha256": "1eea082e911ecb13eba8a74d1355909589a4ea2d6ca3a25b19f44b47cc2abc5e"
+    },
+    "campaign_briefs/lovable.md": {
+      "size_bytes": 679,
+      "mtime_ns": 1797142018656252300,
+      "sha256": "bf6afd6dfbf23ca31140784b490afffb0e83e85cbe12ada9f36dcba70bbcd29b"
+    },
+    "campaign_briefs/nike.md": {
+      "size_bytes": 672,
+      "mtime_ns": 1797142018656252300,
+      "sha256": "44519453fdb6937cffaf9da4df907302c94db712bd446785a5ce50fd2b660793"
+    },
+    "campaign_briefs/nvidia.md": {
+      "size_bytes": 707,
+      "mtime_ns": 1797142018656252300,
+      "sha256": "664681f529e681b11c47ac71a03f8f229adf3bb1f90efefa843727319f8c3dda"
+    },
+    "campaign_briefs/postman.md": {
+      "size_bytes": 1028,
+      "mtime_ns": 1797142018663543800,
+      "sha256": "d9bc59f77fa6e5d60023fd1eb09c134e4eee8c547baf4610366ae65eaa40a881"
+    },
+    "campaign_briefs/puma.md": {
+      "size_bytes": 701,
+      "mtime_ns": 1797142018663543800,
+      "sha256": "b957ed2ae610bca250fae305fc1f454746d95960d5ce22836369b5dd979ea00f"
+    },
+    "campaign_briefs/ramp.md": {
+      "size_bytes": 752,
+      "mtime_ns": 1797142018663543800,
+      "sha256": "c4316051c36947a2a2cb77248c119d7abc247d22685fc4ce7cc5bd084a414226"
+    },
+    "campaign_briefs/red-bull.md": {
+      "size_bytes": 657,
+      "mtime_ns": 1797142018663543800,
+      "sha256": "cd44fb77d5c300debc9d13176ce7c57cc10dabd318fcd4e8dfaef169b1aa9e55"
+    },
+    "campaign_briefs/renault.md": {
+      "size_bytes": 680,
+      "mtime_ns": 1797142018667156400,
+      "sha256": "c0192bb7b23c7d35cec81d9aae1b6e37f293c35894edce875edf1231a89cf689"
+    },
+    "campaign_briefs/samsung.md": {
+      "size_bytes": 768,
+      "mtime_ns": 1797142018667156400,
+      "sha256": "7ccd10922c1f3bad7d4a50a8793603166fc379b2658eabd98be1f3a55f1e83f6"
+    },
+    "campaign_briefs/starbucks.md": {
+      "size_bytes": 1101,
+      "mtime_ns": 1797142018668253800,
+      "sha256": "3108d047b3f5196776d5e8185b3007d41d591e72b18d90da8377fc6d5a7cca71"
+    },
+    "campaign_briefs/stripe.md": {
+      "size_bytes": 711,
+      "mtime_ns": 1797142018669253900,
+      "sha256": "68367224fafeb26e19244b5144d7b38180779cd732b7b152284c2d63b9a646ff"
+    },
+    "campaign_briefs/target.md": {
+      "size_bytes": 925,
+      "mtime_ns": 1797142018669253900,
+      "sha256": "955131903398eb757b752dba613eeda372c37b9082ae1f652e347c9b2ebc5a60"
+    },
+    "media/amazon/grocery-feeding-a-household-1075967455322605.mp4": {
+      "size_bytes": 396607,
+      "mtime_ns": 1797142018686162600,
+      "sha256": "c021e5978c8fe6187f158eaabfed8836b9d3366dcaeb6012b95a94f7592bf8ce"
+    },
+    "media/amazon/grocery-fiber-staples-1651592216504856.mp4": {
+      "size_bytes": 366430,
+      "mtime_ns": 1797142018690497600,
+      "sha256": "8f8286d80b648766fcab7d8ff07627f511356f1cd05ffc18fbbdb550243bf95d"
+    },
+    "media/amul/nashik-scooping-parlour-1931441694681199.jpg": {
+      "size_bytes": 43232,
+      "mtime_ns": 1797142018692505700,
+      "sha256": "2ac05aa5357c7cbc24c51e39e489ca95f87fa4299b39242773f5fce6fa94cf84"
+    },
+    "media/amul/parbhani-parlour-1705825387657865.jpg": {
+      "size_bytes": 60292,
+      "mtime_ns": 1797142018692505700,
+      "sha256": "9c4da10e0beca1b0b9a2e599e97571a2522e463030147905b445d904bdb1e0ec"
+    },
+    "media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg": {
+      "size_bytes": 77247,
+      "mtime_ns": 1797142018695994600,
+      "sha256": "97fc0040e019dde6053f5809e248de1be5fc3563eb7cf8f606527a2af0b54449"
+    },
+    "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg": {
+      "size_bytes": 77587,
+      "mtime_ns": 1797142018698727500,
+      "sha256": "d871dc58520cee09a5db94284bd8bab01f98e8884a62142641932dc3b0bfca68"
+    },
+    "media/apple/android-trade-in-1059952120380116.jpg": {
+      "size_bytes": 15238,
+      "mtime_ns": 1797142018698727500,
+      "sha256": "f0e7995f3fa212d1dbe2885fc8222d190445a6b52516460651399e0acfb32705"
+    },
+    "media/apple/iphone-trade-in-1446205074020714.jpg": {
+      "size_bytes": 15217,
+      "mtime_ns": 1797142018703471100,
+      "sha256": "dfa18a3ed786bd348178ee9d297675d1d49fd56f2c39fdc5e79dc8c2d9e87291"
+    },
+    "media/att/bring-your-phone-still-1448495016928983.jpg": {
+      "size_bytes": 31201,
+      "mtime_ns": 1797142018703471100,
+      "sha256": "c98aa2ebd9fec44106ddb0b71b151e803eb2f856af7aac38ce7a1b1c6343baea"
+    },
+    "media/att/bring-your-phone-video-1001434886017838.mp4": {
+      "size_bytes": 224529,
+      "mtime_ns": 1797142018708840200,
+      "sha256": "ec49adf55a0bb8fd3909f1a644a63b9ef5e7ff88ba9f06535c49ca80f28147a0"
+    },
+    "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4": {
+      "size_bytes": 953376,
+      "mtime_ns": 1797142018721879300,
+      "sha256": "24dcb1dc7c3a13ee9bc232efc0e5181a6590c9436124182ac2cc628a6a5a3317"
+    },
+    "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4": {
+      "size_bytes": 523062,
+      "mtime_ns": 1797142018722374300,
+      "sha256": "ec83bda8a98502fabaaee871c05d1130a55c3dd1cadb47668f8a8b4f521ff1b3"
+    },
+    "media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg": {
+      "size_bytes": 43953,
+      "mtime_ns": 1797142018729205600,
+      "sha256": "10b79cc11851e39309cf8db67df3abeb926e9064dc9c4115307782921ade4d91"
+    },
+    "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4": {
+      "size_bytes": 509367,
+      "mtime_ns": 1797142018735150700,
+      "sha256": "8cb7d7203b3bbdac35a47a4a9ddc0f239b4279b04f3c8df212de08aea75f4108"
+    },
+    "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg": {
+      "size_bytes": 40986,
+      "mtime_ns": 1797142018737528500,
+      "sha256": "f0a4bc247d0af219b41aa76311d3e308f0666a8fb0b948a66885bd867a777cd6"
+    },
+    "media/cadbury/secret-santa-jeff-15s-1869056634436699.mp4": {
+      "size_bytes": 429478,
+      "mtime_ns": 1797142018742029300,
+      "sha256": "12af1ba85ebe371b4356165a317805f5e7af113a23e1a01d10037cc26efc2a16"
+    },
+    "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4": {
+      "size_bytes": 189048,
+      "mtime_ns": 1797142018742029300,
+      "sha256": "e47e8774b9d1cbdabbbac1aae158265b39e4bcfcf1b9834c13ca4d5617160b8f"
+    },
+    "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4": {
+      "size_bytes": 200522,
+      "mtime_ns": 1797142018748480700,
+      "sha256": "0f208dc3891e03ea92f3716ff3e1435044383fc7f8a93c04929cf004a8ba8824"
+    },
+    "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg": {
+      "size_bytes": 34507,
+      "mtime_ns": 1797142018750551700,
+      "sha256": "951577ec4a09c80896815c7ecc31426eec6dad24ec2edc789a2f4c88dbdb4578"
+    },
+    "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg": {
+      "size_bytes": 35060,
+      "mtime_ns": 1797142018752554300,
+      "sha256": "bc48b62056e162a1f0544210309bbb1f4ee10de0aa98268d96493ab2a8e10dac"
+    },
+    "media/chagee/tiramisu-teas-1-1714832280077078-03.jpg": {
+      "size_bytes": 37917,
+      "mtime_ns": 1797142018753555700,
+      "sha256": "d62dd3a0d7a83e5c4386a8aa57b28d848fc784f9b945acee81fc02c7a673e5db"
+    },
+    "media/chagee/tiramisu-teas-2-1891550318706123-01.jpg": {
+      "size_bytes": 34507,
+      "mtime_ns": 1797142018754554200,
+      "sha256": "951577ec4a09c80896815c7ecc31426eec6dad24ec2edc789a2f4c88dbdb4578"
+    },
+    "media/chagee/tiramisu-teas-2-1891550318706123-02.jpg": {
+      "size_bytes": 35060,
+      "mtime_ns": 1797142018755554200,
+      "sha256": "bc48b62056e162a1f0544210309bbb1f4ee10de0aa98268d96493ab2a8e10dac"
+    },
+    "media/chagee/tiramisu-teas-2-1891550318706123-03.jpg": {
+      "size_bytes": 37917,
+      "mtime_ns": 1797142018757417900,
+      "sha256": "d62dd3a0d7a83e5c4386a8aa57b28d848fc784f9b945acee81fc02c7a673e5db"
+    },
+    "media/cursor/demo-first-review-1533986461599660.mp4": {
+      "size_bytes": 464381,
+      "mtime_ns": 1797142018763851200,
+      "sha256": "10992cfb1827925cf34289d6e01a79e6822657451ac396ec366e75e441a21367"
+    },
+    "media/cursor/review-agent-work-faster-1594766782215046.mp4": {
+      "size_bytes": 705324,
+      "mtime_ns": 1797142018770612900,
+      "sha256": "a450e4b6986e41abbc189f42bc1f6349a63299963027c97182cbab11582fe971"
+    },
+    "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4": {
+      "size_bytes": 1734667,
+      "mtime_ns": 1797142018793159900,
+      "sha256": "0bb5980ebb8ecd6ab90d6a18b0fa9778d97421cef638836192f6cf65fda084e6"
+    },
+    "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg": {
+      "size_bytes": 26259,
+      "mtime_ns": 1797142018793159900,
+      "sha256": "84641d7970479c13e695d05abef4b0bb6d8c64a00998f6b15059df7952253009"
+    },
+    "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg": {
+      "size_bytes": 25499,
+      "mtime_ns": 1797142018796363800,
+      "sha256": "0d227245fcc86225e28241b211894a9f5a5676819dad57b005e7756cc2893983"
+    },
+    "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg": {
+      "size_bytes": 24195,
+      "mtime_ns": 1797142018796363800,
+      "sha256": "05e4be2f1dbec68878f5411224639ada6a65303067f853fdf3c183b93ec07953"
+    },
+    "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg": {
+      "size_bytes": 26224,
+      "mtime_ns": 1797142018800160700,
+      "sha256": "f5ee817aff5b5f85ed1ec9e50216cd99e9d1e5ef70a92f80224cd283325d1f22"
+    },
+    "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg": {
+      "size_bytes": 26504,
+      "mtime_ns": 1797142018801159000,
+      "sha256": "9414d653e524076b956c1c3d8d7ae76eb603e9555f6ec33fefab3b640895a415"
+    },
+    "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg": {
+      "size_bytes": 19445,
+      "mtime_ns": 1797142018802162000,
+      "sha256": "884ef45ff76ae0fbcfbc14214a35d04346f57c4d3525d8c43cc3f8cf1177f47f"
+    },
+    "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg": {
+      "size_bytes": 21824,
+      "mtime_ns": 1797142018803157300,
+      "sha256": "7999716b2a3f99e5164a14b123ecd51f92bcbd6ee43fb1a3d0a50b5bf7928cb3"
+    },
+    "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg": {
+      "size_bytes": 20382,
+      "mtime_ns": 1797142018804157500,
+      "sha256": "ed3d55f6e5c9ea4656bbd0a4962a2d7398817a4ec9e5b9f5407b3eb97405ef52"
+    },
+    "media/draftkings/battle-royale-app-1697032385453118.jpg": {
+      "size_bytes": 28951,
+      "mtime_ns": 1797142018805726200,
+      "sha256": "e800580c8f71544240a20d229a49fc1e23c3746bc4bad96c4450549f72e0906f"
+    },
+    "media/draftkings/football-season-app-1321092556798997.jpg": {
+      "size_bytes": 27870,
+      "mtime_ns": 1797142018807262500,
+      "sha256": "93190b1a7435793a009ea549e5861dd38d7b35e0797f9ff82e76d9b57576cbd1"
+    },
+    "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg": {
+      "size_bytes": 183713,
+      "mtime_ns": 1797142018810262300,
+      "sha256": "83c6a6d2a9d4afcc1fc16e1727ed7c1b2d18167623720097c9c91e581af98d2f"
+    },
+    "media/flipkart/apparel-first-order-2747340085716616.jpg": {
+      "size_bytes": 15465,
+      "mtime_ns": 1797142018811262600,
+      "sha256": "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46"
+    },
+    "media/flipkart/pet-accessory-first-order-4829636330599991.jpg": {
+      "size_bytes": 26143,
+      "mtime_ns": 1797142018812714200,
+      "sha256": "5323eb9286a0ab649c8d3d11720c318541ad16b6c48bbf77cf75e57dad464807"
+    },
+    "media/ford-pro-uk/e-transit-custom-grant-1446723580690528.jpg": {
+      "size_bytes": 54739,
+      "mtime_ns": 1797142018812714200,
+      "sha256": "80d3f98ee75ce4d4fa4b71cf8deee248966c7fd0279ff36cbbb6a1424ac9dcde"
+    },
+    "media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg": {
+      "size_bytes": 25198,
+      "mtime_ns": 1797142018812714200,
+      "sha256": "a2c0f2e9db3a343a229702acd63eec41c26b1064ea705d48218886d8cbf7944f"
+    },
+    "media/github/automate-release-notes-1123269653856922.mp4": {
+      "size_bytes": 206824,
+      "mtime_ns": 1797142018812714200,
+      "sha256": "5e0c05a82654b7e849ee608daa722e14d84a08e5d118cfaf3e4f3580008ce6d0"
+    },
+    "media/github/one-patch-every-repo-1029248403561261.mp4": {
+      "size_bytes": 369800,
+      "mtime_ns": 1797142018824443800,
+      "sha256": "675195c2cee0da7203f326f271a0c349f4ca1180d344e294f5f83c8ba9a2c58b"
+    },
+    "media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg": {
+      "size_bytes": 159145,
+      "mtime_ns": 1797142018827913600,
+      "sha256": "c2fac568b18be67d284b1f300305940ec01b44f6c8aca29526007bf164430411"
+    },
+    "media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg": {
+      "size_bytes": 21573,
+      "mtime_ns": 1797142018827913600,
+      "sha256": "f31d59750c2a81ecd72adf8eeb96e7d20540c0842b98a027084a6bec569dcfc7"
+    },
+    "media/hersheys/creme-bars-15s-1419606686685883.mp4": {
+      "size_bytes": 776461,
+      "mtime_ns": 1797142018836491500,
+      "sha256": "116610e31f2f5d22c3b6e6781e068460926638439a6e620c106fab9414bb4299"
+    },
+    "media/hersheys/creme-bars-6s-1071196952278470.mp4": {
+      "size_bytes": 380378,
+      "mtime_ns": 1797142018839876900,
+      "sha256": "c73eeb90b9393caca7372697777019d19b84211e37c38349ddc7308bb369f92f"
+    },
+    "media/ikea/free-kit-family-context-1336231831609815.jpg": {
+      "size_bytes": 26369,
+      "mtime_ns": 1797142018842009900,
+      "sha256": "18910fcb79c79eca313bab5e580bede1938df2591dd472538624b541a3bcfc86"
+    },
+    "media/ikea/wall-anchoring-dresser-1642332730796213.jpg": {
+      "size_bytes": 26081,
+      "mtime_ns": 1797142018843018300,
+      "sha256": "a925d723be15e7bac58cd50eb04752cc723566b143d35be4b5ef65165f2a620d"
+    },
+    "media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg": {
+      "size_bytes": 26081,
+      "mtime_ns": 1797142018844017600,
+      "sha256": "a925d723be15e7bac58cd50eb04752cc723566b143d35be4b5ef65165f2a620d"
+    },
+    "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg": {
+      "size_bytes": 23759,
+      "mtime_ns": 1797142018846017400,
+      "sha256": "555558fb98409d134305b82e0a97e9c6b32d1a08da4d2c454493972ef3d4e929"
+    },
+    "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4": {
+      "size_bytes": 2994973,
+      "mtime_ns": 1797142018866809800,
+      "sha256": "4b736c58689f025cc7bbd5288845167dfdccc734f601bd87d1fef7f49fd187a6"
+    },
+    "media/jbl/soundgear-sisters-training-1022795287549995.mp4": {
+      "size_bytes": 3775385,
+      "mtime_ns": 1797142018894564100,
+      "sha256": "091501a2a5173d7235facd65a23b7415700d96cecfc9ac07d485c5f61906bca5"
+    },
+    "media/lindt/christmas-gifts-delivered-1155160400293009.jpg": {
+      "size_bytes": 51600,
+      "mtime_ns": 1797142018896073700,
+      "sha256": "a7f489037b04d0d37a31522f3389085f535b1490e7f547ff6242e343a4e43279"
+    },
+    "media/linkedin/designed-to-work-1117316390974202.jpg": {
+      "size_bytes": 31184,
+      "mtime_ns": 1797142018898863500,
+      "sha256": "a2487de8a1e335f3be547e45f1481804f8bc7f77a7b70be5c4aa6a3ab4f9a376"
+    },
+    "media/linkedin/views-without-conversions-1132163459198338.jpg": {
+      "size_bytes": 30936,
+      "mtime_ns": 1797142018898863500,
+      "sha256": "92e01a8abb7320e4d6b83290a9a3ab34dc833a8659e0e5aa9bd7739dde492268"
+    },
+    "media/lovable/tools-that-fit-15s-2671352843267916.mp4": {
+      "size_bytes": 253247,
+      "mtime_ns": 1797142018902876200,
+      "sha256": "a92f1ba9e1a3db4ebc15e0053fc2cae7af5c3bc5e84a3b3cedd7a7efaa7ef669"
+    },
+    "media/lovable/tools-that-fit-35s-1553684446562893.mp4": {
+      "size_bytes": 1507262,
+      "mtime_ns": 1797142018915416200,
+      "sha256": "4d4ffa953653f0c338b81774ad1360b25f5186e9999007dd8874d0af227369c2"
+    },
+    "media/meesho/first-order-offer-953573607005202.jpg": {
+      "size_bytes": 22965,
+      "mtime_ns": 1797142018922968700,
+      "sha256": "2145ea5529d66cbf3c6d379bce3a999bf2058770bc6fcc5f65af4a89907e27b4"
+    },
+    "media/meesho/returning-shopper-offer-1452758810354364.jpg": {
+      "size_bytes": 21278,
+      "mtime_ns": 1797142018924304800,
+      "sha256": "f21501e9763fb79e3b19fd88fe0ca703b52cf007172433f9d3d14953a656a36c"
+    },
+    "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg": {
+      "size_bytes": 27962,
+      "mtime_ns": 1797142018926431100,
+      "sha256": "713748e3c48917125058f67d6c095d058d8f9be80f7a2190f2f5b30c7dacbbc5"
+    },
+    "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg": {
+      "size_bytes": 20313,
+      "mtime_ns": 1797142018927441500,
+      "sha256": "c1a24b1e5c84ac351dd72523cd33c556bc1c53755c5777cd244c6b90b0cf2643"
+    },
+    "media/nike/air-monarch-work-3422506447952881.jpg": {
+      "size_bytes": 17124,
+      "mtime_ns": 1797142018928446000,
+      "sha256": "5b6f431ec2dc8feee49f76090b09d0d652b156dadb906102678a76a5aebbaf4b"
+    },
+    "media/nvidia/ai-factory-build-1713723466935127.jpg": {
+      "size_bytes": 49800,
+      "mtime_ns": 1797142018930878800,
+      "sha256": "4dca61a27eee7e046b4b507105a08c7e6799be52fab2d8199526250cea228891"
+    },
+    "media/nvidia/ai-factory-roi-1124811817134233.jpg": {
+      "size_bytes": 56290,
+      "mtime_ns": 1797142018932081500,
+      "sha256": "6caf158879b1636c06a7a09665b487bc46880665ec43348208c4edf8c6ed411b"
+    },
+    "media/postman/api-platform-finserv-guide-4126846444292440.jpg": {
+      "size_bytes": 42200,
+      "mtime_ns": 1797142018934569200,
+      "sha256": "6ebe1c340744153d76f7b3c8d9a82fbbe4f24ec6645b6c19e44430104c2c7a24"
+    },
+    "media/postman/api-platform-guide-908447204974668.jpg": {
+      "size_bytes": 41351,
+      "mtime_ns": 1797142018936643800,
+      "sha256": "662b7620fa7162aa9448c4ef9bd165ee6b99edd7f7bae5715f85ce963925a6dc"
+    },
+    "media/puma/app-early-access-1829335934289583.jpg": {
+      "size_bytes": 28906,
+      "mtime_ns": 1797142018938079200,
+      "sha256": "c926cfa439764c5913253a374d8002cf8c819f0d08738139107c6aabb9858c55"
+    },
+    "media/puma/app-exclusive-drops-1080446293931056.jpg": {
+      "size_bytes": 21194,
+      "mtime_ns": 1797142018938563200,
+      "sha256": "b277ccf313c8c81b782781f03ace008b55ac56a9fc0bdd637f546ffddf7272ef"
+    },
+    "media/ramp/ai-cost-ownership-2699190287187759.jpg": {
+      "size_bytes": 22547,
+      "mtime_ns": 1797142018938563200,
+      "sha256": "f8e86ffa7faf2ddccf268ec497521a7b6d40e9245ce1b2f4d88befaac126c79d"
+    },
+    "media/ramp/ai-spend-visibility-29895819873336825.jpg": {
+      "size_bytes": 23492,
+      "mtime_ns": 1797142018941913300,
+      "sha256": "a4d3551494c54f0db28d09441429f55cd8dd47d4da786a878d9c89125c7fbd53"
+    },
+    "media/red-bull/festive-plans-1-1141689365129194.mp4": {
+      "size_bytes": 646494,
+      "mtime_ns": 1797142018950214200,
+      "sha256": "46610e58607f57a96862153b7f4da939d22b9127288c64ecdc7800546e414e4d"
+    },
+    "media/red-bull/festive-plans-2-4732549503647523.mp4": {
+      "size_bytes": 523867,
+      "mtime_ns": 1797142018956964900,
+      "sha256": "839b3cad17a961f1a5c10ff2384af13cab0d05c8695c50530e16f360e20b1690"
+    },
+    "media/renault/discover-kangoo-28046608111677272.jpg": {
+      "size_bytes": 14596,
+      "mtime_ns": 1797142018959335900,
+      "sha256": "fe24acda3831e505153c723d89e9e56fa6adddc9e090254ba65a2d2d8404466b"
+    },
+    "media/renault/kangoo-electric-test-drive-958576530566999.jpg": {
+      "size_bytes": 23901,
+      "mtime_ns": 1797142018960710200,
+      "sha256": "5f5dc21e8c6925dad8cd04a84ce4e2d41fc129476507396210f61b27bc8a14ae"
+    },
+    "media/samsung/fold8-keep-group-chats-1127073049896464.mp4": {
+      "size_bytes": 371425,
+      "mtime_ns": 1797142018967059400,
+      "sha256": "7b7320fd2f14dcc723438f5b8254759cc2cc4be4d7c6f519fd823e148af2f990"
+    },
+    "media/samsung/fold8-quick-share-2640137879781161.mp4": {
+      "size_bytes": 397702,
+      "mtime_ns": 1797142018974470400,
+      "sha256": "54c9fbf06c627531fa7a4b52a754c8ad416efc8b4ed2190eb8fdc20a3f2db9da"
+    },
+    "media/square/merchant-payment-setup-1430259711995845.jpg": {
+      "size_bytes": 25428,
+      "mtime_ns": 1797142018977240900,
+      "sha256": "5ce51d7044dae70954f7043921ce3a854ea48aa4053c3a5a9d62b6a400413bdc"
+    },
+    "media/square/stored-card-invoice-workflow-1035355455972728.jpg": {
+      "size_bytes": 34345,
+      "mtime_ns": 1797142018978788600,
+      "sha256": "0c838cfe50bb1b91dac4d6ae4e04742eea47e40449b3be613cec1e03a90a22b6"
+    },
+    "media/starbucks/payment-and-rewards-1154833236943632.mp4": {
+      "size_bytes": 227914,
+      "mtime_ns": 1797142018983645300,
+      "sha256": "869e6a69e8571ad6eb748102ef91bf9dced9531971b6b808edfc743379d7406a"
+    },
+    "media/starbucks/scheduled-pickup-1094349916323568.mp4": {
+      "size_bytes": 259367,
+      "mtime_ns": 1797142018988726500,
+      "sha256": "08d02f11cb52ac9dce6da9fce9ba23812b932fb6633b96cbd634d91009188d23"
+    },
+    "media/stripe/get-paid-without-code-956203527035969.mp4": {
+      "size_bytes": 456849,
+      "mtime_ns": 1797142018995783800,
+      "sha256": "4d89c7306b0ab1fcb8847b9d7f18fb6b16f530e39adfe587e215def6095a5378"
+    },
+    "media/stripe/share-a-payment-link-1683921193299585.mp4": {
+      "size_bytes": 1441001,
+      "mtime_ns": 1797142019013714800,
+      "sha256": "9ca1992e45a042047f27da99b46e4973bcd38536222882194b446ad2dce296df"
+    },
+    "media/target/airpods-max-product-still-1136690552479592.jpg": {
+      "size_bytes": 12123,
+      "mtime_ns": 1797142019015834300,
+      "sha256": "878f16afcef82c3dd2fd85f6b7746b0a410f691d714c8952da2b36ae4c7458c2"
+    },
+    "media/target/airpods-max-sound-waves-3648227128660176.jpg": {
+      "size_bytes": 11723,
+      "mtime_ns": 1797142019017444400,
+      "sha256": "a2df500572ea8c0ce9c336acfbc6d9ef93f4d2ad3a80897f7fb1cb822d1217c3"
+    },
+    "media/target/apple-holiday-assortment-1332346628909092.jpg": {
+      "size_bytes": 18440,
+      "mtime_ns": 1797142019017956700,
+      "sha256": "9cbb12cb2f6e639f51b6b21e70e61bf560bd34804bf26165ff4c13316f29eca5"
+    },
+    "media/target/apple-watch-series-12-1413050974101019.jpg": {
+      "size_bytes": 21990,
+      "mtime_ns": 1797142019018965800,
+      "sha256": "ed212e2f50c41f0e578bb2216f518f11baaf5faa44a54157422d616297410221"
+    }
+  }
+}

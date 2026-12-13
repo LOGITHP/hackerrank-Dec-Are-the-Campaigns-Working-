@@ -1,0 +1,124 @@
+{
+  "cache_key": {
+    "asset_sha256": "a450e4b6986e41abbc189f42bc1f6349a63299963027c97182cbab11582fe971",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "27602773ed41efb1a248ed16356fee79a5dbc9df0fec1c6a0da086c045ea7928"
+  },
+  "cached_at": "2026-12-13T12:09:38.105611+00:00",
+  "result": {
+    "asset_id": "ad_135:review-agent-work-faster-1594766782215046.mp4",
+    "ad_id": "ad_135",
+    "asset_type": "video",
+    "duration_seconds": 27.861,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 7.007,
+        "scene": "A man in a green sweater talking indoors with a framed picture and chalkboard in the background.",
+        "visual_description": "Medium shot of a man talking sitting at a wooden table.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 7.007,
+        "end_seconds": 13.889,
+        "scene": "Close up of a different man speaking directly to the camera.",
+        "visual_description": "Close-up portrait shot of a man speaking.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 13.889,
+        "end_seconds": 17.017,
+        "scene": "Man sitting behind a laptop computer talking.",
+        "visual_description": "Medium shot of a man seated at a table with an Apple laptop in front of him.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 17.017,
+        "end_seconds": 20.395,
+        "scene": "Close up shot of the man speaking intensely.",
+        "visual_description": "Tight close-up shot of the man talking.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 20.395,
+        "end_seconds": 21.522,
+        "scene": "Close up shot of the man gesturing and talking.",
+        "visual_description": "Close-up shot of the man speaking with hand gestures.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 21.522,
+        "end_seconds": 24.9,
+        "scene": "Man turning his head while sitting at the laptop.",
+        "visual_description": "Medium shot of the man at the table turning his head sideways.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 24.9,
+        "end_seconds": 27.819,
+        "scene": "White screen showing the Cursor logo icon.",
+        "visual_description": "Minimalist white background displaying a black 3D cube logo icon.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 27.819,
+        "end_seconds": 27.861,
+        "scene": "End card displaying the full brand name and logo.",
+        "visual_description": "White background with the black cube logo and the text 'CURSOR' next to it.",
+        "text_overlay": "CURSOR",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.4,
+    "message_clarity": 0.5,
+    "product_visibility": 0.6,
+    "cta_visibility": 0.3,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.5,
+    "creative_strengths": [
+      "Clean visual presentation with professional lighting",
+      "Clear end branding displaying the product logo"
+    ],
+    "creative_weaknesses": [
+      "Audio transcript is unavailable making spoken messaging impossible to analyze",
+      "Lack of clear Call-to-Action or explicit text instructions for developers",
+      "No visible product demonstration or code editor interface shown during the main scenes"
+    ],
+    "confidence": 0.8,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "CURSOR"
+    ],
+    "uncertainties": [
+      "Audio transcript was unavailable, relying entirely on visual keyframes and OCR",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "asset_sha256": "a450e4b6986e41abbc189f42bc1f6349a63299963027c97182cbab11582fe971",
+    "prompt_hash": "27602773ed41efb1a248ed16356fee79a5dbc9df0fec1c6a0da086c045ea7928",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      7.007,
+      13.889,
+      17.017,
+      20.395,
+      21.522,
+      24.9,
+      27.819
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "A man talking directly to the viewer in a casual indoor setting",
+    "closing_frame_summary": "The Cursor brand logo and name appear centered on a clean white background."
+  }
+}

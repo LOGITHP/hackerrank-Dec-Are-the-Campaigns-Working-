@@ -1,0 +1,100 @@
+{
+  "cache_key": {
+    "asset_sha256": "c021e5978c8fe6187f158eaabfed8836b9d3366dcaeb6012b95a94f7592bf8ce",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "fe0912b8673045aea5d0e8fa607bc1609c96d4d9381baa891f72797324a6ed79"
+  },
+  "cached_at": "2026-12-13T13:28:59.122064+00:00",
+  "result": {
+    "asset_id": "ad_83:grocery-feeding-a-household-1075967455322605.mp4",
+    "ad_id": "ad_83",
+    "asset_type": "video",
+    "duration_seconds": 15.015,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 2.669,
+        "scene": "Front porch delivery",
+        "visual_description": "A woman exits a house front door toward three Amazon Grocery paper bags on the porch.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 2.669,
+        "end_seconds": 5.339,
+        "scene": "Mobile app showcase",
+        "visual_description": "A close-up hand holding a smartphone displaying the Amazon app with fresh groceries and pricing.",
+        "text_overlay": "Low prices, everyday.",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 5.339,
+        "end_seconds": 11.178,
+        "scene": "Family kitchen preparation",
+        "visual_description": "A woman and two young girls in sports jerseys preparing food and sandwiches around a kitchen table laden with fresh fruits and vegetables.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 11.178,
+        "end_seconds": 15.015,
+        "scene": "Product packshot closing",
+        "visual_description": "An Amazon Grocery paper bag filled with fresh produce (carrots, tomatoes, greens, bread) sitting on a wooden table indoors.",
+        "text_overlay": "Spend less. Smile more.",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.7,
+    "message_clarity": 0.9,
+    "product_visibility": 0.9,
+    "cta_visibility": 0.6,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.85,
+    "creative_strengths": [
+      "Clear branding with prominent Amazon Grocery bags and app interface",
+      "Relatable domestic scenario highlighting fresh food preparation",
+      "Strong closing tagline reinforcing value proposition"
+    ],
+    "creative_weaknesses": [
+      "Lack of explicit spoken transcript or direct verbal call to action",
+      "No distinct clickable button or URL call to action in final frame"
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "g",
+      "an",
+      "amazon",
+      "nazon",
+      "ocery",
+      "grocery",
+      "4",
+      "Spend less.",
+      "Smile more."
+    ],
+    "uncertainties": [
+      "Audio transcript was unavailable, limiting analysis of exact spoken messaging synchronization",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+    "asset_sha256": "c021e5978c8fe6187f158eaabfed8836b9d3366dcaeb6012b95a94f7592bf8ce",
+    "prompt_hash": "fe0912b8673045aea5d0e8fa607bc1609c96d4d9381baa891f72797324a6ed79",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      2.669,
+      3.754,
+      5.339,
+      7.508,
+      11.178,
+      11.845,
+      14.973
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "Woman walking out of her front door to discover delivered Amazon Grocery bags.",
+    "closing_frame_summary": "An Amazon Grocery paper bag overflowing with fresh produce and bread on a table, accompanied by the text 'Spend less. Smile more.'"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "cache_key": {
+    "asset_sha256": "05e4be2f1dbec68878f5411224639ada6a65303067f853fdf3c183b93ec07953",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "32d4c2e1e473fe116f256a90f1a3ea44393997835e9b23281cad254d636f8d1a"
+  },
+  "cached_at": "2026-12-13T13:24:02.385485+00:00",
+  "result": {
+    "asset_id": "ad_33:stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+    "ad_id": "ad_33",
+    "asset_type": "image",
+    "main_subject": "A woman holding a maroon smartphone case in a lifestyle setting",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The maroon smartphone case held in the center",
+      "secondary_element": "The person holding the phone and wearing a black blazer",
+      "tertiary_element": "The background and overall lighting"
+    },
+    "message_clarity": 0.8,
+    "campaign_alignment": 0.5,
+    "visual_quality": 0.9,
+    "strengths": [
+      "High-quality lifestyle photography",
+      "Clear visibility of the product color and texture",
+      "Professional styling and lighting"
+    ],
+    "weaknesses": [
+      "No headline, text, or call to action present",
+      "Brand logo is extremely subtle and hard to read"
+    ],
+    "observations": [
+      "The person is dressed professionally in a black blazer and dark trousers",
+      "The phone case is a matching dark red/maroon shade",
+      "Small monogram text 'DX' is visible on the lower corner of the phone case"
+    ],
+    "uncertainties": [
+      "Exact brand name corresponding to the 'DX' monogram is ambiguous without external context"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "DX"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Lower corner of the phone case",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+    "asset_sha256": "05e4be2f1dbec68878f5411224639ada6a65303067f853fdf3c183b93ec07953",
+    "prompt_hash": "32d4c2e1e473fe116f256a90f1a3ea44393997835e9b23281cad254d636f8d1a",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

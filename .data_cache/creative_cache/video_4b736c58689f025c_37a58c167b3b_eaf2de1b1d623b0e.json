@@ -1,0 +1,120 @@
+{
+  "cache_key": {
+    "asset_sha256": "4b736c58689f025cc7bbd5288845167dfdccc734f601bd87d1fef7f49fd187a6",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "eaf2de1b1d623b0e6176fbdd520fb221f4063603a08e39230bf7b33a3e89acff"
+  },
+  "cached_at": "2026-12-13T13:48:19.429579+00:00",
+  "result": {
+    "asset_id": "ad_117:soundgear-sisters-getaway-1148597707925628.mp4",
+    "ad_id": "ad_117",
+    "asset_type": "video",
+    "duration_seconds": 43.067,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 10.733,
+        "scene": "Airport arrival/greeting",
+        "visual_description": "A woman walks through an airport terminal, then greets her sister with a hug.",
+        "text_overlay": "I have a yes sister",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 10.733,
+        "end_seconds": 13.3,
+        "scene": "Outdoor running",
+        "visual_description": "Two women running outdoors, one wearing JBL Soundgear Clips.",
+        "text_overlay": "like we both needed",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 13.3,
+        "end_seconds": 21.467,
+        "scene": "Nighttime event/concert",
+        "visual_description": "The women are at a nighttime event with bright lights, dancing and interacting.",
+        "text_overlay": "SSSU",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 21.467,
+        "end_seconds": 25.2,
+        "scene": "Digital interface/phone screen",
+        "visual_description": "A phone screen showing a photo of the two women at the event with fireworks in the background.",
+        "text_overlay": "ITOP",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 25.2,
+        "end_seconds": 32.2,
+        "scene": "Nighttime event/crowd",
+        "visual_description": "Close-up of one woman dancing at the event, wearing the JBL Soundgear Clips.",
+        "text_overlay": "like we both needed",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 32.2,
+        "end_seconds": 39.667,
+        "scene": "Outdoor activity",
+        "visual_description": "One woman running/walking outdoors, clearly showing the JBL Soundgear Clips on her ears.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 39.667,
+        "end_seconds": 43.033,
+        "scene": "Airport/Travel",
+        "visual_description": "A woman with luggage at an airport terminal.",
+        "text_overlay": null,
+        "brand_visible": false
+      }
+    ],
+    "hook_strength": 0.6,
+    "message_clarity": 0.5,
+    "product_visibility": 0.7,
+    "cta_visibility": 0.0,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.4,
+    "creative_strengths": [
+      "Authentic, user-generated content style",
+      "Clear demonstration of product usage in active scenarios"
+    ],
+    "creative_weaknesses": [
+      "Lack of clear call-to-action",
+      "Disjointed narrative flow",
+      "Text overlays are cryptic and do not clearly communicate product benefits"
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "SSSU",
+      "like we both needed",
+      "ITOP",
+      "I",
+      "have a yes sister"
+    ],
+    "uncertainties": [
+      "Audio transcript is unavailable, which limits understanding of the narrative context",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+    "asset_sha256": "4b736c58689f025cc7bbd5288845167dfdccc734f601bd87d1fef7f49fd187a6",
+    "prompt_hash": "eaf2de1b1d623b0e6176fbdd520fb221f4063603a08e39230bf7b33a3e89acff",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      10.733,
+      13.3,
+      21.467,
+      25.2,
+      32.2,
+      39.667,
+      43.033
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "The video opens with a personal, relatable moment of sisters reuniting at an airport.",
+    "closing_frame_summary": "The video ends with a shot of a woman at an airport terminal, lacking a clear brand or product sign-off."
+  }
+}

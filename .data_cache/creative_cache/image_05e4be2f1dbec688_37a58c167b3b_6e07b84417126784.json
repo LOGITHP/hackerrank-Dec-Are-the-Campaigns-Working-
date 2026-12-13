@@ -1,0 +1,63 @@
+{
+  "cache_key": {
+    "asset_sha256": "05e4be2f1dbec68878f5411224639ada6a65303067f853fdf3c183b93ec07953",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "6e07b84417126784d4151cdae81b02bbe76b260eb94c187b9e7db8a692a28aaa"
+  },
+  "cached_at": "2026-12-13T14:32:42.296892+00:00",
+  "result": {
+    "asset_id": "ad_33:stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+    "ad_id": "ad_33",
+    "asset_type": "image",
+    "main_subject": "A person holding a maroon leatherette phone case in their hands",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Maroon phone case held in hands",
+      "secondary_element": "Person's face and upper body in black blazer",
+      "tertiary_element": "Watch on wrist"
+    },
+    "message_clarity": 0.5,
+    "campaign_alignment": 0.6,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clean, professional aesthetic",
+      "Clear product visibility showcasing fit and finish",
+      "Natural lifestyle integration"
+    ],
+    "weaknesses": [
+      "No headline or textual information",
+      "No clear call-to-action"
+    ],
+    "observations": [
+      "The image shows a person holding a maroon phone case with a distinctive camera cutout and circular design elements.",
+      "A small brand logo 'DX' is visible on the lower back of the phone case.",
+      "The person is wearing professional attire (black blazer over a dark top)."
+    ],
+    "uncertainties": [
+      "Exact brand identity beyond the 'DX' monogram is not fully spelled out in text"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "DX"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Lower back of the phone case",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+    "asset_sha256": "05e4be2f1dbec68878f5411224639ada6a65303067f853fdf3c183b93ec07953",
+    "prompt_hash": "6e07b84417126784d4151cdae81b02bbe76b260eb94c187b9e7db8a692a28aaa",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

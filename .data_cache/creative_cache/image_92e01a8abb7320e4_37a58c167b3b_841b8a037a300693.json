@@ -1,0 +1,67 @@
+{
+  "cache_key": {
+    "asset_sha256": "92e01a8abb7320e4d6b83290a9a3ab34dc833a8659e0e5aa9bd7739dde492268",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "841b8a037a300693c86b488663a5dd58e71a10bab80addd6816344ba66b08866"
+  },
+  "cached_at": "2026-12-13T14:07:03.826873+00:00",
+  "result": {
+    "asset_id": "ad_132:views-without-conversions-1132163459198338.jpg",
+    "ad_id": "ad_132",
+    "asset_type": "image",
+    "main_subject": "A woman in a rust-colored sweater standing in an office setting, looking upward with a thoughtful expression, with steam rising from a coffee setup in the foreground.",
+    "brand_visible": true,
+    "product_visible": false,
+    "headline": "Cut the bull$pend.",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline text 'Cut the bull$pend.'",
+      "secondary_element": "The woman's face and expression",
+      "tertiary_element": "LinkedIn logo"
+    },
+    "message_clarity": 0.8,
+    "campaign_alignment": 0.7,
+    "visual_quality": 0.9,
+    "strengths": [
+      "High-contrast, legible typography",
+      "Professional and relatable office environment",
+      "Strong, provocative headline that captures attention"
+    ],
+    "weaknesses": [
+      "Lack of a clear call-to-action",
+      "The connection between the visual (coffee/steam) and the headline (marketing spend) is metaphorical and may require cognitive effort to decode"
+    ],
+    "observations": [
+      "The word 'bull$pend' uses a dollar sign to emphasize the financial aspect of the message",
+      "The LinkedIn logo is prominently placed below the headline",
+      "The background is slightly blurred to keep focus on the subject and text"
+    ],
+    "uncertainties": [
+      "The specific product or service being advertised is not explicitly shown"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "Cut the",
+      "bullspend.",
+      "Linked in"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Centered below the headline",
+    "offer_visibility": null,
+    "distractions": [
+      "The steam rising from the coffee setup is visually prominent and competes slightly with the text"
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+    "asset_sha256": "92e01a8abb7320e4d6b83290a9a3ab34dc833a8659e0e5aa9bd7739dde492268",
+    "prompt_hash": "841b8a037a300693c86b488663a5dd58e71a10bab80addd6816344ba66b08866",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

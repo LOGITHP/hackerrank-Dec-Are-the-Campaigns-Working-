@@ -1,0 +1,69 @@
+{
+  "cache_key": {
+    "asset_sha256": "18910fcb79c79eca313bab5e580bede1938df2591dd472538624b541a3bcfc86",
+    "model_id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "prompt_hash": "eed8c8f567a812f69d8093f0c781979bd3b2b0293bee166156b2b5573d91fe22"
+  },
+  "cached_at": "2026-12-13T10:56:48.438916+00:00",
+  "result": {
+    "asset_id": "ad_02:free-kit-family-context-1336231831609815.jpg",
+    "ad_id": "ad_02",
+    "asset_type": "image",
+    "main_subject": "A woman standing with arms crossed holding a power drill, with a toddler playing with blocks on the floor nearby",
+    "brand_visible": false,
+    "product_visible": false,
+    "headline": "Anchoring furniture keeps homes safer",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Text headline at top",
+      "secondary_element": "Woman with drill",
+      "tertiary_element": "Child with blocks"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.5,
+    "visual_quality": 0.85,
+    "strengths": [
+      "Legible headline",
+      "Clear safety theme",
+      "Professional lighting and composition"
+    ],
+    "weaknesses": [
+      "No brand logo visible",
+      "No call-to-action",
+      "Anchoring kit product not shown"
+    ],
+    "observations": [
+      "White text at top reads 'Anchoring furniture keeps homes safer'",
+      "Woman wears red cardigan and blue floral top",
+      "Cordless drill held in front of chest",
+      "Toddler sits on floor with colorful building blocks",
+      "White dresser with round lamp in background",
+      "Plain light gray background"
+    ],
+    "uncertainties": [
+      "Whether IKEA branding appears outside the visible frame",
+      "If the drill is meant to represent the anchoring kit product"
+    ],
+    "confidence": 0.92,
+    "ocr_text": [
+      "Anchoring furniture",
+      "keeps homes safer"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": null,
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "asset_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+    "asset_sha256": "18910fcb79c79eca313bab5e580bede1938df2591dd472538624b541a3bcfc86",
+    "prompt_hash": "eed8c8f567a812f69d8093f0c781979bd3b2b0293bee166156b2b5573d91fe22",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

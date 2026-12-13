@@ -1,0 +1,115 @@
+{
+  "cache_key": {
+    "asset_sha256": "9ca1992e45a042047f27da99b46e4973bcd38536222882194b446ad2dce296df",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "840798efbe7285933f0f252a4635956563744323c5ab9c5fb477db621e84a0dc"
+  },
+  "cached_at": "2026-12-13T11:36:37.869152+00:00",
+  "result": {
+    "asset_id": "ad_111:share-a-payment-link-1683921193299585.mp4",
+    "ad_id": "ad_111",
+    "asset_type": "video",
+    "duration_seconds": 46.296,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 11.512,
+        "scene": "Introduction & Product Setup",
+        "visual_description": "A man wearing a cap and glasses speaks to the camera, interspersed with screen recordings showing a Stripe dashboard and product creation interface.",
+        "text_overlay": "I WAS / THE CLIENT",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 11.512,
+        "end_seconds": 17.267,
+        "scene": "Website & Consultation Setup",
+        "visual_description": "Screen recording showing a consultation booking page creation with pricing and product details, alongside the speaker.",
+        "text_overlay": "Helping Businesses Leverage AI & Automation to Scale Winning Ad Campaigns / WEBSITE",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 17.267,
+        "end_seconds": 23.023,
+        "scene": "Payment Methods Configuration",
+        "visual_description": "Close-up screen recording of checkout payment methods including Card, AU BECS Direct Debit, WeChat, and Alipay.",
+        "text_overlay": "PREFER",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 23.023,
+        "end_seconds": 26.026,
+        "scene": "Dashboard Analytics Review",
+        "visual_description": "Display of the Stripe daily revenue dashboard showing transaction overviews and metrics.",
+        "text_overlay": "DASHBOARD",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 26.026,
+        "end_seconds": 33.033,
+        "scene": "Speaker Monologue",
+        "visual_description": "The presenter continues talking directly to the camera explaining the process.",
+        "text_overlay": "FROM",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 33.033,
+        "end_seconds": 46.296,
+        "scene": "Closing & Brand Logo",
+        "visual_description": "Final remarks from the speaker followed by a clean white screen displaying the Stripe logo in purple.",
+        "text_overlay": "RECEIVING",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.7,
+    "message_clarity": 0.8,
+    "product_visibility": 0.9,
+    "cta_visibility": 0.4,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.75,
+    "creative_strengths": [
+      "Clear screen recordings demonstrating step-by-step Stripe payment link setup",
+      "Engaging creator-led format combining talking head and tutorials",
+      "Clean visual layout with helpful caption overlays"
+    ],
+    "creative_weaknesses": [
+      "Audio transcript unavailable in metadata",
+      "Lack of a distinct, explicit call-to-action prompt at the end"
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "WAS",
+      "Today",
+      "6418:00",
+      "Your everview",
+      "AGA05.00",
+      "#14479:30",
+      "DASHBOARD",
+      "stripe"
+    ],
+    "uncertainties": [
+      "Exact spoken audio content is unverified due to unavailable transcript",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+    "asset_sha256": "9ca1992e45a042047f27da99b46e4973bcd38536222882194b446ad2dce296df",
+    "prompt_hash": "840798efbe7285933f0f252a4635956563744323c5ab9c5fb477db621e84a0dc",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      11.512,
+      17.267,
+      23.023,
+      26.026,
+      33.033,
+      35.035,
+      46.255
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "The presenter starts directly addressing the audience with dynamic captioning about client setup.",
+    "closing_frame_summary": "The video concludes with the official purple Stripe logo centered on a solid white background."
+  }
+}

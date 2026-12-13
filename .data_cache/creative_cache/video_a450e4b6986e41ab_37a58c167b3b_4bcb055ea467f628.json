@@ -1,0 +1,118 @@
+{
+  "cache_key": {
+    "asset_sha256": "a450e4b6986e41abbc189f42bc1f6349a63299963027c97182cbab11582fe971",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "4bcb055ea467f628140146bcdec22e354d1a081479c63b26ed2366546de7c571"
+  },
+  "cached_at": "2026-12-13T13:32:33.546980+00:00",
+  "result": {
+    "asset_id": "ad_185:review-agent-work-faster-1594766782215046.mp4",
+    "ad_id": "ad_185",
+    "asset_type": "video",
+    "duration_seconds": 27.861,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 7.0,
+        "scene": "Introduction",
+        "visual_description": "A man in a green sweater sits at a desk, looking slightly off-camera, appearing to be in a conversation or interview setting.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 7.0,
+        "end_seconds": 13.9,
+        "scene": "Direct Address",
+        "visual_description": "A different man in a dark sweater speaks directly to the camera, appearing to explain a concept.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 13.9,
+        "end_seconds": 17.0,
+        "scene": "Demonstration",
+        "visual_description": "The man in the dark sweater is now seated in front of a laptop, looking at the screen and then back to the camera.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 17.0,
+        "end_seconds": 20.4,
+        "scene": "Direct Address",
+        "visual_description": "Close-up of the man in the dark sweater speaking directly to the camera.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 20.4,
+        "end_seconds": 21.5,
+        "scene": "Direct Address",
+        "visual_description": "The man continues speaking, gesturing with his hand.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 21.5,
+        "end_seconds": 24.9,
+        "scene": "Transition",
+        "visual_description": "The man looks to his side, then back to the camera, appearing to conclude his thought.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 24.9,
+        "end_seconds": 27.8,
+        "scene": "Branding",
+        "visual_description": "The screen transitions to a white background with the Cursor logo and brand name.",
+        "text_overlay": "CURSOR",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.4,
+    "message_clarity": 0.3,
+    "product_visibility": 0.2,
+    "cta_visibility": 0.0,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.5,
+    "creative_strengths": [
+      "Clean, professional aesthetic",
+      "Clear, high-quality video production",
+      "Direct address style builds personal connection"
+    ],
+    "creative_weaknesses": [
+      "No audio transcript available to evaluate messaging",
+      "Lack of clear product demonstration or UI walkthrough",
+      "No explicit call to action",
+      "Product value proposition is not visually communicated"
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "CURSOR"
+    ],
+    "uncertainties": [
+      "The absence of audio makes it impossible to evaluate the actual message or the effectiveness of the spoken content.",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "asset_sha256": "a450e4b6986e41abbc189f42bc1f6349a63299963027c97182cbab11582fe971",
+    "prompt_hash": "4bcb055ea467f628140146bcdec22e354d1a081479c63b26ed2366546de7c571",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      7.007,
+      13.889,
+      17.017,
+      20.395,
+      21.522,
+      24.9,
+      27.819
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "The video opens with a person sitting at a desk, which is a standard interview-style setup but lacks a strong visual hook.",
+    "closing_frame_summary": "The video ends with a static brand logo on a white background."
+  }
+}

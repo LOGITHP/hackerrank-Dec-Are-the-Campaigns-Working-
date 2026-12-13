@@ -1,0 +1,100 @@
+{
+  "cache_key": {
+    "asset_sha256": "12af1ba85ebe371b4356165a317805f5e7af113a23e1a01d10037cc26efc2a16",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "1b35d4b9f9fe08703ca387eaee25523300dee07ed45c86797db8614dc78ef5a3"
+  },
+  "cached_at": "2026-12-13T11:28:34.150386+00:00",
+  "result": {
+    "asset_id": "ad_22:secret-santa-jeff-15s-1869056634436699.mp4",
+    "ad_id": "ad_22",
+    "asset_type": "video",
+    "duration_seconds": 15.0,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 2.16,
+        "scene": "Postal Service Counter Opening",
+        "visual_description": "A purple-themed post office window with 'Cadbury Secret Santa Postal Service' branding and Christmas lights.",
+        "text_overlay": "UK 18+. Ends 20/12/2026. Daily redemption cap applies. Scan QR code. Max 1 bar p/mobile number. Visit - www.cadbury.co.uk/terms-and-conditions for full T&Cs + privacy notice.",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 2.16,
+        "end_seconds": 6.4,
+        "scene": "Postal Worker Introduction",
+        "visual_description": "A postal worker inside the service window holds up a sign reading 'Send a free gift secretly'.",
+        "text_overlay": "Send a free gift secretly",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 6.4,
+        "end_seconds": 10.72,
+        "scene": "Call to Action Display",
+        "visual_description": "The postal worker changes the sign to give instructions on where to find the service.",
+        "text_overlay": "Look out for posters where you live",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 10.72,
+        "end_seconds": 15.0,
+        "scene": "Closing Shutter Roll Down",
+        "visual_description": "The postal worker pulls down the purple shutter closing the service window, leaving only the branded exterior visible.",
+        "text_overlay": null,
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.8,
+    "message_clarity": 0.9,
+    "product_visibility": 0.6,
+    "cta_visibility": 0.8,
+    "cta_timestamp_seconds": 6.4,
+    "campaign_alignment": 0.9,
+    "creative_strengths": [
+      "Distinctive brand color scheme and holiday theme",
+      "Clear instructions directing viewers to look for local posters",
+      "Engaging and friendly presenter performance"
+    ],
+    "creative_weaknesses": [
+      "Actual chocolate product is not explicitly shown in hand",
+      "Fine print terms at the bottom are dense and difficult to read quickly"
+    ],
+    "confidence": 0.95,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "Cecnat neeaee",
+      "Postal Service",
+      "Cecnata deeeee",
+      "I",
+      "Gecnata eeee",
+      "Look out for",
+      "posters where",
+      "you live",
+      "Gecnata deea",
+      "Genve a eeee"
+    ],
+    "uncertainties": [
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/cadbury/secret-santa-jeff-15s-1869056634436699.mp4",
+    "asset_sha256": "12af1ba85ebe371b4356165a317805f5e7af113a23e1a01d10037cc26efc2a16",
+    "prompt_hash": "1b35d4b9f9fe08703ca387eaee25523300dee07ed45c86797db8614dc78ef5a3",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      2.16,
+      4.32,
+      6.4,
+      8.56,
+      10.72,
+      12.88,
+      14.96
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "A festive purple postal service window opens up with holiday lighting to introduce a secret gift campaign.",
+    "closing_frame_summary": "The postal window shutter rolls down completely, displaying the Cadbury Secret Santa Postal Service branding and legal terms."
+  }
+}

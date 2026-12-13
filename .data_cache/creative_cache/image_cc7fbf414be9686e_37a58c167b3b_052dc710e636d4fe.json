@@ -1,0 +1,63 @@
+{
+  "cache_key": {
+    "asset_sha256": "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "052dc710e636d4fe16ebc6fdbcfac8aa9f6fca8cd480f79cb6cc86e8bd710c4b"
+  },
+  "cached_at": "2026-12-13T12:14:23.526987+00:00",
+  "result": {
+    "asset_id": "ad_85:apparel-first-order-2747340085716616.jpg",
+    "ad_id": "ad_85",
+    "asset_type": "image",
+    "main_subject": "A male model wearing a black Nike polo shirt against a plain light background",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The male model wearing the black polo shirt",
+      "secondary_element": "The Nike swoosh logo on the shirt chest",
+      "tertiary_element": "Plain background"
+    },
+    "message_clarity": 0.8,
+    "campaign_alignment": 0.5,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clean product display",
+      "High visual quality and sharp focus on the apparel item",
+      "Clear brand visibility via the logo on the chest"
+    ],
+    "weaknesses": [
+      "No headline text or promotional copy visible",
+      "No call to action present",
+      "Lacks specific campaign context elements such as pricing or offers"
+    ],
+    "observations": [
+      "Model is centered in the frame",
+      "Wearing a black short-sleeve polo shirt with white Nike branding",
+      "Studio lighting with a neutral light grey background"
+    ],
+    "uncertainties": [
+      "Exact material composition cannot be determined visually",
+      "Specific collection name or product line is not shown"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Upper left chest of the black polo shirt",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+    "asset_sha256": "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46",
+    "prompt_hash": "052dc710e636d4fe16ebc6fdbcfac8aa9f6fca8cd480f79cb6cc86e8bd710c4b",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

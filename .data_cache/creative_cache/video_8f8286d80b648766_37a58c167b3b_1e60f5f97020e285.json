@@ -1,0 +1,123 @@
+{
+  "cache_key": {
+    "asset_sha256": "8f8286d80b648766fcab7d8ff07627f511356f1cd05ffc18fbbdb550243bf95d",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "1e60f5f97020e28516401b2fb308660253f3a611c069a1a6991aa12026aefeaa"
+  },
+  "cached_at": "2026-12-13T14:05:55.721442+00:00",
+  "result": {
+    "asset_id": "ad_82:grocery-fiber-staples-1651592216504856.mp4",
+    "ad_id": "ad_82",
+    "asset_type": "video",
+    "duration_seconds": 15.015,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 2.669,
+        "scene": "Opening",
+        "visual_description": "A woman walks into a home through an open door, passing three Amazon Grocery paper bags placed on the porch.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 2.669,
+        "end_seconds": 3.754,
+        "scene": "Product Demo",
+        "visual_description": "A close-up of a hand holding a smartphone displaying the Amazon Grocery app interface.",
+        "text_overlay": "Low prices, every day.",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 3.754,
+        "end_seconds": 4.838,
+        "scene": "Product Demo",
+        "visual_description": "Continued close-up of the smartphone screen showing the Amazon Grocery app.",
+        "text_overlay": "Low prices, every day.",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 4.838,
+        "end_seconds": 7.508,
+        "scene": "Lifestyle",
+        "visual_description": "A woman stands in a kitchen holding a white mug, looking towards the camera.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 7.508,
+        "end_seconds": 10.761,
+        "scene": "Lifestyle",
+        "visual_description": "A man in a grey sweatshirt stands in a kitchen, holding a green smoothie and looking at his watch.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 10.761,
+        "end_seconds": 11.428,
+        "scene": "Lifestyle",
+        "visual_description": "The woman from earlier is back in the kitchen, taking a sip from her mug.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 11.428,
+        "end_seconds": 14.973,
+        "scene": "Closing",
+        "visual_description": "A single Amazon Grocery paper bag filled with fresh produce sits on a wooden table.",
+        "text_overlay": "Spend less. Smile more.",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.6,
+    "message_clarity": 0.9,
+    "product_visibility": 0.8,
+    "cta_visibility": 0.7,
+    "cta_timestamp_seconds": 11.428,
+    "campaign_alignment": 0.8,
+    "creative_strengths": [
+      "Clear branding throughout",
+      "Simple, relatable lifestyle imagery",
+      "Direct value proposition via text overlay"
+    ],
+    "creative_weaknesses": [
+      "Lack of audio makes the narrative feel disjointed",
+      "Pacing is somewhat static"
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "g",
+      "an",
+      "amazon",
+      "nazon",
+      "ocery",
+      "grocery",
+      "Spend less.",
+      "Smile more."
+    ],
+    "uncertainties": [
+      "Audio transcript is unavailable, so the full narrative context is inferred from visuals only.",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+    "asset_sha256": "8f8286d80b648766fcab7d8ff07627f511356f1cd05ffc18fbbdb550243bf95d",
+    "prompt_hash": "1e60f5f97020e28516401b2fb308660253f3a611c069a1a6991aa12026aefeaa",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      2.669,
+      3.754,
+      4.838,
+      7.508,
+      10.761,
+      11.428,
+      14.973
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "The visual of grocery bags being delivered to a home establishes the service immediately.",
+    "closing_frame_summary": "A branded Amazon Grocery bag with fresh produce and the tagline 'Spend less. Smile more.'"
+  }
+}

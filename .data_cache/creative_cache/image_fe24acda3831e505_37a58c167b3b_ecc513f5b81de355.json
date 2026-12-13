@@ -1,0 +1,68 @@
+{
+  "cache_key": {
+    "asset_sha256": "fe24acda3831e505153c723d89e9e56fa6adddc9e090254ba65a2d2d8404466b",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "ecc513f5b81de355c93d423116aa5b46b861f5ba240bdb872328ca321e5f097d"
+  },
+  "cached_at": "2026-12-13T11:54:30.090263+00:00",
+  "result": {
+    "asset_id": "ad_75:discover-kangoo-28046608111677272.jpg",
+    "ad_id": "ad_75",
+    "asset_type": "image",
+    "main_subject": "A white Renault Kangoo Van parked on a neutral grey studio background.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "RENAULT KANGOO VAN",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "White Renault Kangoo Van",
+      "secondary_element": "Headline text 'RENAULT KANGOO VAN'",
+      "tertiary_element": "Renault diamond logo graphic"
+    },
+    "message_clarity": 0.8,
+    "campaign_alignment": 0.5,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clean, professional studio photography",
+      "High product and brand visibility",
+      "Strong visual hierarchy"
+    ],
+    "weaknesses": [
+      "No call to action",
+      "No specific test drive offer or incentive visible",
+      "Lacks mention of E-Tech specific features"
+    ],
+    "observations": [
+      "The ad features a white Renault Kangoo Van centered in the upper half.",
+      "The brand logo (Renault diamond) is present both on the vehicle grille and as a large graphic element in the lower right.",
+      "Text overlays include 'RENAULT KANGOO VAN' in the top left."
+    ],
+    "uncertainties": [
+      "Unclear if this specific trim is the E-Tech electric version from visual inspection alone."
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "RENAULT",
+      "KANGOO VAN",
+      "KANGOO ANN"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Lower right and vehicle grille",
+    "offer_visibility": null,
+    "distractions": [
+      "Large empty grey space in the lower half of the frame"
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+    "asset_sha256": "fe24acda3831e505153c723d89e9e56fa6adddc9e090254ba65a2d2d8404466b",
+    "prompt_hash": "ecc513f5b81de355c93d423116aa5b46b861f5ba240bdb872328ca321e5f097d",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

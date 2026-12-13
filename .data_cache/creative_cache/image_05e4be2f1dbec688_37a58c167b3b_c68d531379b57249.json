@@ -1,0 +1,67 @@
+{
+  "cache_key": {
+    "asset_sha256": "05e4be2f1dbec68878f5411224639ada6a65303067f853fdf3c183b93ec07953",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "c68d531379b572495a538c13a0d92c338709bb725eca43ea3fd83df0af7f6df1"
+  },
+  "cached_at": "2026-12-13T13:54:05.496880+00:00",
+  "result": {
+    "asset_id": "ad_33:stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+    "ad_id": "ad_33",
+    "asset_type": "image",
+    "main_subject": "A person holding a maroon smartphone case",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Maroon smartphone case",
+      "secondary_element": "Person's hands and torso",
+      "tertiary_element": "Logo on the case"
+    },
+    "message_clarity": 0.6,
+    "campaign_alignment": 0.5,
+    "visual_quality": 0.9,
+    "strengths": [
+      "High-quality, professional photography",
+      "Clean, minimalist aesthetic",
+      "Clear focus on the product texture and color"
+    ],
+    "weaknesses": [
+      "Lack of clear call-to-action",
+      "No explanatory text or value proposition",
+      "Brand identity is subtle and may be missed by new customers"
+    ],
+    "observations": [
+      "The logo 'DX' is visible on the bottom left corner of the phone case",
+      "The person is wearing professional attire (blazer)",
+      "The lighting is soft and studio-like"
+    ],
+    "uncertainties": [
+      "The brand name is not explicitly stated, only the 'DX' logo",
+      "The specific model of the phone case is not identified by text"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "DX"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Bottom left corner of the phone case",
+    "offer_visibility": null,
+    "distractions": [
+      "None"
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+    "asset_sha256": "05e4be2f1dbec68878f5411224639ada6a65303067f853fdf3c183b93ec07953",
+    "prompt_hash": "c68d531379b572495a538c13a0d92c338709bb725eca43ea3fd83df0af7f6df1",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "cache_key": {
+    "asset_sha256": "884ef45ff76ae0fbcfbc14214a35d04346f57c4d3525d8c43cc3f8cf1177f47f",
+    "model_id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "prompt_hash": "e2de0fe71a1287e99a75711c6ce9bb072f757760fc16cae522cefcd41e14da99"
+  },
+  "cached_at": "2026-12-13T11:10:07.659520+00:00",
+  "result": {
+    "asset_id": "ad_33:stack-leatherette-fit-and-finish-2566306807184176-06.jpg",
+    "ad_id": "ad_33",
+    "asset_type": "image",
+    "main_subject": "Person seated holding a black phone case on their lap",
+    "brand_visible": false,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Person holding phone case",
+      "secondary_element": "Black phone case",
+      "tertiary_element": "Person's attire (blazer, trousers, boots)"
+    },
+    "message_clarity": 0.25,
+    "campaign_alignment": 0.35,
+    "visual_quality": 0.85,
+    "strengths": [
+      "Clean minimalist white background",
+      "Product clearly visible in lifestyle context",
+      "Professional studio lighting and composition"
+    ],
+    "weaknesses": [
+      "No visible brand logo",
+      "No headline or copy text",
+      "No CTA button or text",
+      "No offer, pricing, or promotion visible",
+      "Product variant unclear"
+    ],
+    "observations": [
+      "Person wears a beige blazer, dark trousers, and black Chelsea boots",
+      "Black phone case held in both hands on lap",
+      "Studio setting with seamless white background",
+      "OCR metadata indicates '20e' but no clear text overlay is visible in the image"
+    ],
+    "uncertainties": [
+      "Brand identity cannot be confirmed from visual content alone",
+      "Whether '20e' refers to price, SKU, or other metadata is unclear",
+      "Specific product model or material (leatherette) not visually verifiable"
+    ],
+    "confidence": 0.85,
+    "ocr_text": [
+      "20e"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": null,
+    "offer_visibility": null,
+    "distractions": [
+      "Person's attire and seated pose may draw attention away from the small product"
+    ],
+    "model_used": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "asset_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg",
+    "asset_sha256": "884ef45ff76ae0fbcfbc14214a35d04346f57c4d3525d8c43cc3f8cf1177f47f",
+    "prompt_hash": "e2de0fe71a1287e99a75711c6ce9bb072f757760fc16cae522cefcd41e14da99",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

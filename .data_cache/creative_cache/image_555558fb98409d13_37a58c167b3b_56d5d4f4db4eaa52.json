@@ -1,0 +1,62 @@
+{
+  "cache_key": {
+    "asset_sha256": "555558fb98409d134305b82e0a97e9c6b32d1a08da4d2c454493972ef3d4e929",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "56d5d4f4db4eaa528428cb0d1f6bf5a85f08e887ee03546fab528e952b2a79bf"
+  },
+  "cached_at": "2026-12-13T11:49:01.722994+00:00",
+  "result": {
+    "asset_id": "ad_05:wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+    "ad_id": "ad_05",
+    "asset_type": "image",
+    "main_subject": "A woman standing next to a tipping white dresser with open drawers, gesturing caution with her finger.",
+    "brand_visible": false,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The tipping white dresser with open drawers",
+      "secondary_element": "The woman gesturing next to it",
+      "tertiary_element": "Objects on top of the dresser (lamp, vase, stuffed animal)"
+    },
+    "message_clarity": 0.85,
+    "campaign_alignment": 0.9,
+    "visual_quality": 0.8,
+    "strengths": [
+      "Clear visual demonstration of a tipping furniture hazard",
+      "Relatable human element with clear cautionary gesture",
+      "Strong connection to safety and wall-anchoring messaging"
+    ],
+    "weaknesses": [
+      "Lack of visible branding or logo",
+      "Absence of text, headline, or call-to-action elements"
+    ],
+    "observations": [
+      "The white dresser is shown tilting forward with multiple drawers open.",
+      "A stuffed animal is spilling out of an upper drawer.",
+      "The woman is raising a finger to warn against the danger."
+    ],
+    "uncertainties": [
+      "Specific brand identity is not explicitly shown in the image frame",
+      "Exact intended CTA text is missing from the visual"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": null,
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+    "asset_sha256": "555558fb98409d134305b82e0a97e9c6b32d1a08da4d2c454493972ef3d4e929",
+    "prompt_hash": "56d5d4f4db4eaa528428cb0d1f6bf5a85f08e887ee03546fab528e952b2a79bf",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

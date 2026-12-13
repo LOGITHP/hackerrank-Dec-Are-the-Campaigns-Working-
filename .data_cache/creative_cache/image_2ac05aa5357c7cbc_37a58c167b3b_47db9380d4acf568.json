@@ -1,0 +1,81 @@
+{
+  "cache_key": {
+    "asset_sha256": "2ac05aa5357c7cbc24c51e39e489ca95f87fa4299b39242773f5fce6fa94cf84",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "47db9380d4acf5687af08a5b1197fd6c2cf454859b1ef8b967711db5cab13cb8"
+  },
+  "cached_at": "2026-12-13T12:14:35.004037+00:00",
+  "result": {
+    "asset_id": "ad_71:nashik-scooping-parlour-1931441694681199.jpg",
+    "ad_id": "ad_71",
+    "asset_type": "image",
+    "main_subject": "Amul Ice-cream Parlour location announcement and address",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU.",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Amul ice cream parlour storefront image",
+      "secondary_element": "YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU. text overlay",
+      "tertiary_element": "Store address and location details"
+    },
+    "message_clarity": 0.85,
+    "campaign_alignment": 0.7,
+    "visual_quality": 0.75,
+    "strengths": [
+      "Clear brand visibility with recognizable Amul logo and styling",
+      "Provides specific address and location details for the new parlour",
+      "Clean layout with clear distinction between storefront and text overlay"
+    ],
+    "weaknesses": [
+      "Lacks a clear, actionable call-to-action (CTA)",
+      "Address text is a bit small and dense",
+      "No direct offer or promotion highlighted"
+    ],
+    "observations": [
+      "Shows an exterior and interior view of the new Amul Ice-cream Parlour",
+      "Includes address: PLOT NO.-29, GUTTA NO-170, MAHAVEER NAGAR CIDCO, WALUJ MAHANAGAR SAMBHAJINAGAR, MAHARASHTRA",
+      "Features brand elements like the Amul logo in top-left and on storefront sign"
+    ],
+    "uncertainties": [
+      "Exact operating hours are not visible"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "Amul",
+      "Read Mill. Head Iew Creass",
+      "Amul H\u092e",
+      "Ice-cream",
+      "Pariour",
+      "of",
+      "The",
+      "Tuste",
+      "lec-cregnt",
+      "Real Milk",
+      "Heal",
+      "YOUR FAVOURITE",
+      "FLAVOURS,",
+      "NOW CLOSER TO YOU.",
+      "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO",
+      "WALUJ MAHANAGAR SAMBHAJINAGAR,MAHARASHTRA -31136"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top left corner and above the storefront entrance",
+    "offer_visibility": null,
+    "distractions": [
+      "Multiple small graphic icons scattered around text areas"
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+    "asset_sha256": "2ac05aa5357c7cbc24c51e39e489ca95f87fa4299b39242773f5fce6fa94cf84",
+    "prompt_hash": "47db9380d4acf5687af08a5b1197fd6c2cf454859b1ef8b967711db5cab13cb8",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

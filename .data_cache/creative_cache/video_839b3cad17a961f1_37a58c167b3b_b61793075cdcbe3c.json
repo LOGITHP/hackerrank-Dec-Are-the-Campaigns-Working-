@@ -1,0 +1,102 @@
+{
+  "cache_key": {
+    "asset_sha256": "839b3cad17a961f1a5c10ff2384af13cab0d05c8695c50530e16f360e20b1690",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "b61793075cdcbe3c156a7123f5e026a6ce9217b77fe96e720ea370b312f2a328"
+  },
+  "cached_at": "2026-12-13T12:12:30.218079+00:00",
+  "result": {
+    "asset_id": "ad_68:festive-plans-2-4732549503647523.mp4",
+    "ad_id": "ad_68",
+    "asset_type": "video",
+    "duration_seconds": 6.0,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 1.48,
+        "scene": "Opening party scene with dancing animated characters",
+        "visual_description": "Animated illustration of people with reindeer antlers and dancing reindeer in a festive party setting with string lights.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 1.48,
+        "end_seconds": 2.8,
+        "scene": "Party continuation",
+        "visual_description": "Characters holding up Red Bull cans while dancing alongside festive reindeer.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 2.8,
+        "end_seconds": 4.4,
+        "scene": "Transition to character in scarf",
+        "visual_description": "Close-up view of an animated character wearing a red and white striped scarf, turning around.",
+        "text_overlay": "Red Bull",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 4.4,
+        "end_seconds": 5.96,
+        "scene": "Product reveal on a pink sleigh",
+        "visual_description": "A pink sleigh carrying Red Bull Zero and Red Bull The Pink Edition (Forest Fruits) cans gliding across the screen.",
+        "text_overlay": "Red Bull gives you wiiings.",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.7,
+    "message_clarity": 0.9,
+    "product_visibility": 0.9,
+    "cta_visibility": 0.2,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.5,
+    "creative_strengths": [
+      "Engaging festive animation style",
+      "Clear product placement towards the end",
+      "Strong brand association with traditional tagline"
+    ],
+    "creative_weaknesses": [
+      "No explicit call to action or purchase link",
+      "Short duration leaves little time for detailed messaging"
+    ],
+    "confidence": 0.95,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "Red Bull",
+      "ZERO CALORIES",
+      "RedBu",
+      "PINK",
+      "THE",
+      "ZER",
+      "RedBull",
+      "EDITION",
+      "SUGARFESE",
+      "Forest Fruits",
+      "ENERGY",
+      "Red Bull gives you wiiings."
+    ],
+    "uncertainties": [
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/red-bull/festive-plans-2-4732549503647523.mp4",
+    "asset_sha256": "839b3cad17a961f1a5c10ff2384af13cab0d05c8695c50530e16f360e20b1690",
+    "prompt_hash": "b61793075cdcbe3c156a7123f5e026a6ce9217b77fe96e720ea370b312f2a328",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      1.48,
+      2.8,
+      3.04,
+      3.6,
+      4.4,
+      4.64,
+      5.96
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "Festive animated characters and reindeer dancing under holiday lights to capture viewer attention.",
+    "closing_frame_summary": "Two Red Bull cans (Zero and The Pink Edition Forest Fruits) riding in a pink sleigh with the text 'Red Bull gives you wiiings.'"
+  }
+}

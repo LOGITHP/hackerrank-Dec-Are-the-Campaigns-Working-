@@ -1,0 +1,65 @@
+{
+  "cache_key": {
+    "asset_sha256": "4dca61a27eee7e046b4b507105a08c7e6799be52fab2d8199526250cea228891",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "8f270b3ce2bd624ca10e3486c6f8b9a4ba507eab687ddb3de4645bd36446975f"
+  },
+  "cached_at": "2026-12-13T13:27:33.359106+00:00",
+  "result": {
+    "asset_id": "ad_46:ai-factory-build-1713723466935127.jpg",
+    "ad_id": "ad_46",
+    "asset_type": "image",
+    "main_subject": "A woman with long braided hair interacting with a server rack in a data center environment.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The woman's hands and the server rack panel",
+      "secondary_element": "The woman's profile",
+      "tertiary_element": "The background server racks"
+    },
+    "message_clarity": 0.3,
+    "campaign_alignment": 0.4,
+    "visual_quality": 0.9,
+    "strengths": [
+      "High-quality, professional photography",
+      "Clear depiction of technical environment",
+      "Subtle but visible brand integration"
+    ],
+    "weaknesses": [
+      "Lack of text or call-to-action",
+      "No clear value proposition or messaging",
+      "Does not explicitly address the 'sizing guide' or 'AI factory' context"
+    ],
+    "observations": [
+      "NVIDIA logo is visible on the server rack hardware",
+      "The image is purely visual with no text overlays",
+      "The subject is focused on the hardware, suggesting technical expertise or maintenance"
+    ],
+    "uncertainties": [
+      "The connection between this image and the 'AI factory guide' download objective is not visually supported",
+      "It is unclear if this image is intended to be a standalone ad or part of a larger layout"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "On the vertical edge of the server rack hardware",
+    "offer_visibility": null,
+    "distractions": [
+      "None, the composition is clean and focused"
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+    "asset_sha256": "4dca61a27eee7e046b4b507105a08c7e6799be52fab2d8199526250cea228891",
+    "prompt_hash": "8f270b3ce2bd624ca10e3486c6f8b9a4ba507eab687ddb3de4645bd36446975f",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

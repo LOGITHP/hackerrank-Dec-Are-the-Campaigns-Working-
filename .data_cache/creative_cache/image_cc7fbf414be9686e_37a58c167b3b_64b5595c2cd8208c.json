@@ -1,0 +1,63 @@
+{
+  "cache_key": {
+    "asset_sha256": "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "64b5595c2cd8208cfc2b631bc5c6e96ba1c7efc1238e7d68cd534747a49a341a"
+  },
+  "cached_at": "2026-12-13T13:26:45.787429+00:00",
+  "result": {
+    "asset_id": "ad_85:apparel-first-order-2747340085716616.jpg",
+    "ad_id": "ad_85",
+    "asset_type": "image",
+    "main_subject": "A male model wearing a black Nike polo shirt against a plain light grey background.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The male model wearing the black polo shirt",
+      "secondary_element": "The Nike logo on the chest",
+      "tertiary_element": null
+    },
+    "message_clarity": 0.2,
+    "campaign_alignment": 0.1,
+    "visual_quality": 0.9,
+    "strengths": [
+      "High-quality, professional product photography",
+      "Clean, minimalist aesthetic",
+      "Clear view of the product"
+    ],
+    "weaknesses": [
+      "No call to action",
+      "No promotional text or offer details",
+      "Lacks context for a first-order acquisition campaign",
+      "No brand messaging"
+    ],
+    "observations": [
+      "The image is a standard e-commerce product shot",
+      "The Nike logo is clearly visible on the left chest of the shirt",
+      "There is no text overlay or marketing copy present in the image"
+    ],
+    "uncertainties": [
+      "The image does not contain any information related to the specific campaign objective of 'first paid delivered eligible app orders'"
+    ],
+    "confidence": 1.0,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Left chest of the polo shirt",
+    "offer_visibility": "None",
+    "distractions": [],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+    "asset_sha256": "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46",
+    "prompt_hash": "64b5595c2cd8208cfc2b631bc5c6e96ba1c7efc1238e7d68cd534747a49a341a",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

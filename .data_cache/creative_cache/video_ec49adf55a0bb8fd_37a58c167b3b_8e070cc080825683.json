@@ -1,0 +1,127 @@
+{
+  "cache_key": {
+    "asset_sha256": "ec49adf55a0bb8fd3909f1a644a63b9ef5e7ff88ba9f06535c49ca80f28147a0",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "8e070cc0808256838274239b7af4e32382c22484efd2fc8ead97e0abc2505204"
+  },
+  "cached_at": "2026-12-13T11:46:22.142186+00:00",
+  "result": {
+    "asset_id": "ad_197:bring-your-phone-video-1001434886017838.mp4",
+    "ad_id": "ad_197",
+    "asset_type": "video",
+    "duration_seconds": 12.0,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 1.133,
+        "scene": "Solid blue background establishing shot",
+        "visual_description": "A plain solid blue screen representing the AT&T brand color.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 1.133,
+        "end_seconds": 2.4,
+        "scene": "AT&T Logo appearance",
+        "visual_description": "The white AT&T globe logo appears centered on a solid blue background.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 2.4,
+        "end_seconds": 4.8,
+        "scene": "Headline introduction",
+        "visual_description": "Text appears on screen stating 'Same phones. New plan.'",
+        "text_overlay": "Same phones. New plan.",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 4.8,
+        "end_seconds": 5.6,
+        "scene": "Hand holding multiple colorful phones",
+        "visual_description": "A hand displays multiple smartphones with colorful cases against a blue background.",
+        "text_overlay": "Same phones. New plan.",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 5.6,
+        "end_seconds": 7.2,
+        "scene": "Transition to offer details",
+        "visual_description": "The scene shifts back to a solid blue background with AT&T logo and header text.",
+        "text_overlay": "AT&T\nLearn how to get\nAT&T unlimited\nstarting at",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 7.2,
+        "end_seconds": 9.6,
+        "scene": "Pricing and multi-line offer reveal",
+        "visual_description": "Pricing details appear with multiple hands holding up phones representing 4 lines.",
+        "text_overlay": "AT&T\nLearn how to get\nAT&T unlimited\nstarting at\n$25 mo\nper line\nfor 4 lines\nAT&T may temporarily slow data speeds if the network is busy. Taxes & fees extra.\nTerms & rest's apply",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 9.6,
+        "end_seconds": 12.0,
+        "scene": "Closing offer frame",
+        "visual_description": "Final graphic displaying the AT&T logo, pricing ($25/mo per line for 4 lines), and required legal disclaimers.",
+        "text_overlay": "AT&T\nLearn how to get\nAT&T unlimited\nstarting at\n$25 mo\nper line\nfor 4 lines\nAT&T may temporarily slow data speeds if the network is busy. Taxes & fees extra.\nTerms & rest's apply",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.6,
+    "message_clarity": 0.9,
+    "product_visibility": 0.8,
+    "cta_visibility": 0.85,
+    "cta_timestamp_seconds": 7.2,
+    "campaign_alignment": 0.9,
+    "creative_strengths": [
+      "Clear value proposition ($25/mo per line for 4 lines)",
+      "Strong brand color and logo consistency",
+      "Concise messaging targeted at bringing your own phone"
+    ],
+    "creative_weaknesses": [
+      "Audio transcript unavailable in metadata",
+      "Slightly text-heavy legal disclaimer at the bottom"
+    ],
+    "confidence": 0.95,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "Same phone",
+      "New plan.",
+      "AT&T",
+      "Learn how to get",
+      "AT&T unlimited",
+      "starting at",
+      "$25",
+      "mo",
+      "per line",
+      "for 4 lines",
+      "AT&T may temporarily slow data speeds if the network is busy. Taxes & fees extrr",
+      "Terms& rest's apply"
+    ],
+    "uncertainties": [
+      "Exact audio voiceover content is unverified due to unavailable transcript feed",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+    "asset_sha256": "ec49adf55a0bb8fd3909f1a644a63b9ef5e7ff88ba9f06535c49ca80f28147a0",
+    "prompt_hash": "8e070cc0808256838274239b7af4e32382c22484efd2fc8ead97e0abc2505204",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      1.133,
+      2.4,
+      4.8,
+      5.6,
+      7.2,
+      9.6,
+      11.967
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "Solid blue screen transitioning into the AT&T logo and the hook 'Same phones. New plan.'",
+    "closing_frame_summary": "AT&T branding with unlimited plan pricing at $25/mo per line for 4 lines, including mandatory terms and disclaimers."
+  }
+}

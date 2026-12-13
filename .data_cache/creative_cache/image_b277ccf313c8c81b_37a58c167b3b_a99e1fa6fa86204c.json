@@ -1,0 +1,63 @@
+{
+  "cache_key": {
+    "asset_sha256": "b277ccf313c8c81b782781f03ace008b55ac56a9fc0bdd637f546ffddf7272ef",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "a99e1fa6fa86204cb4fde1e389962432188f9f754bdc8bc59f921eba28841fb4"
+  },
+  "cached_at": "2026-12-13T11:35:43.380205+00:00",
+  "result": {
+    "asset_id": "ad_98:app-exclusive-drops-1080446293931056.jpg",
+    "ad_id": "ad_98",
+    "asset_type": "image",
+    "main_subject": "A woman holding a smartphone while wearing a PUMA track jacket in a studio setting with purple lighting.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The woman holding the smartphone",
+      "secondary_element": "PUMA brand logo in the top right corner",
+      "tertiary_element": "PUMA logo on the jacket"
+    },
+    "message_clarity": 0.5,
+    "campaign_alignment": 0.7,
+    "visual_quality": 0.8,
+    "strengths": [
+      "Clear brand presence with the PUMA logo visible",
+      "High-quality studio lighting and professional styling",
+      "Integration of a smartphone supports the app-exclusive context"
+    ],
+    "weaknesses": [
+      "Absence of text, headline, or call-to-action makes the specific offer unclear",
+      "Smartphone screen is facing away, hiding the app interface"
+    ],
+    "observations": [
+      "The person is wearing a black and white PUMA track jacket featuring the brand logo on the chest.",
+      "A white PUMA jumping cat logo is placed prominently in the top right corner.",
+      "The lighting is heavily styled with a purple hue."
+    ],
+    "uncertainties": [
+      "Exact promotional message or specific product details are not visually stated."
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Top right corner and on the jacket chest",
+    "offer_visibility": null,
+    "distractions": [
+      "Background studio equipment barely visible"
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/puma/app-exclusive-drops-1080446293931056.jpg",
+    "asset_sha256": "b277ccf313c8c81b782781f03ace008b55ac56a9fc0bdd637f546ffddf7272ef",
+    "prompt_hash": "a99e1fa6fa86204cb4fde1e389962432188f9f754bdc8bc59f921eba28841fb4",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

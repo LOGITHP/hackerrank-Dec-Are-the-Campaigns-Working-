@@ -1,0 +1,62 @@
+{
+  "cache_key": {
+    "asset_sha256": "f0e7995f3fa212d1dbe2885fc8222d190445a6b52516460651399e0acfb32705",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "40226495ba36abeab65f7971eb2b4d6bcd05742eb37634b8fe18e308532d3ac4"
+  },
+  "cached_at": "2026-12-13T13:38:40.363905+00:00",
+  "result": {
+    "asset_id": "ad_154:android-trade-in-1059952120380116.jpg",
+    "ad_id": "ad_154",
+    "asset_type": "image",
+    "main_subject": "Two black smartphones, one showing the rear camera array and Apple logo, the other showing the front display with a pill-shaped cutout.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Rear view of the smartphone",
+      "secondary_element": "Front view of the smartphone",
+      "tertiary_element": null
+    },
+    "message_clarity": 0.2,
+    "campaign_alignment": 0.1,
+    "visual_quality": 1.0,
+    "strengths": [
+      "High-quality, clean product photography",
+      "Strong brand recognition through the Apple logo"
+    ],
+    "weaknesses": [
+      "No text or call-to-action present",
+      "Fails to communicate any trade-in offer or value proposition",
+      "Lacks context for the campaign objective"
+    ],
+    "observations": [
+      "The image is purely a product shot with no marketing copy",
+      "The Apple logo is clearly visible on the rear of the device",
+      "The design is minimalist and consistent with Apple's aesthetic"
+    ],
+    "uncertainties": [
+      "The specific model of the phone is not explicitly labeled",
+      "The purpose of the image in a trade-in campaign is unclear without supporting text"
+    ],
+    "confidence": 1.0,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Center of the rear phone casing",
+    "offer_visibility": "None",
+    "distractions": [],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/apple/android-trade-in-1059952120380116.jpg",
+    "asset_sha256": "f0e7995f3fa212d1dbe2885fc8222d190445a6b52516460651399e0acfb32705",
+    "prompt_hash": "40226495ba36abeab65f7971eb2b4d6bcd05742eb37634b8fe18e308532d3ac4",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

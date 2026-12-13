@@ -1,0 +1,92 @@
+{
+  "cache_key": {
+    "asset_sha256": "e47e8774b9d1cbdabbbac1aae158265b39e4bcfcf1b9834c13ca4d5617160b8f",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "73a36df6f57e59a1295fc086a95a15d43620c81fcfe4ed36ad2602cf524e00a3"
+  },
+  "cached_at": "2026-12-13T13:58:24.293876+00:00",
+  "result": {
+    "asset_id": "ad_21:secret-santa-jeff-6s-1654608049659933.mp4",
+    "ad_id": "ad_21",
+    "asset_type": "video",
+    "duration_seconds": 6.04,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 0.88,
+        "scene": "Opening",
+        "visual_description": "A purple postal service window with Cadbury branding and fairy lights.",
+        "text_overlay": "Cadbury Secret Santa Postal Service",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 0.88,
+        "end_seconds": 5.16,
+        "scene": "Main Action",
+        "visual_description": "A person in a Cadbury uniform appears in the window, holding a purple sign.",
+        "text_overlay": "Send a free gift secretly",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 5.16,
+        "end_seconds": 6.04,
+        "scene": "Closing",
+        "visual_description": "The person disappears, leaving the empty branded window.",
+        "text_overlay": "Cadbury Secret Santa",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.7,
+    "message_clarity": 0.9,
+    "product_visibility": 0.8,
+    "cta_visibility": 0.6,
+    "cta_timestamp_seconds": 0.88,
+    "campaign_alignment": 0.9,
+    "creative_strengths": [
+      "Clear, concise messaging",
+      "Strong brand identity",
+      "Festive and thematic visual style"
+    ],
+    "creative_weaknesses": [
+      "Lack of audio",
+      "Very short duration limits engagement"
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "Ceciattaeeaee",
+      "Postal Service",
+      "Gecveta aaaee",
+      "I",
+      "Geevata veea",
+      "Send a free",
+      "gift secretly",
+      "Gecvata eeea",
+      "Secveta reee"
+    ],
+    "uncertainties": [
+      "Audio content is missing, which may contain critical CTA information",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+    "asset_sha256": "e47e8774b9d1cbdabbbac1aae158265b39e4bcfcf1b9834c13ca4d5617160b8f",
+    "prompt_hash": "73a36df6f57e59a1295fc086a95a15d43620c81fcfe4ed36ad2602cf524e00a3",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      0.88,
+      1.72,
+      2.6,
+      3.44,
+      4.32,
+      5.16,
+      6.0
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "The branded 'Secret Santa Postal Service' window creates immediate curiosity.",
+    "closing_frame_summary": "The window returns to its initial state with the Cadbury Secret Santa logo, reinforcing the brand."
+  }
+}

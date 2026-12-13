@@ -1,0 +1,74 @@
+{
+  "cache_key": {
+    "asset_sha256": "f8e86ffa7faf2ddccf268ec497521a7b6d40e9245ce1b2f4d88befaac126c79d",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "6abc29a5eb6a245f8906aa27946351cf2075320a718836209bcc168eb4d285ff"
+  },
+  "cached_at": "2026-12-13T11:46:15.263642+00:00",
+  "result": {
+    "asset_id": "ad_54:ai-cost-ownership-2699190287187759.jpg",
+    "ad_id": "ad_54",
+    "asset_type": "image",
+    "main_subject": "AI spend tracking dashboard and management interface by Ramp",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "AI costs. Clearer ownership.",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline text 'AI costs. Clearer ownership.' and brand logo",
+      "secondary_element": "Main dashboard card showing '$884K spent this week'",
+      "tertiary_element": "Smaller floating metrics cards for 'Opus 4.6' and '984M Total tokens consumed'"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.85,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clean and minimalist design",
+      "Clear value proposition addressing AI cost management",
+      "Effective use of UI mockups to demonstrate product functionality"
+    ],
+    "weaknesses": [
+      "Lack of an explicit call-to-action (CTA)",
+      "No visible offer details"
+    ],
+    "observations": [
+      "The ad features the Ramp logo in the top left corner",
+      "The background is a smooth, out-of-focus gradient",
+      "UI elements clearly display spending metrics such as Claude Opus 4.6 costs and total tokens consumed"
+    ],
+    "uncertainties": [
+      "Specific landing page URL or next step for the user is not visible in the creative"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "ramp",
+      "Al costs.",
+      "Clearer ownership.",
+      "See spend by team, project or key where available",
+      "AI",
+      "Opus 4.6",
+      "$884K spent this week",
+      "Highest spend",
+      "Claude Opus 4.6",
+      "$598,400",
+      "984M",
+      "Total tokens consumed"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top left",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+    "asset_sha256": "f8e86ffa7faf2ddccf268ec497521a7b6d40e9245ce1b2f4d88befaac126c79d",
+    "prompt_hash": "6abc29a5eb6a245f8906aa27946351cf2075320a718836209bcc168eb4d285ff",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

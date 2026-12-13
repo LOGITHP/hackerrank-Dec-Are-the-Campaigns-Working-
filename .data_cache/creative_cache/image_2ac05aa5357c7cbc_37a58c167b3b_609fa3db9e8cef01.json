@@ -1,0 +1,79 @@
+{
+  "cache_key": {
+    "asset_sha256": "2ac05aa5357c7cbc24c51e39e489ca95f87fa4299b39242773f5fce6fa94cf84",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "609fa3db9e8cef0139585f42a47d8eb8c040d72d6eb2cfdc87b06fa7fef3ed9c"
+  },
+  "cached_at": "2026-12-13T11:34:18.281784+00:00",
+  "result": {
+    "asset_id": "ad_74:nashik-scooping-parlour-1931441694681199.jpg",
+    "ad_id": "ad_74",
+    "asset_type": "image",
+    "main_subject": "An advertisement for a new Amul Ice-cream Parlour showing the storefront and location details",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU.",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Storefront image of the Amul Ice-cream Parlour",
+      "secondary_element": "Headline text 'YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU.'",
+      "tertiary_element": "Address text at the bottom"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.8,
+    "visual_quality": 0.85,
+    "strengths": [
+      "Clear brand visibility with the prominent Amul logo",
+      "Effective use of store imagery to communicate a physical location opening",
+      "Clean layout with legible typography"
+    ],
+    "weaknesses": [
+      "Address text is somewhat small and dense",
+      "Lack of a clear call-to-action (CTA)"
+    ],
+    "observations": [
+      "The image displays the physical storefront of an Amul parlour inside a blue-themed ad template",
+      "Address details are explicitly stated at the bottom for local targeting"
+    ],
+    "uncertainties": [
+      "Exact validity of the pincode digit OCR translation versus visual text"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "Amul",
+      "Read Mill. Head Iew Creass",
+      "Amul H\u092e",
+      "Ice-cream",
+      "Pariour",
+      "of",
+      "The",
+      "Tuste",
+      "lec-cregnt",
+      "Real Milk",
+      "Heal",
+      "YOUR FAVOURITE",
+      "FLAVOURS,",
+      "NOW CLOSER TO YOU.",
+      "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO",
+      "WALUJ MAHANAGAR SAMBHAJINAGAR,MAHARASHTRA -31136"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top left corner and storefront signage",
+    "offer_visibility": null,
+    "distractions": [
+      "Multiple small decorative icons scattered around the background"
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+    "asset_sha256": "2ac05aa5357c7cbc24c51e39e489ca95f87fa4299b39242773f5fce6fa94cf84",
+    "prompt_hash": "609fa3db9e8cef0139585f42a47d8eb8c040d72d6eb2cfdc87b06fa7fef3ed9c",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

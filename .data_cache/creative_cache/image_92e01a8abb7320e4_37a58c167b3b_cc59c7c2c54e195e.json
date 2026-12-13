@@ -1,0 +1,69 @@
+{
+  "cache_key": {
+    "asset_sha256": "92e01a8abb7320e4d6b83290a9a3ab34dc833a8659e0e5aa9bd7739dde492268",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "cc59c7c2c54e195ebbaba6d80042fb5649d776ba41e625fa8003b891aac89f0d"
+  },
+  "cached_at": "2026-12-13T14:07:07.397720+00:00",
+  "result": {
+    "asset_id": "ad_134:views-without-conversions-1132163459198338.jpg",
+    "ad_id": "ad_134",
+    "asset_type": "image",
+    "main_subject": "A woman in an office setting looking upward with a steaming coffee mug and a small glass vessel on a wooden base in the foreground.",
+    "brand_visible": true,
+    "product_visible": false,
+    "headline": "Cut the bull$pend.",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline text",
+      "secondary_element": "Woman's face",
+      "tertiary_element": "LinkedIn logo"
+    },
+    "message_clarity": 0.7,
+    "campaign_alignment": 0.6,
+    "visual_quality": 0.9,
+    "strengths": [
+      "High-quality photography",
+      "Bold, provocative headline",
+      "Clear brand identification"
+    ],
+    "weaknesses": [
+      "Lack of a clear call-to-action",
+      "Ambiguous connection between the visual (coffee/steam) and the headline (marketing spend)",
+      "No product or service benefit explicitly stated"
+    ],
+    "observations": [
+      "The headline uses a play on words ('bull$pend') to imply cutting unnecessary marketing costs.",
+      "The LinkedIn logo is prominently placed below the headline.",
+      "The setting is a modern office environment."
+    ],
+    "uncertainties": [
+      "The specific product or service being advertised is not visible.",
+      "The relevance of the steaming coffee/vessel imagery to the 'bull$pend' message is abstract."
+    ],
+    "confidence": 0.9,
+    "ocr_text": [
+      "Cut the",
+      "bullspend.",
+      "Linked in"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Center-left, below the headline.",
+    "offer_visibility": null,
+    "distractions": [
+      "The steam rising from the table is visually prominent but lacks a clear narrative link to the text."
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+    "asset_sha256": "92e01a8abb7320e4d6b83290a9a3ab34dc833a8659e0e5aa9bd7739dde492268",
+    "prompt_hash": "cc59c7c2c54e195ebbaba6d80042fb5649d776ba41e625fa8003b891aac89f0d",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

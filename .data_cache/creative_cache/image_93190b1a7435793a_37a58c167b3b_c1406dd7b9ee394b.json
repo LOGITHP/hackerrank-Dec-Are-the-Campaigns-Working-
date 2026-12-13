@@ -1,0 +1,99 @@
+{
+  "cache_key": {
+    "asset_sha256": "93190b1a7435793a009ea549e5861dd38d7b35e0797f9ff82e76d9b57576cbd1",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "c1406dd7b9ee394b3225c04102b74e38d06dcd574879f30f3c935a27304c08b4"
+  },
+  "cached_at": "2026-12-13T13:59:04.322640+00:00",
+  "result": {
+    "asset_id": "ad_64:football-season-app-1321092556798997.jpg",
+    "ad_id": "ad_64",
+    "asset_type": "image",
+    "main_subject": "A mobile app interface showing a winning fantasy football lineup alongside promotional text about a $50,000 prize.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "THIS PLAYER WON $50,000 WITH ONE $3 LINEUP",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline text regarding the $50,000 prize",
+      "secondary_element": "Mobile app interface showing the winning lineup",
+      "tertiary_element": "DraftKings and NFL logos"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.7,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clear value proposition ($50,000 prize for $3)",
+      "Strong social proof via the winning lineup display",
+      "High-contrast text makes the main message easy to read"
+    ],
+    "weaknesses": [
+      "Lack of a clear, explicit call-to-action button or text",
+      "Small legal disclaimer text is difficult to read",
+      "Does not explicitly explain the 'first app session' process as requested by the campaign context"
+    ],
+    "observations": [
+      "The ad uses a dark, football-field-themed background",
+      "The DraftKings logo is prominently placed in the top left",
+      "The app interface is shown on the right side of the frame",
+      "Extensive mandatory responsible gambling disclosures are present at the bottom"
+    ],
+    "uncertainties": [
+      "The specific 'first app session' explainer requested in the campaign context is not explicitly visible in the creative"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "DRAFT NFL",
+      "KINGS",
+      "Official Daily Fantasy Fartner of the NFL",
+      "NFL",
+      "WINNING",
+      "LINEUP!",
+      "NPL STOOK Play-Action Conffent",
+      "NNK 1",
+      "PLAYER",
+      "WINNIN0 $00:000",
+      "PPTS",
+      "THIS PLAYER WON",
+      "29.74",
+      "$50,000 WITH ONE $3 LINEUP",
+      "M0300",
+      "22.70",
+      "S: Seaft  1::50 B4,200",
+      "17,30",
+      "ML400",
+      "35.30",
+      "Cauld your lineup be next? Play for BIG weekly prizes.",
+      "M. Nullers 10:00",
+      "32.0",
+      "Wirning Ineup for NFL Plag-Action contest",
+      "23.30",
+      "FANTASY POINTS 243.64",
+      "i77-8-HOPENY/text HOPENY (467359 (NNY).HHelpissaaviilabe  oor",
+      "GAMBLING PROBLEM? CALL 1-800-GAMBLER or",
+      "problem gambling. Call (888) 789-7777 or visit copg.org (LT).",
+      "-",
+      "where prohibited. See lerms at drattkingssomm",
+      "is",
+      "average resules."
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top left corner",
+    "offer_visibility": "High, specifically the $50,000 prize and $3 entry fee",
+    "distractions": [
+      "Dense block of legal disclaimer text at the bottom"
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/draftkings/football-season-app-1321092556798997.jpg",
+    "asset_sha256": "93190b1a7435793a009ea549e5861dd38d7b35e0797f9ff82e76d9b57576cbd1",
+    "prompt_hash": "c1406dd7b9ee394b3225c04102b74e38d06dcd574879f30f3c935a27304c08b4",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

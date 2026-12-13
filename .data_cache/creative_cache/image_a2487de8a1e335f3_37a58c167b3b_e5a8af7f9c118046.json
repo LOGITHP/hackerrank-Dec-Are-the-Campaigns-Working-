@@ -1,0 +1,66 @@
+{
+  "cache_key": {
+    "asset_sha256": "a2487de8a1e335f3be547e45f1481804f8bc7f77a7b70be5c4aa6a3ab4f9a376",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "e5a8af7f9c1180464e43623123be098d1bc657a2a552f55ad6e585c88903c41b"
+  },
+  "cached_at": "2026-12-13T11:59:58.655440+00:00",
+  "result": {
+    "asset_id": "ad_131:designed-to-work-1117316390974202.jpg",
+    "ad_id": "ad_131",
+    "asset_type": "image",
+    "main_subject": "A man lounging in a uniquely shaped green chair while holding a laptop.",
+    "brand_visible": true,
+    "product_visible": false,
+    "headline": "Cut the bull$pend.",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The bold text overlay 'Cut the bull$pend.'",
+      "secondary_element": "The man lounging uncomfortably in the large green chair",
+      "tertiary_element": "The LinkedIn logo"
+    },
+    "message_clarity": 0.8,
+    "campaign_alignment": 0.7,
+    "visual_quality": 0.85,
+    "strengths": [
+      "Strong, humorous headline that addresses advertising waste directly.",
+      "Clean and prominent brand logo placement.",
+      "High contrast of the white text against the green furniture background."
+    ],
+    "weaknesses": [
+      "Lack of explicit call to action (CTA).",
+      "Product or specific feature being advertised is not visually clear."
+    ],
+    "observations": [
+      "The man is wearing a red sweater and blue pants with his feet propped up on the arm of the chair.",
+      "The typography is bold and modern, occupying the left side of the frame."
+    ],
+    "uncertainties": [
+      "Specific product tier or campaign offer being promoted is not shown."
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "Cut the",
+      "bullspend.",
+      "Linked in"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Bottom left, directly beneath the headline text",
+    "offer_visibility": null,
+    "distractions": [
+      "Unusual chair shape might draw initial visual focus away from the text."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+    "asset_sha256": "a2487de8a1e335f3be547e45f1481804f8bc7f77a7b70be5c4aa6a3ab4f9a376",
+    "prompt_hash": "e5a8af7f9c1180464e43623123be098d1bc657a2a552f55ad6e585c88903c41b",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

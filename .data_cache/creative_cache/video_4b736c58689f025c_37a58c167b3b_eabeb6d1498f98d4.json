@@ -1,0 +1,122 @@
+{
+  "cache_key": {
+    "asset_sha256": "4b736c58689f025cc7bbd5288845167dfdccc734f601bd87d1fef7f49fd187a6",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "eabeb6d1498f98d41bdd1c11a490a067bd9a025ccfa388d1bce031fa36a36f53"
+  },
+  "cached_at": "2026-12-13T14:08:57.822197+00:00",
+  "result": {
+    "asset_id": "ad_181:soundgear-sisters-getaway-1148597707925628.mp4",
+    "ad_id": "ad_181",
+    "asset_type": "video",
+    "duration_seconds": 43.067,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 10.733,
+        "scene": "Airport arrival",
+        "visual_description": "A woman walks through an airport terminal with luggage, looking at the camera.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 10.733,
+        "end_seconds": 13.3,
+        "scene": "Reunion",
+        "visual_description": "The woman hugs her sister in the airport terminal.",
+        "text_overlay": "I have a yes sister",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 13.3,
+        "end_seconds": 21.467,
+        "scene": "Outdoor activity",
+        "visual_description": "Two women running outdoors, wearing JBL Soundgear open-ear headphones.",
+        "text_overlay": "like we both needed",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 21.467,
+        "end_seconds": 25.2,
+        "scene": "Nighttime event",
+        "visual_description": "The women are at a nighttime event with green lighting.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 25.2,
+        "end_seconds": 32.2,
+        "scene": "Digital interface",
+        "visual_description": "A tablet screen showing a photo of the two women with fireworks in the background.",
+        "text_overlay": null,
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 32.2,
+        "end_seconds": 39.667,
+        "scene": "Nighttime event",
+        "visual_description": "The women dancing at a concert or festival.",
+        "text_overlay": "like we both needed",
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 39.667,
+        "end_seconds": 43.033,
+        "scene": "Outdoor activity",
+        "visual_description": "Close-up of a woman wearing the JBL Soundgear headphones while running.",
+        "text_overlay": null,
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.6,
+    "message_clarity": 0.5,
+    "product_visibility": 0.7,
+    "cta_visibility": 0.0,
+    "cta_timestamp_seconds": null,
+    "campaign_alignment": 0.6,
+    "creative_strengths": [
+      "Authentic, user-generated content style",
+      "Strong emotional connection through sisterhood theme",
+      "Clear demonstration of product in use during activity"
+    ],
+    "creative_weaknesses": [
+      "Lack of explicit CTA",
+      "Disjointed narrative flow between scenes",
+      "Missing audio transcript makes it difficult to assess messaging impact"
+    ],
+    "confidence": 0.8,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "SSSU",
+      "like we both needed",
+      "ITOP",
+      "I",
+      "have a yes sister"
+    ],
+    "uncertainties": [
+      "Audio content is unavailable, which limits the assessment of the spoken message and brand voice.",
+      "The exact nature of the 'California open-ear placement' mentioned in the context is not visually defined in the video.",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+    "asset_sha256": "4b736c58689f025cc7bbd5288845167dfdccc734f601bd87d1fef7f49fd187a6",
+    "prompt_hash": "eabeb6d1498f98d41bdd1c11a490a067bd9a025ccfa388d1bce031fa36a36f53",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      10.733,
+      13.3,
+      21.467,
+      25.2,
+      32.2,
+      39.667,
+      43.033
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "A woman walking through an airport terminal, establishing a travel/reunion narrative.",
+    "closing_frame_summary": "A close-up of a woman running while wearing the JBL Soundgear headphones, emphasizing the product's fit and use case."
+  }
+}

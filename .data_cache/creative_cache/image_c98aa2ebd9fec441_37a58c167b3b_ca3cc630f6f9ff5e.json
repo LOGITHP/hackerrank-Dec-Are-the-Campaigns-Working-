@@ -1,0 +1,62 @@
+{
+  "cache_key": {
+    "asset_sha256": "c98aa2ebd9fec44106ddb0b71b151e803eb2f856af7aac38ce7a1b1c6343baea",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "ca3cc630f6f9ff5eb741084bb781620133a5af7faa656d30a36e4805e42ae8c3"
+  },
+  "cached_at": "2026-12-13T13:23:43.015524+00:00",
+  "result": {
+    "asset_id": "ad_28:bring-your-phone-still-1448495016928983.jpg",
+    "ad_id": "ad_28",
+    "asset_type": "image",
+    "main_subject": "Four hands holding different colored smartphones against a blue background with promotional text.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "AT&T unlimited starting at $25 mo per line for 4 lines",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "AT&T logo and price callout ($25/mo per line for 4 lines)",
+      "secondary_element": "Four colored smartphones held by hands",
+      "tertiary_element": "Legal disclosure text at the bottom"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.85,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clear and prominent pricing offer for 4 lines",
+      "Strong brand visibility with AT&T logo",
+      "Clean and vibrant visual composition"
+    ],
+    "weaknesses": [
+      "No explicit call-to-action text visible"
+    ],
+    "observations": [
+      "The ad explicitly mentions the 4-line offer matching the campaign context",
+      "Four distinct hands hold four different colored phones, reinforcing the multi-line offer"
+    ],
+    "uncertainties": [
+      "Exact terms and conditions details are abbreviated in small legal text",
+      "OCR service unavailable; text evaluation relies on vision model only."
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "ocr_unavailable",
+    "logo_placement": "Top center",
+    "offer_visibility": "$25 mo per line for 4 lines",
+    "distractions": [
+      "None"
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+    "asset_sha256": "c98aa2ebd9fec44106ddb0b71b151e803eb2f856af7aac38ce7a1b1c6343baea",
+    "prompt_hash": "ca3cc630f6f9ff5eb741084bb781620133a5af7faa656d30a36e4805e42ae8c3",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "cache_key": {
+    "asset_sha256": "5323eb9286a0ab649c8d3d11720c318541ad16b6c48bbf77cf75e57dad464807",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "0ef0345cfbddc944a8194846b1e442c27d13b9b6dfc3a520037ea8323c2f1760"
+  },
+  "cached_at": "2026-12-13T13:59:01.048868+00:00",
+  "result": {
+    "asset_id": "ad_86:pet-accessory-first-order-4829636330599991.jpg",
+    "ad_id": "ad_86",
+    "asset_type": "image",
+    "main_subject": "A red plastic waist twisting exercise disc with foot-shaped textured patterns and magnetic points.",
+    "brand_visible": false,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Red waist twisting disc",
+      "secondary_element": null,
+      "tertiary_element": null
+    },
+    "message_clarity": 0.0,
+    "campaign_alignment": 0.0,
+    "visual_quality": 0.8,
+    "strengths": [
+      "Clear, high-quality product image",
+      "Neutral background allows for easy isolation"
+    ],
+    "weaknesses": [
+      "No branding or logo",
+      "No call to action",
+      "No text or messaging",
+      "Does not communicate any campaign offer or value proposition"
+    ],
+    "observations": [
+      "The image is a simple product shot on a white background.",
+      "There is no text, branding, or promotional information present in the image.",
+      "The image does not relate to the provided campaign context regarding pet accessories or app orders."
+    ],
+    "uncertainties": [
+      "The purpose of this image in the context of the campaign is unclear as it depicts a fitness product rather than a pet accessory."
+    ],
+    "confidence": 1.0,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": null,
+    "offer_visibility": null,
+    "distractions": [
+      "None"
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+    "asset_sha256": "5323eb9286a0ab649c8d3d11720c318541ad16b6c48bbf77cf75e57dad464807",
+    "prompt_hash": "0ef0345cfbddc944a8194846b1e442c27d13b9b6dfc3a520037ea8323c2f1760",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 396,
+    "audience_relevance": null
+  }
+}

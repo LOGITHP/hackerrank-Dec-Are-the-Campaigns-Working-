@@ -1,0 +1,64 @@
+{
+  "cache_key": {
+    "asset_sha256": "6caf158879b1636c06a7a09665b487bc46880665ec43348208c4edf8c6ed411b",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "48dae7faf7b37d06c878a8264169d63fcaffc0478e11d5e8b6e9f2cf3b7aa9a9"
+  },
+  "cached_at": "2026-12-13T11:50:11.953892+00:00",
+  "result": {
+    "asset_id": "ad_47:ai-factory-roi-1124811817134233.jpg",
+    "ad_id": "ad_47",
+    "asset_type": "image",
+    "main_subject": "A modern data center interior with rows of server racks and raised grid flooring",
+    "brand_visible": false,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Rows of server racks lining the corridor",
+      "secondary_element": "White raised floor grid",
+      "tertiary_element": "Overhead lighting strips"
+    },
+    "message_clarity": 0.4,
+    "campaign_alignment": 0.5,
+    "visual_quality": 0.85,
+    "strengths": [
+      "High visual quality and professional lighting",
+      "Clear depiction of enterprise infrastructure relevant to AI factories"
+    ],
+    "weaknesses": [
+      "No text, headline, or call to action present",
+      "Brand logo is not visibly prominent",
+      "Lacks explicit context regarding guide downloads or ROI"
+    ],
+    "observations": [
+      "The image shows an interior hallway or aisle of a server room or data center",
+      "Servers feature golden-brown acoustic or decorative panels on the rack doors",
+      "No explicit branding or text is detected by OCR"
+    ],
+    "uncertainties": [
+      "Exact brand identity is not explicitly visible in the image",
+      "Specific product model names cannot be verified from the visual angle"
+    ],
+    "confidence": 0.9,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": null,
+    "offer_visibility": null,
+    "distractions": [
+      "None major, composition focuses cleanly on the server aisle"
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+    "asset_sha256": "6caf158879b1636c06a7a09665b487bc46880665ec43348208c4edf8c6ed411b",
+    "prompt_hash": "48dae7faf7b37d06c878a8264169d63fcaffc0478e11d5e8b6e9f2cf3b7aa9a9",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

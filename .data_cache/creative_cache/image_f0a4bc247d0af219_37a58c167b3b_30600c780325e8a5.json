@@ -1,0 +1,67 @@
+{
+  "cache_key": {
+    "asset_sha256": "f0a4bc247d0af219b41aa76311d3e308f0666a8fb0b948a66885bd867a777cd6",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "30600c780325e8a5267d703a7af6c1c487b7580dd85d8c0e2ebf6cec51af5756"
+  },
+  "cached_at": "2026-12-13T12:08:09.208826+00:00",
+  "result": {
+    "asset_id": "ad_123:coastal-sport-open-earbuds-2400310990780695.jpg",
+    "ad_id": "ad_123",
+    "asset_type": "image",
+    "main_subject": "A young person wearing Bose Sport Open Earbuds in a blue colorway.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "Flex a cool hue",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The person wearing the earbuds",
+      "secondary_element": "Headline text 'Flex a cool hue'",
+      "tertiary_element": "Bose logo and product name"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.7,
+    "visual_quality": 0.95,
+    "strengths": [
+      "High-quality photography",
+      "Clear product demonstration",
+      "Strong brand identity"
+    ],
+    "weaknesses": [
+      "No clear call to action",
+      "No pricing or offer information"
+    ],
+    "observations": [
+      "The image is split into two panels showing the same subject from different angles.",
+      "The Bose logo is clearly visible in the bottom right.",
+      "The product color matches the 'cool hue' theme."
+    ],
+    "uncertainties": [
+      "None"
+    ],
+    "confidence": 1.0,
+    "ocr_text": [
+      "Flex cool hue",
+      "BOSE",
+      "Sport Open Earbuds"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Bottom right",
+    "offer_visibility": "None",
+    "distractions": [
+      "None"
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+    "asset_sha256": "f0a4bc247d0af219b41aa76311d3e308f0666a8fb0b948a66885bd867a777cd6",
+    "prompt_hash": "30600c780325e8a5267d703a7af6c1c487b7580dd85d8c0e2ebf6cec51af5756",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

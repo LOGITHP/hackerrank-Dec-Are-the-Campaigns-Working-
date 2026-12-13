@@ -1,0 +1,74 @@
+{
+  "cache_key": {
+    "asset_sha256": "f8e86ffa7faf2ddccf268ec497521a7b6d40e9245ce1b2f4d88befaac126c79d",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "bd3f9c877b4a36d43885344e729916493832ed636355b0752d469d9801d880c9"
+  },
+  "cached_at": "2026-12-13T13:47:22.196402+00:00",
+  "result": {
+    "asset_id": "ad_54:ai-cost-ownership-2699190287187759.jpg",
+    "ad_id": "ad_54",
+    "asset_type": "image",
+    "main_subject": "A digital dashboard interface displaying AI-related spending metrics.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "AI costs. Clearer ownership.",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline text",
+      "secondary_element": "Dashboard UI showing $884K spend",
+      "tertiary_element": "Ramp logo"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.8,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clean, minimalist design",
+      "Clear value proposition regarding AI spend management",
+      "High readability of text"
+    ],
+    "weaknesses": [
+      "Lack of a clear call-to-action",
+      "No explicit instruction on how to achieve the 'clearer ownership' mentioned"
+    ],
+    "observations": [
+      "The ad uses a soft, blurred green background to contrast with the white UI elements",
+      "The UI displays specific data points like 'Claude Opus 4.6' and '984M total tokens consumed'",
+      "The Ramp logo is positioned in the top left corner"
+    ],
+    "uncertainties": [
+      "The specific 'key' mentioned in the sub-headline is not defined in the visual"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "ramp",
+      "Al costs.",
+      "Clearer ownership.",
+      "See spend by team, project or key where available",
+      "AI",
+      "Opus 4.6",
+      "$884K spent this week",
+      "Highest spend",
+      "Claude Opus 4.6",
+      "$598,400",
+      "984M",
+      "Total tokens consumed"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top left",
+    "offer_visibility": "None",
+    "distractions": [],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+    "asset_sha256": "f8e86ffa7faf2ddccf268ec497521a7b6d40e9245ce1b2f4d88befaac126c79d",
+    "prompt_hash": "bd3f9c877b4a36d43885344e729916493832ed636355b0752d469d9801d880c9",
+    "cache_hit": false,
+    "image_width": 480,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

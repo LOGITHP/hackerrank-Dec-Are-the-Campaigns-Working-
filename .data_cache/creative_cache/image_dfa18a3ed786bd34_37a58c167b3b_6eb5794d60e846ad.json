@@ -1,0 +1,64 @@
+{
+  "cache_key": {
+    "asset_sha256": "dfa18a3ed786bd348178ee9d297675d1d49fd56f2c39fdc5e79dc8c2d9e87291",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "6eb5794d60e846ad8b08ed060fa47ba39e478ffdf617f2ab03c1a874d2b4b248"
+  },
+  "cached_at": "2026-12-13T13:37:30.279316+00:00",
+  "result": {
+    "asset_id": "ad_40:iphone-trade-in-1446205074020714.jpg",
+    "ad_id": "ad_40",
+    "asset_type": "image",
+    "main_subject": "Two Apple iPhone devices shown from front and back perspectives",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The back of the iPhone showing the camera array and Apple logo",
+      "secondary_element": "The front of the iPhone showing the display and Dynamic Island",
+      "tertiary_element": null
+    },
+    "message_clarity": 0.5,
+    "campaign_alignment": 0.6,
+    "visual_quality": 1.0,
+    "strengths": [
+      "High-quality, clean product rendering",
+      "Strong brand recognition through iconic design",
+      "Minimalist aesthetic consistent with Apple's brand identity"
+    ],
+    "weaknesses": [
+      "Lack of text or call-to-action makes the purpose of the ad unclear",
+      "No information regarding the trade-in offer mentioned in the context",
+      "Absence of copy limits the ability to communicate a specific value proposition"
+    ],
+    "observations": [
+      "The image displays a white/silver iPhone model",
+      "The Apple logo is clearly visible on the back of the device",
+      "The front view shows the Dynamic Island cutout",
+      "No text is present in the image"
+    ],
+    "uncertainties": [
+      "The specific iPhone model is not explicitly labeled, though it resembles recent Pro models",
+      "The intended message or campaign goal cannot be determined from the visual alone"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Center of the back of the device",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/apple/iphone-trade-in-1446205074020714.jpg",
+    "asset_sha256": "dfa18a3ed786bd348178ee9d297675d1d49fd56f2c39fdc5e79dc8c2d9e87291",
+    "prompt_hash": "6eb5794d60e846ad8b08ed060fa47ba39e478ffdf617f2ab03c1a874d2b4b248",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

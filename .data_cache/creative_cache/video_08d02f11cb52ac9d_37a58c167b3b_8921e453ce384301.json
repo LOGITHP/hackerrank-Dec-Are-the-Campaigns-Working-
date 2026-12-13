@@ -1,0 +1,103 @@
+{
+  "cache_key": {
+    "asset_sha256": "08d02f11cb52ac9dce6da9fce9ba23812b932fb6633b96cbd634d91009188d23",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "8921e453ce384301e5360fc5135bcdfee66a679083a2e59ac519c45415df7686"
+  },
+  "cached_at": "2026-12-13T11:24:53.369386+00:00",
+  "result": {
+    "asset_id": "ad_13:scheduled-pickup-1094349916323568.mp4",
+    "ad_id": "ad_13",
+    "asset_type": "video",
+    "duration_seconds": 10.0,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 2.033,
+        "scene": "Product and brand introduction",
+        "visual_description": "A smiling woman in a green top holds out an iced green drink in a clear plastic cup towards the camera. Text overlay 'STARBUCKS REWARDS' is present at the top.",
+        "text_overlay": "STARBUCKS' REWARDS",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 2.033,
+        "end_seconds": 4.033,
+        "scene": "App interaction demonstration",
+        "visual_description": "Close-up of a person holding a smartphone and keys outdoors in front of a blurred background, demonstrating app usage.",
+        "text_overlay": "Order ahead in the app",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 4.033,
+        "end_seconds": 7.367,
+        "scene": "Feature showcase",
+        "visual_description": "Close-up macro shot of swirling coffee and crema, highlighting scheduling features and pickup times.",
+        "text_overlay": "Pick the time that works for you\nPickup time\n3-6 mins\nor schedule\nASAP in 3-6 mins",
+        "brand_visible": true
+      },
+      {
+        "start_seconds": 7.367,
+        "end_seconds": 10.0,
+        "scene": "Call to action and closing",
+        "visual_description": "Close-up macro shot of coffee continuing with final download prompt and terms disclaimer at the bottom.",
+        "text_overlay": "Download the app and join\nAt participating stores. Restrictions apply. See Starbucks.com/rewards/terms for details.",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.8,
+    "message_clarity": 0.9,
+    "product_visibility": 0.85,
+    "cta_visibility": 0.9,
+    "cta_timestamp_seconds": 7.367,
+    "campaign_alignment": 0.85,
+    "creative_strengths": [
+      "Clear value proposition focusing on convenience and scheduling",
+      "Visually engaging macro coffee shots",
+      "Clear typography and readable text overlays"
+    ],
+    "creative_weaknesses": [
+      "Audio transcript is unavailable to verify spoken messaging impact",
+      "Fast pacing in initial frames might require multiple viewings"
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "STARBUCKS' REWARDS",
+      "[FUNKY MUSIC]",
+      "Pick the time that",
+      "works for you",
+      "Pickup time",
+      "3-6 mins",
+      "or schedule",
+      "ASAP in 3-6 mins",
+      "Download",
+      "the app",
+      "and join",
+      "At participating stores.Ressrictions applyy See Starbucks.com/rewards/terms for detailss"
+    ],
+    "uncertainties": [
+      "Spoken transcript was unavailable, relying entirely on visual elements and OCR.",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "asset_sha256": "08d02f11cb52ac9dce6da9fce9ba23812b932fb6633b96cbd634d91009188d23",
+    "prompt_hash": "8921e453ce384301e5360fc5135bcdfee66a679083a2e59ac519c45415df7686",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      2.033,
+      2.5,
+      4.033,
+      5.0,
+      7.367,
+      7.767,
+      9.967
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "A friendly customer presenting an iced Starbucks beverage directly to the camera.",
+    "closing_frame_summary": "Macro coffee shot displaying the final 'Download the app and join' call to action and legal disclaimer."
+  }
+}

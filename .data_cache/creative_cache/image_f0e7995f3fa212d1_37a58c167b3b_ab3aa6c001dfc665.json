@@ -1,0 +1,61 @@
+{
+  "cache_key": {
+    "asset_sha256": "f0e7995f3fa212d1dbe2885fc8222d190445a6b52516460651399e0acfb32705",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "ab3aa6c001dfc665c08f09edd53f004f0e8f1a389a52ce1ecc19c4dd1353f5e8"
+  },
+  "cached_at": "2026-12-13T12:13:11.889558+00:00",
+  "result": {
+    "asset_id": "ad_154:android-trade-in-1059952120380116.jpg",
+    "ad_id": "ad_154",
+    "asset_type": "image",
+    "main_subject": "Two black smartphones displayed side-by-side, one showing the back with the Apple logo and camera module, and the other showing the front screen with a graphic wallpaper.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Smartphone showing the back with the Apple logo",
+      "secondary_element": "Smartphone showing the front screen",
+      "tertiary_element": null
+    },
+    "message_clarity": 0.2,
+    "campaign_alignment": 0.3,
+    "visual_quality": 0.9,
+    "strengths": [
+      "High quality product photography",
+      "Clean, minimalist aesthetic characteristic of the brand",
+      "Clear visibility of the device design and camera arrangement"
+    ],
+    "weaknesses": [
+      "No text, headline, or call-to-action is visible",
+      "No explicit messaging regarding trade-in or campaign offer"
+    ],
+    "observations": [
+      "The image only displays the physical product without any promotional copy or contextual UI elements.",
+      "The Apple logo is clearly visible on the back of the left device."
+    ],
+    "uncertainties": [
+      "Exact model of the smartphone cannot be definitively confirmed from the image alone without context.",
+      "Absence of text makes it impossible to determine the specific ad campaign purpose from visual evidence alone."
+    ],
+    "confidence": 0.9,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Center of the back panel of the left smartphone",
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/apple/android-trade-in-1059952120380116.jpg",
+    "asset_sha256": "f0e7995f3fa212d1dbe2885fc8222d190445a6b52516460651399e0acfb32705",
+    "prompt_hash": "ab3aa6c001dfc665c08f09edd53f004f0e8f1a389a52ce1ecc19c4dd1353f5e8",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

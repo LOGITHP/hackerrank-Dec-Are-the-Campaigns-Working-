@@ -1,0 +1,71 @@
+{
+  "cache_key": {
+    "asset_sha256": "6ebe1c340744153d76f7b3c8d9a82fbbe4f24ec6645b6c19e44430104c2c7a24",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "613ba7cee7bc9eb14e80ad42497950d68841051289daf0ea54f1d54cb34aca79"
+  },
+  "cached_at": "2026-12-13T13:31:32.832854+00:00",
+  "result": {
+    "asset_id": "ad_25:api-platform-finserv-guide-4126846444292440.jpg",
+    "ad_id": "ad_25",
+    "asset_type": "image",
+    "main_subject": "An advertisement for a guide titled 'Platform Engineering for Financial Services'",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "A faster way to tame API sprawl.",
+    "cta": {
+      "text": "Read the guide",
+      "visible": true,
+      "placement": "Bottom left section of the ad, inside an orange rectangular button"
+    },
+    "visual_hierarchy": {
+      "primary_element": "Large headline text 'A faster way to tame API sprawl.'",
+      "secondary_element": "Visual graphic of the guide cover on the right",
+      "tertiary_element": "CTA button 'Read the guide' on the bottom left"
+    },
+    "message_clarity": 0.95,
+    "campaign_alignment": 0.9,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clean and professional layout",
+      "Clear value proposition addressing API sprawl",
+      "Prominent and clear call-to-action button",
+      "Strong brand presence with logo and name"
+    ],
+    "weaknesses": [
+      "Text formatting in body copy requires scanning multiple blocks"
+    ],
+    "observations": [
+      "The Postman logo is positioned at the top left",
+      "The guide mockup features financial services and API iconography",
+      "The color palette uses clean white and orange tones consistent with the brand"
+    ],
+    "uncertainties": [
+      "Exact format or platform of the guide (assumed PDF based on context)"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "POSTMAN",
+      "A faster way to tame API sprawl.",
+      "Platform engineering tips for a growing API footprint.",
+      "Platform Engineering for",
+      "Financial Services:",
+      "From API Sprawl to",
+      "Governed by Default",
+      "00o",
+      "Read the guide"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top left",
+    "offer_visibility": "High, explicitly shown as a guide via the cover mockup and CTA",
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+    "asset_sha256": "6ebe1c340744153d76f7b3c8d9a82fbbe4f24ec6645b6c19e44430104c2c7a24",
+    "prompt_hash": "613ba7cee7bc9eb14e80ad42497950d68841051289daf0ea54f1d54cb34aca79",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

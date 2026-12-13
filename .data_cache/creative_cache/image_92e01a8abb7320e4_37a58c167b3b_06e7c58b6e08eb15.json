@@ -1,0 +1,67 @@
+{
+  "cache_key": {
+    "asset_sha256": "92e01a8abb7320e4d6b83290a9a3ab34dc833a8659e0e5aa9bd7739dde492268",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "06e7c58b6e08eb1576977e5604756070d6e616f1b91cdfcbcd06d03473ebc14f"
+  },
+  "cached_at": "2026-12-13T12:00:10.135463+00:00",
+  "result": {
+    "asset_id": "ad_132:views-without-conversions-1132163459198338.jpg",
+    "ad_id": "ad_132",
+    "asset_type": "image",
+    "main_subject": "A woman standing in an office setting looking up thoughtfully with a smoking flask and coffee cup on the counter in front of her",
+    "brand_visible": true,
+    "product_visible": false,
+    "headline": "Cut the bull$pend.",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline text 'Cut the bull$pend.'",
+      "secondary_element": "Woman's face and expression",
+      "tertiary_element": "LinkedIn logo and smoking flask"
+    },
+    "message_clarity": 0.8,
+    "campaign_alignment": 0.6,
+    "visual_quality": 0.85,
+    "strengths": [
+      "Bold and attention-grabbing headline with strong wordplay",
+      "Clear brand visibility via the LinkedIn logo",
+      "High-quality imagery with strong focal point"
+    ],
+    "weaknesses": [
+      "No explicit call to action (CTA) present",
+      "Product or specific feature being advertised is not visually shown"
+    ],
+    "observations": [
+      "The woman is wearing a dark red sweater and holding a white mug",
+      "A small glass flask with rising smoke/vapor sits on a wooden base with coffee beans",
+      "The LinkedIn logo is placed directly below the headline text on the left side"
+    ],
+    "uncertainties": [
+      "Exact intended action for the viewer beyond brand awareness"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "Cut the",
+      "bullspend.",
+      "Linked in"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Lower left, underneath the headline text",
+    "offer_visibility": null,
+    "distractions": [
+      "Smoking flask creates a slightly abstract element that requires contextual interpretation"
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+    "asset_sha256": "92e01a8abb7320e4d6b83290a9a3ab34dc833a8659e0e5aa9bd7739dde492268",
+    "prompt_hash": "06e7c58b6e08eb1576977e5604756070d6e616f1b91cdfcbcd06d03473ebc14f",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

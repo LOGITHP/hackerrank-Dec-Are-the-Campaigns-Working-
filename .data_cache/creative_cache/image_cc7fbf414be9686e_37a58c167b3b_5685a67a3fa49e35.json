@@ -1,0 +1,63 @@
+{
+  "cache_key": {
+    "asset_sha256": "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "5685a67a3fa49e35dfd5b8ddea64ba695cbdfd6ca689a0600c21263cb66a741b"
+  },
+  "cached_at": "2026-12-13T13:25:35.713405+00:00",
+  "result": {
+    "asset_id": "ad_85:apparel-first-order-2747340085716616.jpg",
+    "ad_id": "ad_85",
+    "asset_type": "image",
+    "main_subject": "A male model wearing a black Nike polo shirt against a plain light grey background.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Male model wearing the black polo shirt",
+      "secondary_element": "Nike logo on the chest",
+      "tertiary_element": null
+    },
+    "message_clarity": 0.2,
+    "campaign_alignment": 0.1,
+    "visual_quality": 0.9,
+    "strengths": [
+      "High-quality, professional product photography",
+      "Clean, minimalist aesthetic",
+      "Clear focus on the apparel item"
+    ],
+    "weaknesses": [
+      "No text, headline, or call-to-action",
+      "Lacks context regarding the specific campaign objective (first app order)",
+      "No information regarding PIN-code eligibility or promotional offers"
+    ],
+    "observations": [
+      "The image is a standard product catalog shot",
+      "The Nike logo is clearly visible on the left chest of the shirt",
+      "The background is neutral and non-distracting"
+    ],
+    "uncertainties": [
+      "It is unclear if this image is intended to be an advertisement or a product listing image",
+      "No campaign-specific messaging is present to support the 'first app order' objective"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Left chest of the polo shirt",
+    "offer_visibility": "None",
+    "distractions": [],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+    "asset_sha256": "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46",
+    "prompt_hash": "5685a67a3fa49e35dfd5b8ddea64ba695cbdfd6ca689a0600c21263cb66a741b",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

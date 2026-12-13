@@ -1,0 +1,109 @@
+{
+  "cache_key": {
+    "asset_sha256": "4d89c7306b0ab1fcb8847b9d7f18fb6b16f530e39adfe587e215def6095a5378",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "425a29a8a5646341058daa1c55d54659b333a59b655f897c4a3e02d9e7a801ab"
+  },
+  "cached_at": "2026-12-13T11:36:31.078392+00:00",
+  "result": {
+    "asset_id": "ad_108:get-paid-without-code-956203527035969.mp4",
+    "ad_id": "ad_108",
+    "asset_type": "video",
+    "duration_seconds": 25.9,
+    "storyboard": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 6.4,
+        "scene": "Opening background",
+        "visual_description": "Solid purple screen transitioning into a light interface panel.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 6.4,
+        "end_seconds": 7.5,
+        "scene": "Navigation menu interaction",
+        "visual_description": "A cursor clicks on a plus icon inside a minimalist application UI.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 7.5,
+        "end_seconds": 12.9,
+        "scene": "Product creation step",
+        "visual_description": "A product page configuration form shows adding a new product named Lora.app priced at $15.00 USD.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 12.9,
+        "end_seconds": 15.6,
+        "scene": "Blank message bubble transition",
+        "visual_description": "A minimalist chat or notification interface element appears briefly on a pale background.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 15.6,
+        "end_seconds": 18.1,
+        "scene": "Payment success notifications",
+        "visual_description": "Stacked notification cards displaying 'Payment Received!' overlay a purple background.",
+        "text_overlay": null,
+        "brand_visible": false
+      },
+      {
+        "start_seconds": 18.1,
+        "end_seconds": 25.9,
+        "scene": "Closing brand screen",
+        "visual_description": "The Stripe logo centered on a solid purple background with a call to action.",
+        "text_overlay": "stripe Get started today",
+        "brand_visible": true
+      }
+    ],
+    "hook_strength": 0.5,
+    "message_clarity": 0.8,
+    "product_visibility": 0.7,
+    "cta_visibility": 0.9,
+    "cta_timestamp_seconds": 18.1,
+    "campaign_alignment": 0.6,
+    "creative_strengths": [
+      "Clean, modern minimal UI design",
+      "Clear demonstration of easy product setup without code",
+      "Effective use of animated payment notifications to show end value"
+    ],
+    "creative_weaknesses": [
+      "Audio transcript is unavailable, relying entirely on visual pacing and text",
+      "Brand identity is only introduced late in the video"
+    ],
+    "confidence": 0.9,
+    "spoken_transcript": null,
+    "transcript_status": "audio_transcript_unavailable",
+    "ocr_overlays": [
+      "stripe",
+      "Get started today"
+    ],
+    "uncertainties": [
+      "Spoken audio context is missing due to unavailable transcript",
+      "Audio transcript unavailable; spoken messaging could not be transcribed."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/stripe/get-paid-without-code-956203527035969.mp4",
+    "asset_sha256": "4d89c7306b0ab1fcb8847b9d7f18fb6b16f530e39adfe587e215def6095a5378",
+    "prompt_hash": "425a29a8a5646341058daa1c55d54659b333a59b655f897c4a3e02d9e7a801ab",
+    "cache_hit": false,
+    "ocr_status": "ok",
+    "sampled_frame_timestamps": [
+      0.0,
+      6.4,
+      7.467,
+      12.933,
+      15.6,
+      18.133,
+      19.467,
+      25.867
+    ],
+    "sampled_frame_count": 8,
+    "opening_hook": "Minimalist transition showing how quickly a product can be set up in an interface.",
+    "closing_frame_summary": "Stripe logo displayed centrally in white text over a solid purple background with the subtitle 'Get started today'."
+  }
+}

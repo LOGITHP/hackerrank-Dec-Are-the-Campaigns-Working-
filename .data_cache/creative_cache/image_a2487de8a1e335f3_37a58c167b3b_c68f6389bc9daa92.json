@@ -1,0 +1,68 @@
+{
+  "cache_key": {
+    "asset_sha256": "a2487de8a1e335f3be547e45f1481804f8bc7f77a7b70be5c4aa6a3ab4f9a376",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "c68f6389bc9daa92ac04b40f94f1bcf132f909b1dd94a6ae2c839e616af78581"
+  },
+  "cached_at": "2026-12-13T11:38:46.685328+00:00",
+  "result": {
+    "asset_id": "ad_131:designed-to-work-1117316390974202.jpg",
+    "ad_id": "ad_131",
+    "asset_type": "image",
+    "main_subject": "A man relaxing with his feet up on a unique, curving green lounge chair while looking at a laptop.",
+    "brand_visible": true,
+    "product_visible": false,
+    "headline": "Cut the bull$pend.",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The bold text overlay 'Cut the bull$pend.'",
+      "secondary_element": "The man sitting in an unconventional, curving lounge chair with a laptop",
+      "tertiary_element": "The LinkedIn brand logo"
+    },
+    "message_clarity": 0.85,
+    "campaign_alignment": 0.8,
+    "visual_quality": 0.9,
+    "strengths": [
+      "High-contrast, bold typography that immediately draws the eye",
+      "Relatable and humorous imagery regarding work spending and comfort",
+      "Clear brand logo placement"
+    ],
+    "weaknesses": [
+      "No explicit call-to-action text visible",
+      "Specific product features or value propositions are not detailed"
+    ],
+    "observations": [
+      "The man is wearing a red sweater and dark pants",
+      "The lounge chair is an unusual tubular, looped green design",
+      "The text uses a playful play on words with 'bull$pend'"
+    ],
+    "uncertainties": [
+      "Exact intended target audience segment beyond general B2B advertisers",
+      "Whether the specific chair is part of an advertised workspace collection or purely stylistic"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "Cut the",
+      "bullspend.",
+      "Linked in"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Bottom left, below the main headline text",
+    "offer_visibility": null,
+    "distractions": [
+      "Unusual shape of the lounge chair might momentarily distract from the core message, though it adds visual interest"
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+    "asset_sha256": "a2487de8a1e335f3be547e45f1481804f8bc7f77a7b70be5c4aa6a3ab4f9a376",
+    "prompt_hash": "c68f6389bc9daa92ac04b40f94f1bcf132f909b1dd94a6ae2c839e616af78581",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "cache_key": {
+    "asset_sha256": "c98aa2ebd9fec44106ddb0b71b151e803eb2f856af7aac38ce7a1b1c6343baea",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "5f9f5c8ec323b31cc01c4e461275f04ec2401708055590881bf35151cd7b2b97"
+  },
+  "cached_at": "2026-12-13T13:53:17.138632+00:00",
+  "result": {
+    "asset_id": "ad_28:bring-your-phone-still-1448495016928983.jpg",
+    "ad_id": "ad_28",
+    "asset_type": "image",
+    "main_subject": "Four hands holding different colored smartphones against a solid blue background.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "AT&T unlimited starting at $25 mo per line for 4 lines",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Price point '$25 mo'",
+      "secondary_element": "Headline text",
+      "tertiary_element": "Hands holding smartphones"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.8,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clear, high-contrast typography",
+      "Strong brand identity with consistent color palette",
+      "Direct value proposition is the focal point"
+    ],
+    "weaknesses": [
+      "Lack of a clear call-to-action button or text",
+      "The requirement for 'completed ports' mentioned in the campaign context is not explicitly stated in the ad copy"
+    ],
+    "observations": [
+      "The ad focuses on the price per line for four lines, which aligns with the target household size",
+      "The image uses a bright, clean aesthetic",
+      "Legal disclaimers are present at the bottom"
+    ],
+    "uncertainties": [
+      "The specific 'bring your phone' aspect mentioned in the asset path is not explicitly stated in the visible text"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "AT&T",
+      "Learn how to get",
+      "AT&T unlimited",
+      "starting at",
+      "$25 mo",
+      "per line",
+      "for",
+      "lines",
+      "AT&T may temporarily slow data speeds th the network is busy.",
+      "Taxes &fees extra. Terms &restts appply"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top center",
+    "offer_visibility": "High",
+    "distractions": [],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+    "asset_sha256": "c98aa2ebd9fec44106ddb0b71b151e803eb2f856af7aac38ce7a1b1c6343baea",
+    "prompt_hash": "5f9f5c8ec323b31cc01c4e461275f04ec2401708055590881bf35151cd7b2b97",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

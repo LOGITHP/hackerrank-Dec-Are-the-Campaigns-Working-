@@ -1,0 +1,78 @@
+{
+  "cache_key": {
+    "asset_sha256": "662b7620fa7162aa9448c4ef9bd165ee6b99edd7f7bae5715f85ce963925a6dc",
+    "model_id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "prompt_hash": "a3e108dd38fdee41867f7e9218c90534fbf349c881b66a9103b10f2f8d311bff"
+  },
+  "cached_at": "2026-12-13T11:04:16.431374+00:00",
+  "result": {
+    "asset_id": "ad_24:api-platform-guide-908447204974668.jpg",
+    "ad_id": "ad_24",
+    "asset_type": "image",
+    "main_subject": "Postman guide advertisement promoting API sprawl management with headline, subhead, CTA button, and illustrated guide cover",
+    "brand_visible": true,
+    "product_visible": false,
+    "headline": "A faster way to tame API sprawl.",
+    "cta": {
+      "text": "Read the guide",
+      "visible": true,
+      "placement": "bottom left orange button"
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline 'A faster way to tame API sprawl.'",
+      "secondary_element": "Subhead 'Platform engineering tips for a growing API footprint.' and CTA button",
+      "tertiary_element": "Illustrated guide cover on right side"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.85,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clear brand logo placement at top left and on guide cover",
+      "Strong benefit-focused headline with large bold typography",
+      "Prominent orange CTA button with clear action text",
+      "Clean layout with good contrast between text and background",
+      "Guide cover visual reinforces the downloadable offer"
+    ],
+    "weaknesses": [
+      "Actual Postman software interface not shown, only an illustrated guide",
+      "No social proof, trust signals, or customer testimonials visible",
+      "Limited visual differentiation from other B2B tech lead-generation ads"
+    ],
+    "observations": [
+      "POSTMAN logo appears at top left with orange circular icon and on the illustrated guide cover",
+      "Headline uses large black bold typography against light gradient background",
+      "Subhead text sits below headline on left side",
+      "Orange gradient background spans the full canvas",
+      "Guide cover illustration shows API governance concepts including buildings, hexagons, charts, and a button",
+      "CTA button is rectangular with rounded corners and white text",
+      "Guide title reads 'API Platform Engineering: From API Sprawl to Governed by Default'"
+    ],
+    "uncertainties": [],
+    "confidence": 0.95,
+    "ocr_text": [
+      "POSTMAN",
+      "A faster way to tame API sprawl.",
+      "Platform engineering tips for a growing API footprint.",
+      "API Platform Engineering:",
+      "From API Sprawl to Governed by Default",
+      "000",
+      "00o",
+      "Read the guide"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top left corner and small logo on the illustrated guide cover",
+    "offer_visibility": "Free downloadable guide: 'API Platform Engineering: From API Sprawl to Governed by Default'",
+    "distractions": [
+      "Gradient background may slightly compete with text readability",
+      "Illustrated guide cover on right draws visual attention away from headline"
+    ],
+    "model_used": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "asset_path": "media/postman/api-platform-guide-908447204974668.jpg",
+    "asset_sha256": "662b7620fa7162aa9448c4ef9bd165ee6b99edd7f7bae5715f85ce963925a6dc",
+    "prompt_hash": "a3e108dd38fdee41867f7e9218c90534fbf349c881b66a9103b10f2f8d311bff",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

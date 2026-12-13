@@ -1,0 +1,65 @@
+{
+  "cache_key": {
+    "asset_sha256": "b277ccf313c8c81b782781f03ace008b55ac56a9fc0bdd637f546ffddf7272ef",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "cea09a902303ab22bd8d77b36efb27cdb30d2895105c11fe485e78bbc0ce9677"
+  },
+  "cached_at": "2026-12-13T14:00:17.709907+00:00",
+  "result": {
+    "asset_id": "ad_98:app-exclusive-drops-1080446293931056.jpg",
+    "ad_id": "ad_98",
+    "asset_type": "image",
+    "main_subject": "A young woman wearing a Puma track jacket, looking at a smartphone in a studio setting with purple lighting.",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "The woman's face and gaze",
+      "secondary_element": "The smartphone held in her hand",
+      "tertiary_element": "The Puma logo on her jacket"
+    },
+    "message_clarity": 0.4,
+    "campaign_alignment": 0.5,
+    "visual_quality": 0.9,
+    "strengths": [
+      "High-quality photography",
+      "Strong brand recognition via logo placement",
+      "Engaging subject matter"
+    ],
+    "weaknesses": [
+      "Lack of text or call-to-action",
+      "No clear communication of the app-exclusive offer",
+      "Ambiguous purpose of the ad"
+    ],
+    "observations": [
+      "The Puma logo is visible on both the jacket and in the top right corner of the frame.",
+      "The lighting is stylized with a purple hue.",
+      "The subject is interacting with a smartphone, which aligns with the app-focused campaign context.",
+      "There is no text overlay present in the image."
+    ],
+    "uncertainties": [
+      "The specific intent of the ad is not communicated visually without supporting text."
+    ],
+    "confidence": 0.95,
+    "ocr_text": [],
+    "ocr_status": "no_text_detected",
+    "logo_placement": "Top right corner and on the chest of the jacket.",
+    "offer_visibility": "Not visible",
+    "distractions": [
+      "None"
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/puma/app-exclusive-drops-1080446293931056.jpg",
+    "asset_sha256": "b277ccf313c8c81b782781f03ace008b55ac56a9fc0bdd637f546ffddf7272ef",
+    "prompt_hash": "cea09a902303ab22bd8d77b36efb27cdb30d2895105c11fe485e78bbc0ce9677",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

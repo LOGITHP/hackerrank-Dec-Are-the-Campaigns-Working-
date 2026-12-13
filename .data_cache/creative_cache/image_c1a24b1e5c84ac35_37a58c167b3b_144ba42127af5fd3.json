@@ -1,0 +1,67 @@
+{
+  "cache_key": {
+    "asset_sha256": "c1a24b1e5c84ac351dd72523cd33c556bc1c53755c5777cd244c6b90b0cf2643",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "144ba42127af5fd3259801a91b6e81f90c59ac96ed63520615b0413ddee3ad78"
+  },
+  "cached_at": "2026-12-13T12:14:43.129682+00:00",
+  "result": {
+    "asset_id": "ad_92:air-monarch-on-and-off-field-1362780035846833.jpg",
+    "ad_id": "ad_92",
+    "asset_type": "image",
+    "main_subject": "Nike Air Monarch IV sneaker",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": null,
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Nike Air Monarch IV sneaker",
+      "secondary_element": null,
+      "tertiary_element": null
+    },
+    "message_clarity": 0.5,
+    "campaign_alignment": 0.4,
+    "visual_quality": 0.9,
+    "strengths": [
+      "High-quality product photography",
+      "Clean, minimalist background focuses attention on the product",
+      "Clear visibility of the Nike Swoosh and 'AIR' branding"
+    ],
+    "weaknesses": [
+      "Lack of call-to-action",
+      "No marketing copy or value proposition",
+      "No brand logo visible outside of the product branding"
+    ],
+    "observations": [
+      "The image is a standard product shot of a white and navy Nike sneaker",
+      "The text 'AIR' is visible on the heel of the shoe",
+      "The text 'RCH' is partially visible on the tongue, likely part of 'MONARCH'",
+      "The background is plain white"
+    ],
+    "uncertainties": [
+      "The full text on the tongue is obscured, though context suggests 'MONARCH'",
+      "The specific campaign objective is not supported by any visible text or messaging"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "RCH",
+      "AIR"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": null,
+    "offer_visibility": null,
+    "distractions": [],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+    "asset_sha256": "c1a24b1e5c84ac351dd72523cd33c556bc1c53755c5777cd244c6b90b0cf2643",
+    "prompt_hash": "144ba42127af5fd3259801a91b6e81f90c59ac96ed63520615b0413ddee3ad78",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "cache_key": {
+    "asset_sha256": "9c4da10e0beca1b0b9a2e599e97571a2522e463030147905b445d904bdb1e0ec",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "4226f88d2cc5c5b263ac64c8d239a8ae22ac9cee67e4c1d9e1420049719fc5c6"
+  },
+  "cached_at": "2026-12-13T13:45:29.003940+00:00",
+  "result": {
+    "asset_id": "ad_72:parbhani-parlour-1705825387657865.jpg",
+    "ad_id": "ad_72",
+    "asset_type": "image",
+    "main_subject": "Amul Parlour storefront",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "ALL OF AMUL. ALL IN ONE PLACE.",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Amul Parlour storefront image",
+      "secondary_element": "Headline text",
+      "tertiary_element": "Location address"
+    },
+    "message_clarity": 0.95,
+    "campaign_alignment": 0.8,
+    "visual_quality": 0.85,
+    "strengths": [
+      "Clear branding",
+      "Strong visual identity",
+      "Informative location details"
+    ],
+    "weaknesses": [
+      "Lack of a clear call to action",
+      "Static composition"
+    ],
+    "observations": [
+      "The image features a physical Amul Parlour storefront with staff inside.",
+      "The Amul logo is prominently displayed on the storefront signage.",
+      "The location address is clearly stated at the bottom.",
+      "The iconic Amul girl mascot is present on the signage."
+    ],
+    "uncertainties": [
+      "None"
+    ],
+    "confidence": 1.0,
+    "ocr_text": [
+      "ALL OF AMUL.",
+      "ALL IN ONE PLACE.",
+      "Amul",
+      "Amull",
+      "Milk",
+      "AMUL PARLOUR NOW OPEN AT",
+      "VIDYA NAGAR, NANDKHEDA ROAD, PARBHANI, MAHARASHTRA -431001"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top center of the storefront signage",
+    "offer_visibility": "Not applicable",
+    "distractions": [
+      "None"
+    ],
+    "model_used": "gemini-3.1-flash-lite",
+    "asset_path": "media/amul/parbhani-parlour-1705825387657865.jpg",
+    "asset_sha256": "9c4da10e0beca1b0b9a2e599e97571a2522e463030147905b445d904bdb1e0ec",
+    "prompt_hash": "4226f88d2cc5c5b263ac64c8d239a8ae22ac9cee67e4c1d9e1420049719fc5c6",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

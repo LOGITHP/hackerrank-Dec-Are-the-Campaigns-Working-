@@ -1,0 +1,70 @@
+{
+  "cache_key": {
+    "asset_sha256": "6ebe1c340744153d76f7b3c8d9a82fbbe4f24ec6645b6c19e44430104c2c7a24",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "fbb20b16ebde6cde5cf79b2e76ee8abe2044910acf47d57868de18d9a78a821d"
+  },
+  "cached_at": "2026-12-13T11:56:11.850314+00:00",
+  "result": {
+    "asset_id": "ad_25:api-platform-finserv-guide-4126846444292440.jpg",
+    "ad_id": "ad_25",
+    "asset_type": "image",
+    "main_subject": "Platform engineering guide for financial services by Postman",
+    "brand_visible": true,
+    "product_visible": true,
+    "headline": "A faster way to tame API sprawl.",
+    "cta": {
+      "text": "Read the guide",
+      "visible": true,
+      "placement": "Bottom left, below the descriptive text"
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline 'A faster way to tame API sprawl.'",
+      "secondary_element": "Guide cover graphic on the right",
+      "tertiary_element": "CTA button 'Read the guide'"
+    },
+    "message_clarity": 0.95,
+    "campaign_alignment": 0.9,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Clean and modern design",
+      "Clear value proposition targeting financial services and platform engineering",
+      "Prominent and clear CTA"
+    ],
+    "weaknesses": [
+      "Background gradient is simple, minimal imagery aside from the guide cover"
+    ],
+    "observations": [
+      "Postman logo is clearly placed at the top left and on the guide cover",
+      "The guide title 'Platform Engineering for Financial Services: From API Sprawl to Governed by Default' is legible",
+      "Color palette is consistently orange, white, and black"
+    ],
+    "uncertainties": [
+      "Exact delivery mechanism for the guide PDF is not specified on the creative"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "POSTMAN",
+      "A faster way to tame API sprawl.",
+      "Platform engineering tips for a growing API footprint.",
+      "Platform Engineering for",
+      "Financial Services:",
+      "From API Sprawl to",
+      "Governed by Default",
+      "00o",
+      "Read the guide"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Top left corner and repeated on the guide book cover",
+    "offer_visibility": "High, clearly offers a downloadable guide via 'Read the guide' CTA",
+    "distractions": [],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+    "asset_sha256": "6ebe1c340744153d76f7b3c8d9a82fbbe4f24ec6645b6c19e44430104c2c7a24",
+    "prompt_hash": "fbb20b16ebde6cde5cf79b2e76ee8abe2044910acf47d57868de18d9a78a821d",
+    "cache_hit": false,
+    "image_width": 600,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}

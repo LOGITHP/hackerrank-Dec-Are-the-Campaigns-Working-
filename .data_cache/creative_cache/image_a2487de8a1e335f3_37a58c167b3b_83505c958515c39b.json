@@ -1,0 +1,67 @@
+{
+  "cache_key": {
+    "asset_sha256": "a2487de8a1e335f3be547e45f1481804f8bc7f77a7b70be5c4aa6a3ab4f9a376",
+    "model_id": "gemini-3.5-flash-lite",
+    "prompt_hash": "83505c958515c39b1ae4961bfcbc295f2e4a033e1a7f574ace7d39b3460e7123"
+  },
+  "cached_at": "2026-12-13T11:38:52.097826+00:00",
+  "result": {
+    "asset_id": "ad_133:designed-to-work-1117316390974202.jpg",
+    "ad_id": "ad_133",
+    "asset_type": "image",
+    "main_subject": "A person relaxing with feet up on a unique sculptural green chair while working on a laptop",
+    "brand_visible": true,
+    "product_visible": false,
+    "headline": "Cut the bull$pend.",
+    "cta": {
+      "text": null,
+      "visible": false,
+      "placement": null
+    },
+    "visual_hierarchy": {
+      "primary_element": "Headline text 'Cut the bull$pend.'",
+      "secondary_element": "Person in the unusual green chair",
+      "tertiary_element": "LinkedIn logo"
+    },
+    "message_clarity": 0.9,
+    "campaign_alignment": 0.8,
+    "visual_quality": 0.9,
+    "strengths": [
+      "Bold and punchy headline that immediately catches attention",
+      "Relatable and modern office/workplace scene",
+      "Clean branding placement"
+    ],
+    "weaknesses": [
+      "Lack of explicit call to action",
+      "Product or service offering is not explicitly visualized"
+    ],
+    "observations": [
+      "The user is lying back in a stylized, modern green lounge chair with their feet resting on the upper curve",
+      "A laptop is open on the user's lap",
+      "The LinkedIn logo is prominently displayed near the bottom left next to the headline"
+    ],
+    "uncertainties": [
+      "Exact specific product being promoted beyond the LinkedIn platform itself"
+    ],
+    "confidence": 0.95,
+    "ocr_text": [
+      "Cut the",
+      "bullspend.",
+      "Linked in"
+    ],
+    "ocr_status": "ok",
+    "logo_placement": "Bottom left",
+    "offer_visibility": null,
+    "distractions": [
+      "The unusual shape of the chair might draw initial visual focus away from the text"
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "asset_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+    "asset_sha256": "a2487de8a1e335f3be547e45f1481804f8bc7f77a7b70be5c4aa6a3ab4f9a376",
+    "prompt_hash": "83505c958515c39b1ae4961bfcbc295f2e4a033e1a7f574ace7d39b3460e7123",
+    "cache_hit": false,
+    "image_width": 338,
+    "image_height": 600,
+    "audience_relevance": null
+  }
+}
