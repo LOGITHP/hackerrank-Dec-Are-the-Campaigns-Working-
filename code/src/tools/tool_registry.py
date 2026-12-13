@@ -324,7 +324,7 @@ def load_case_package(
 
 def _active_secrets() -> tuple[str, ...]:
     cfg = get_settings()
-    return tuple(s for s in (cfg.nvidia_api_key, cfg.openai_api_key) if s)
+    return tuple(s for s in (cfg.nvidia_api_key, cfg.gemini_api_key, cfg.openai_api_key) if s)
 
 
 def _redact_value(value: Any, *, secrets: Sequence[str], max_str_len: int = 512) -> Any:

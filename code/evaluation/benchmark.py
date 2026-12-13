@@ -20,6 +20,9 @@ from src.tools.tool_registry import resolve_settings  # noqa: E402
 
 NEMOTRON_LIGHTNING = "nvidia/nemotron-3.5-lightning-30b-a3b"
 INKLING_MINI = "thinkingmachines/inkling-2-mini"
+GEMINI_FLASH_LITE = "gemini-3.5-flash-lite"
+GEMINI_FLASH_3 = "gemini-3-flash-preview"
+GEMINI_HYDROGEN = "gemini-4-hydrogen"
 
 
 class ExperimentSpec(BaseModel):
@@ -29,6 +32,7 @@ class ExperimentSpec(BaseModel):
     label: str
     mode: Literal["llm", "llm_reasoning_only", "deterministic"]
     model: str
+    vision_model: str | None = None
     prompt_version: str
     max_tool_iterations: int | None = None
     is_llm: bool = True
@@ -111,6 +115,7 @@ def _checkpoint_matches(
         and meta.get("llm_judge") == bool(llm_judge)
         and meta.get("mode") == spec.mode
         and meta.get("model") == spec.model
+        and meta.get("vision_model") == spec.vision_model
         and meta.get("prompt_version") == spec.prompt_version
         and meta.get("max_tool_iterations") == spec.max_tool_iterations
     )
@@ -161,6 +166,7 @@ def _execute_one_experiment(
         traces_dir=exp_traces_dir,
         mode=spec.mode,
         model=None if spec.mode == "deterministic" else spec.model,
+        vision_model=None if spec.mode == "deterministic" else spec.vision_model,
         prompt_version="default" if spec.mode == "deterministic" else spec.prompt_version,
         max_tool_iterations=spec.max_tool_iterations,
         force_sync=False,
@@ -238,6 +244,7 @@ def _execute_one_experiment(
         "llm_judge": bool(llm_judge),
         "mode": spec.mode,
         "model": spec.model,
+        "vision_model": spec.vision_model,
         "prompt_version": spec.prompt_version,
         "max_tool_iterations": spec.max_tool_iterations,
     }
@@ -326,8 +333,13 @@ def run_sequential_benchmark(
     limit: int | None = None,
     resume: bool = True,
     llm_judge: bool = False,
+    benchmark_profile: Literal["full", "gemini3"] = "full",
 ) -> dict[str, Any]:
-    """Run experiments F, A_v1..A_v4, C, B, E, D strictly sequentially with checkpoints."""
+    """Run benchmark matrix strictly sequentially with resumable checkpoints.
+
+    Supports ``full`` (F, A_v1..A_v4, C, B, E, D) and ``gemini3`` (F baseline +
+    3 fast Gemini API model/prompt versions sequentially).
+    """
     cfg = resolve_settings(dataset_dir=dataset_dir, cache_dir=cache_dir)
     benchmark_dir = cfg.cache_dir / "benchmark"
     benchmark_dir.mkdir(parents=True, exist_ok=True)
@@ -356,6 +368,73 @@ def run_sequential_benchmark(
             llm_judge=llm_judge,
         )
     )
+
+    if benchmark_profile == "gemini3":
+        gemini_specs = [
+            ExperimentSpec(
+                experiment_id="G1_flash_lite_v4",
+                label="Gemini 3.5 Flash-Lite + v4 compact prompt + tools",
+                mode="llm",
+                model=GEMINI_FLASH_LITE,
+                vision_model=GEMINI_FLASH_LITE,
+                prompt_version="v4",
+                max_tool_iterations=None,
+                is_llm=True,
+            ),
+            ExperimentSpec(
+                experiment_id="G2_flash3_v3",
+                label="Gemini 3 Flash Preview + v3 evidence-first prompt + tools",
+                mode="llm",
+                model=GEMINI_FLASH_3,
+                vision_model=GEMINI_FLASH_LITE,
+                prompt_version="v3",
+                max_tool_iterations=None,
+                is_llm=True,
+            ),
+            ExperimentSpec(
+                experiment_id="G3_hydrogen_v2",
+                label="Gemini 4 Hydrogen + v2 rule-aware prompt + tools",
+                mode="llm",
+                model=GEMINI_HYDROGEN,
+                vision_model=GEMINI_FLASH_LITE,
+                prompt_version="v2",
+                max_tool_iterations=None,
+                is_llm=True,
+            ),
+        ]
+        for spec in gemini_specs:
+            results.append(
+                _execute_one_experiment(
+                    spec,
+                    dataset_split=dataset_split,
+                    dataset_dir=cfg.dataset_dir,
+                    cache_dir=cfg.cache_dir,
+                    benchmark_dir=benchmark_dir,
+                    limit=limit,
+                    resume=resume,
+                    llm_judge=llm_judge,
+                )
+            )
+        llm_candidates = [r for r in results if r.is_llm and r.mode != "deterministic"]
+        winner = max(llm_candidates, key=_ranking_key)
+        v_best = winner.prompt_version
+        baseline_f = results[0]
+        eval_dir = Path(__file__).resolve().parent
+        md_dest = Path(comparison_md_path) if comparison_md_path else (eval_dir / "benchmark_comparison.md")
+        json_dest = Path(comparison_json_path) if comparison_json_path else (eval_dir / "benchmark_comparison.json")
+        report: dict[str, Any] = {
+            "dataset_split": dataset_split,
+            "limit": limit,
+            "benchmark_profile": benchmark_profile,
+            "v_best": v_best,
+            "baseline": baseline_f.model_dump(mode="json"),
+            "winner": winner.model_dump(mode="json"),
+            "experiments": [r.model_dump(mode="json") for r in results],
+            "comparison_md_path": str(md_dest),
+            "comparison_json_path": str(json_dest),
+        }
+        write_benchmark_comparison(report, md_path=md_dest, json_path=json_dest)
+        return report
 
     # Step 2: Prompt tuning A_v1..A_v4 on Nemotron 3.5 Lightning (strictly sequential)
     a_results: list[ExperimentResult] = []

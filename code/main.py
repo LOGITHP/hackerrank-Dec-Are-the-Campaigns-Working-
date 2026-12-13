@@ -170,7 +170,13 @@ def main(argv: list[str] | None = None) -> int:
         "--model",
         type=str,
         default=None,
-        help="Override NVIDIA NIM main model ID (e.g. 'nvidia/nemotron-3.5-lightning-30b-a3b').",
+        help="Override main LLM model ID (e.g. 'gemini-3.5-flash-lite' or 'nvidia/nemotron-3.5-lightning-30b-a3b').",
+    )
+    parser.add_argument(
+        "--vision-model",
+        type=str,
+        default=None,
+        help="Override multimodal vision model ID (e.g. 'gemini-3.5-flash-lite').",
     )
     parser.add_argument(
         "--prompt-version",
@@ -208,6 +214,13 @@ def main(argv: list[str] | None = None) -> int:
         help="Run the sequential model/prompt benchmark matrix (F, A_v1..A_v4, C, B, E, D) on the sample split.",
     )
     parser.add_argument(
+        "--benchmark-profile",
+        type=str,
+        choices=["full", "gemini3"],
+        default="full",
+        help="Benchmark profile: 'full' (9 experiments) or 'gemini3' (F baseline + 3 fast Gemini LLM versions).",
+    )
+    parser.add_argument(
         "--no-resume",
         action="store_true",
         help="Disable checkpoint resume when running --benchmark-sample.",
@@ -230,6 +243,7 @@ def main(argv: list[str] | None = None) -> int:
             cache_dir=cfg.cache_dir,
             mode=args.mode,
             model=args.model,
+            vision_model=args.vision_model,
             prompt_version=args.prompt_version,
             max_tool_iterations=args.max_tool_iterations,
             force_sync=False,
@@ -265,6 +279,7 @@ def main(argv: list[str] | None = None) -> int:
             limit=args.limit,
             resume=not args.no_resume,
             llm_judge=args.llm_judge,
+            benchmark_profile=args.benchmark_profile,
         )
         output_summary["benchmark"] = {
             k: v for k, v in bench_report.items() if k != "experiments"
@@ -286,6 +301,7 @@ def main(argv: list[str] | None = None) -> int:
             output_path=out_path,
             mode=args.mode,
             model=args.model,
+            vision_model=args.vision_model,
             prompt_version=args.prompt_version,
             max_tool_iterations=args.max_tool_iterations,
             force_sync=False,

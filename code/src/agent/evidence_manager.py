@@ -24,7 +24,7 @@ def _active_secrets() -> tuple[str, ...]:
     load_env_files()
     return tuple(
         val.strip()
-        for key in ("NVIDIA_API_KEY", "OPENAI_API_KEY")
+        for key in ("NVIDIA_API_KEY", "GEMINI_API_KEY", "GOOGLE_API_KEY", "OPENAI_API_KEY")
         if (val := os.environ.get(key, "")).strip()
     )
 

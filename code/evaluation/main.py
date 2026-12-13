@@ -64,6 +64,9 @@ _CORE_REQUIRED_TOOLS: frozenset[str] = frozenset(
 _CASE_ID_RE = re.compile(r"^case_\d+$")
 
 _PROVIDER_PREFIX_MAP: tuple[tuple[str, str], ...] = (
+    ("gemini-", "Google Gemini API"),
+    ("gemma-", "Google Gemini API"),
+    ("models/gemini-", "Google Gemini API"),
     ("nvidia/", "NVIDIA NIM"),
     ("thinkingmachines/", "NVIDIA NIM / ThinkingMachines"),
     ("minimaxai/", "NVIDIA NIM / MiniMax"),

@@ -87,6 +87,7 @@ def run_case(
     settings: Settings | None = None,
     mode: Literal["llm", "llm_reasoning_only", "deterministic"] = "llm",
     model: str | None = None,
+    vision_model: str | None = None,
     prompt_version: str = "default",
     force_sync: bool = False,
     max_retries: int = 3,
@@ -96,8 +97,13 @@ def run_case(
 ) -> CaseRunResult:
     """Execute the 26-state orchestrator for one case_id and return CaseRunResult."""
     cfg = settings or resolve_settings(dataset_dir=dataset_dir, cache_dir=cache_dir)
+    updates: dict[str, Any] = {}
     if model and model.strip():
-        cfg = cfg.model_copy(update={"nvidia_main_model": model.strip()})
+        updates["nvidia_main_model"] = model.strip()
+    if vision_model and vision_model.strip():
+        updates["nvidia_vision_model"] = vision_model.strip()
+    if updates:
+        cfg = cfg.model_copy(update=updates)
     effective_max_iters = (
         max_tool_iterations
         if max_tool_iterations is not None
@@ -141,6 +147,7 @@ def run_batch(
     settings: Settings | None = None,
     mode: Literal["llm", "llm_reasoning_only", "deterministic"] = "llm",
     model: str | None = None,
+    vision_model: str | None = None,
     prompt_version: str = "default",
     force_sync: bool = False,
     max_retries: int = 3,
@@ -151,8 +158,13 @@ def run_batch(
     """Run the orchestrator across a dataset split or explicit case_ids and write output.csv."""
     t0 = time.perf_counter()
     cfg = settings or resolve_settings(dataset_dir=dataset_dir, cache_dir=cache_dir)
+    updates: dict[str, Any] = {}
     if model and model.strip():
-        cfg = cfg.model_copy(update={"nvidia_main_model": model.strip()})
+        updates["nvidia_main_model"] = model.strip()
+    if vision_model and vision_model.strip():
+        updates["nvidia_vision_model"] = vision_model.strip()
+    if updates:
+        cfg = cfg.model_copy(update=updates)
     out_csv = Path(output_path) if output_path is not None else cfg.output_csv_path
 
     sync_report = sync_data_foundation_tool.invoke(
@@ -178,7 +190,11 @@ def run_batch(
         target_ids = target_ids[:limit]
 
     effective_client = llm_client
-    if effective_client is None and mode in ("llm", "llm_reasoning_only") and cfg.nvidia_api_key.strip():
+    if (
+        effective_client is None
+        and mode in ("llm", "llm_reasoning_only")
+        and (cfg.nvidia_api_key.strip() or cfg.gemini_api_key.strip())
+    ):
         effective_client = NVIDIANIMClient(settings=cfg, ledger=TokenUsageLedger())
 
     compiled_graph = build_full_agent_graph(
@@ -209,6 +225,7 @@ def run_batch(
                 settings=cfg,
                 mode=mode,
                 model=cfg.nvidia_main_model,
+                vision_model=cfg.nvidia_vision_model,
                 prompt_version=prompt_version,
                 force_sync=False,
                 max_retries=max_retries,

@@ -124,6 +124,26 @@ DEFAULT_MODEL_PRICING: dict[str, ModelPricing] = {
         input_per_1m_usd=Decimal("1.20"),
         output_per_1m_usd=Decimal("4.80"),
     ),
+    "gemini-3.5-flash-lite": ModelPricing(
+        input_per_1m_usd=Decimal("0.075"),
+        output_per_1m_usd=Decimal("0.30"),
+    ),
+    "gemini-3.1-flash-lite": ModelPricing(
+        input_per_1m_usd=Decimal("0.075"),
+        output_per_1m_usd=Decimal("0.30"),
+    ),
+    "gemini-3-flash-preview": ModelPricing(
+        input_per_1m_usd=Decimal("0.15"),
+        output_per_1m_usd=Decimal("0.60"),
+    ),
+    "gemini-3.8-flash": ModelPricing(
+        input_per_1m_usd=Decimal("0.15"),
+        output_per_1m_usd=Decimal("0.60"),
+    ),
+    "gemini-4-hydrogen": ModelPricing(
+        input_per_1m_usd=Decimal("0.30"),
+        output_per_1m_usd=Decimal("1.20"),
+    ),
 }
 
 DEFAULT_FALLBACK_PRICING = ModelPricing(
@@ -612,7 +632,72 @@ DEFAULT_CAPABILITY_REGISTRY: dict[str, ModelCapabilities] = {
         max_images_per_request=8,
         source="registry",
     ),
+    "gemini-3.5-flash-lite": ModelCapabilities(
+        model_id="gemini-3.5-flash-lite",
+        available=True,
+        supports_text=True,
+        supports_tools=True,
+        supports_json_mode=True,
+        supports_image=True,
+        supports_video=False,
+        known_capabilities=True,
+        max_images_per_request=16,
+        source="registry",
+    ),
+    "gemini-3.1-flash-lite": ModelCapabilities(
+        model_id="gemini-3.1-flash-lite",
+        available=True,
+        supports_text=True,
+        supports_tools=True,
+        supports_json_mode=True,
+        supports_image=True,
+        supports_video=False,
+        known_capabilities=True,
+        max_images_per_request=16,
+        source="registry",
+    ),
+    "gemini-3-flash-preview": ModelCapabilities(
+        model_id="gemini-3-flash-preview",
+        available=True,
+        supports_text=True,
+        supports_tools=True,
+        supports_json_mode=True,
+        supports_image=True,
+        supports_video=False,
+        known_capabilities=True,
+        max_images_per_request=16,
+        source="registry",
+    ),
+    "gemini-3.8-flash": ModelCapabilities(
+        model_id="gemini-3.8-flash",
+        available=True,
+        supports_text=True,
+        supports_tools=True,
+        supports_json_mode=True,
+        supports_image=True,
+        supports_video=False,
+        known_capabilities=True,
+        max_images_per_request=16,
+        source="registry",
+    ),
+    "gemini-4-hydrogen": ModelCapabilities(
+        model_id="gemini-4-hydrogen",
+        available=True,
+        supports_text=True,
+        supports_tools=True,
+        supports_json_mode=True,
+        supports_image=True,
+        supports_video=False,
+        known_capabilities=True,
+        max_images_per_request=16,
+        source="registry",
+    ),
 }
+
+
+def _is_gemini_model(model_id: str) -> bool:
+    lowered = model_id.strip().lower()
+    return lowered.startswith(("gemini-", "gemma-", "models/gemini-", "models/gemma-"))
 
 
 def _scan_balanced_json_candidates(text: str) -> list[str]:
@@ -976,16 +1061,27 @@ class NVIDIANIMClient:
         self.settings = settings or get_settings()
         self.ledger = ledger or TokenUsageLedger()
         self._api_key = self.settings.nvidia_api_key.strip()
+        self._gemini_api_key = self.settings.gemini_api_key.strip()
         self._sleep_fn = sleep_fn
         self._retry_config = retry_config or RetryConfig(max_retries=self.settings.llm_max_retries)
+        self._has_injected_client = client is not None
+        self._gemini_client: Any | None = None
 
         if client is None:
-            validated_key = _validate_api_key(self._api_key)
-            self._client: Any = OpenAI(
-                api_key=validated_key,
-                base_url=self.settings.nvidia_base_url,
-                timeout=float(self.settings.llm_timeout_seconds),
-                max_retries=0,
+            has_nim = bool(self._api_key) and self._api_key.lower() not in _PLACEHOLDER_API_KEYS
+            has_gem = bool(self._gemini_api_key) and self._gemini_api_key.lower() not in _PLACEHOLDER_API_KEYS
+            needs_nim_for_primary = not _is_gemini_model(self.settings.nvidia_main_model)
+            if (needs_nim_for_primary and not has_nim) or (not has_nim and not has_gem):
+                _validate_api_key(self._api_key)
+            self._client: Any = (
+                OpenAI(
+                    api_key=self._api_key,
+                    base_url=self.settings.nvidia_base_url,
+                    timeout=float(self.settings.llm_timeout_seconds),
+                    max_retries=0,
+                )
+                if has_nim
+                else None
             )
         else:
             self._client = client
@@ -1009,7 +1105,25 @@ class NVIDIANIMClient:
         )
 
     def _secrets(self) -> tuple[str, ...]:
-        return (self._api_key,) if self._api_key else ()
+        return tuple(s for s in (self._api_key, self._gemini_api_key) if s)
+
+    def _client_for_model(self, model_id: str) -> Any:
+        if self._has_injected_client:
+            return self._client
+        if _is_gemini_model(model_id):
+            key = _validate_api_key(self._gemini_api_key)
+            with self._capability_lock:
+                if self._gemini_client is None:
+                    self._gemini_client = OpenAI(
+                        api_key=key,
+                        base_url=self.settings.gemini_base_url,
+                        timeout=float(self.settings.llm_timeout_seconds),
+                        max_retries=0,
+                    )
+                return self._gemini_client
+        if self._client is None:
+            _validate_api_key(self._api_key)
+        return self._client
 
     def _mark_runtime_unsupported(self, model_id: str, capability: str) -> None:
         with self._capability_lock:
@@ -1087,10 +1201,28 @@ class NVIDIANIMClient:
 
         Never infers image or video support from model name substrings alone.
         """
-        catalog = self._get_models_catalog(force_refresh=force_refresh)
         with self._capability_lock:
             registry_entry = self._capability_registry.get(model_id)
             runtime_rejected = set(self._runtime_unsupported.get(model_id, set()))
+
+        if not self._has_injected_client and _is_gemini_model(model_id):
+            is_vision = registry_entry.supports_image if registry_entry else True
+            is_video = registry_entry.supports_video if registry_entry else False
+            return ModelCapabilities(
+                model_id=model_id,
+                available=True,
+                supports_text=True,
+                supports_tools=True,
+                supports_json_mode=True,
+                supports_image=("image" not in runtime_rejected) and is_vision,
+                supports_video=("video" not in runtime_rejected) and is_video,
+                known_capabilities=True,
+                max_images_per_request=registry_entry.max_images_per_request if registry_entry else 16,
+                source="registry",
+                details={"provider": "google_gemini_openai"},
+            )
+
+        catalog = self._get_models_catalog(force_refresh=force_refresh)
 
         api_meta: dict[str, Any] | None = None
         if catalog:
@@ -1249,12 +1381,13 @@ class NVIDIANIMClient:
             kwargs["tools"] = list(tools)
             if tool_choice is not None:
                 kwargs["tool_choice"] = tool_choice
-            if parallel_tool_calls is not None:
+            if parallel_tool_calls is not None and not _is_gemini_model(model):
                 kwargs["parallel_tool_calls"] = parallel_tool_calls
         if extra_body is not None:
             kwargs["extra_body"] = dict(extra_body)
 
         retry_counter = {"count": 0}
+        active_client = self._client_for_model(model)
 
         def _on_retry(_state: Any) -> None:
             retry_counter["count"] += 1
@@ -1263,7 +1396,7 @@ class NVIDIANIMClient:
         try:
             try:
                 raw_resp = run_with_nim_retry(
-                    self._client.chat.completions.create,
+                    active_client.chat.completions.create,
                     config=self._retry_config,
                     sleep_fn=self._sleep_fn,
                     secrets=self._secrets(),
@@ -1276,7 +1409,7 @@ class NVIDIANIMClient:
                     fallback_kwargs = dict(kwargs)
                     fallback_kwargs.pop("response_format", None)
                     raw_resp = run_with_nim_retry(
-                        self._client.chat.completions.create,
+                        active_client.chat.completions.create,
                         config=self._retry_config,
                         sleep_fn=self._sleep_fn,
                         secrets=self._secrets(),
@@ -1289,7 +1422,7 @@ class NVIDIANIMClient:
                     fallback_kwargs = dict(kwargs)
                     fallback_kwargs.pop("parallel_tool_calls", None)
                     raw_resp = run_with_nim_retry(
-                        self._client.chat.completions.create,
+                        active_client.chat.completions.create,
                         config=self._retry_config,
                         sleep_fn=self._sleep_fn,
                         secrets=self._secrets(),

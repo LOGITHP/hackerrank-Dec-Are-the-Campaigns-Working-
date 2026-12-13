@@ -148,6 +148,8 @@ class Settings(BaseModel):
     nvidia_ocr_fallback_url: str = "https://ai.api.nvidia.com/v1/cv/baidu/paddleocr"
     nvidia_asr_url: str = "https://integrate.api.nvidia.com/v1/audio/transcriptions"
     nvidia_asr_model: str = "nvidia/parakeet-tdt-0.6b-v3"
+    gemini_api_key: str = Field(default="", repr=False)
+    gemini_base_url: str = "https://generativelanguage.googleapis.com/v1beta/openai/"
     openai_api_key: str = Field(default="", repr=False)
 
     ffmpeg_path: str = ""
@@ -169,6 +171,7 @@ class Settings(BaseModel):
             "nvidia_main_model": self.nvidia_main_model,
             "nvidia_vision_model": self.nvidia_vision_model,
             "nvidia_api_key_set": bool(self.nvidia_api_key),
+            "gemini_api_key_set": bool(self.gemini_api_key),
             "openai_api_key_set": bool(self.openai_api_key),
             "ffmpeg_path": self.ffmpeg_path,
             "llm_timeout_seconds": self.llm_timeout_seconds,
@@ -241,6 +244,14 @@ def get_settings(*, env_file: Path | None = None, reload_env: bool = False) -> S
         nvidia_asr_model=(
             os.environ.get("NVIDIA_ASR_MODEL", "").strip()
             or "nvidia/parakeet-tdt-0.6b-v3"
+        ),
+        gemini_api_key=(
+            os.environ.get("GEMINI_API_KEY", "").strip()
+            or os.environ.get("GOOGLE_API_KEY", "").strip()
+        ),
+        gemini_base_url=(
+            os.environ.get("GEMINI_BASE_URL", "").strip()
+            or "https://generativelanguage.googleapis.com/v1beta/openai/"
         ),
         openai_api_key=os.environ.get("OPENAI_API_KEY", "").strip(),
         ffmpeg_path=ffmpeg_path,

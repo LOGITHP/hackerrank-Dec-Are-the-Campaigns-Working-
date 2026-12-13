@@ -601,7 +601,7 @@ def build_full_agent_graph(
             return None
         if llm_client is not None:
             return llm_client
-        if cfg.nvidia_api_key.strip():
+        if cfg.nvidia_api_key.strip() or cfg.gemini_api_key.strip():
             key = _run_key(state)
             with client_lock:
                 cached = run_clients.get(key)
